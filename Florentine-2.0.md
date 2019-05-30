@@ -1,14 +1,17 @@
 # Florentine 2.0
 
 **Author:** B33PB00PJOE
+
 **Last Updated:** 2018-04-02 10:29:21.129010
+
+**In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 
 # Download Methods
 
 | Site | Notes |
 | ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/B33PB00PJOE/Adaptive_Florentine.txt) | *(right click and choose "Save As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/B33PB00PJOE/Adaptive_Florentine.txt) | *(right-click on "Raw" or "Download" button to download)* |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/B33PB00PJOE/Adaptive_Florentine.txt) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/B33PB00PJOE/Adaptive_Florentine.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
 ## Description
@@ -32,6 +35,8 @@ Given these changes, the FLorentine now stands out a bit more as something clear
 -Damage Bonus = 0.250000 (down from a 0.900000 bonus in vanilla)
 -Ammo Cost = 3 (Up from 2 in vanilla)
 Also comes with a new coat of paint with a shiny color and new decal!
+
+
 
 
 

@@ -1,14 +1,17 @@
 # Hail (Kitty)
 
 **Author:** Akathris
+
 **Last Updated:** 2018-07-05 09:30:53.265250
+
+**In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 
 # Download Methods
 
 | Site | Notes |
 | ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Akathris/Kitty.txt) | *(right click and choose "Save As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Akathris/Kitty.txt) | *(right-click on "Raw" or "Download" button to download)* |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Akathris/Kitty.txt) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Akathris/Kitty.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
 ## Description
@@ -24,6 +27,8 @@ Gibbed Code: BL2(hwAAAADeTgCERgI/CnE4kGIoxKCKQQHDIQYHDBYY/v+vYgDD4Irh)
 -Increased Mag Size
 -Heart Shaped Firing Pattern
 -5 Ammo Regen Per Second
+
+
 
 
 

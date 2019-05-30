@@ -1,7 +1,10 @@
 # Stalkers Use Shields
 
 **Author:** Apocalyptech
+
 **Last Updated:** 2018-07-22 12:55:54.873839
+
+**In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
 
 # Download Methods
 
@@ -35,6 +38,8 @@ you're already running Cold Dead Hands, the exact same functionality is
 available in there, so there's no reason to run both.  The main difference
 between the two is that the shield-using stalkers in Cold Dead Hands will
 drop their shields, whereas the Stalkers in this mod will not.
+
+
 
 
 ## Disclaimer

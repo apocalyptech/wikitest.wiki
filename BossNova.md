@@ -1,14 +1,17 @@
 # BossNova
 
 **Author:** Checometer
+
 **Last Updated:** 2018-04-12 16:26:03.255300
+
+**In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 
 # Download Methods
 
 | Site | Notes |
 | ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Checometer/BossNova.txt) | *(right click and choose "Save As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Checometer/BossNova.txt) | *(right-click on "Raw" or "Download" button to download)* |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Checometer/BossNova.txt) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Checometer/BossNova.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
 ## Description
@@ -25,6 +28,8 @@ I was unable to have the nova's element change depending on the element of the g
 Having the wrong element enabled will only cause minor problems, a non-elemental one will get 20% more damage as that's how element accessories work.
 And mismatched elements will have mismatched effects if you use anything that changes the element accessories.
 You can also change the damage type of the nova: Grenade, Gun(Reaper), Rocket(If you're weird).
+
+
 
 
 

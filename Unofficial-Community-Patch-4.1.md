@@ -1,14 +1,17 @@
 # Unofficial Community Patch 4.1
 
 **Author:** Community Patch Team
+
 **Last Updated:** 2018-07-13 11:52:45.646244
+
+**In Categories:** [[General Gameplay and Balance|BL2 General Gameplay and Balance]]
 
 # Download Methods
 
 | Site | Notes |
 | ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Community%20Patch%20Team/Patch.txt) | *(right click and choose "Save As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Community%20Patch%20Team/Patch.txt) | *(right-click on "Raw" or "Download" button to download)* |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Community%20Patch%20Team/Patch.txt) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Community%20Patch%20Team/Patch.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
 ## Description
@@ -18,6 +21,8 @@ Credits to:
 Ethel, FromDarkHell, Hydrattler, Jim Raven, Kazy, Koby, laxlife, LightChaosman, MegaCyber,
 Mike (Soze), mopioid, Orudeon, SentySent, SirUmnei, Sommer, the_Nocturni, Zububu
 say Running UCP 4.1. To check if the UCP is running, look at your skill tree and see if there are any UCP changes.
+
+
 
 
 

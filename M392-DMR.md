@@ -1,14 +1,17 @@
 # M392 DMR
 
 **Author:** Akathris
+
 **Last Updated:** 2018-05-18 22:08:37.763125
+
+**In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 
 # Download Methods
 
 | Site | Notes |
 | ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Akathris/M392_DMR) | *(right click and choose "Save As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Akathris/M392_DMR) | *(right-click on "Raw" or "Download" button to download)* |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Akathris/M392_DMR) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Akathris/M392_DMR) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
 ## Description
@@ -26,6 +29,8 @@ WEAPON MODIFERS------------------------------
 This is supposed to resemble the gun of the same name from Halo
 Yes it's an assault rifle don't reeee me for it, it's for the 'aesthetic'.
 I also plan on balancing this too I guess, not in my best interest honestly.
+
+
 
 
 ## Disclaimer

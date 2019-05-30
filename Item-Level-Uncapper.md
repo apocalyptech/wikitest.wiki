@@ -1,14 +1,17 @@
 # Item Level Uncapper
 
 **Author:** apple1417
+
 **Last Updated:** 2018-12-05 10:06:24.353726
+
+**In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
 
 # Download Methods
 
 | Site | Notes |
 | ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm) | *(right click and choose "Save As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm) | *(right-click on "Raw" or "Download" button to download)* |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
 ## Description
@@ -29,6 +32,8 @@ Note that items past level 127 will overflow upon save-quit, and that gibbed won
 Also note that there may still be various other issues with an increased level cap, this only fixes that most items stopped spawning.
 
 [Also see the TPS Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/apple1417/ItemLevelUncapper.blcm)
+
+
 
 
 ## Disclaimer

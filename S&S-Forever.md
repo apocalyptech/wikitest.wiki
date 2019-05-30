@@ -1,14 +1,17 @@
 # S&S Forever
 
 **Author:** Aaron0000
+
 **Last Updated:** 2018-07-17 00:14:30.347495
+
+**In Categories:** [[Overhauls|BL2 Overhauls]]
 
 # Download Methods
 
 | Site | Notes |
 | ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/S%26SForeverV8.txt) | *(right click and choose "Save As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/S%26SForeverV8.txt) | *(right-click on "Raw" or "Download" button to download)* |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/S%26SForeverV8.txt) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/S%26SForeverV8.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
 ## Description
@@ -30,6 +33,8 @@ If using the community patch, load this file after the community patch. In gener
 NOTE:
 It is highly recommended to use this with the "GemstoneFixes" patch. Otherwise Citrine, Emerald, and Garnet weapons will look improper.
 Credit to Exotek for letting me use some of his code to make the Serpens slither side-to-side.
+
+
 
 
 

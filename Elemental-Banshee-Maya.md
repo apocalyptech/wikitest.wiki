@@ -1,14 +1,17 @@
 # Elemental Banshee Maya
 
 **Author:** 55tumbl
+
 **Last Updated:** 2019-04-22 21:10:19.815070
+
+**In Categories:** [[Characters and Skills|BL2 Characters and Skills]], [[Overhauls|BL2 Overhauls]]
 
 # Download Methods
 
 | Site | Notes |
 | ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya/ElementalBansheeMaya.blcm) | *(right click and choose "Save As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya/ElementalBansheeMaya.blcm) | *(right-click on "Raw" or "Download" button to download)* |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya/ElementalBansheeMaya.blcm) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya/ElementalBansheeMaya.blcm) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
 ## Description
@@ -30,6 +33,8 @@ This is kind of a beta version: it should be fully functional, but the balance i
 Feedback on the matter would be appreciated.
 
 [Trailer Video](https://www.youtube.com/watch?v=x4PDKIh6TII)
+
+
 
 
 ## Disclaimer

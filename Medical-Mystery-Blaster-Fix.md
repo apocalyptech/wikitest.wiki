@@ -1,19 +1,24 @@
 # Medical Mystery Blaster Fix
 
 **Author:** Aaron0000
+
 **Last Updated:** 2018-07-11 13:14:17.211977
+
+**In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 
 # Download Methods
 
 | Site | Notes |
 | ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/MedicalBlasterFix.txt) | *(right click and choose "Save As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/MedicalBlasterFix.txt) | *(right-click on "Raw" or "Download" button to download)* |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/MedicalBlasterFix.txt) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/MedicalBlasterFix.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
 ## Description
 By Aaron0000
 Makes the Medical Mystery BlASSter able to spawn with scopes and elements.
+
+
 
 
 

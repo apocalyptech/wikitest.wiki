@@ -1,14 +1,17 @@
 # BL2 Better Loot Mod
 
 **Author:** Apocalyptech
+
 **Last Updated:** 2018-11-06 15:55:48
+
+**In Categories:** [[Farming and Looting|BL2 Farming and Looting]], [[Cheat|BL2 Cheat]]
 
 # Download Methods
 
 | Site | Notes |
 | ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod/BL2%20Better%20Loot%20Mod.blcm) | *(right click and choose "Save As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod/BL2%20Better%20Loot%20Mod.blcm) | *(right-click on "Raw" or "Download" button to download)* |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod/BL2%20Better%20Loot%20Mod.blcm) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod/BL2%20Better%20Loot%20Mod.blcm) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
 ## Description
@@ -69,6 +72,8 @@ do not use this with BL2 Reborn.
 * [Credits](#credits)
 * [Licenses](#licenses)
 * [Changelog](#changelog)
+
+
 
 
 ## Disclaimer
