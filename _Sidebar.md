@@ -1,6 +1,8 @@
+[[Main Page|Home]]
 
+[[About ModCabinet Wiki]]
 
-**Borderlands 2**
+**Borderlands 2 Mods**
 - [[Weapons and Gear|BL2 Weapons and Gear]]
 - [[Characters and Skills|BL2 Characters and Skills]]
 - [[Miscellaneous|BL2 Miscellaneous]]
@@ -12,6 +14,6 @@
 
 
 
-**Pre-Sequel**
+**Pre-Sequel Mods**
 
 
