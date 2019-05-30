@@ -26,9 +26,3 @@ say Running UCP 4.1. To check if the UCP is running, look at your skill tree and
 
 
 
-
-## Disclaimer
-
-ModCabinet is auto-generated based on information found in the BLCM Github.  Information
-here could be wrong in various ways - if you see a problem, please talk to us at blah blah
-blah.

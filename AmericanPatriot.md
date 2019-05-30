@@ -25,9 +25,3 @@ It's an alright skin but Yurot/WarMocK made a better one lol, although it's alri
 
 
 
-
-## Disclaimer
-
-ModCabinet is auto-generated based on information found in the BLCM Github.  Information
-here could be wrong in various ways - if you see a problem, please talk to us at blah blah
-blah.

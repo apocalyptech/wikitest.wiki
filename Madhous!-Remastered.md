@@ -34,9 +34,3 @@ There is an option to enable the Bane's SFX on the Madhous at the bottom.
 
 
 
-
-## Disclaimer
-
-ModCabinet is auto-generated based on information found in the BLCM Github.  Information
-here could be wrong in various ways - if you see a problem, please talk to us at blah blah
-blah.

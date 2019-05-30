@@ -32,9 +32,3 @@ Upon inspection of the Ol' Painful and Shredifier's inner stats, it turns out th
 
 
 
-
-## Disclaimer
-
-ModCabinet is auto-generated based on information found in the BLCM Github.  Information
-here could be wrong in various ways - if you see a problem, please talk to us at blah blah
-blah.

@@ -27,9 +27,3 @@ You can summon *Deathtrap* to fight alongside you while in Fight For Your Live.
 
 
 
-
-## Disclaimer
-
-ModCabinet is auto-generated based on information found in the BLCM Github.  Information
-here could be wrong in various ways - if you see a problem, please talk to us at blah blah
-blah.

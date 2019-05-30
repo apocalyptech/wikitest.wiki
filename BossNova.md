@@ -33,9 +33,3 @@ You can also change the damage type of the nova: Grenade, Gun(Reaper), Rocket(If
 
 
 
-
-## Disclaimer
-
-ModCabinet is auto-generated based on information found in the BLCM Github.  Information
-here could be wrong in various ways - if you see a problem, please talk to us at blah blah
-blah.

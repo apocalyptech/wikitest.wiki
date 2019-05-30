@@ -23,9 +23,3 @@ Completely overhauls the Vladof manufacturer into Atlas from Borderlands 1.
 
 
 
-
-## Disclaimer
-
-ModCabinet is auto-generated based on information found in the BLCM Github.  Information
-here could be wrong in various ways - if you see a problem, please talk to us at blah blah
-blah.

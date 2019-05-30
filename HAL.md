@@ -24,9 +24,3 @@ Ideal would be high damage, low firerate but spins up like spinnigun, high max f
 
 
 
-
-## Disclaimer
-
-ModCabinet is auto-generated based on information found in the BLCM Github.  Information
-here could be wrong in various ways - if you see a problem, please talk to us at blah blah
-blah.

@@ -27,9 +27,3 @@ Has two different skins. One is the default gatling gun skin, while the other on
 
 
 
-
-## Disclaimer
-
-ModCabinet is auto-generated based on information found in the BLCM Github.  Information
-here could be wrong in various ways - if you see a problem, please talk to us at blah blah
-blah.

@@ -25,9 +25,3 @@ I also updated it to work with FilterTool, so I guess that's neat.
 
 
 
-
-## Disclaimer
-
-ModCabinet is auto-generated based on information found in the BLCM Github.  Information
-here could be wrong in various ways - if you see a problem, please talk to us at blah blah
-blah.
