@@ -64,4 +64,4 @@ Just check in your `cabinet.info` file the exact same way you'd check in a mod
 file, and it'll get picked up the next time it's run.  If you have problems,
 feel free to stop by [Shadow's Evil Hideout](http://borderlandsmodding.com/community/)
 and ask for help.  (Apocalyptech is the maintainer of this code at the moment,
-if you wanted to @ him specifically.)*
+if you wanted to @ him specifically.)
