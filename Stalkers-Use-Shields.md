@@ -1,0 +1,44 @@
+# Stalkers Use Shields
+
+**Author:** Apocalyptech
+**Last Updated:** 2018-07-22 12:55:54.873839
+
+# Download Methods
+
+| Site | Notes |
+| ---- | ----- |
+| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm) | *(right click and choose "Save Link As")* |
+| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
+| [Download from Nexus](https://nexusmods.com/omg/what) | |
+
+
+## Description
+Stalkers Use Shields v1.1.1
+by Apocalyptech
+Licensed under Public Domain / CC0 1.0 Universal
+
+Stalkers always have shields, of course, but this mod gives them
+"real" shields of the sort that your character can equip.
+Optionally, and for greater challenge, you can opt to give them only
+Maylay shields.
+
+
+
+## README
+Stalkers already use shields in Borderlands, of course.  This mod will
+equip them with "real" shields, of the sort your character finds and equips
+throughout the game, though.  Optionally, and for a greater challenge, you
+can opt to equip them with only Maylay shields.
+
+This mod was basically taken straight out of my Cold Dead Hands mod.  If
+you're already running Cold Dead Hands, the exact same functionality is
+available in there, so there's no reason to run both.  The main difference
+between the two is that the shield-using stalkers in Cold Dead Hands will
+drop their shields, whereas the Stalkers in this mod will not.
+
+
+## Disclaimer
+
+ModCabinet is auto-generated based on information found in the BLCM Github.  Information
+here could be wrong in various ways - if you see a problem, please talk to us at blah blah
+blah.

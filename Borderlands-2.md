@@ -1,0 +1,11 @@
+# Borderlands 2 Mods
+
+Categories:
+* [[General Gameplay and Balance|BL2 General Gameplay and Balance]]
+* [[Characters and Skills|BL2 Characters and Skills]]
+* [[Farming and Looting|BL2 Farming and Looting]]
+* [[Weapons and Gear|BL2 Weapons and Gear]]
+* [[Overhauls|BL2 Overhauls]]
+* [[Visuals and Standalone Skins|BL2 Visuals and Standalone Skins]]
+* [[Cheat|BL2 Cheat]]
+* [[Miscellaneous|BL2 Miscellaneous]]
