@@ -7,9 +7,18 @@ Wiki](https://github.com/BLCM/BLCMods/wiki) is your best starting point.
 
 The content of this wiki is auto-generated on a regular basis, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **May 30, 2019 10:30 PM +0000 (UTC)**
+this site was: **May 30, 2019 10:37 PM +0000 (UTC)**
 
 ## Errors
 
 
 No errors were encountered while generating the wiki.
+
+
+## Code
+
+The code which generates this wiki is freely available under the
+[GNU GPLv3 or later](https://www.gnu.org/licenses/quick-guide-gplv3.html),
+and is available on [BLCM's cabinetsorter repo](https://github.com/BLCM/cabinetsorter).
+I can't imagine it'd be useful for anything but this one specific
+purpose, but there it is, anyway.
