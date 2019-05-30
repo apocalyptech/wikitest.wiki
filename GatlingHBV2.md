@@ -14,11 +14,11 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/00Schmidt/GatlingHBV2) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 gatling hammer buster
 gives hammer buster burst fire and three projectiles
-
-
 
 
 

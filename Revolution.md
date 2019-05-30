@@ -14,7 +14,9 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/Revolution.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 By Aaron0000
 Turns the Shredifier into a recreation of the Borderlands 1 "Revolution".
 Features;
@@ -23,8 +25,6 @@ Massive magazine size.
 Modest assault rifle ammo regeneration.
 Slightly increased base damage.
 Slightly decreased base accuracy, worse recoil, slower reloading, wider maximum crosshair size (moreso while zoomed in).
-
-
 
 
 

@@ -14,14 +14,6 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya/ElementalBansheeMaya.blcm) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
-Elemental Banshee Maya v1.5 by 55tumbl
-
-Balance may be subject to minor changes in the future, check for updates.
-Credits to Koby for the visual FX on Ruin
-
-
-
 ## README
 Elemental Banshee Maya is a complete rework of Maya's skills, pushing her into different playstyles, with a focus on elemental effect damage and melee (including some ranged melee abilities).
 
@@ -33,6 +25,14 @@ This is kind of a beta version: it should be fully functional, but the balance i
 Feedback on the matter would be appreciated.
 
 [Trailer Video](https://www.youtube.com/watch?v=x4PDKIh6TII)
+
+
+
+## Description (from inside mod)
+Elemental Banshee Maya v1.5 by 55tumbl
+
+Balance may be subject to minor changes in the future, check for updates.
+Credits to Koby for the visual FX on Ruin
 
 
 

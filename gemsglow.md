@@ -14,10 +14,10 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/00Schmidt/gemsglow.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 Emerald Reskin
-
-
 
 
 

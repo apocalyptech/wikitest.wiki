@@ -14,14 +14,14 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Akathris/American_Patriot) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
--Replaces the shitty Patriot skin and makes it Patriotic
-American Skin
-
-
-
 ## README
 It's an alright skin but Yurot/WarMocK made a better one lol, although it's alright for a skin made with little time and effort. Will not come back to it probably.
+
+
+
+## Description (from inside mod)
+-Replaces the shitty Patriot skin and makes it Patriotic
+American Skin
 
 
 

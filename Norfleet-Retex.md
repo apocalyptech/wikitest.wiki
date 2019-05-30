@@ -14,10 +14,10 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/00Schmidt/Norfleet%20Retex.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 Almost done
-
-
 
 
 

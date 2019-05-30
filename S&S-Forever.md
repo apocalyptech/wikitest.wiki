@@ -14,7 +14,9 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/S%26SForeverV8.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 By Aaron0000
 S&S FOREVER 8.0
 Completely overhauls the Bandit manufacturer into S&S from Borderlands 1.
@@ -33,8 +35,6 @@ If using the community patch, load this file after the community patch. In gener
 NOTE:
 It is highly recommended to use this with the "GemstoneFixes" patch. Otherwise Citrine, Emerald, and Garnet weapons will look improper.
 Credit to Exotek for letting me use some of his code to make the Serpens slither side-to-side.
-
-
 
 
 

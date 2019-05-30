@@ -14,7 +14,9 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Akathris/Kitty.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 Kitty<3 {Replaces Hail: Unique Vladof Assault Rifle} V.2.0
 |Huge Thanks To threePwny For Helping Me Fix My Shitty Code ;p|
 {My First Gun That I Made For My Amazing Girlfriend}
@@ -27,8 +29,6 @@ Gibbed Code: BL2(hwAAAADeTgCERgI/CnE4kGIoxKCKQQHDIQYHDBYY/v+vYgDD4Irh)
 -Increased Mag Size
 -Heart Shaped Firing Pattern
 -5 Ammo Regen Per Second
-
-
 
 
 

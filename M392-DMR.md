@@ -14,7 +14,14 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Akathris/M392_DMR) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+## README
+This is supposed to resemble the gun of the same name from Halo
+Yes it's an assault rifle don't reeee me for it, it's for the 'aesthetic'.
+I also plan on balancing this too I guess, not in my best interest honestly.
+
+
+
+## Description (from inside mod)
 M392 DMR {Replaces Scorpio: Unique Dahl Assault Rifle} v.1
 |Huge Thanks To @Our Lord And Saviour Gabe Newell for the skin and @JollyLilFoodManBro For Coming Up With The Idea And Helping Me Make It Similar To The Original|
 Gibbed Code For Proper Parts {Too Lazy To Lock Parts Lol}: BL2(hwAAAAAnjACBhgE/BAGFemIQxMCJgQFDIoYGDBUY/v93YiDDgIrh)
@@ -22,13 +29,6 @@ Gibbed Code For Proper Parts {Too Lazy To Lock Parts Lol}: BL2(hwAAAAAnjACBhgE/B
 -It's An Assault Rifle Cuz Of Aesthetic
 -Damage And Fire Rate Close To The Original Hopefully And Kinda Balanced
 WEAPON MODIFERS------------------------------
-
-
-
-## README
-This is supposed to resemble the gun of the same name from Halo
-Yes it's an assault rifle don't reeee me for it, it's for the 'aesthetic'.
-I also plan on balancing this too I guess, not in my best interest honestly.
 
 
 

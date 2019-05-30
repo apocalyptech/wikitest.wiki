@@ -14,7 +14,9 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/B33PB00PJOE/Adaptive_Florentine.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 Mod by B33P B00P JOE
 ***WARNING***
 Edits the splash damage of:
@@ -35,8 +37,6 @@ Given these changes, the FLorentine now stands out a bit more as something clear
 -Damage Bonus = 0.250000 (down from a 0.900000 bonus in vanilla)
 -Ammo Cost = 3 (Up from 2 in vanilla)
 Also comes with a new coat of paint with a shiny color and new decal!
-
-
 
 
 

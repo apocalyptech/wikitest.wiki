@@ -14,7 +14,9 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/Draco.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 By Aaron0000
 Turns the Sawbar into a recreation of Borderlands 1's Draco.
 Features;
@@ -22,8 +24,6 @@ Triple projectiles, reduced damage per projectile.
 100% splash damage, massive splash radius.
 Increased elemental effect chance and damage.
 Poor accuracy.
-
-
 
 
 

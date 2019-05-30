@@ -14,7 +14,12 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/55tumbl/Skill%20Changes/CloudKillDynamicNerf.blcm) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+## README
+The **Cloud Kill Dynamic Nerf** nerfs Cloud Kill, uh well, dynamically. That is, Cloud Kill gets nerfed *a lot* in the early levels, and *a lot less* (or pretty much not at all) in the end game. Several options are available.
+
+
+
+## Description (from inside mod)
 Cloud Kill Dynamic Nerf v1.1 by 55tumbl
 
 *** Normal Maya ***
@@ -30,11 +35,6 @@ Duh, I never even specced into Cloud Kill. If anyone tries to suggest it, I'll i
 Cloud Kill does about 7% damage at level 16, 27% at level 50, and 63% at OP8.
 
 (don't worry, whatever you choose, it's still OP)
-
-
-
-## README
-The **Cloud Kill Dynamic Nerf** nerfs Cloud Kill, uh well, dynamically. That is, Cloud Kill gets nerfed *a lot* in the early levels, and *a lot less* (or pretty much not at all) in the end game. Several options are available.
 
 
 

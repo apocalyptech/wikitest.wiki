@@ -14,11 +14,11 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Alex/AlwaysElementalSandhawk) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 It's not always elemental for some reason, but it's incredibly rare to get one that's not elemental
 It also removes slag from the Sandhawk, but I think that's fine.
-
-
 
 
 

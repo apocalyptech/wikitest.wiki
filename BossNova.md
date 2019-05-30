@@ -14,7 +14,9 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Checometer/BossNova.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 By Checometer
 Replaces the Sawbar with the Boss Nova from BL:The Pre-sequel
 Features;
@@ -28,8 +30,6 @@ I was unable to have the nova's element change depending on the element of the g
 Having the wrong element enabled will only cause minor problems, a non-elemental one will get 20% more damage as that's how element accessories work.
 And mismatched elements will have mismatched effects if you use anything that changes the element accessories.
 You can also change the damage type of the nova: Grenade, Gun(Reaper), Rocket(If you're weird).
-
-
 
 
 

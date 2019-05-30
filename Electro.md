@@ -14,7 +14,13 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/Electro) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+## README
+Sparky forgot to leave his favorite spiderman villan model at home! Kill him and gain your own Electro action figure
+The Electro can be seen [here](https://cdn.discordapp.com/attachments/297567136363315201/324454338565242881/unknown.png).
+
+
+
+## Description (from inside mod)
 Electro
 Electro
 Replaces the Transformer
@@ -23,12 +29,6 @@ Now drops from Sparky, Son of Flynt
 Become a little more than immune to shock damage
 Goes well with the Tingling Sensation
 Created by AngrierPat
-
-
-
-## README
-Sparky forgot to leave his favorite spiderman villan model at home! Kill him and gain your own Electro action figure
-The Electro can be seen [here](https://cdn.discordapp.com/attachments/297567136363315201/324454338565242881/unknown.png).
 
 
 

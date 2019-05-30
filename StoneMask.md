@@ -14,7 +14,13 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/Stone%20Mask) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+## README
+Reject your humanity for the oportunity to be among Pillar Men. Only Sparky stands in your way of such an oportunity.
+The Stone Mask can be seen [here](https://cdn.discordapp.com/attachments/297567136363315201/323314945787822080/unknown.png).
+
+
+
+## Description (from inside mod)
 Stone Mask
 Stone Mask
 Replaces the Blood of the Seraphs
@@ -25,12 +31,6 @@ But at a grave cost
 DPS stats significantly improved, at the cost of health
 Kill lesser beings to survive, or perish in the sun
 Thought up by AngrierPat, coded my SirUmnei
-
-
-
-## README
-Reject your humanity for the oportunity to be among Pillar Men. Only Sparky stands in your way of such an oportunity.
-The Stone Mask can be seen [here](https://cdn.discordapp.com/attachments/297567136363315201/323314945787822080/unknown.png).
 
 
 

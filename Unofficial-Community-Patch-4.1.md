@@ -14,15 +14,15 @@
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Community%20Patch%20Team/Patch.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
 
-## Description
+
+
+## Description (from inside mod)
 Original author and published by shadowevil
 Credits to:
 55tumbl, Aaron0000, Adudney, AngrierPat, apocalyptech, B33PB00PJOE, Dave Rabbit, empireScum,
 Ethel, FromDarkHell, Hydrattler, Jim Raven, Kazy, Koby, laxlife, LightChaosman, MegaCyber,
 Mike (Soze), mopioid, Orudeon, SentySent, SirUmnei, Sommer, the_Nocturni, Zububu
 say Running UCP 4.1. To check if the UCP is running, look at your skill tree and see if there are any UCP changes.
-
-
 
 
 
