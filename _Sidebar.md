@@ -2,6 +2,7 @@
 
 - [[Main Page|Home]]
 - [[About ModCabinet Wiki]]
+- [[Contributing to ModCabinet]]
 
 **Borderlands 2 Mods**
 - [[Weapons and Gear|BL2 Weapons and Gear]]
