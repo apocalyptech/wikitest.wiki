@@ -1,8 +1,11 @@
-This is a wiki which does stuff.  Blah blah blah.
+The ModCabinet wiki exists to provide a slightly-easier way of browsing through
+Borderlands 2/TPS mods, apart from digging through the somewhat-daunting main
+github repo.  For information on actually building your own mods, the [BLCMods
+Wiki](https://github.com/BLCM/BLCMods/wiki) is your best starting point.
 
 The content of this wiki is auto-generated on a regular basis, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **2019-05-30 13:23:52.204055**
+this site was: **May 30, 2019 07:06 PM +0000 (UTC)**
 
 ## Errors
 

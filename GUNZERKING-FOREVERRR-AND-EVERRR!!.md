@@ -2,7 +2,7 @@
 
 **Author:** Akathris
 
-**Last Updated:** 2018-07-17 00:14:31.035515
+**Last Updated:** July 17, 2018
 
 **In Categories:** [[Characters and Skills|BL2 Characters and Skills]]
 

@@ -2,7 +2,7 @@
 
 **Author:** 00Schmidt
 
-**Last Updated:** 2018-04-02 10:28:56.705327
+**Last Updated:** April 02, 2018
 
 **In Categories:** [[Visuals and Standalone Skins|BL2 Visuals and Standalone Skins]]
 

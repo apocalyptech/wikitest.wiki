@@ -2,7 +2,7 @@
 
 **Author:** 55tumbl
 
-**Last Updated:** 2019-04-22 21:10:19.815070
+**Last Updated:** April 22, 2019
 
 **In Categories:** [[Overhauls|BL2 Overhauls]], [[Characters and Skills|BL2 Characters and Skills]]
 

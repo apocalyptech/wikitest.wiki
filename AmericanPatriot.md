@@ -2,7 +2,7 @@
 
 **Author:** Akathris
 
-**Last Updated:** 2018-05-29 12:21:19.538134
+**Last Updated:** May 29, 2018
 
 **In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 

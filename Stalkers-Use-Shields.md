@@ -2,7 +2,7 @@
 
 **Author:** Apocalyptech
 
-**Last Updated:** 2018-07-22 12:55:54.873839
+**Last Updated:** July 22, 2018
 
 **In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
 

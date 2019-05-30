@@ -2,7 +2,7 @@
 
 **Author:** AngrierPat
 
-**Last Updated:** 2018-04-02 10:29:11.438739
+**Last Updated:** April 02, 2018
 
 **In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 

@@ -2,7 +2,7 @@
 
 **Author:** Akathris
 
-**Last Updated:** 2018-08-03 15:23:17.430187
+**Last Updated:** August 03, 2018
 
 **In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
 
