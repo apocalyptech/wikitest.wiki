@@ -1,6 +1,6 @@
 # Cat o' Nine Tails
 
-**Author:** Aaron0000
+**Author:** [[Aaron0000|Aaron0000]]
 
 **Last Updated:** March 22, 2019
 

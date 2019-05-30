@@ -1,6 +1,6 @@
 # Old Hyperion
 
-**Author:** Aaron0000
+**Author:** [[Aaron0000|Aaron0000]]
 
 **Last Updated:** July 11, 2018
 

@@ -1,6 +1,6 @@
 # Hail (Kitty)
 
-**Author:** Akathris
+**Author:** [[Akathris|Akathris]]
 
 **Last Updated:** July 05, 2018
 

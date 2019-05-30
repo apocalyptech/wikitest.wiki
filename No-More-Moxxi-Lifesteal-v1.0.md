@@ -1,6 +1,6 @@
 # No More Moxxi Lifesteal v1.0
 
-**Author:** Akathris
+**Author:** [[Akathris|Akathris]]
 
 **Last Updated:** August 28, 2018
 

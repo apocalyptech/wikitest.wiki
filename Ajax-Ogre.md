@@ -1,6 +1,6 @@
 # Ajax Ogre
 
-**Author:** Alex
+**Author:** [[Alex|Alex]]
 
 **Last Updated:** February 22, 2018
 

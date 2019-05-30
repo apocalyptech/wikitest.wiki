@@ -1,6 +1,6 @@
 # Accreate Shotty Boolets
 
-**Author:** Akathris
+**Author:** [[Akathris|Akathris]]
 
 **Last Updated:** July 21, 2018
 

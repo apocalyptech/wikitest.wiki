@@ -1,6 +1,6 @@
 # GUNZERKING FOREVERRR AND EVERRR!!
 
-**Author:** Akathris
+**Author:** [[Akathris|Akathris]]
 
 **Last Updated:** July 17, 2018
 

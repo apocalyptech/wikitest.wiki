@@ -1,6 +1,6 @@
 # Elemental Banshee Maya
 
-**Author:** 55tumbl
+**Author:** [[55tumbl|55tumbl]]
 
 **Last Updated:** April 22, 2019
 

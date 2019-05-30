@@ -1,6 +1,6 @@
 # Revolution
 
-**Author:** Aaron0000
+**Author:** [[Aaron0000|Aaron0000]]
 
 **Last Updated:** December 05, 2018
 

@@ -1,6 +1,6 @@
 # BL2 Better Loot Mod
 
-**Author:** Apocalyptech
+**Author:** [[Apocalyptech|Apocalyptech]]
 
 **Last Updated:** November 06, 2018
 

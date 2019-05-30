@@ -1,6 +1,6 @@
 # Skill Scaling Patch
 
-**Author:** 55tumbl
+**Author:** [[55tumbl|55tumbl]]
 
 **Last Updated:** May 20, 2019
 

@@ -1,6 +1,6 @@
 # Stalkers Use Shields
 
-**Author:** Apocalyptech
+**Author:** [[Apocalyptech|Apocalyptech]]
 
 **Last Updated:** July 22, 2018
 

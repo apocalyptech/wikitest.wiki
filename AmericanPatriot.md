@@ -1,6 +1,6 @@
 # AmericanPatriot
 
-**Author:** Akathris
+**Author:** [[Akathris|Akathris]]
 
 **Last Updated:** May 29, 2018
 

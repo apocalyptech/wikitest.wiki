@@ -1,6 +1,6 @@
 # M392 DMR
 
-**Author:** Akathris
+**Author:** [[Akathris|Akathris]]
 
 **Last Updated:** May 18, 2018
 

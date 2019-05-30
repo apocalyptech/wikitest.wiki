@@ -1,6 +1,6 @@
 # Cobra in Torgue Machine
 
-**Author:** Alex
+**Author:** [[Alex|Alex]]
 
 **Last Updated:** April 02, 2018
 

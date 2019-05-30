@@ -1,6 +1,6 @@
 # Cloud Kill Dynamic Nerf
 
-**Author:** 55tumbl
+**Author:** [[55tumbl|55tumbl]]
 
 **Last Updated:** September 18, 2018
 

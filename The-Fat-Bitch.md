@@ -1,6 +1,6 @@
 # The Fat Bitch
 
-**Author:** 00Schmidt
+**Author:** [[00Schmidt|00Schmidt]]
 
 **Last Updated:** April 02, 2018
 

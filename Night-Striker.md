@@ -1,6 +1,6 @@
 # Night Striker
 
-**Author:** DarkFirePVP
+**Author:** [[DarkFirePVP|DarkFirePVP]]
 
 **Last Updated:** June 22, 2018
 

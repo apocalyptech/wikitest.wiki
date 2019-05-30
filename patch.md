@@ -1,6 +1,6 @@
 # patch
 
-**Author:** 55tumbl
+**Author:** [[55tumbl|55tumbl]]
 
 **Last Updated:** April 24, 2019
 

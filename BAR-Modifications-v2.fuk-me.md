@@ -1,6 +1,6 @@
 # BAR Modifications v2.fuk me
 
-**Author:** Akathris
+**Author:** [[Akathris|Akathris]]
 
 **Last Updated:** December 27, 2018
 

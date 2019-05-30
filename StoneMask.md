@@ -1,6 +1,6 @@
 # StoneMask
 
-**Author:** AngrierPat
+**Author:** [[AngrierPat|AngrierPat]]
 
 **Last Updated:** April 02, 2018
 

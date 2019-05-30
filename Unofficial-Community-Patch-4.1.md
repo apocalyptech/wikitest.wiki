@@ -1,6 +1,6 @@
 # Unofficial Community Patch 4.1
 
-**Author:** Community Patch Team
+**Author:** [[Community Patch Team|Community Patch Team]]
 
 **Last Updated:** July 13, 2018
 

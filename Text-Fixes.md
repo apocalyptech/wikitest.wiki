@@ -1,6 +1,6 @@
 # Text Fixes
 
-**Author:** apple1417
+**Author:** [[apple1417|apple1417]]
 
 **Last Updated:** April 22, 2019
 

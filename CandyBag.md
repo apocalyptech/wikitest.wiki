@@ -1,6 +1,6 @@
 # CandyBag
 
-**Author:** AngrierPat
+**Author:** [[AngrierPat|AngrierPat]]
 
 **Last Updated:** April 24, 2019
 

@@ -1,6 +1,6 @@
 # Constant Reaper
 
-**Author:** Akathris
+**Author:** [[Akathris|Akathris]]
 
 **Last Updated:** August 03, 2018
 

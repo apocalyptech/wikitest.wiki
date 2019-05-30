@@ -1,6 +1,6 @@
 # Elemental Heartbreakers
 
-**Author:** BatManisgood
+**Author:** [[BatManisgood|BatManisgood]]
 
 **Last Updated:** April 02, 2018
 

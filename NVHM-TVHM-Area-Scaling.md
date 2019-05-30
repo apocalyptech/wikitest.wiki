@@ -1,6 +1,6 @@
 # NVHM/TVHM Area Scaling
 
-**Author:** 55tumbl
+**Author:** [[55tumbl|55tumbl]]
 
 **Last Updated:** November 04, 2018
 

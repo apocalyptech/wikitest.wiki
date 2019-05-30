@@ -1,6 +1,6 @@
 # Deathtrap in FFYL v1.0.0
 
-**Author:** Astor
+**Author:** [[Astor|Astor]]
 
 **Last Updated:** December 05, 2018
 

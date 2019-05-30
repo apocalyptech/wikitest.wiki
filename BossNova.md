@@ -1,6 +1,6 @@
 # BossNova
 
-**Author:** Checometer
+**Author:** [[Checometer|Checometer]]
 
 **Last Updated:** April 12, 2018
 
