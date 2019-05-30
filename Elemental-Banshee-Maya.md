@@ -4,9 +4,9 @@
 
 **Last Updated:** 2019-04-22 21:10:19.815070
 
-**In Categories:** [[Characters and Skills|BL2 Characters and Skills]], [[Overhauls|BL2 Overhauls]]
+**In Categories:** [[Overhauls|BL2 Overhauls]], [[Characters and Skills|BL2 Characters and Skills]]
 
-# Download Methods
+## Download Methods
 
 | Site | Notes |
 | ---- | ----- |

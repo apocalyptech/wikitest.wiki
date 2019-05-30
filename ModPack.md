@@ -6,7 +6,7 @@
 
 **In Categories:** [[Farming and Looting|BL2 Farming and Looting]]
 
-# Download Methods
+## Download Methods
 
 | Site | Notes |
 | ---- | ----- |

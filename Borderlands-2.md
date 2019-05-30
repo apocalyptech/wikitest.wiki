@@ -1,5 +1,7 @@
 # Borderlands 2 Mods
 
+[[← Go Back|Home]]
+
 Categories:
 * [[General Gameplay and Balance|BL2 General Gameplay and Balance]]
 * [[Characters and Skills|BL2 Characters and Skills]]

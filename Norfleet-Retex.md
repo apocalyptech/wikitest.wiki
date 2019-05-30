@@ -6,7 +6,7 @@
 
 **In Categories:** [[Visuals and Standalone Skins|BL2 Visuals and Standalone Skins]]
 
-# Download Methods
+## Download Methods
 
 | Site | Notes |
 | ---- | ----- |

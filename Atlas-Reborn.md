@@ -6,7 +6,7 @@
 
 **In Categories:** [[Overhauls|BL2 Overhauls]]
 
-# Download Methods
+## Download Methods
 
 | Site | Notes |
 | ---- | ----- |

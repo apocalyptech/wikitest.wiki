@@ -6,7 +6,7 @@
 
 **In Categories:** [[General Gameplay and Balance|BL2 General Gameplay and Balance]]
 
-# Download Methods
+## Download Methods
 
 | Site | Notes |
 | ---- | ----- |

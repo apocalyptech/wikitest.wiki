@@ -4,9 +4,9 @@
 
 **Last Updated:** 2018-11-06 15:55:48
 
-**In Categories:** [[Farming and Looting|BL2 Farming and Looting]], [[Cheat|BL2 Cheat]]
+**In Categories:** [[Cheat|BL2 Cheat]], [[Farming and Looting|BL2 Farming and Looting]]
 
-# Download Methods
+## Download Methods
 
 | Site | Notes |
 | ---- | ----- |

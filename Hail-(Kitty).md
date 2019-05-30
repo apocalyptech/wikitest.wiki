@@ -6,7 +6,7 @@
 
 **In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 
-# Download Methods
+## Download Methods
 
 | Site | Notes |
 | ---- | ----- |

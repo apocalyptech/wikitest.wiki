@@ -6,7 +6,7 @@
 
 **In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
 
-# Download Methods
+## Download Methods
 
 | Site | Notes |
 | ---- | ----- |

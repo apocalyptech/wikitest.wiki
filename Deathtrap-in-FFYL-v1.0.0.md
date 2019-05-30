@@ -6,7 +6,7 @@
 
 **In Categories:** [[Characters and Skills|BL2 Characters and Skills]]
 
-# Download Methods
+## Download Methods
 
 | Site | Notes |
 | ---- | ----- |
