@@ -9,4 +9,5 @@ Categories:
 * [[Weapons and Gear|BL2 Weapons and Gear]]
 * [[Overhauls|BL2 Overhauls]]
 * [[Visuals and Standalone Skins|BL2 Visuals and Standalone Skins]]
+* [[Cheat|BL2 Cheat]]
 * [[Miscellaneous|BL2 Miscellaneous]]
