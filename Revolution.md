@@ -2,7 +2,7 @@
 
 **Author:** [[Aaron0000|Aaron0000]]
 
-**Last Updated:** December 05, 2018
+**Last Updated:** May 30, 2019
 
 **In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 

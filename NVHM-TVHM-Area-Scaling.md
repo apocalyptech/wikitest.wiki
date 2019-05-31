@@ -2,7 +2,7 @@
 
 **Author:** [[55tumbl|55tumbl]]
 
-**Last Updated:** November 04, 2018
+**Last Updated:** May 30, 2019
 
 **In Categories:** [[Overhauls|BL2 Overhauls]]
 

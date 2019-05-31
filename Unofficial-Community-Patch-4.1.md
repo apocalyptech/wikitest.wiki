@@ -2,7 +2,7 @@
 
 **Author:** [[Community Patch Team|Community Patch Team]]
 
-**Last Updated:** July 13, 2018
+**Last Updated:** May 30, 2019
 
 **In Categories:** [[General Gameplay and Balance|BL2 General Gameplay and Balance]]
 

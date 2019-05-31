@@ -2,7 +2,7 @@
 
 **Author:** [[Astor|Astor]]
 
-**Last Updated:** December 05, 2018
+**Last Updated:** May 30, 2019
 
 **In Categories:** [[Characters and Skills|BL2 Characters and Skills]]
 
