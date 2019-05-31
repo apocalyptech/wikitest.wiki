@@ -8,4 +8,4 @@
 - [[NVHM/TVHM Area Scaling|NVHM TVHM Area Scaling]], by [[55tumbl|55tumbl]]
 - [[Old Hyperion|Old Hyperion]], by [[Aaron0000|Aaron0000]]
 - [[S&S Forever|S&S Forever]], by [[Aaron0000|Aaron0000]]
-- [[S&S Lite]], by [[Aaron0000|Aaron0000]]
+- [[S&S Lite|S&amp;S Lite]], by [[Aaron0000|Aaron0000]]
