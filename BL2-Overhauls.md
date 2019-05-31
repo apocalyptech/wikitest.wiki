@@ -2,10 +2,14 @@
 
 [[← Go Back|Borderlands 2]]
 
+Full URL link (brackets and parens):
+- [S&S Lite](https://github.com/apocalyptech/wikitest/wiki/S&S%20Lite)
 
-- [[Atlas Reborn|Atlas Reborn]], by [[Aaron0000|Aaron0000]]
-- [[Elemental Banshee Maya|Elemental Banshee Maya]], by [[55tumbl|55tumbl]]
-- [[NVHM/TVHM Area Scaling|NVHM TVHM Area Scaling]], by [[55tumbl|55tumbl]]
-- [[Old Hyperion|Old Hyperion]], by [[Aaron0000|Aaron0000]]
-- [[S&S Forever|S&S Forever]], by [[Aaron0000|Aaron0000]]
-- [S&S Lite](https://github.com/apocalyptech/wikitest/wiki/S&S%20Lite), by [[Aaron0000|Aaron0000]]
+Full URL link (double-brackets):
+- [[S&S Lite|https://github.com/apocalyptech/wikitest/wiki/S&S%20Lite]]
+
+Explicit page-name (double-brackets):
+- [[S&S Lite|S&S Lite]]
+
+Bare Word (double-brackets):
+- [[S&S Lite]]
