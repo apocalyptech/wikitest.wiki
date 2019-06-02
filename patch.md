@@ -2,7 +2,7 @@
 
 **Author:** [[55tumbl|55tumbl]]
 
-**Last Updated:** May 30, 2019
+**Last Updated:** August 08, 2018
 
 **In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
 

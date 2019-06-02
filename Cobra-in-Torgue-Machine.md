@@ -2,7 +2,7 @@
 
 **Author:** [[Alex|Alex]]
 
-**Last Updated:** May 30, 2019
+**Last Updated:** October 22, 2017
 
 **In Categories:** [[Farming and Looting|BL2 Farming and Looting]]
 

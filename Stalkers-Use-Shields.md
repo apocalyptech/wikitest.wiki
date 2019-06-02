@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** May 30, 2019
+**Last Updated:** July 22, 2018
 
 **In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
 

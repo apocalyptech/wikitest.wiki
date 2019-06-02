@@ -2,7 +2,7 @@
 
 **Author:** [[AngrierPat|AngrierPat]]
 
-**Last Updated:** May 30, 2019
+**Last Updated:** July 24, 2017
 
 **In Categories:** [[Farming and Looting|BL2 Farming and Looting]]
 

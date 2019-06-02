@@ -2,7 +2,7 @@
 
 **Author:** [[Checometer|Checometer]]
 
-**Last Updated:** May 30, 2019
+**Last Updated:** April 09, 2018
 
 **In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 

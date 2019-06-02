@@ -2,7 +2,7 @@
 
 **Author:** [[00Schmidt|00Schmidt]]
 
-**Last Updated:** May 30, 2019
+**Last Updated:** April 18, 2017
 
 **In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 

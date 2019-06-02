@@ -2,7 +2,7 @@
 
 **Author:** [[Akathris|Akathris]]
 
-**Last Updated:** May 30, 2019
+**Last Updated:** December 23, 2018
 
 **In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
 

@@ -2,7 +2,7 @@
 
 **Author:** [[55tumbl|55tumbl]]
 
-**Last Updated:** May 30, 2019
+**Last Updated:** September 11, 2018
 
 **In Categories:** [[Characters and Skills|BL2 Characters and Skills]]
 

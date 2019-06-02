@@ -2,7 +2,7 @@
 
 **Author:** [[DarkFirePVP|DarkFirePVP]]
 
-**Last Updated:** May 30, 2019
+**Last Updated:** June 20, 2018
 
 **In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
 
