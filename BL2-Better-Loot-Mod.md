@@ -13,8 +13,8 @@
 | [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod/BL2%20Better%20Loot%20Mod.blcm) | *(right click and choose "Save Link As")* |
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod/BL2%20Better%20Loot%20Mod.blcm) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
-
 ## README
+
 This mod aims to make loot in Borderlands 2 "better" in general.  It's
 essentially a cheat mod, intended for those BL2 players like myself who
 tend to play in Normal most of the time, dislike grinding, get bored easily
@@ -56,8 +56,8 @@ do not use this with BL2 Reborn.
 * [Changelog](#changelog)
 
 
-
 ## Description (from inside mod)
+
 BL2 Better Loot Mod v1.3.2
 by Apocalyptech
 Licensed under Public Domain / CC0 1.0 Universal
@@ -72,6 +72,4 @@ legendaries, uniques, pearls, and seraph items.
 The specifics of much of the mod, however, including drop quality, can be
 configured below.  Every section apart from "Base Mod Configuration" is
 intended to be user-configurable.
-
-
 

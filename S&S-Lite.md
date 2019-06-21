@@ -13,10 +13,8 @@
 | [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/S%26SLite.txt) | *(right click and choose "Save Link As")* |
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/S%26SLite.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
-
-
-
 ## Description (from inside mod)
+
 By Aaron0000
 S&S LITE
 Completely overhauls the Bandit manufacturer into S&S from Borderlands 1.
@@ -33,6 +31,4 @@ NOTES:
 Do not use this with S&S Forever.
 It is highly recommended to use this with the "GemstoneFixes" patch. Otherwise Citrine, Emerald, and Garnet weapons will look improper.
 Credit to Exotek for letting me use some of his code to make the Serpens slither side-to-side.
-
-
 

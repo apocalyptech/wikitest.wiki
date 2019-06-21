@@ -13,20 +13,18 @@
 | [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/Newfoundlands%20V3) | *(right click and choose "Save Link As")* |
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/Newfoundlands%20V3) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
-
 ## README
+
 Ever wanted to hunt with the big dogs? Take down the Waddle Gobbler to lead the pack!
 The Newfoundlands can be seen [here](https://cdn.discordapp.com/attachments/297567136363315201/323315318111862795/unknown.png).
 
 
-
 ## Description (from inside mod)
+
 Newfoundlands
 Newfoundlands
 Replaces the Deliverance
 Now drops from The Waddle Gobbler
 Created by AngrierPat
 Assistance from the_Nocturni
-
-
 

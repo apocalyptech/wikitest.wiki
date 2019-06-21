@@ -13,10 +13,8 @@
 | [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/MadhousRemastered.txt) | *(right click and choose "Save Link As")* |
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/MadhousRemastered.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
-
-
-
 ## Description (from inside mod)
+
 By Aaron0000
 Gives the Madhous! a tune-up, both functionally and visually.
 Features;
@@ -31,6 +29,4 @@ Projectiles no longer difficult to manage.
 Paintjob reminiscent of scribbles inside of an asylum room.
 NOTE:
 There is an option to enable the Bane's SFX on the Madhous at the bottom.
-
-
 

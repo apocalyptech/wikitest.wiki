@@ -13,13 +13,9 @@
 | [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/HammerBusterRevised.txt) | *(right click and choose "Save Link As")* |
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/HammerBusterRevised.txt) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
-
-
-
 ## Description (from inside mod)
+
 By Aaron0000
 Every other Jakobs Legendary weapon is a shotgun, or a pseudo-shotgun. Just completing the ensemble.
 Credit to 00Schimidt for the Gatling Hammer Buster, I used that as a base (mostly just for the spinning barrel).
-
-
 

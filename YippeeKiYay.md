@@ -13,20 +13,18 @@
 | [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/YippeeKiYayV3) | *(right click and choose "Save Link As")* |
 | [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/YippeeKiYayV3) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
 
-
 ## README
+
 Snowman has a Machine gun. Ho Ho Ho. You should kill him for it.
 The Yippee Ki Yay can be seen [here](https://cdn.discordapp.com/attachments/297567136363315201/323320759407869952/unknown.png).
 
 
-
 ## Description (from inside mod)
+
 YippeeKiYay
 YippeeKiYay
 Replaces the Veritas
 Low Base damage but high firerate and crit bonus
 Now drops from The Snowman, and the Loot Train
 Created by AngrierPat
-
-
 
