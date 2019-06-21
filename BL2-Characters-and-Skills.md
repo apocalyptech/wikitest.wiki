@@ -1,4 +1,4 @@
-# Borderlands 2: Characters and Skills Mods
+# Borderlands 2: Characters and Skills
 
 [[← Go Back|Borderlands 2]]
 

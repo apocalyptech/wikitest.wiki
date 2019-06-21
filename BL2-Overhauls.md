@@ -1,4 +1,4 @@
-# Borderlands 2: Overhauls Mods
+# Borderlands 2: Overhauls
 
 [[← Go Back|Borderlands 2]]
 

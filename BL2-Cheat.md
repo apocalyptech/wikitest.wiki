@@ -1,4 +1,4 @@
-# Borderlands 2: Cheat Mods
+# Borderlands 2: Cheat
 
 [[← Go Back|Borderlands 2]]
 

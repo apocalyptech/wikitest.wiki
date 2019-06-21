@@ -1,4 +1,4 @@
-# Borderlands 2: Visuals and Standalone Skins Mods
+# Borderlands 2: Visuals and Standalone Skins
 
 [[← Go Back|Borderlands 2]]
 

@@ -1,4 +1,4 @@
-# Borderlands 2: Farming and Looting Mods
+# Borderlands 2: Farming and Looting
 
 [[← Go Back|Borderlands 2]]
 

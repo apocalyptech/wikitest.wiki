@@ -2,7 +2,7 @@
 
 **Author:** [[Aaron0000|Aaron0000]]
 
-**Last Updated:** July 10, 2018
+**Last Updated:** June 21, 2019
 
 **In Categories:** [[Overhauls|BL2 Overhauls]]
 

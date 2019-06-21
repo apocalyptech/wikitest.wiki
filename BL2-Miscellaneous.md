@@ -1,4 +1,4 @@
-# Borderlands 2: Miscellaneous Mods
+# Borderlands 2: Miscellaneous
 
 [[← Go Back|Borderlands 2]]
 

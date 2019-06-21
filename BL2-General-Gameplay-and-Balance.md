@@ -1,6 +1,6 @@
-# Borderlands 2: General Gameplay and Balance Mods
+# Borderlands 2: General Gameplay and Balance
 
 [[← Go Back|Borderlands 2]]
 
 
-- [[Unofficial Community Patch 4.1|Unofficial Community Patch 4.1]], by [[Community Patch Team|Community Patch Team]]
+- [[Unofficial Community Patch 4.2|Unofficial Community Patch 4.2]], by [[Community Patch Team|Community Patch Team]]

@@ -1,4 +1,4 @@
-# Borderlands 2: Weapons and Gear Mods
+# Borderlands 2: Weapons/Gear: General
 
 [[← Go Back|Borderlands 2]]
 
@@ -17,7 +17,6 @@
 - [[Electro|Electro]], by [[AngrierPat|AngrierPat]]
 - [[Elemental Heartbreakers|Elemental Heartbreakers]], by [[BatManisgood|BatManisgood]]
 - [[Fire Bee With Them|Fire Bee With Them]], by [[AngrierPat|AngrierPat]]
-- [[Florentine 2.0|Florentine 2.0]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[Fusillade|Fusillade]], by [[Aaron0000|Aaron0000]]
 - [[Gatling Stinkpot|Gatling Stinkpot]], by [[Aaron0000|Aaron0000]]
 - [[GatlingHBV2|GatlingHBV2]], by [[00Schmidt|00Schmidt]]

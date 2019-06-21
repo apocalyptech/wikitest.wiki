@@ -1,8 +1,8 @@
-# Unofficial Community Patch 4.1
+# Unofficial Community Patch 4.2
 
 **Author:** [[Community Patch Team|Community Patch Team]]
 
-**Last Updated:** July 13, 2018
+**Last Updated:** June 21, 2019
 
 **In Categories:** [[General Gameplay and Balance|BL2 General Gameplay and Balance]]
 
@@ -21,8 +21,8 @@ Original author and published by shadowevil
 Credits to:
 55tumbl, Aaron0000, Adudney, AngrierPat, apocalyptech, B33PB00PJOE, Dave Rabbit, empireScum,
 Ethel, FromDarkHell, Hydrattler, Jim Raven, Kazy, Koby, laxlife, LightChaosman, MegaCyber,
-Mike (Soze), mopioid, Orudeon, SentySent, SirUmnei, Sommer, the_Nocturni, Zububu
-say Running UCP 4.1. To check if the UCP is running, look at your skill tree and see if there are any UCP changes.
+MikeyRay, mopioid, Orudeon, Our Lord And Savior Gabe Newell, SentySent, SirUmnei, Sommer, the_Nocturni, Zububu
+say Running UCP 4.2. To check if the UCP is running, look at your Badass Rank Screen and make sure you see "Running UCP 4.2"
 
 
 

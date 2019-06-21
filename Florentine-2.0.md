@@ -4,7 +4,7 @@
 
 **Last Updated:** August 31, 2017
 
-**In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
+**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
 
 ## Download Methods
 

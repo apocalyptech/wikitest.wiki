@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** November 06, 2018
+**Last Updated:** June 21, 2019
 
 **In Categories:** [[Cheat|BL2 Cheat]], [[Farming and Looting|BL2 Farming and Looting]]
 

@@ -4,7 +4,7 @@
 
 **Last Updated:** May 11, 2018
 
-**In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
+**In Categories:** [[General|BL2 Weapons Gear: General]]
 
 ## Download Methods
 

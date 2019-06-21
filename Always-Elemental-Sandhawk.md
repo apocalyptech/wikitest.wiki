@@ -2,9 +2,9 @@
 
 **Author:** [[Alex|Alex]]
 
-**Last Updated:** August 19, 2017
+**Last Updated:** June 21, 2019
 
-**In Categories:** [[Weapons and Gear|BL2 Weapons and Gear]]
+**In Categories:** [[General|BL2 Weapons Gear: General]]
 
 ## Download Methods
 

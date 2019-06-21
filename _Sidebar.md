@@ -5,7 +5,9 @@
 - [[Contributing to ModCabinet]]
 
 **Borderlands 2 Mods**
-- [[Weapons and Gear|BL2 Weapons and Gear]]
+- Weapons/Gear
+  - [[SMGs|BL2 Weapons Gear: SMGs]]
+  - [[General|BL2 Weapons Gear: General]]
 - [[Characters and Skills|BL2 Characters and Skills]]
 - [[Miscellaneous|BL2 Miscellaneous]]
 - [[Cheat|BL2 Cheat]]

@@ -2,7 +2,7 @@
 
 **Author:** [[apple1417|apple1417]]
 
-**Last Updated:** December 14, 2018
+**Last Updated:** June 21, 2019
 
 **In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
 
