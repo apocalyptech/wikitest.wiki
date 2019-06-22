@@ -23,7 +23,7 @@
 <td align="center">
 <b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm">View on Github</a></b>
 <br/>
-<em>(to download, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>
