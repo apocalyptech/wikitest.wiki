@@ -8,11 +8,14 @@
 
 ## Download Methods
 
-| Site | Notes |
-| ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm) | *(right click and choose "Save Link As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
-| [Download from Nexus](https://nexusmods.com/omg/what) | |
+[Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm) *(right click and choose "Save Link As")* |
+----|
+
+[View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm) *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
+----|
+
+[Download from Nexus](https://nexusmods.com/omg/what) |
+----|
 
 ## README
 

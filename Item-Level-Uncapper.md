@@ -8,10 +8,11 @@
 
 ## Download Methods
 
-| Site | Notes |
-| ---- | ----- |
-| [Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm) | *(right click and choose "Save Link As")* |
-| [View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm) | *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
+[Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm) *(right click and choose "Save Link As")* |
+----|
+
+[View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm) *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
+----|
 
 ## README
 
