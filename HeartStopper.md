@@ -23,7 +23,7 @@
 <td align="center">
 <b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/Heart%20Stopper%20V4">View on Github</a></b>
 <br/>
-<em>(to download, right click on "Raw" or "Download," and then "Save Link As")</em>
+<em>(to download, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>

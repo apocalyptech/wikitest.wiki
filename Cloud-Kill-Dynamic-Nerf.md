@@ -23,7 +23,7 @@
 <td align="center">
 <b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/55tumbl/Skill%20Changes/CloudKillDynamicNerf.blcm">View on Github</a></b>
 <br/>
-<em>(to download, right click on "Raw" or "Download," and then "Save Link As")</em>
+<em>(to download, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>

@@ -23,7 +23,7 @@
 <td align="center">
 <b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000/Assault%20Rifles/CatO%27NineTails.txt">View on Github</a></b>
 <br/>
-<em>(to download, right click on "Raw" or "Download," and then "Save Link As")</em>
+<em>(to download, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>
