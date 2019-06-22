@@ -4,6 +4,8 @@
 
 ## Borderlands 2
 
+[(Go directly to Aaron0000's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000)
+
 
 - [[Atlas Reborn|Atlas Reborn]]
 - [[Bastard|Bastard]]
