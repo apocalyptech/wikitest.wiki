@@ -20,7 +20,7 @@
 - [[Ol' Painful|Ol' Painful]]
 - [[Old Hyperion|Old Hyperion]]
 - [[Revolution|Revolution]]
-- [[S&S Forever|S&S Forever]]
-- [[S&S Lite|S&S Lite]]
+- <a href="../S&amp;S Forever">S&S Forever</a>
+- <a href="../S&amp;S Lite">S&S Lite</a>
 - [[Sasha|Sasha]]
 
