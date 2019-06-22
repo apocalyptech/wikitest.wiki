@@ -4,7 +4,7 @@
 
 **Last Updated:** March 29, 2019
 
-**In Categories:** [[Overhauls|BL2 Overhauls]], [[Characters and Skills|BL2 Characters and Skills]]
+**In Categories:** [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
 
 ## Download Methods
 

@@ -4,7 +4,7 @@
 
 **Last Updated:** September 07, 2018
 
-**In Categories:** [[Characters and Skills|BL2 Characters and Skills]]
+**In Categories:** [[Individual Skill Changes|BL2 Characters and Skills: Individual Skill Changes]]
 
 ## Download Methods
 

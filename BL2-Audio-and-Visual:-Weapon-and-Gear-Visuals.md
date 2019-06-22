@@ -1,4 +1,4 @@
-# Borderlands 2: Visuals and Standalone Skins
+# Borderlands 2: Audio and Visual: Weapon and Gear Visuals
 
 [[← Go Back|Borderlands 2]]
 

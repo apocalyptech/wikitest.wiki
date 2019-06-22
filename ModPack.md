@@ -4,7 +4,7 @@
 
 **Last Updated:** July 24, 2017
 
-**In Categories:** [[Farming and Looting|BL2 Farming and Looting]]
+**In Categories:** [[Mod Packs|BL2 Other: Mod Packs]]
 
 ## Download Methods
 

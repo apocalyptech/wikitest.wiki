@@ -4,7 +4,7 @@
 
 **Last Updated:** August 08, 2018
 
-**In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
+**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]]
 
 ## Download Methods
 

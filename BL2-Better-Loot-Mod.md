@@ -4,7 +4,7 @@
 
 **Last Updated:** June 21, 2019
 
-**In Categories:** [[Cheat|BL2 Cheat]], [[Farming and Looting|BL2 Farming and Looting]]
+**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]], [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
 
 ## Download Methods
 

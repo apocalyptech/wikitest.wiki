@@ -4,7 +4,7 @@
 
 **Last Updated:** December 23, 2018
 
-**In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
+**In Categories:** [[Skill System Changes|BL2 Characters and Skills: Skill System Changes]]
 
 ## Download Methods
 

@@ -4,7 +4,7 @@
 
 **Last Updated:** October 22, 2017
 
-**In Categories:** [[Farming and Looting|BL2 Farming and Looting]]
+**In Categories:** [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
 
 ## Download Methods
 

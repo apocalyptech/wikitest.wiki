@@ -4,7 +4,7 @@
 
 **Last Updated:** July 22, 2018
 
-**In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
+**In Categories:** [[Enemy Changes|BL2 Enemies: Enemy Changes]]
 
 ## Download Methods
 

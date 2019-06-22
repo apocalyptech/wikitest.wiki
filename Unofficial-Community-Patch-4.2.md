@@ -4,7 +4,7 @@
 
 **Last Updated:** June 21, 2019
 
-**In Categories:** [[General Gameplay and Balance|BL2 General Gameplay and Balance]]
+**In Categories:** [[Major Overhauls and Mod Packs|BL2 Major Overhauls and Mod Packs]]
 
 ## Download Methods
 

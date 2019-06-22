@@ -4,7 +4,7 @@
 
 **Last Updated:** April 21, 2019
 
-**In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
+**In Categories:** [[Currencies|BL2 General Gameplay and Balance: Currencies]]
 
 ## Download Methods
 

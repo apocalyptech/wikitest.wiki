@@ -4,7 +4,7 @@
 
 **Last Updated:** April 17, 2017
 
-**In Categories:** [[Visuals and Standalone Skins|BL2 Visuals and Standalone Skins]]
+**In Categories:** [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
 
 ## Download Methods
 

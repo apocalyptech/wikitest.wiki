@@ -1,4 +1,4 @@
-# Borderlands 2: General Gameplay and Balance
+# Borderlands 2: Major Overhauls and Mod Packs
 
 [[← Go Back|Borderlands 2]]
 

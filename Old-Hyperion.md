@@ -4,7 +4,7 @@
 
 **Last Updated:** July 10, 2018
 
-**In Categories:** [[Overhauls|BL2 Overhauls]]
+**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]]
 
 ## Download Methods
 

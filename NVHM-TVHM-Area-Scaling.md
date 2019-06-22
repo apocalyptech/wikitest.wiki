@@ -4,7 +4,7 @@
 
 **Last Updated:** October 07, 2018
 
-**In Categories:** [[Overhauls|BL2 Overhauls]]
+**In Categories:** [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
 
 ## Download Methods
 

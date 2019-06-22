@@ -4,7 +4,7 @@
 
 **Last Updated:** August 02, 2018
 
-**In Categories:** [[Miscellaneous|BL2 Miscellaneous]]
+**In Categories:** [[Joke Mods|BL2 Other: Joke Mods]]
 
 ## Download Methods
 
