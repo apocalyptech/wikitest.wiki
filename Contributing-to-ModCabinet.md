@@ -31,7 +31,7 @@ current valid categories are:
 | `gear-com` | Weapons/Gear: COMs
 | `gear-shield` | Weapons/Gear: Shields
 | `gear-relic` | Weapons/Gear: Relics
-| `gear-ozkit` | Weapons/Gear: OZ Kits
+| `gear-ozkit` | Weapons/Gear: Oz Kits
 | `loot-system` | Farming and Looting: Loot System Overhauls
 | `enemy-drops` | Farming and Looting: Enemy Drop Changes
 | `chests` | Farming and Looting: Chest and Container Changes
