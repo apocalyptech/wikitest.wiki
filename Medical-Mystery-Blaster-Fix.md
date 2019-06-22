@@ -30,5 +30,5 @@
 
 ## Description (from inside mod)
 
-By Aaron0000
-Makes the Medical Mystery BlASSter able to spawn with scopes and elements.
+    By Aaron0000
+    Makes the Medical Mystery BlASSter able to spawn with scopes and elements.

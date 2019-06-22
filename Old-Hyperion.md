@@ -30,7 +30,7 @@
 
 ## Description (from inside mod)
 
-By Aaron0000
-Features;
-Brings back some old gold from Borderlands Pre-Sequel in the form of the Old Hyperion weapons.
-Replaces all Hyperion standard weaponry.
+    By Aaron0000
+    Features;
+    Brings back some old gold from Borderlands Pre-Sequel in the form of the Old Hyperion weapons.
+    Replaces all Hyperion standard weaponry.

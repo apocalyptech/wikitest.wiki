@@ -38,10 +38,10 @@ I also plan on balancing this too I guess, not in my best interest honestly.
 
 ## Description (from inside mod)
 
-M392 DMR {Replaces Scorpio: Unique Dahl Assault Rifle} v.1
-|Huge Thanks To @Our Lord And Saviour Gabe Newell for the skin and @JollyLilFoodManBro For Coming Up With The Idea And Helping Me Make It Similar To The Original|
-Gibbed Code For Proper Parts {Too Lazy To Lock Parts Lol}: BL2(hwAAAAAnjACBhgE/BAGFemIQxMCJgQFDIoYGDBUY/v93YiDDgIrh)
--Meant To Replicate The M392 DMR From Halo
--It's An Assault Rifle Cuz Of Aesthetic
--Damage And Fire Rate Close To The Original Hopefully And Kinda Balanced
-WEAPON MODIFERS------------------------------
+    M392 DMR {Replaces Scorpio: Unique Dahl Assault Rifle} v.1
+    |Huge Thanks To @Our Lord And Saviour Gabe Newell for the skin and @JollyLilFoodManBro For Coming Up With The Idea And Helping Me Make It Similar To The Original|
+    Gibbed Code For Proper Parts {Too Lazy To Lock Parts Lol}: BL2(hwAAAAAnjACBhgE/BAGFemIQxMCJgQFDIoYGDBUY/v93YiDDgIrh)
+    -Meant To Replicate The M392 DMR From Halo
+    -It's An Assault Rifle Cuz Of Aesthetic
+    -Damage And Fire Rate Close To The Original Hopefully And Kinda Balanced
+    WEAPON MODIFERS------------------------------

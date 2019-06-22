@@ -48,14 +48,14 @@ drop their shields, whereas the Stalkers in this mod will not.
 
 ## Description (from inside mod)
 
-Stalkers Use Shields v1.1.1
-by Apocalyptech
-Licensed under Public Domain / CC0 1.0 Universal
-
-Stalkers always have shields, of course, but this mod gives them
-"real" shields of the sort that your character can equip.
-Optionally, and for greater challenge, you can opt to give them only
-Maylay shields.
+    Stalkers Use Shields v1.1.1
+    by Apocalyptech
+    Licensed under Public Domain / CC0 1.0 Universal
+    
+    Stalkers always have shields, of course, but this mod gives them
+    "real" shields of the sort that your character can equip.
+    Optionally, and for greater challenge, you can opt to give them only
+    Maylay shields.
 
 
 ## Youtube Videos

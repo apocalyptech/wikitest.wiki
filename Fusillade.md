@@ -30,10 +30,10 @@
 
 ## Description (from inside mod)
 
-By Aaron0000
-Replaces the Madhous! with the Fusillade from Pre-Sequel
-Features;
-Increased damage (Given an additional boost as well).
-Increased reload speed.
-Increased fire rate.
-Increased accuracy.
+    By Aaron0000
+    Replaces the Madhous! with the Fusillade from Pre-Sequel
+    Features;
+    Increased damage (Given an additional boost as well).
+    Increased reload speed.
+    Increased fire rate.
+    Increased accuracy.

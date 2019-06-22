@@ -30,5 +30,5 @@
 
 ## Description (from inside mod)
 
-gatling hammer buster
-gives hammer buster burst fire and three projectiles
+    gatling hammer buster
+    gives hammer buster burst fire and three projectiles

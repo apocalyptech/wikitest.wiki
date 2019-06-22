@@ -30,6 +30,6 @@
 
 ## Description (from inside mod)
 
-By Aaron0000
-Atlas Reborn
-Completely overhauls the Vladof manufacturer into Atlas from Borderlands 1.
+    By Aaron0000
+    Atlas Reborn
+    Completely overhauls the Vladof manufacturer into Atlas from Borderlands 1.

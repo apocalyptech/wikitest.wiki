@@ -30,11 +30,11 @@
 
 ## Description (from inside mod)
 
-By Aaron0000
-Turns the Shredifier into a recreation of the Borderlands 1 "Revolution".
-Features;
-Incredible fire rate, but it takes a while for the barrels to reach full speed. Also stays spun up longer than a typical Spinigun.
-Massive magazine size.
-Modest assault rifle ammo regeneration.
-Slightly increased base damage.
-Slightly decreased base accuracy, worse recoil, slower reloading, wider maximum crosshair size (moreso while zoomed in).
+    By Aaron0000
+    Turns the Shredifier into a recreation of the Borderlands 1 "Revolution".
+    Features;
+    Incredible fire rate, but it takes a while for the barrels to reach full speed. Also stays spun up longer than a typical Spinigun.
+    Massive magazine size.
+    Modest assault rifle ammo regeneration.
+    Slightly increased base damage.
+    Slightly decreased base accuracy, worse recoil, slower reloading, wider maximum crosshair size (moreso while zoomed in).

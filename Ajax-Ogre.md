@@ -30,8 +30,8 @@
 
 ## Description (from inside mod)
 
-This is based heavily off of Lftstrafe's old AjaxOgre file that he had uploaded.
-More recently I gave it a slightly better skin than I had given it before (still pretty bad).
-If anyone wants to make a better skin, I'd be happy to put it in here and credit you.
-Just let me know in Shadow's Discord @Alex
-I also updated it to work with FilterTool, so I guess that's neat.
+    This is based heavily off of Lftstrafe's old AjaxOgre file that he had uploaded.
+    More recently I gave it a slightly better skin than I had given it before (still pretty bad).
+    If anyone wants to make a better skin, I'd be happy to put it in here and credit you.
+    Just let me know in Shadow's Discord @Alex
+    I also updated it to work with FilterTool, so I guess that's neat.

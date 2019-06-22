@@ -11,6 +11,7 @@
 - Weapons/Gear
   - [[General|BL2 Weapons Gear: General]]
   - [[SMGs|BL2 Weapons Gear: SMGs]]
+  - [[COMs|BL2 Weapons Gear: COMs]]
 - [[Overhauls|BL2 Overhauls]]
 - [[Visuals and Standalone Skins|BL2 Visuals and Standalone Skins]]
 - [[Cheat|BL2 Cheat]]

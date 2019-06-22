@@ -42,10 +42,10 @@ This mod includes 3 different alterations to Phaselock's behavior. Each one can 
 
 ## Description (from inside mod)
 
-Phaselock Tweaks v1.2 by 55tumbl
-
-There are 3 different things in here: each one can be (de)selected independently of the others, on the directory level.
-But don't go about de-selecting individual lines of code within the directories.
-Don't pay attention if BLCMM puts some things in weird flashy colors, it's working fine and nothing gets overwritten that doesn't need to.
-
---------------------------------------------
+    Phaselock Tweaks v1.2 by 55tumbl
+    
+    There are 3 different things in here: each one can be (de)selected independently of the others, on the directory level.
+    But don't go about de-selecting individual lines of code within the directories.
+    Don't pay attention if BLCMM puts some things in weird flashy colors, it's working fine and nothing gets overwritten that doesn't need to.
+    
+    --------------------------------------------

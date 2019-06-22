@@ -30,5 +30,5 @@
 
 ## Description (from inside mod)
 
-It's not always elemental for some reason, but it's incredibly rare to get one that's not elemental
-It also removes slag from the Sandhawk, but I think that's fine.
+    It's not always elemental for some reason, but it's incredibly rare to get one that's not elemental
+    It also removes slag from the Sandhawk, but I think that's fine.

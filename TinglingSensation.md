@@ -37,14 +37,14 @@ The Tingling Sensation can be seen [here](https://cdn.discordapp.com/attachments
 
 ## Description (from inside mod)
 
-Tingling Sensation
-Tingling Sensation
-Replaces the Chulain
-Now applies a self shock DoT, but has better damage and mag
-Heals you for self damage as well as damage to enemies
-Elementally unlocked! Can be any element + shock
-Requires the Valentines HeadHunter Pack
-Now drops from The Goliath Couple
-Moxxi got the Newly Weds some of her own 'custom guns'
-The Couple can also drop other Moxxi Weapons (no grog)
-Created by AngrierPat
+    Tingling Sensation
+    Tingling Sensation
+    Replaces the Chulain
+    Now applies a self shock DoT, but has better damage and mag
+    Heals you for self damage as well as damage to enemies
+    Elementally unlocked! Can be any element + shock
+    Requires the Valentines HeadHunter Pack
+    Now drops from The Goliath Couple
+    Moxxi got the Newly Weds some of her own 'custom guns'
+    The Couple can also drop other Moxxi Weapons (no grog)
+    Created by AngrierPat

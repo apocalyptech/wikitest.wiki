@@ -30,9 +30,9 @@
 
 ## Description (from inside mod)
 
-By Aaron0000
-Replaces the Boom Puppy with the Bastard Assault Rifle from Borderlands 1.
-Features;
-Does not use Gyro Jets
-High fire rate, large splash radius, moderate damage.
-Inaccurate.
+    By Aaron0000
+    Replaces the Boom Puppy with the Bastard Assault Rifle from Borderlands 1.
+    Features;
+    Does not use Gyro Jets
+    High fire rate, large splash radius, moderate damage.
+    Inaccurate.

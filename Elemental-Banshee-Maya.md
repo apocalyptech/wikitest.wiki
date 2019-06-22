@@ -45,10 +45,10 @@ Feedback on the matter would be appreciated.
 
 ## Description (from inside mod)
 
-Elemental Banshee Maya v1.5 by 55tumbl
-
-Balance may be subject to minor changes in the future, check for updates.
-Credits to Koby for the visual FX on Ruin
+    Elemental Banshee Maya v1.5 by 55tumbl
+    
+    Balance may be subject to minor changes in the future, check for updates.
+    Credits to Koby for the visual FX on Ruin
 
 
 ## Changelog

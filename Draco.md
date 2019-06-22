@@ -30,10 +30,10 @@
 
 ## Description (from inside mod)
 
-By Aaron0000
-Turns the Sawbar into a recreation of Borderlands 1's Draco.
-Features;
-Triple projectiles, reduced damage per projectile.
-100% splash damage, massive splash radius.
-Increased elemental effect chance and damage.
-Poor accuracy.
+    By Aaron0000
+    Turns the Sawbar into a recreation of Borderlands 1's Draco.
+    Features;
+    Triple projectiles, reduced damage per projectile.
+    100% splash damage, massive splash radius.
+    Increased elemental effect chance and damage.
+    Poor accuracy.

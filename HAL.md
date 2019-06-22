@@ -30,7 +30,7 @@
 
 ## Description (from inside mod)
 
-Scrapped project, first mod
-inspired by HAL9000
-Attempt at a lazer shotgun
-Ideal would be high damage, low firerate but spins up like spinnigun, high max firerate, low accuracy, rewards up close fighting
+    Scrapped project, first mod
+    inspired by HAL9000
+    Attempt at a lazer shotgun
+    Ideal would be high damage, low firerate but spins up like spinnigun, high max firerate, low accuracy, rewards up close fighting

@@ -37,9 +37,9 @@ The Newfoundlands can be seen [here](https://cdn.discordapp.com/attachments/2975
 
 ## Description (from inside mod)
 
-Newfoundlands
-Newfoundlands
-Replaces the Deliverance
-Now drops from The Waddle Gobbler
-Created by AngrierPat
-Assistance from the_Nocturni
+    Newfoundlands
+    Newfoundlands
+    Replaces the Deliverance
+    Now drops from The Waddle Gobbler
+    Created by AngrierPat
+    Assistance from the_Nocturni

@@ -37,9 +37,9 @@ The Yippee Ki Yay can be seen [here](https://cdn.discordapp.com/attachments/2975
 
 ## Description (from inside mod)
 
-YippeeKiYay
-YippeeKiYay
-Replaces the Veritas
-Low Base damage but high firerate and crit bonus
-Now drops from The Snowman, and the Loot Train
-Created by AngrierPat
+    YippeeKiYay
+    YippeeKiYay
+    Replaces the Veritas
+    Low Base damage but high firerate and crit bonus
+    Now drops from The Snowman, and the Loot Train
+    Created by AngrierPat

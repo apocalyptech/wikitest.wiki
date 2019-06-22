@@ -74,20 +74,20 @@ do not use this with BL2 Reborn.
 
 ## Description (from inside mod)
 
-BL2 Better Loot Mod v1.3.2
-by Apocalyptech
-Licensed under Public Domain / CC0 1.0 Universal
-
-All sorts of tweaks to loot in general, with the aim of basically making all
-the loot drops in the game "better".  In the default configuration, there is
-a very increased chance of blues/purples/etech/legendary items across the
-board, slightly more Eridium, and far better badass and boss drops.  Also
-basically all game items will be available as regular world drops, including
-legendaries, uniques, pearls, and seraph items.
-
-The specifics of much of the mod, however, including drop quality, can be
-configured below.  Every section apart from "Base Mod Configuration" is
-intended to be user-configurable.
+    BL2 Better Loot Mod v1.3.2
+    by Apocalyptech
+    Licensed under Public Domain / CC0 1.0 Universal
+    
+    All sorts of tweaks to loot in general, with the aim of basically making all
+    the loot drops in the game "better".  In the default configuration, there is
+    a very increased chance of blues/purples/etech/legendary items across the
+    board, slightly more Eridium, and far better badass and boss drops.  Also
+    basically all game items will be available as regular world drops, including
+    legendaries, uniques, pearls, and seraph items.
+    
+    The specifics of much of the mod, however, including drop quality, can be
+    configured below.  Every section apart from "Base Mod Configuration" is
+    intended to be user-configurable.
 
 
 ## Changelog

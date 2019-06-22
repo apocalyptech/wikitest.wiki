@@ -30,17 +30,17 @@
 
 ## Description (from inside mod)
 
-By Aaron0000
-Gives the Madhous! a tune-up, both functionally and visually.
-Features;
-Increased damage.
-Increased accuracy.
-Reduced accuracy spread.
-Reduced recoil.
-Increased reload speed.
-Increased fire rate.
-Increased accuracy.
-Projectiles no longer difficult to manage.
-Paintjob reminiscent of scribbles inside of an asylum room.
-NOTE:
-There is an option to enable the Bane's SFX on the Madhous at the bottom.
+    By Aaron0000
+    Gives the Madhous! a tune-up, both functionally and visually.
+    Features;
+    Increased damage.
+    Increased accuracy.
+    Reduced accuracy spread.
+    Reduced recoil.
+    Increased reload speed.
+    Increased fire rate.
+    Increased accuracy.
+    Projectiles no longer difficult to manage.
+    Paintjob reminiscent of scribbles inside of an asylum room.
+    NOTE:
+    There is an option to enable the Bane's SFX on the Madhous at the bottom.

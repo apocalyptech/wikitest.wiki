@@ -30,5 +30,5 @@
 
 ## Description (from inside mod)
 
-for fun rocket jumping
-replaces butcher bullets with rockets
+    for fun rocket jumping
+    replaces butcher bullets with rockets

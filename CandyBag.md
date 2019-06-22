@@ -30,13 +30,13 @@
 
 ## Description (from inside mod)
 
-The Candy Bag
-The Candy Bag
-Replaces the Aequitas
-Requires the Halloween HeadHunter Pack
-Now drops from Jacques O' Lantern
-Red Candy- Damage Boost
-Blue Candy- Ammo Regen and Melee Knockback
-Green Candy- Health Regen
-Yellow Candy- Movespeed and Reload Boost
-Created by AngrierPat, with help from the_Nocturni and MIKE
+    The Candy Bag
+    The Candy Bag
+    Replaces the Aequitas
+    Requires the Halloween HeadHunter Pack
+    Now drops from Jacques O' Lantern
+    Red Candy- Damage Boost
+    Blue Candy- Ammo Regen and Melee Knockback
+    Green Candy- Health Regen
+    Yellow Candy- Movespeed and Reload Boost
+    Created by AngrierPat, with help from the_Nocturni and MIKE

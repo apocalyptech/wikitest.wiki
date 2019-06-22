@@ -40,7 +40,7 @@ This means that you can for example go back and farm Knuckledragger for a Hornet
 
 ## Description (from inside mod)
 
-NVHM/TVHM Area Scaling v1.1 by 55tumbl
+    NVHM/TVHM Area Scaling v1.1 by 55tumbl
 
 
 ## Changelog

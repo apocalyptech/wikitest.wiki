@@ -37,11 +37,11 @@ The Electro can be seen [here](https://cdn.discordapp.com/attachments/2975671363
 
 ## Description (from inside mod)
 
-Electro
-Electro
-Replaces the Transformer
-Requires the Crawmerax HeadHunter Pack
-Now drops from Sparky, Son of Flynt
-Become a little more than immune to shock damage
-Goes well with the Tingling Sensation
-Created by AngrierPat
+    Electro
+    Electro
+    Replaces the Transformer
+    Requires the Crawmerax HeadHunter Pack
+    Now drops from Sparky, Son of Flynt
+    Become a little more than immune to shock damage
+    Goes well with the Tingling Sensation
+    Created by AngrierPat

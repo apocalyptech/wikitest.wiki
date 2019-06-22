@@ -30,6 +30,6 @@
 
 ## Description (from inside mod)
 
-By Aaron0000
-Every other Jakobs Legendary weapon is a shotgun, or a pseudo-shotgun. Just completing the ensemble.
-Credit to 00Schimidt for the Gatling Hammer Buster, I used that as a base (mostly just for the spinning barrel).
+    By Aaron0000
+    Every other Jakobs Legendary weapon is a shotgun, or a pseudo-shotgun. Just completing the ensemble.
+    Credit to 00Schimidt for the Gatling Hammer Buster, I used that as a base (mostly just for the spinning barrel).

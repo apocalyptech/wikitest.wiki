@@ -36,10 +36,10 @@ You can summon *Deathtrap* to fight alongside you while in Fight For Your Live.
 
 ## Description (from inside mod)
 
-Mod author: Astor
-Release Date: 17 November 2018
-Version: 1.0.0 - See ReadMe for Changelog ;)
-You can summon Deathtrap to fight for you while in FFYL
+    Mod author: Astor
+    Release Date: 17 November 2018
+    Version: 1.0.0 - See ReadMe for Changelog ;)
+    You can summon Deathtrap to fight for you while in FFYL
 
 
 ## Changelog

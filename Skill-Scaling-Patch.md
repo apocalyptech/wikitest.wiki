@@ -38,11 +38,11 @@ Concerning Deathtrap and the Sabre Turret, the main problem addressed by this pa
 
 ## Description (from inside mod)
 
-Skill Scaling Patch v2.6 by 55tumbl
-
---------------------------------
------- Bugs/Scaling Fixes ------
---------------------------------
+    Skill Scaling Patch v2.6 by 55tumbl
+    
+    --------------------------------
+    ------ Bugs/Scaling Fixes ------
+    --------------------------------
 
 
 ## Changelog

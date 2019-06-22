@@ -37,13 +37,13 @@ The Stone Mask can be seen [here](https://cdn.discordapp.com/attachments/2975671
 
 ## Description (from inside mod)
 
-Stone Mask
-Stone Mask
-Replaces the Blood of the Seraphs
-Requires the Crawmerax HeadHunter Pack
-Now drops from Sparky, Son of Flynt
-Putting on this mask grants you the power of a pillar man
-But at a grave cost
-DPS stats significantly improved, at the cost of health
-Kill lesser beings to survive, or perish in the sun
-Thought up by AngrierPat, coded my SirUmnei
+    Stone Mask
+    Stone Mask
+    Replaces the Blood of the Seraphs
+    Requires the Crawmerax HeadHunter Pack
+    Now drops from Sparky, Son of Flynt
+    Putting on this mask grants you the power of a pillar man
+    But at a grave cost
+    DPS stats significantly improved, at the cost of health
+    Kill lesser beings to survive, or perish in the sun
+    Thought up by AngrierPat, coded my SirUmnei
