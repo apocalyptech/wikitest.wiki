@@ -43,19 +43,23 @@ Maylay shields.
 ## Youtube Videos
 
 - https://www.youtube.com/watch?v=N9a9UUMrMk4
-- https://www.youtube.com/watch?v=rtgY1q0J_TQ
+- [pretty neat](https://www.youtube.com/watch?v=rtgY1q0J_TQ)
 
 
 ## Screenshots
 
-[![screenshot](http://i.imgur.com/4igdjII.jpg)](http://i.imgur.com/4igdjII.jpg)
 
-[![screenshot](http://i.imgur.com/4igdjII.jpg)](http://i.imgur.com/4igdjII.jpg)
+stuff:
+[![stuff](http://i.imgur.com/4igdjII.jpg)](http://i.imgur.com/4igdjII.jpg)
+
+
+OMG So cool:
+[![OMG So cool](http://i.imgur.com/4igdjII.jpg)](http://i.imgur.com/4igdjII.jpg)
 
 
 
 ## Other URLs
 
 - http://thingy.com/
-- http://other.com/
+- [other.com](http://other.com/)
 
