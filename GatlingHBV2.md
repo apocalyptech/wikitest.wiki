@@ -8,11 +8,25 @@
 
 ## Download Methods
 
-[Download from Github (right click and "Save Link As")](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/00Schmidt/GatlingHBV2) |
-----|
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/00Schmidt/GatlingHBV2">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
 
-[View on Github (to download, right-click on "Raw" or "Download" and then "Save Link As"](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/00Schmidt/GatlingHBV2) |
-----|
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/00Schmidt/GatlingHBV2">View on Github</a></b>
+<br/>
+<em>(to download, right click on "Raw" or "Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
 
 ## Description (from inside mod)
 
