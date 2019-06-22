@@ -4,3 +4,5 @@
 
 
 - [[BL2 Cold Dead Hands|BL2 Cold Dead Hands]], by [[Apocalyptech|Apocalyptech]]
+- [[Guaranteed Varkid Evolution|Guaranteed Varkid Evolution]], by [[Apocalyptech|Apocalyptech]]
+- [[Stalkers Use Shields|Stalkers Use Shields]], by [[Apocalyptech|Apocalyptech]]

@@ -4,7 +4,7 @@
 
 **Last Updated:** December 27, 2018
 
-**In Categories:** [[World Interactions|BL2 Quality of Life: World Interactions]]
+**In Categories:** [[General QoL|BL2 Quality of Life: General QoL]]
 
 ## Download Methods
 

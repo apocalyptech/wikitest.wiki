@@ -54,7 +54,6 @@ current valid categories are:
 | `text` | Audio and Visual: Text Changes
 | `qol` | Quality of Life: General QoL
 | `qol-ui` | Quality of Life: UI QoL Changes
-| `qol-world` | Quality of Life: World Interactions
 | `inventory` | Quality of Life: Inventory/Bank Changes
 | `bugfix` | Other: Bugfixes
 | `cheat` | Other: Cheat Mods

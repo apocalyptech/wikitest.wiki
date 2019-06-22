@@ -7,3 +7,4 @@
 - [[BL2 Cold Dead Hands|BL2 Cold Dead Hands]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 Early Bloomer|BL2 Early Bloomer]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 Expanded Legendary Pools|BL2 Expanded Legendary Pools]], by [[Apocalyptech|Apocalyptech]]
+- [[BL2 No Wasted COMs|BL2 No Wasted COMs]], by [[Apocalyptech|Apocalyptech]]
