@@ -42,4 +42,3 @@ Gibbed Code: BL2(hwAAAADeTgCERgI/CnE4kGIoxKCKQQHDIQYHDBYY/v+vYgDD4Irh)
 -Increased Mag Size
 -Heart Shaped Firing Pattern
 -5 Ammo Regen Per Second
-

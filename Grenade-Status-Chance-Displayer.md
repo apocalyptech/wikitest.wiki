@@ -43,4 +43,3 @@ By apple1417
 Shows the status effect chance on grenades.
 Note that just like weapons, the exact chance varies based on the health type (flesh/shield/armour)
 you use it on, so it won't always be completely accurate.
-

@@ -34,4 +34,3 @@ This is probably the only mod I've made that's actually useful,
 but yeah, hope everyone likes it :D
 Special thanks to CzRSpecV for helping make this and pretty much
 doing the whole thing lol
-

@@ -51,4 +51,3 @@ Note that items past level 127 will overflow upon save-quit, and that gibbed won
 past 127, so past that point you'll have to pick up everything you use within the same session.
 Also note that there may still be various other issues with an increased level cap, this only fixes that
 most items stopped spawning
-

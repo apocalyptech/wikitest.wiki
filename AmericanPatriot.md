@@ -38,4 +38,3 @@ It's an alright skin but Yurot/WarMocK made a better one lol, although it's alri
 
 -Replaces the shitty Patriot skin and makes it Patriotic
 American Skin
-

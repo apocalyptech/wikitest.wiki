@@ -32,4 +32,3 @@
 
 By Aaron0000
 Makes the Medical Mystery BlASSter able to spawn with scopes and elements.
-

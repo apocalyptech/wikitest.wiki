@@ -45,4 +45,3 @@ Now drops from The Goliath Couple
 Moxxi got the Newly Weds some of her own 'custom guns'
 The Couple can also drop other Moxxi Weapons (no grog)
 Created by AngrierPat
-

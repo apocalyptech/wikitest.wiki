@@ -44,3 +44,12 @@ Skill Scaling Patch v2.6 by 55tumbl
 ------ Bugs/Scaling Fixes ------
 --------------------------------
 
+
+## Changelog
+
+* [2019-05-05] v2.6: Added the fix to Steady as She Goes.
+* [2019-04-08] v2.5: Added the fix to Made of Sterner Stuff, and included the changes making Phaselock active after hitting an immune target.
+* [2018-08-09] v2.1: Added the modifications to Deathtrap's ranged shock attacks.
+* [2018-07-31] v2.0: Added the Immolate & Electrical Burn fixes.
+* [2018-07-18] v1.1: Fixed a small issue with the calculation of the Phalanx Shield Capacity. Switched to BLCMM-compatible format.
+* [2018-06-24] v1.0.

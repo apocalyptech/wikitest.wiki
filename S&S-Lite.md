@@ -46,4 +46,3 @@ NOTES:
 Do not use this with S&S Forever.
 It is highly recommended to use this with the "GemstoneFixes" patch. Otherwise Citrine, Emerald, and Garnet weapons will look improper.
 Credit to Exotek for letting me use some of his code to make the Serpens slither side-to-side.
-

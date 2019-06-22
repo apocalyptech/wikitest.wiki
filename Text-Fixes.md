@@ -42,4 +42,3 @@ By apple1417
 Fixes various inconsistencies in text across the game
 This is probably incomplete, feel free to message me with other inconsistencies
 In case of conflicts let any other mods overwrite this one
-

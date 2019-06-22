@@ -32,4 +32,3 @@
 
 gatling hammer buster
 gives hammer buster burst fire and three projectiles
-

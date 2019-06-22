@@ -43,4 +43,3 @@ I was unable to have the nova's element change depending on the element of the g
 Having the wrong element enabled will only cause minor problems, a non-elemental one will get 20% more damage as that's how element accessories work.
 And mismatched elements will have mismatched effects if you use anything that changes the element accessories.
 You can also change the damage type of the nova: Grenade, Gun(Reaper), Rocket(If you're weird).
-

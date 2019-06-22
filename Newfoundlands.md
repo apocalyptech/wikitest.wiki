@@ -43,4 +43,3 @@ Replaces the Deliverance
 Now drops from The Waddle Gobbler
 Created by AngrierPat
 Assistance from the_Nocturni
-

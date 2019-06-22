@@ -42,3 +42,8 @@ This means that you can for example go back and farm Knuckledragger for a Hornet
 
 NVHM/TVHM Area Scaling v1.1 by 55tumbl
 
+
+## Changelog
+
+* [2018-10-08] v1.1. Fixed a bug that made some areas, sometimes, scale to level 1 in TVHM.
+* [2018-09-23] v1.0.

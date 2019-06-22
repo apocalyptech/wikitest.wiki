@@ -44,4 +44,3 @@ Projectiles no longer difficult to manage.
 Paintjob reminiscent of scribbles inside of an asylum room.
 NOTE:
 There is an option to enable the Bane's SFX on the Madhous at the bottom.
-

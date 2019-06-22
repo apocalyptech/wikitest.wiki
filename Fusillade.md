@@ -37,4 +37,3 @@ Increased damage (Given an additional boost as well).
 Increased reload speed.
 Increased fire rate.
 Increased accuracy.
-

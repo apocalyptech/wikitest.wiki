@@ -33,4 +33,3 @@
 By Aaron0000
 Atlas Reborn
 Completely overhauls the Vladof manufacturer into Atlas from Borderlands 1.
-

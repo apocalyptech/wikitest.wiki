@@ -36,4 +36,3 @@ Features;
 Does not use Gyro Jets
 High fire rate, large splash radius, moderate damage.
 Inaccurate.
-

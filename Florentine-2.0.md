@@ -50,4 +50,3 @@ Given these changes, the FLorentine now stands out a bit more as something clear
 -Damage Bonus = 0.250000 (down from a 0.900000 bonus in vanilla)
 -Ammo Cost = 3 (Up from 2 in vanilla)
 Also comes with a new coat of paint with a shiny color and new decal!
-

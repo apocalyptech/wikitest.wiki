@@ -32,4 +32,3 @@
 
 This is a little project Ive been working on to make the HHPacks a more valuable experience by adding dedicated drops to them!
 Enjoy!
-

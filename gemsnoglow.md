@@ -31,4 +31,3 @@
 ## Description (from inside mod)
 
 Emerald Reskin
-

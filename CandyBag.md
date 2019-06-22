@@ -40,4 +40,3 @@ Blue Candy- Ammo Regen and Melee Knockback
 Green Candy- Health Regen
 Yellow Candy- Movespeed and Reload Boost
 Created by AngrierPat, with help from the_Nocturni and MIKE
-

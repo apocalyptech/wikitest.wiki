@@ -45,4 +45,3 @@ Gibbed Code For Proper Parts {Too Lazy To Lock Parts Lol}: BL2(hwAAAAAnjACBhgE/B
 -It's An Assault Rifle Cuz Of Aesthetic
 -Damage And Fire Rate Close To The Original Hopefully And Kinda Balanced
 WEAPON MODIFERS------------------------------
-

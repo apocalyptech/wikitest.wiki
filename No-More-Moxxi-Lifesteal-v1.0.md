@@ -40,4 +40,3 @@ I am gonna work on this only for now until people are happy with it tbh.
 ## Description (from inside mod)
 
 say This is an interesting mod imo, not only in gameplay, but also to work on. Hope you enjoy the most work I've put in a mod
-

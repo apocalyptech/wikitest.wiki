@@ -32,4 +32,3 @@
 
 By Aaron0000
 Changes the Stinkpot from a Cannon into a Gatling Gun. Also makes it only consume two ammo per shot instead of three.
-

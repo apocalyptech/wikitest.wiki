@@ -47,4 +47,3 @@ But at a grave cost
 DPS stats significantly improved, at the cost of health
 Kill lesser beings to survive, or perish in the sun
 Thought up by AngrierPat, coded my SirUmnei
-

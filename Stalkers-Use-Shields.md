@@ -81,3 +81,20 @@ OMG So cool:
 - http://thingy.com/
 - [other.com](http://other.com/)
 
+
+## Changelog
+
+**v1.1.1** - July 22, 2018
+* Included fix, thanks to 55tumbl, so that enemies using Roid/Maylay shields
+receive the intended melee damage boost, instead of the extremely powerful
+attacks that they were doing.
+
+**v1.1.0** - July 18, 2018
+* Converted to BLCM format *(Requires BLCMM now, will not work with FilterTool)*
+* Update to use the same skinpools as BL2 Cold Dead Hands
+* Include skinpool reassignments, so no part of UCP is required
+* Cosmetic change: Condensed the rarity choice comments so that regular
+and badass enemy equip chances are printed on the same line.
+
+**v1.0.0** - June 2, 2018
+* Initial Release

@@ -51,4 +51,3 @@ Duh, I never even specced into Cloud Kill. If anyone tries to suggest it, I'll i
 Cloud Kill does about 7% damage at level 16, 27% at level 50, and 63% at OP8.
 
 (don't worry, whatever you choose, it's still OP)
-

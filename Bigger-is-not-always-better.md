@@ -50,4 +50,3 @@ arrows point in the right direction.
 Most options will make smaller better for that stat. The options where smaller is already better are
 all labelled, and they will make bigger better instead.
 Note that not all stats display properly when this is done, so only the ones that work are included.
-

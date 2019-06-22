@@ -43,4 +43,3 @@ Replaces the Veritas
 Low Base damage but high firerate and crit bonus
 Now drops from The Snowman, and the Loot Train
 Created by AngrierPat
-

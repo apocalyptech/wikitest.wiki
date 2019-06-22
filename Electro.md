@@ -45,4 +45,3 @@ Now drops from Sparky, Son of Flynt
 Become a little more than immune to shock damage
 Goes well with the Tingling Sensation
 Created by AngrierPat
-

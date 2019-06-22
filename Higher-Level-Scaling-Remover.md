@@ -40,4 +40,3 @@ Removes various forms of scaling that happen when there is a large level differe
 
 By apple1417
 Removes various forms of scaling that happen when there is a large level difference between you and your enemy
-
