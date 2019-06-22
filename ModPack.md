@@ -8,10 +8,10 @@
 
 ## Download Methods
 
-[Download from Github](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/AngrierPat%27s%20HH%20Mod%20Pack) *(right click and choose "Save Link As")* |
+[Download from Github (right click and "Save Link As")](https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/AngrierPat%27s%20HH%20Mod%20Pack) |
 ----|
 
-[View on Github](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/AngrierPat%27s%20HH%20Mod%20Pack) *(right-click on "Raw" or "Download" button and choose "Save Link As" to download)* |
+[View on Github (to download, right-click on "Raw" or "Download" and then "Save Link As"](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/AngrierPat%27s%20HH%20Mod%20Pack) |
 ----|
 
 ## Description (from inside mod)
