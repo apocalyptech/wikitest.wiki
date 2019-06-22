@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/55tumbl/Skill%20Scaling%20Patch/SkillScalingPatch.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/55tumbl/Skill%20Scaling%20Patch/SkillScalingPatch.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/55tumbl/Skill%20Scaling%20Patch/SkillScalingPatch.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Skill%20Scaling%20Patch/SkillScalingPatch.blcm">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -34,6 +34,7 @@ The Skill Scaling Patch fixes a number of bugs or inconsistencies in character s
 
 Concerning Deathtrap and the Sabre Turret, the main problem addressed by this patch was actually not present on console. With the Skill Scaling Patch, their damage output should thus be identical (or close) to what it is on console. And that makes a huge difference on their end-game viability.
 
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Skill%20Scaling%20Patch/README.md)
 
 ## Description (from inside mod)
 

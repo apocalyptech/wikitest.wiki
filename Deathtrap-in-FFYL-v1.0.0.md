@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Astor/Characters%20Improvement/Gaige%20-%20Deathtrap%20in%20FFYL/Gaige%20-%20Deathtrap%20in%20FFYL%20v1.0.0.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/Characters%20Improvement/Gaige%20-%20Deathtrap%20in%20FFYL/Gaige%20-%20Deathtrap%20in%20FFYL%20v1.0.0.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Astor/Characters%20Improvement/Gaige%20-%20Deathtrap%20in%20FFYL/Gaige%20-%20Deathtrap%20in%20FFYL%20v1.0.0.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Astor/Characters%20Improvement/Gaige%20-%20Deathtrap%20in%20FFYL/Gaige%20-%20Deathtrap%20in%20FFYL%20v1.0.0.blcm">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -32,6 +32,7 @@
 
 You can summon *Deathtrap* to fight alongside you while in Fight For Your Live.
 
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Astor/Characters%20Improvement/Gaige%20-%20Deathtrap%20in%20FFYL/ReadMe.md)
 
 ## Description (from inside mod)
 

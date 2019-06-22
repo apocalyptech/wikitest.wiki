@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya/ElementalBansheeMaya.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya/ElementalBansheeMaya.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya/ElementalBansheeMaya.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya/ElementalBansheeMaya.blcm">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -41,6 +41,7 @@ Feedback on the matter would be appreciated.
 
 [Trailer Video](https://www.youtube.com/watch?v=x4PDKIh6TII)
 
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya/README.md)
 
 ## Description (from inside mod)
 

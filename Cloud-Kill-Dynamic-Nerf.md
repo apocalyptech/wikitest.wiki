@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/55tumbl/Skill%20Changes/CloudKillDynamicNerf.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/55tumbl/Skill%20Changes/CloudKillDynamicNerf.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/55tumbl/Skill%20Changes/CloudKillDynamicNerf.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Skill%20Changes/CloudKillDynamicNerf.blcm">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -32,6 +32,7 @@
 
 The **Cloud Kill Dynamic Nerf** nerfs Cloud Kill, uh well, dynamically. That is, Cloud Kill gets nerfed *a lot* in the early levels, and *a lot less* (or pretty much not at all) in the end game. Several options are available.
 
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Skill%20Changes/README.md)
 
 ## Description (from inside mod)
 

@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/apple1417/ItemLevelUncapper.blcm">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -40,6 +40,7 @@ Also note that there may still be various other issues with an increased level c
 
 ~~[Also see the TPS Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/apple1417/ItemLevelUncapper.blcm)~~
 
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/apple1417/Readme.md)
 
 ## Description (from inside mod)
 

@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/Stalkers%20Use%20Shields.blcm">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -44,6 +44,7 @@ available in there, so there's no reason to run both.  The main difference
 between the two is that the shield-using stalkers in Cold Dead Hands will
 drop their shields, whereas the Stalkers in this mod will not.
 
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Stalkers%20Use%20Shields/README.md)
 
 ## Description (from inside mod)
 

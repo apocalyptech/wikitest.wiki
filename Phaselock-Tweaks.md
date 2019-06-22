@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/55tumbl/Skill%20Changes/PhaselockTweaks.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/55tumbl/Skill%20Changes/PhaselockTweaks.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/55tumbl/Skill%20Changes/PhaselockTweaks.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Skill%20Changes/PhaselockTweaks.blcm">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -38,6 +38,7 @@ This mod includes 3 different alterations to Phaselock's behavior. Each one can 
 
 * **Give Helios its visual effects**: This is purely visual: fixed a bug (I think) that deleted what seem to be the visual effects intended for Helios.
 
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Skill%20Changes/README.md)
 
 ## Description (from inside mod)
 

@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/apple1417/BiggerIsNotAlwaysBetter.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/apple1417/BiggerIsNotAlwaysBetter.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/apple1417/BiggerIsNotAlwaysBetter.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/apple1417/BiggerIsNotAlwaysBetter.blcm">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -39,6 +39,7 @@ Incudes an option to change grenade status effect chance, which is only displaye
 
 `BiggerIsNotAlwaysBetter_Broken.blcm`, contains all the stats that display incorrectly when the direction is changed. These may eventually be fixed and combined into the main file
 
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/apple1417/Readme.md)
 
 ## Description (from inside mod)
 

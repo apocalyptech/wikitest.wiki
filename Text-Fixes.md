@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master//Borderlands%202%20mods/apple1417/TextFixes.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/apple1417/TextFixes.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/apple1417/TextFixes.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/apple1417/TextFixes.blcm">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -34,6 +34,7 @@ Fixes various inconsistencies in text across the game.
 This includes terminology changes like the Hoplite *decreasing* movement speed while the Fabled Tortoise *reduces* it, as well as small spelling and capitalization changes, such as Kreig's Slayer *of* Terramorphous vs everyone else's Slayer *Of* Terramorphous.
 In case of conflicts let any other mods overwrite this one.
 
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/apple1417/Readme.md)
 
 ## Description (from inside mod)
 
