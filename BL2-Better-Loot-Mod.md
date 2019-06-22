@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** June 22, 2019
+**Last Updated:** June 11, 2019
 
 **In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]], [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
 

@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** June 22, 2019
+**Last Updated:** July 27, 2018
 
 **In Categories:** [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
 

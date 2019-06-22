@@ -4,3 +4,6 @@
 
 
 - [[BL2 Better Loot Mod|BL2 Better Loot Mod]], by [[Apocalyptech|Apocalyptech]]
+- [[BL2 Cold Dead Hands|BL2 Cold Dead Hands]], by [[Apocalyptech|Apocalyptech]]
+- [[BL2 Early Bloomer|BL2 Early Bloomer]], by [[Apocalyptech|Apocalyptech]]
+- [[BL2 Expanded Legendary Pools|BL2 Expanded Legendary Pools]], by [[Apocalyptech|Apocalyptech]]

@@ -9,4 +9,10 @@
 
 - [[Aegrus Not-So-Rare Monsters|Aegrus Not-So-Rare Monsters]]
 - [[BL2 Better Loot Mod|BL2 Better Loot Mod]]
+- [[BL2 Cold Dead Hands|BL2 Cold Dead Hands]]
+- [[BL2 Configurable Slot Machines|BL2 Configurable Slot Machines]]
+- [[BL2 Container TimeSaver XL|BL2 Container TimeSaver XL]]
+- [[BL2 Early Bloomer|BL2 Early Bloomer]]
+- [[BL2 Expanded Legendary Pools|BL2 Expanded Legendary Pools]]
+- [[BL2 Fast Travel TimeSaver XL|BL2 Fast Travel TimeSaver XL]]
 
