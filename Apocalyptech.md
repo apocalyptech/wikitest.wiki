@@ -8,4 +8,5 @@
 
 
 - [[Aegrus Not-So-Rare Monsters|Aegrus Not-So-Rare Monsters]]
+- [[BL2 Better Loot Mod|BL2 Better Loot Mod]]
 
