@@ -13,11 +13,15 @@ Categories:
 - Weapons/Gear
   - [[General|BL2 Weapons Gear: General]]
   - [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+  - [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
   - [[Shotguns|BL2 Weapons Gear: Shotguns]]
+  - [[SMGs|BL2 Weapons Gear: SMGs]]
   - [[COMs|BL2 Weapons Gear: COMs]]
 - Farming and Looting
   - [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
+  - [[Enemy Drop Changes|BL2 Farming and Looting: Enemy Drop Changes]]
   - [[Chest and Container Changes|BL2 Farming and Looting: Chest and Container Changes]]
+  - [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
   - [[Slot Machines|BL2 Farming and Looting: Slot Machines]]
 - Enemies
   - [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
