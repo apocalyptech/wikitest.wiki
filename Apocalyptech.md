@@ -53,4 +53,5 @@
 - [[TPS Expanded Legendary Pools|TPS Expanded Legendary Pools]]
 - [[TPS Movement Speed Cheats|TPS Movement Speed Cheats]]
 - [[TPS No Wasted COMs|TPS No Wasted COMs]]
+- [[TPS Skinpool Reassignments|TPS Skinpool Reassignments]]
 

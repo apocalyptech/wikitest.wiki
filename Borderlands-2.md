@@ -9,6 +9,10 @@ Categories:
   - [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
   - [[Individual Skill Changes|BL2 Characters and Skills: Individual Skill Changes]]
   - [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
+- Weapons/Gear
+  - [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+  - [[Shotguns|BL2 Weapons Gear: Shotguns]]
+  - [[COMs|BL2 Weapons Gear: COMs]]
 - Farming and Looting
   - [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
   - [[Chest and Container Changes|BL2 Farming and Looting: Chest and Container Changes]]
@@ -20,6 +24,8 @@ Categories:
   - [[Vehicles|BL2 Maps and Public Transport: Vehicles]]
   - [[Fast Travel|BL2 Maps and Public Transport: Fast Travel]]
   - [[Map Alterations|BL2 Maps and Public Transport: Map Alterations]]
+- Audio and Visual
+  - [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
 - Quality of Life
   - [[General QoL|BL2 Quality of Life: General QoL]]
 - Other

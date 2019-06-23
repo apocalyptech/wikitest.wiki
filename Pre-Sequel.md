@@ -23,3 +23,4 @@ Categories:
 - Other
   - [[Bugfixes|TPS Other: Bugfixes]]
   - [[Cheat Mods|TPS Other: Cheat Mods]]
+  - [[Resource Mods|TPS Other: Resource Mods]]
