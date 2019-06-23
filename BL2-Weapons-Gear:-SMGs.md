@@ -5,3 +5,4 @@
 
 - [[Always Elemental Sandhawk|Always Elemental Sandhawk]], by [[Alex|Alex]]
 - [[TinglingSensation|TinglingSensation]], by [[AngrierPat|AngrierPat]]
+- [[Tsunami|Tsunami]], by [[vWolvenn|vWolvenn]]

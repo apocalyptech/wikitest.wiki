@@ -21,6 +21,7 @@
   - [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
   - [[Shotguns|BL2 Weapons Gear: Shotguns]]
   - [[SMGs|BL2 Weapons Gear: SMGs]]
+  - [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
   - [[COMs|BL2 Weapons Gear: COMs]]
   - [[Shields|BL2 Weapons Gear: Shields]]
   - [[Relics|BL2 Weapons Gear: Relics]]
