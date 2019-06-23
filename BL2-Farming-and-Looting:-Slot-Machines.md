@@ -4,3 +4,4 @@
 
 
 - [[BL2 Configurable Slot Machines|BL2 Configurable Slot Machines]], by [[Apocalyptech|Apocalyptech]]
+- [[Cheaper Gambling|Cheaper Gambling]], by [[AngrierPat|AngrierPat]]

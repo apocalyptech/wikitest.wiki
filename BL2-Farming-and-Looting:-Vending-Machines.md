@@ -4,3 +4,4 @@
 
 
 - [[Cobra in Torgue Machine|Cobra in Torgue Machine]], by [[Alex|Alex]]
+- [[Quicker Shop Resets|Quicker Shop Resets]], by [[AngrierPat|AngrierPat]]

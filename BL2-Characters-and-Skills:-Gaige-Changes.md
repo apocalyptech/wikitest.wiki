@@ -1,0 +1,17 @@
+# Borderlands 2: Characters and Skills: Gaige Changes
+
+[[← Go Back|Borderlands 2]]
+
+
+- [[Anarchy Rework|Anarchy Rework]], by [[AngrierPat|AngrierPat]]
+- [[Cooking Up Trouble Change|Cooking Up Trouble Change]], by [[AngrierPat|AngrierPat]]
+- [[Death From Above Buff|Death From Above Buff]], by [[AngrierPat|AngrierPat]]
+- [[Electrical Burn Buff|Electrical Burn Buff]], by [[AngrierPat|AngrierPat]]
+- [[GaigeReworkV1.1|GaigeReworkV1.1]], by [[AngrierPat|AngrierPat]]
+- [[Interspersed Outburst Buff|Interspersed Outburst Buff]], by [[AngrierPat|AngrierPat]]
+- [[Myelin Change|Myelin Change]], by [[AngrierPat|AngrierPat]]
+- [[Potent as a Pony Change|Potent as a Pony Change]], by [[AngrierPat|AngrierPat]]
+- [[RationalSMASHer|RationalSMASHer]], by [[AngrierPat|AngrierPat]]
+- [[Shock Storm Change|Shock Storm Change]], by [[AngrierPat|AngrierPat]]
+- [[Slag Make it Sparkle|Slag Make it Sparkle]], by [[AngrierPat|AngrierPat]]
+- [[Smaller Lighter Faster Buff|Smaller Lighter Faster Buff]], by [[AngrierPat|AngrierPat]]

@@ -4,6 +4,16 @@
 
 
 - [[BL2 Container TimeSaver XL|BL2 Container TimeSaver XL]], by [[Apocalyptech|Apocalyptech]]
+- [[Character Commands|Character Commands]], by [[AngrierPat|AngrierPat]]
 - [[Configurable Catch-A-Ride|Configurable Catch-A-Ride]], by [[Apocalyptech|Apocalyptech]]
 - [[Fragile Minecraft Blocks|Fragile Minecraft Blocks]], by [[Apocalyptech|Apocalyptech]]
+- [[Hide Undiscovered Missions|Hide Undiscovered Missions]], by [[AngrierPat|AngrierPat]]
+- [[Less Death Cost|Less Death Cost]], by [[AngrierPat|AngrierPat]]
 - [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]], by [[Apocalyptech|Apocalyptech]]
+- [[No Death Cost|No Death Cost]], by [[AngrierPat|AngrierPat]]
+- [[No Respec Cost|No Respec Cost]], by [[AngrierPat|AngrierPat]]
+- [[No Self Damage|No Self Damage]], by [[AngrierPat|AngrierPat]]
+- [[Quicker Shop Resets|Quicker Shop Resets]], by [[AngrierPat|AngrierPat]]
+- [[Shock and AUGH|Shock and AUGH]], by [[AngrierPat|AngrierPat]]
+- [[ShockinglyClear|ShockinglyClear]], by [[AngrierPat|AngrierPat]]
+- [[Throw Grenades in FFYL|Throw Grenades in FFYL]], by [[AngrierPat|AngrierPat]]

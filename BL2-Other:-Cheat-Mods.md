@@ -5,5 +5,11 @@
 
 - [[BL2 Better Loot Mod|BL2 Better Loot Mod]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 Movement Speed Cheats|BL2 Movement Speed Cheats]], by [[Apocalyptech|Apocalyptech]]
+- [[Cheaper Gambling|Cheaper Gambling]], by [[AngrierPat|AngrierPat]]
+- [[God Mode|God Mode]], by [[AngrierPat|AngrierPat]]
+- [[Less Death Cost|Less Death Cost]], by [[AngrierPat|AngrierPat]]
 - [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]], by [[Apocalyptech|Apocalyptech]]
+- [[No Death Cost|No Death Cost]], by [[AngrierPat|AngrierPat]]
+- [[No Respec Cost|No Respec Cost]], by [[AngrierPat|AngrierPat]]
+- [[No Self Damage|No Self Damage]], by [[AngrierPat|AngrierPat]]
 - [[Speedier Sandskiffs|Speedier Sandskiffs]], by [[Apocalyptech|Apocalyptech]]

@@ -10,15 +10,20 @@
 - Characters and Skills
   - [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
   - [[Skill System Changes|BL2 Characters and Skills: Skill System Changes]]
+  - [[Gaige Changes|BL2 Characters and Skills: Gaige Changes]]
   - [[Maya Changes|BL2 Characters and Skills: Maya Changes]]
   - [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]]
+  - [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
 - Weapons/Gear
   - [[General|BL2 Weapons Gear: General]]
   - [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+  - [[Pistols|BL2 Weapons Gear: Pistols]]
   - [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
   - [[Shotguns|BL2 Weapons Gear: Shotguns]]
   - [[SMGs|BL2 Weapons Gear: SMGs]]
   - [[COMs|BL2 Weapons Gear: COMs]]
+  - [[Shields|BL2 Weapons Gear: Shields]]
+  - [[Relics|BL2 Weapons Gear: Relics]]
 - Farming and Looting
   - [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
   - [[Enemy Drop Changes|BL2 Farming and Looting: Enemy Drop Changes]]
@@ -33,7 +38,9 @@
   - [[Fast Travel|BL2 Maps and Public Transport: Fast Travel]]
   - [[Map Alterations|BL2 Maps and Public Transport: Map Alterations]]
 - Audio and Visual
+  - [[General A/V Settings|BL2 Audio and Visual: General A V Settings]]
   - [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
+  - [[Character Visuals|BL2 Audio and Visual: Character Visuals]]
 - Quality of Life
   - [[General QoL|BL2 Quality of Life: General QoL]]
 - Other
