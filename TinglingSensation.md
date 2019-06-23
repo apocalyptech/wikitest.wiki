@@ -4,7 +4,7 @@
 
 **Last Updated:** July 24, 2017
 
-**In Categories:** [[Enemy Drop Changes|BL2 Farming and Looting: Enemy Drop Changes]], [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
 
 ## Download Methods
 

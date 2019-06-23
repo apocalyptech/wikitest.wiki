@@ -4,7 +4,7 @@
 
 **Last Updated:** June 13, 2017
 
-**In Categories:** [[Enemy Drop Changes|BL2 Farming and Looting: Enemy Drop Changes]], [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
 
 ## Download Methods
 

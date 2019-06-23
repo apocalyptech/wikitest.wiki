@@ -4,7 +4,7 @@
 
 **Last Updated:** June 13, 2017
 
-**In Categories:** [[Enemy Drop Changes|BL2 Farming and Looting: Enemy Drop Changes]], [[Shields|BL2 Weapons Gear: Shields]]
+**In Categories:** [[Shields|BL2 Weapons Gear: Shields]]
 
 ## Download Methods
 

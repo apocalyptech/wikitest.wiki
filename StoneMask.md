@@ -4,7 +4,7 @@
 
 **Last Updated:** June 14, 2017
 
-**In Categories:** [[Enemy Drop Changes|BL2 Farming and Looting: Enemy Drop Changes]], [[Relics|BL2 Weapons Gear: Relics]]
+**In Categories:** [[Relics|BL2 Weapons Gear: Relics]]
 
 ## Download Methods
 

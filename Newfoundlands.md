@@ -4,7 +4,7 @@
 
 **Last Updated:** June 13, 2017
 
-**In Categories:** [[Enemy Drop Changes|BL2 Farming and Looting: Enemy Drop Changes]], [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
 
 ## Download Methods
 
