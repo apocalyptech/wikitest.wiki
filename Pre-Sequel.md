@@ -3,3 +3,23 @@
 [[← Go Back|Home]]
 
 Categories:
+- Characters and Skills
+  - [[Other Character Changes|TPS Characters and Skills: Other Character Changes]]
+- Weapons/Gear
+  - [[General|TPS Weapons Gear: General]]
+- Farming and Looting
+  - [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
+  - [[Chest and Container Changes|TPS Farming and Looting: Chest and Container Changes]]
+  - [[Slot Machines|TPS Farming and Looting: Slot Machines]]
+  - [[Other Loot Sources|TPS Farming and Looting: Other Loot Sources]]
+- Enemies
+  - [[Enemy Spawns|TPS Enemies: Enemy Spawns]]
+  - [[Enemy Changes|TPS Enemies: Enemy Changes]]
+- Maps and Public Transport
+  - [[Vehicles|TPS Maps and Public Transport: Vehicles]]
+  - [[Map Alterations|TPS Maps and Public Transport: Map Alterations]]
+- Quality of Life
+  - [[General QoL|TPS Quality of Life: General QoL]]
+- Other
+  - [[Bugfixes|TPS Other: Bugfixes]]
+  - [[Cheat Mods|TPS Other: Cheat Mods]]
