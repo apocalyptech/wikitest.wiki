@@ -4,3 +4,5 @@
 
 
 - [[BL2 Movement Speed Cheats|BL2 Movement Speed Cheats]], by [[Apocalyptech|Apocalyptech]]
+- [[Constant Reaper|Constant Reaper]], by [[Akathris|Akathris]]
+- [[GUNZERKING FOREVERRR AND EVERRR!!|GUNZERKING FOREVERRR AND EVERRR!!]], by [[Akathris|Akathris]]

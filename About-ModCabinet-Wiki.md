@@ -7,19 +7,11 @@ Wiki](https://github.com/BLCM/BLCMods/wiki) is your best starting point.
 
 The content of this wiki is auto-generated on a regular basis, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **June 23, 2019 02:10 AM +0000 (UTC)**
+this site was: **June 23, 2019 02:20 AM +0000 (UTC)**
 
 ## Errors
 
 
-- ERROR: Unknown line "AnotherHeckingSalMod.txt" inside Borderlands 2 mods/Akathris/cabinet.info
-- ERROR: Unknown line "BARModify.txt" inside Borderlands 2 mods/Akathris/cabinet.info
-- ERROR: Unknown line "ConstantReaper.txt" inside Borderlands 2 mods/Akathris/cabinet.info
-- ERROR: Unknown line "DorkHeckLoser.txt" inside Borderlands 2 mods/Akathris/cabinet.info
-- ERROR: Unknown line "Kitty.txt" inside Borderlands 2 mods/Akathris/cabinet.info
-- ERROR: Unknown line "M392_DMR" inside Borderlands 2 mods/Akathris/cabinet.info
-- ERROR: Unknown line "NoMoreMoxxiLifestealv2.0.txt" inside Borderlands 2 mods/Akathris/cabinet.info
-- ERROR: Unknown line "Sal the Invincible.txt" inside Borderlands 2 mods/Akathris/cabinet.info
 - ERROR: Unknown line "what is your favourite color?" inside Borderlands 2 mods/55tumbl/NVHM-TVHM Area Scaling/cabinet.info
 - WARNING: Invalid category "fakekwd" in Borderlands 2 mods/55tumbl/Elemental Banshee Maya/cabinet.info
 

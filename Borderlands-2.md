@@ -7,9 +7,11 @@ Categories:
   - [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
 - Characters and Skills
   - [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
+  - [[Skill System Changes|BL2 Characters and Skills: Skill System Changes]]
   - [[Individual Skill Changes|BL2 Characters and Skills: Individual Skill Changes]]
   - [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
 - Weapons/Gear
+  - [[General|BL2 Weapons Gear: General]]
   - [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
   - [[Shotguns|BL2 Weapons Gear: Shotguns]]
   - [[COMs|BL2 Weapons Gear: COMs]]

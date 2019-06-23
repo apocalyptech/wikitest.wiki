@@ -4,3 +4,4 @@
 
 
 - [[Elemental Banshee Maya|Elemental Banshee Maya]], by [[55tumbl|55tumbl]]
+- [[Sal the Invincible|Sal the Invincible]], by [[Akathris|Akathris]]

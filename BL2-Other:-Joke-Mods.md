@@ -4,3 +4,4 @@
 
 
 - [[INFINITY MASS DROP|INFINITY MASS DROP]], by [[Apocalyptech|Apocalyptech]]
+- [[Makes FromDarkHell (DorkHeck) a loser|Makes FromDarkHell (DorkHeck) a loser]], by [[Akathris|Akathris]]
