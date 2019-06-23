@@ -25,6 +25,7 @@
 - Quality of Life
   - [[General QoL|BL2 Quality of Life: General QoL]]
 - Other
+  - [[Bugfixes|BL2 Other: Bugfixes]]
   - [[Cheat Mods|BL2 Other: Cheat Mods]]
   - [[Joke Mods|BL2 Other: Joke Mods]]
 

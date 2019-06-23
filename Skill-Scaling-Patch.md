@@ -4,7 +4,7 @@
 
 **Last Updated:** May 05, 2019
 
-**In Categories:** [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]], [[Individual Skill Changes|BL2 Characters and Skills: Individual Skill Changes]]
+**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]], [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]], [[Individual Skill Changes|BL2 Characters and Skills: Individual Skill Changes]]
 
 ## Download Methods
 
