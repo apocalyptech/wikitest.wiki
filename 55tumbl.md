@@ -13,3 +13,12 @@
 - [[Phaselock Tweaks|Phaselock Tweaks]]
 - [[Skill Scaling Patch|Skill Scaling Patch]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to 55tumbl's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/55tumbl)
+
+
+- [[NVHM/TVHM Area Scaling (TPS)|NVHM TVHM Area Scaling (TPS)]]
+
