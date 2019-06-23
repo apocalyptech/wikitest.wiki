@@ -8,8 +8,8 @@ Categories:
 - Characters and Skills
   - [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
   - [[Skill System Changes|BL2 Characters and Skills: Skill System Changes]]
-  - [[Individual Skill Changes|BL2 Characters and Skills: Individual Skill Changes]]
-  - [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
+  - [[Maya Changes|BL2 Characters and Skills: Maya Changes]]
+  - [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]]
 - Weapons/Gear
   - [[General|BL2 Weapons Gear: General]]
   - [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]

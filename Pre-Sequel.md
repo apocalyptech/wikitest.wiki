@@ -3,8 +3,6 @@
 [[← Go Back|Home]]
 
 Categories:
-- Characters and Skills
-  - [[Other Character Changes|TPS Characters and Skills: Other Character Changes]]
 - Weapons/Gear
   - [[General|TPS Weapons Gear: General]]
 - Farming and Looting

@@ -4,7 +4,7 @@
 
 **Last Updated:** June 23, 2018
 
-**In Categories:** [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
+**In Categories:** [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]]
 
 ## Download Methods
 

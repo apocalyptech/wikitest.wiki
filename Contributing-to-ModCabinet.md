@@ -15,8 +15,19 @@ current valid categories are:
 | `currency` | General Gameplay and Balance: Currencies
 | `char-overhaul` | Characters and Skills: Full Character Overhauls
 | `skill-system` | Characters and Skills: Skill System Changes
-| `skill` | Characters and Skills: Individual Skill Changes
-| `char-changes` | Characters and Skills: Other Character Changes
+| `char-axton` | Characters and Skills: Axton Changes
+| `char-gaige` | Characters and Skills: Gaige Changes
+| `char-krieg` | Characters and Skills: Krieg Changes
+| `char-maya` | Characters and Skills: Maya Changes
+| `char-sal` | Characters and Skills: Salvador Changes
+| `char-zero` | Characters and Skills: Zer0 Changes
+| `char-athena` | Characters and Skills: Athena Changes
+| `char-aurelia` | Characters and Skills: Aurelia Changes
+| `char-claptrap` | Characters and Skills: Claptrap Changes
+| `char-jack` | Characters and Skills: Jack Changes
+| `char-nisha` | Characters and Skills: Nisha Changes
+| `char-wilhelm` | Characters and Skills: Wilhelm Changes
+| `char-other` | Characters and Skills: Other Character Changes
 | `gear-general` | Weapons/Gear: General
 | `gear-brand` | Weapons/Gear: Brand Overhauls
 | `gear-pack` | Weapons/Gear: Packs

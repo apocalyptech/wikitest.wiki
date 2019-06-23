@@ -4,7 +4,7 @@
 
 **Last Updated:** August 02, 2018
 
-**In Categories:** [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
+**In Categories:** [[Maya Changes|BL2 Characters and Skills: Maya Changes]]
 
 ## Download Methods
 
