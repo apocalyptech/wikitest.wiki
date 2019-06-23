@@ -5,7 +5,11 @@
 - [[Contributing to ModCabinet]]
 
 **Borderlands 2 Mods**
+- General Gameplay and Balance
+  - [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
 - Characters and Skills
+  - [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
+  - [[Individual Skill Changes|BL2 Characters and Skills: Individual Skill Changes]]
   - [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
 - Farming and Looting
   - [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
