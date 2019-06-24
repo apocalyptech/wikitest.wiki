@@ -12,3 +12,4 @@
 - [[TPSGunsV2|TPSGunsV2]], by [[FromDarkHell|FromDarkHell]]
 - [[UtilityPack|UtilityPack]], by [[AxxroyTovu|AxxroyTovu]]
 - [[WarframeGunsV1|WarframeGunsV1]], by [[CzRSpecV|CzRSpecV]]
+- [[aasFT|aasFT]], by [[soze|soze]]
