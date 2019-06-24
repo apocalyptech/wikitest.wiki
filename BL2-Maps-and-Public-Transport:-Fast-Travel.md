@@ -7,5 +7,6 @@
 - [[BL2 Fast Travel TimeSaver XL|BL2 Fast Travel TimeSaver XL]], by [[Apocalyptech|Apocalyptech]]
 - [[Christmas Fast Travel Fix|Christmas Fast Travel Fix]], by [[FromDarkHell|FromDarkHell]]
 - [[FarmHouse 2 NSA|FarmHouse 2 NSA]], by [[Ethel|Ethel]]
+- [[Fast_Travels2|Fast_Travels2]], by [[splitzle|splitzle]]
 - [[Oasis Fast Travel Fix|Oasis Fast Travel Fix]], by [[FromDarkHell|FromDarkHell]]
 - [[Shorter Fast Travel Waiting Time v1.0.0|Shorter Fast Travel Waiting Time v1.0.0]], by [[Astor|Astor]]

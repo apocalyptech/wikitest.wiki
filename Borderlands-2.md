@@ -59,6 +59,7 @@ Categories:
 - Quality of Life
   - [[General QoL|BL2 Quality of Life: General QoL]]
   - [[UI QoL Changes|BL2 Quality of Life: UI QoL Changes]]
+  - [[Inventory/Bank Changes|BL2 Quality of Life: Inventory Bank Changes]]
 - Other
   - [[Bugfixes|BL2 Other: Bugfixes]]
   - [[Cheat Mods|BL2 Other: Cheat Mods]]

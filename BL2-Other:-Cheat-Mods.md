@@ -12,6 +12,7 @@
 - [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]], by [[Apocalyptech|Apocalyptech]]
 - [[No Death Cost|No Death Cost]], by [[AngrierPat|AngrierPat]]
 - [[No Respec Cost|No Respec Cost]], by [[AngrierPat|AngrierPat]]
+- [[No Self Damage|No Self Damage]], by [[silverxpenguin|silverxpenguin]]
 - [[No Self Damage|No Self Damage]], by [[AngrierPat|AngrierPat]]
 - [[Speedier Sandskiffs|Speedier Sandskiffs]], by [[Apocalyptech|Apocalyptech]]
 - [[TheMostOPModInExistence...|TheMostOPModInExistence...]], by [[Greem|Greem]]

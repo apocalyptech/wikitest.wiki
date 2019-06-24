@@ -5,6 +5,7 @@
 
 - [[AllorNothing|AllorNothing]], by [[Dave|Dave]]
 - [[Ancient (Pitchfork Replacer)|Ancient (Pitchfork Replacer)]], by [[Freya|Freya]]
+- [[Assassin_Railgun|Assassin_Railgun]], by [[smithxn|smithxn]]
 - [[BlackDoveFF|BlackDoveFF]], by [[Dave|Dave]]
 - [[Brasil|Brasil]], by [[Coleby|Coleby]]
 - [[FalconFF|FalconFF]], by [[Dave|Dave]]
@@ -17,6 +18,7 @@
 - [[Perforator|Perforator]], by [[Dalekin31|Dalekin31]]
 - [[Post Scriptum|Post Scriptum]], by [[soze|soze]]
 - [[Ranger|Ranger]], by [[CzRSpecV|CzRSpecV]]
+- [[Revelation |Revelation ]], by [[silverxpenguin|silverxpenguin]]
 - [[SemiAutoDahlSnipers|SemiAutoDahlSnipers]], by [[Edvartsen|Edvartsen]]
 - [[Sniper Acc 2 Gamble|Sniper Acc 2 Gamble]], by [[Ethel|Ethel]]
 - [[SupremacyFF|SupremacyFF]], by [[Dave|Dave]]

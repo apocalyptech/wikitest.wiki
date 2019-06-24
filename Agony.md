@@ -1,0 +1,41 @@
+# Agony
+
+**Author:** [[silverxpenguin|silverxpenguin]]
+
+**Last Updated:** February 06, 2019
+
+**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/silverxpenguin/Guns/Agony.blcm">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/silverxpenguin/Guns/Agony.blcm">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/silverxpenguin/Guns/ReadMe)
+
+## Description (from inside mod)
+
+    Replaces the Bane
+    Makes it into a gun I would actually go to the trouble of going to get.
+    But most importantly, gets rid of the awful voices.

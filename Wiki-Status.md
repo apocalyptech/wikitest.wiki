@@ -4,9 +4,10 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **June 24, 2019 09:40 PM +0000 (UTC)**
+this site was: **June 24, 2019 11:50 PM +0000 (UTC)**
 
 # Errors
 
 
-No errors were encountered while generating the wiki.
+- ERROR: Invalid modfile "Chomp	Create Chomp" specified in "Borderlands 2 mods/silverxpenguin/Guns/cabinet.info"
+- ERROR: Borderlands 2 mods/silverxpenguin/QOL/No Self Damage.blcm has the same name as an already-created mod

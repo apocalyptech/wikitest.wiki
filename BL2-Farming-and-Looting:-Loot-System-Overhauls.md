@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Add Dragon Keep \|Add Dragon Keep \]], by [[pyromaniac420710|pyromaniac420710]]
 - [[AlwaysPrefix|AlwaysPrefix]], by [[Edvartsen|Edvartsen]]
 - [[BL1Loot|BL1Loot]], by [[FromDarkHell|FromDarkHell]]
 - [[BL2 Better Loot Mod|BL2 Better Loot Mod]], by [[Apocalyptech|Apocalyptech]]

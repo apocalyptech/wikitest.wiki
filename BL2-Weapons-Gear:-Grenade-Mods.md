@@ -8,4 +8,5 @@
 - [[Lure|Lure]], by [[FromDarkHell|FromDarkHell]]
 - [[MagicMissilePlus|MagicMissilePlus]], by [[Darkdemon8910|Darkdemon8910]]
 - [[Moxxi's Load (Rolling Thunder Replacement)|Moxxi's Load (Rolling Thunder Replacement)]], by [[Freya|Freya]]
+- [[Nasty Surprise|Nasty Surprise]], by [[silverxpenguin|silverxpenguin]]
 - [[Rocky Pebble|Rocky Pebble]], by [[GoldenGizzmo|GoldenGizzmo]]

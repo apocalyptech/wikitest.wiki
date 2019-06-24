@@ -4,12 +4,14 @@
 
 
 - [[ActualizerV2|ActualizerV2]], by [[Greem|Greem]]
+- [[Agony|Agony]], by [[silverxpenguin|silverxpenguin]]
 - [[Always Elemental Sandhawk|Always Elemental Sandhawk]], by [[Alex|Alex]]
 - [[BUG ZAPPER|BUG ZAPPER]], by [[Dr Dapper|Dr Dapper]]
 - [[BabyMakerSpam|BabyMakerSpam]], by [[Greem|Greem]]
 - [[BitchSlayer9000|BitchSlayer9000]], by [[Greem|Greem]]
 - [[Bloodwing|Bloodwing]], by [[CzRSpecV|CzRSpecV]]
 - [[Bone Shredder Buff|Bone Shredder Buff]], by [[Edvartsen|Edvartsen]]
+- [[Cheater|Cheater]], by [[silverxpenguin|silverxpenguin]]
 - [[Dark Phoenix (Sandhawk)|Dark Phoenix (Sandhawk)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[Dull Squadspoon|Dull Squadspoon]], by [[Ethel|Ethel]]
 - [[Elemental Heartbreakers|Elemental Heartbreakers]], by [[BatManisgood|BatManisgood]]
@@ -36,5 +38,6 @@
 - [[TinglingSensation|TinglingSensation]], by [[AngrierPat|AngrierPat]]
 - [[Tsunami|Tsunami]], by [[vWolvenn|vWolvenn]]
 - [[Yellowjacket2.0|Yellowjacket2.0]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[evilbane|evilbane]], by [[saverius|saverius]]
 - [[shark_NEW|shark_NEW]], by [[Dave|Dave]]
 - [[ï»¿DYNAMITE - Explosive Torgue SMG|ï»¿DYNAMITE - Explosive Torgue SMG]], by [[darkpouetman|darkpouetman]]

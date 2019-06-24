@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[A113V2|A113V2]], by [[smithxn|smithxn]]
 - [[AK-47|AK-47]], by [[Coleby|Coleby]]
 - [[Ajax Ogre|Ajax Ogre]], by [[Alex|Alex]]
 - [[Avelyn|Avelyn]], by [[Dashiku|Dashiku]]
@@ -23,9 +24,11 @@
 - [[Iron Bear|Iron Bear]], by [[Dashiku|Dashiku]]
 - [[Jakobs Clockwork Rifles|Jakobs Clockwork Rifles]], by [[Coleby|Coleby]]
 - [[Kitten|Kitten]], by [[Greem|Greem]]
+- [[Kitten Buff|Kitten Buff]], by [[silverxpenguin|silverxpenguin]]
 - [[Knavelyn|Knavelyn]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Lubricated Spinigun Barrels|Lubricated Spinigun Barrels]], by [[Coleby|Coleby]]
 - [[M392 DMR|M392 DMR]], by [[Akathris|Akathris]]
+- [[Marco Polo|Marco Polo]], by [[silverxpenguin|silverxpenguin]]
 - [[Memoriam|Memoriam]], by [[CzRSpecV|CzRSpecV]]
 - [[OMGWTF|OMGWTF]], by [[Greem|Greem]]
 - [[Paparazzi|Paparazzi]], by [[GoldenGizzmo|GoldenGizzmo]]
@@ -37,4 +40,5 @@
 - [[Vladof_Bloodletter|Vladof_Bloodletter]], by [[Battle-Bee|Battle-Bee]]
 - [[Wolf|Wolf]], by [[Dashiku|Dashiku]]
 - [[Xiphos|Xiphos]], by [[Greem|Greem]]
+- [[buffedscorpio|buffedscorpio]], by [[saverius|saverius]]
 - [[if Axton was a gun|if Axton was a gun]], by [[Greem|Greem]]

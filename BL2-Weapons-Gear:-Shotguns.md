@@ -5,6 +5,7 @@
 
 - [[Accreate Shotty Boolets|Accreate Shotty Boolets]], by [[Akathris|Akathris]]
 - [[BFB|BFB]], by [[AxxroyTovu|AxxroyTovu]]
+- [[Broomstick|Broomstick]], by [[silverxpenguin|silverxpenguin]]
 - [[ButcherRocketJump|ButcherRocketJump]], by [[Greem|Greem]]
 - [[Capacitor|Capacitor]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Cleaver|Cleaver]], by [[Greem|Greem]]
@@ -22,6 +23,7 @@
 - [[Rainfall|Rainfall]], by [[CzRSpecV|CzRSpecV]]
 - [[Reaper'sShotguns|Reaper'sShotguns]], by [[Blockier|Blockier]]
 - [[Sneezy Peezy|Sneezy Peezy]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[Striker 2.0|Striker 2.0]], by [[silverxpenguin|silverxpenguin]]
 - [[SwitchIt|SwitchIt]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[SwordsplosionV2|SwordsplosionV2]], by [[Greem|Greem]]
 - [[The Fat Bitch|The Fat Bitch]], by [[00Schmidt|00Schmidt]]

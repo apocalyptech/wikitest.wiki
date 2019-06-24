@@ -19,6 +19,7 @@
 - [[No Muzzleflashes|No Muzzleflashes]], by [[Freya|Freya]]
 - [[Norfleet Retex|Norfleet Retex]], by [[00Schmidt|00Schmidt]]
 - [[Rarity Frick|Rarity Frick]], by [[Facade|Facade]]
+- [[Rarity Level Color|Rarity Level Color]], by [[pyromaniac420710|pyromaniac420710]]
 - [[Sand Hawk|Sand Hawk]], by [[Greem|Greem]]
 - [[gemsglow|gemsglow]], by [[00Schmidt|00Schmidt]]
 - [[gemsnoglow|gemsnoglow]], by [[00Schmidt|00Schmidt]]
