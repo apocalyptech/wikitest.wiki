@@ -5,6 +5,7 @@
 
 - [[AestheticStocks|AestheticStocks]], by [[AngrierPat|AngrierPat]]
 - [[AmericanPatriot|AmericanPatriot]], by [[Akathris|Akathris]]
+- [[Baiterlands|Baiterlands]], by [[Facade|Facade]]
 - [[Bandit Skins V1|Bandit Skins V1]], by [[AngrierPat|AngrierPat]]
 - [[DAVE'S SKIN PACK i01|DAVE'S SKIN PACK i01]], by [[Dave|Dave]]
 - [[Dahl Skins V3|Dahl Skins V3]], by [[AngrierPat|AngrierPat]]
@@ -14,6 +15,8 @@
 - [[Moxxi Signature Elegance Skin Pack v1.0.0|Moxxi Signature Elegance Skin Pack v1.0.0]], by [[Astor|Astor]]
 - [[Moxxi Signature Pinky Skin Pack v1.0.0|Moxxi Signature Pinky Skin Pack v1.0.0]], by [[Astor|Astor]]
 - [[No Fidget spinners|No Fidget spinners]], by [[Ethel|Ethel]]
+- [[No Muzzleflashes|No Muzzleflashes]], by [[Freya|Freya]]
 - [[Norfleet Retex|Norfleet Retex]], by [[00Schmidt|00Schmidt]]
+- [[Rarity Frick|Rarity Frick]], by [[Facade|Facade]]
 - [[gemsglow|gemsglow]], by [[00Schmidt|00Schmidt]]
 - [[gemsnoglow|gemsnoglow]], by [[00Schmidt|00Schmidt]]

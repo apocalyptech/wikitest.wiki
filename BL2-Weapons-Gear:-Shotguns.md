@@ -13,6 +13,7 @@
 - [[Newfoundlands|Newfoundlands]], by [[AngrierPat|AngrierPat]]
 - [[Night Striker|Night Striker]], by [[DarkFirePVP|DarkFirePVP]]
 - [[Ororo (Commerce)|Ororo (Commerce)]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[Penance (Teeth of Terra Replacer)|Penance (Teeth of Terra Replacer)]], by [[Freya|Freya]]
 - [[Rainfall|Rainfall]], by [[CzRSpecV|CzRSpecV]]
 - [[Reaper'sShotguns|Reaper'sShotguns]], by [[Blockier|Blockier]]
 - [[The Fat Bitch|The Fat Bitch]], by [[00Schmidt|00Schmidt]]

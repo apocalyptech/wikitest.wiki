@@ -12,6 +12,7 @@
 - [[Locked|Locked]], by [[Dashiku|Dashiku]]
 - [[Peacekeeper|Peacekeeper]], by [[Dr Dapper|Dr Dapper]]
 - [[Pepperbox Projectile Multiplier|Pepperbox Projectile Multiplier]], by [[Checometer|Checometer]]
+- [[PistolsRedoneV1|PistolsRedoneV1]], by [[FabledSaiko|FabledSaiko]]
 - [[PocketKnife|PocketKnife]], by [[Dave|Dave]]
 - [[PocketVacuum|PocketVacuum]], by [[Dave|Dave]]
 - [[Rose|Rose]], by [[CzRSpecV|CzRSpecV]]

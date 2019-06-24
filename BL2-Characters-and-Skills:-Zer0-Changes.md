@@ -7,3 +7,4 @@
 - [[Longer Decepti0n Duration|Longer Decepti0n Duration]], by [[Coleby|Coleby]]
 - [[SingularityUnforeseen|SingularityUnforeseen]], by [[EmpireScum|EmpireScum]]
 - [[Swap Backstab and LikeTheWind|Swap Backstab and LikeTheWind]], by [[Checometer|Checometer]]
+- [[Zer0 Rework|Zer0 Rework]], by [[Freya|Freya]]

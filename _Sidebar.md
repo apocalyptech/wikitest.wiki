@@ -8,6 +8,7 @@
 **Borderlands 2 Mods**
 - [[Major Overhauls and Mod Packs|BL2 Major Overhauls and Mod Packs]]
 - General Gameplay and Balance
+  - [[Game Mode Balance|BL2 General Gameplay and Balance: Game Mode Balance]]
   - [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
   - [[Elements and Damage Types|BL2 General Gameplay and Balance: Elements and Damage Types]]
   - [[Quest Changes|BL2 General Gameplay and Balance: Quest Changes]]
@@ -53,6 +54,7 @@
   - [[Map Alterations|BL2 Maps and Public Transport: Map Alterations]]
 - Audio and Visual
   - [[General A/V Settings|BL2 Audio and Visual: General A V Settings]]
+  - [[Particles|BL2 Audio and Visual: Particles]]
   - [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
   - [[Character Visuals|BL2 Audio and Visual: Character Visuals]]
   - [[Text Changes|BL2 Audio and Visual: Text Changes]]

@@ -4,9 +4,9 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **June 24, 2019 04:50 PM +0000 (UTC)**
+this site was: **June 24, 2019 05:00 PM +0000 (UTC)**
 
 # Errors
 
 
-No errors were encountered while generating the wiki.
+- ERROR: Unknown line "PeteLootPoolFixer.blcm" inside Borderlands 2 mods/Freya/QUALITY OF LIFE/cabinet.info

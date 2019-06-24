@@ -4,3 +4,4 @@
 
 
 - [[Elemental Banshee Maya|Elemental Banshee Maya]], by [[55tumbl|55tumbl]]
+- [[Zer0 Rework|Zer0 Rework]], by [[Freya|Freya]]

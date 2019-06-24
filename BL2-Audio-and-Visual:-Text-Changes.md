@@ -4,5 +4,7 @@
 
 
 - [[Atlas AllegianceCOMs Fix|Atlas AllegianceCOMs Fix]], by [[Elfy|Elfy]]
+- [[DoT Presentation Renames|DoT Presentation Renames]], by [[Freya|Freya]]
+- [[I Never Square (Swear)|I Never Square (Swear)]], by [[Facade|Facade]]
 - <a href="S&amp;S AllegianceCOMs Fix">S&S AllegianceCOMs Fix</a>, by [[Elfy|Elfy]]
 - [[Text Fixes|Text Fixes]], by [[apple1417|apple1417]]
