@@ -1,4 +1,4 @@
-# ButtStallion><MUT
+# ButtStallion
 
 **Author:** [[EmpireScum|EmpireScum]]
 
@@ -27,3 +27,9 @@
 </td>
 </tr>
 </table>
+
+## README
+
+>Butt Stallion will no longer drop ammo or money. There are two options in this file. Guarenteed gemstone or blue rarity and higher. Choose between them using the filtertool.
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/EmpireScum/readme.md)

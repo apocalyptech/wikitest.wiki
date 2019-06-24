@@ -3,5 +3,5 @@
 [[← Go Back|Borderlands 2]]
 
 
-- [[ButtStallion><MUT|ButtStallion><MUT]], by [[EmpireScum|EmpireScum]]
+- [[ButtStallion|ButtStallion]], by [[EmpireScum|EmpireScum]]
 - [[MoxxiStash|MoxxiStash]], by [[CzRSpecV|CzRSpecV]]
