@@ -40,9 +40,12 @@ Categories:
   - [[General A/V Settings|BL2 Audio and Visual: General A V Settings]]
   - [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
   - [[Character Visuals|BL2 Audio and Visual: Character Visuals]]
+  - [[Text Changes|BL2 Audio and Visual: Text Changes]]
 - Quality of Life
   - [[General QoL|BL2 Quality of Life: General QoL]]
+  - [[UI QoL Changes|BL2 Quality of Life: UI QoL Changes]]
 - Other
   - [[Bugfixes|BL2 Other: Bugfixes]]
   - [[Cheat Mods|BL2 Other: Cheat Mods]]
   - [[Joke Mods|BL2 Other: Joke Mods]]
+  - [[Resource Mods|BL2 Other: Resource Mods]]

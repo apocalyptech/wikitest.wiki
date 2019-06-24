@@ -8,3 +8,4 @@
 - [[Guaranteed Varkid Evolution|Guaranteed Varkid Evolution]], by [[Apocalyptech|Apocalyptech]]
 - [[More Loot Midget Containers|More Loot Midget Containers]], by [[Apocalyptech|Apocalyptech]]
 - [[More Muscles|More Muscles]], by [[Apocalyptech|Apocalyptech]]
+- [[No Haderax Despawn|No Haderax Despawn]], by [[apple1417|apple1417]]

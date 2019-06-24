@@ -6,6 +6,7 @@
 - [[Anarchy Rework|Anarchy Rework]], by [[AngrierPat|AngrierPat]]
 - [[Cooking Up Trouble Change|Cooking Up Trouble Change]], by [[AngrierPat|AngrierPat]]
 - [[Death From Above Buff|Death From Above Buff]], by [[AngrierPat|AngrierPat]]
+- [[Deathtrap in FFYL v1.0.0|Deathtrap in FFYL v1.0.0]], by [[Astor|Astor]]
 - [[Electrical Burn Buff|Electrical Burn Buff]], by [[AngrierPat|AngrierPat]]
 - [[GaigeReworkV1.1|GaigeReworkV1.1]], by [[AngrierPat|AngrierPat]]
 - [[Interspersed Outburst Buff|Interspersed Outburst Buff]], by [[AngrierPat|AngrierPat]]
