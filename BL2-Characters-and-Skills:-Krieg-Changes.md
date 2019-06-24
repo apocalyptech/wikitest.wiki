@@ -9,3 +9,7 @@
 - [[More Bloodlust Stacks|More Bloodlust Stacks]], by [[Coleby|Coleby]]
 - [[STV no self hit|STV no self hit]], by [[Ethel|Ethel]]
 - [[Slag Fiend|Slag Fiend]], by [[expletivedeleted|expletivedeleted]]
+- [[SlagHalitosis|SlagHalitosis]], by [[soze|soze]]
+- [[StVBlindness|StVBlindness]], by [[soze|soze]]
+- [[ToggleKrieg|ToggleKrieg]], by [[soze|soze]]
+- [[cleanscreens|cleanscreens]], by [[soze|soze]]

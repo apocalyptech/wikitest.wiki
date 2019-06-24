@@ -18,6 +18,7 @@
 - [[Night Striker|Night Striker]], by [[DarkFirePVP|DarkFirePVP]]
 - [[Ororo (Commerce)|Ororo (Commerce)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[Penance (Teeth of Terra Replacer)|Penance (Teeth of Terra Replacer)]], by [[Freya|Freya]]
+- [[Plus|Plus]], by [[soze|soze]]
 - [[Rainfall|Rainfall]], by [[CzRSpecV|CzRSpecV]]
 - [[Reaper'sShotguns|Reaper'sShotguns]], by [[Blockier|Blockier]]
 - [[Sneezy Peezy|Sneezy Peezy]], by [[GoldenGizzmo|GoldenGizzmo]]

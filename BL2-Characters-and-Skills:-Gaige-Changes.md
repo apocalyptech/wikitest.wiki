@@ -19,3 +19,4 @@
 - [[Shock Storm Change|Shock Storm Change]], by [[AngrierPat|AngrierPat]]
 - [[Slag Make it Sparkle|Slag Make it Sparkle]], by [[AngrierPat|AngrierPat]]
 - [[Smaller Lighter Faster Buff|Smaller Lighter Faster Buff]], by [[AngrierPat|AngrierPat]]
+- [[ToggleGaige|ToggleGaige]], by [[soze|soze]]

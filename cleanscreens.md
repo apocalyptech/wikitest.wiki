@@ -4,7 +4,7 @@
 
 **Last Updated:** September 30, 2017
 
-**In Categories:** [[Particles|BL2 Audio and Visual: Particles]]
+**In Categories:** [[Krieg Changes|BL2 Characters and Skills: Krieg Changes]], [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]], [[Particles|BL2 Audio and Visual: Particles]]
 
 ## Download Methods
 

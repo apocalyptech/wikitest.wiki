@@ -9,3 +9,4 @@
 - [[Longer Phaselock Duration|Longer Phaselock Duration]], by [[Coleby|Coleby]]
 - [[Phaselock Tweaks|Phaselock Tweaks]], by [[55tumbl|55tumbl]]
 - [[Phaselock in FFYL|Phaselock in FFYL]], by [[Coleby|Coleby]]
+- [[ToggleMaya|ToggleMaya]], by [[soze|soze]]

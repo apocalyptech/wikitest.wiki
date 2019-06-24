@@ -16,6 +16,7 @@
 - [[Disclaimer|Disclaimer]], by [[Greem|Greem]]
 - [[Firecracker|Firecracker]], by [[Dashiku|Dashiku]]
 - [[GatlingHBV2|GatlingHBV2]], by [[00Schmidt|00Schmidt]]
+- [[Guerilla|Guerilla]], by [[soze|soze]]
 - [[Hail (Kitty)|Hail (Kitty)]], by [[Akathris|Akathris]]
 - [[Hail_Arcless|Hail_Arcless]], by [[goldensun87|goldensun87]]
 - [[Interchanger|Interchanger]], by [[Dashiku|Dashiku]]

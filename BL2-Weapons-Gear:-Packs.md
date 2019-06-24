@@ -8,6 +8,7 @@
 - [[Dashiku's Arsenal|Dashiku's Arsenal]], by [[Dashiku|Dashiku]]
 - [[Hawklauncher|Hawklauncher]], by [[Dave|Dave]]
 - [[Hitman|Hitman]], by [[FromDarkHell|FromDarkHell]]
+- [[Mike's Weapon Mod|Mike's Weapon Mod]], by [[soze|soze]]
 - [[RiseOfTheSeraphs|RiseOfTheSeraphs]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[TPSGunsV2|TPSGunsV2]], by [[FromDarkHell|FromDarkHell]]
 - [[UtilityPack|UtilityPack]], by [[AxxroyTovu|AxxroyTovu]]
