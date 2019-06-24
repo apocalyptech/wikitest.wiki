@@ -9,7 +9,7 @@
 
 - [[actual duels|actual duels]]
 - [[all shield parts|all shield parts]]
-- [[antibar" MUT="true|antibar" MUT="true]]
+- [[antibar|antibar]]
 - [[Barrels 2 Vending machines|Barrels 2 Vending machines]]
 - [[Bonerfart Quest Fix|Bonerfart Quest Fix]]
 - [[bonerfarts|bonerfarts]]
@@ -23,7 +23,7 @@
 - [[Godfinger Jakobs Barrel|Godfinger Jakobs Barrel]]
 - [[King Bonerfart|King Bonerfart]]
 - [[legendary loot giants|legendary loot giants]]
-- [[Michael Bay Mode" MUT="true|Michael Bay Mode" MUT="true]]
+- [[Michael Bay Mode|Michael Bay Mode]]
 - [[no bore noise|no bore noise]]
 - [[No Fidget spinners|No Fidget spinners]]
 - [[no more barrels|no more barrels]]

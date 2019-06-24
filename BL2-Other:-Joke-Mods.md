@@ -9,7 +9,7 @@
 - [[Jagermeister|Jagermeister]], by [[dagossj999|dagossj999]]
 - [[King Bonerfart|King Bonerfart]], by [[Ethel|Ethel]]
 - [[Makes FromDarkHell (DorkHeck) a loser|Makes FromDarkHell (DorkHeck) a loser]], by [[Akathris|Akathris]]
-- [[Michael Bay Mode" MUT="true|Michael Bay Mode" MUT="true]], by [[Ethel|Ethel]]
+- [[Michael Bay Mode|Michael Bay Mode]], by [[Ethel|Ethel]]
 - [[bonerfarts|bonerfarts]], by [[Ethel|Ethel]]
 - [[derptrap|derptrap]], by [[Ethel|Ethel]]
 - [[legendary loot giants|legendary loot giants]], by [[Ethel|Ethel]]

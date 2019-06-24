@@ -1,4 +1,4 @@
-# Michael Bay Mode" MUT="true
+# Michael Bay Mode
 
 **Author:** [[Ethel|Ethel]]
 
