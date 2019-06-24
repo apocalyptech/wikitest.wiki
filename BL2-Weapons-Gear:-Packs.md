@@ -7,5 +7,7 @@
 - [[BL2VaultHunterGunPack|BL2VaultHunterGunPack]], by [[Dashiku|Dashiku]]
 - [[Dashiku's Arsenal|Dashiku's Arsenal]], by [[Dashiku|Dashiku]]
 - [[Hawklauncher|Hawklauncher]], by [[Dave|Dave]]
+- [[Hitman|Hitman]], by [[FromDarkHell|FromDarkHell]]
+- [[TPSGunsV2|TPSGunsV2]], by [[FromDarkHell|FromDarkHell]]
 - [[UtilityPack|UtilityPack]], by [[AxxroyTovu|AxxroyTovu]]
 - [[WarframeGunsV1|WarframeGunsV1]], by [[CzRSpecV|CzRSpecV]]

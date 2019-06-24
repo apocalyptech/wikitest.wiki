@@ -4,6 +4,8 @@
 
 
 - [[E-tech AR Buff|E-tech AR Buff]], by [[Edvartsen|Edvartsen]]
+- [[GunUnlocker|GunUnlocker]], by [[FromDarkHell|FromDarkHell]]
 - [[More Ammo|More Ammo]], by [[Coleby|Coleby]]
 - [[No More Moxxi Lifesteal v1.0|No More Moxxi Lifesteal v1.0]], by [[Akathris|Akathris]]
 - [[Prefix Rework V2.1a by AngrierPat|Prefix Rework V2.1a by AngrierPat]], by [[AngrierPat|AngrierPat]]
+- [[Scopeless Snipers|Scopeless Snipers]], by [[FromDarkHell|FromDarkHell]]
