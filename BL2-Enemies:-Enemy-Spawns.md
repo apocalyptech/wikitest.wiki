@@ -6,7 +6,6 @@
 - [[Aegrus Not-So-Rare Monsters|Aegrus Not-So-Rare Monsters]], by [[Apocalyptech|Apocalyptech]]
 - [[Changeable Peak|Changeable Peak]], by [[FromDarkHell|FromDarkHell]]
 - [[Enemy / Object Derandomizer|Enemy   Object Derandomizer]], by [[FromDarkHell|FromDarkHell]]
-- [[Enemy / Object Derandomizer|Enemy   Object Derandomizer]], by [[FromDarkHell|FromDarkHell]]
 - [[Guaranteed Omnd-Omnd-Ohk|Guaranteed Omnd-Omnd-Ohk]], by [[Apocalyptech|Apocalyptech]]
 - [[Guaranteed Pimon|Guaranteed Pimon]], by [[FromDarkHell|FromDarkHell]]
 - [[Guaranteed Varkid Evolution|Guaranteed Varkid Evolution]], by [[Apocalyptech|Apocalyptech]]

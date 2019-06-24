@@ -8,7 +8,6 @@
 - [[Capacitor|Capacitor]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[FyreFeind|FyreFeind]], by [[Dashiku|Dashiku]]
 - [[Gun?|Gun?]], by [[FromDarkHell|FromDarkHell]]
-- [[Gun?|Gun?]], by [[FromDarkHell|FromDarkHell]]
 - [[HAL|HAL]], by [[00Schmidt|00Schmidt]]
 - [[HeartStopper|HeartStopper]], by [[AngrierPat|AngrierPat]]
 - [[Killbot|Killbot]], by [[Dashiku|Dashiku]]
