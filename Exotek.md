@@ -8,9 +8,9 @@
 
 
 - [[christmas_in_borderlands_|christmas_in_borderlands_]]
-- [[legendary_class_mods+_|legendary_class_mods+_]]
+- <a href="legendary_class_mods+_">legendary_class_mods+_</a>
 - [[no_more_orders_|no_more_orders_]]
-- [[optional_objectives+_|optional_objectives+_]]
+- <a href="optional_objectives+_">optional_objectives+_</a>
 - [[shoot_me_|shoot_me_]]
 - [[SKINSHIELD_-ABSORPTION|SKINSHIELD_-ABSORPTION]]
 - [[SKINSHIELD_-ADAPTIVE_(CHIMERA)|SKINSHIELD_-ADAPTIVE_(CHIMERA)]]
