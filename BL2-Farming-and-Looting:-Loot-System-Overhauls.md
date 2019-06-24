@@ -4,11 +4,13 @@
 
 
 - [[AlwaysPrefix|AlwaysPrefix]], by [[Edvartsen|Edvartsen]]
+- [[BL1Loot|BL1Loot]], by [[FromDarkHell|FromDarkHell]]
 - [[BL2 Better Loot Mod|BL2 Better Loot Mod]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 Cold Dead Hands|BL2 Cold Dead Hands]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 Early Bloomer|BL2 Early Bloomer]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 Expanded Legendary Pools|BL2 Expanded Legendary Pools]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 No Wasted COMs|BL2 No Wasted COMs]], by [[Apocalyptech|Apocalyptech]]
+- [[EveryLoot|EveryLoot]], by [[FromDarkHell|FromDarkHell]]
 - [[Gemstones Gone Wild|Gemstones Gone Wild]], by [[Ethel|Ethel]]
 - [[SeperatePearlsAndECHOS|SeperatePearlsAndECHOS]], by [[Darkdemon8910|Darkdemon8910]]
 - [[Slayer COMs Compatibility|Slayer COMs Compatibility]], by [[EchoingZen|EchoingZen]]

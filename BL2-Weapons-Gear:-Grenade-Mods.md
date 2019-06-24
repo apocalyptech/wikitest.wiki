@@ -3,5 +3,6 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Lure|Lure]], by [[FromDarkHell|FromDarkHell]]
 - [[MagicMissilePlus|MagicMissilePlus]], by [[Darkdemon8910|Darkdemon8910]]
 - [[Moxxi's Load (Rolling Thunder Replacement)|Moxxi's Load (Rolling Thunder Replacement)]], by [[Freya|Freya]]

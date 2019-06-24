@@ -16,6 +16,7 @@
 - [[Moxxi's Load (Rolling Thunder Replacement)|Moxxi's Load (Rolling Thunder Replacement)]]
 - [[No Muzzleflashes|No Muzzleflashes]]
 - [[Penance (Teeth of Terra Replacer)|Penance (Teeth of Terra Replacer)]]
+- [[Pete Loot Pool Fixer|Pete Loot Pool Fixer]]
 - [[Remove Health Regeneration in UVHM|Remove Health Regeneration in UVHM]]
 - [[Zer0 Rework|Zer0 Rework]]
 

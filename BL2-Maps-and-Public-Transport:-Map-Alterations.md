@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[DexiEridiumFix|DexiEridiumFix]], by [[FromDarkHell|FromDarkHell]]
 - [[Firing Range Vendors|Firing Range Vendors]], by [[Ethel|Ethel]]
 - [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]], by [[Apocalyptech|Apocalyptech]]
 - [[christmas_in_borderlands_|christmas_in_borderlands_]], by [[Exotek|Exotek]]

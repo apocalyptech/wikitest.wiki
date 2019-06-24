@@ -5,5 +5,6 @@
 
 - [[Filled to the Brim|Filled to the Brim]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[GUNZERKING FOREVERRR AND EVERRR!!|GUNZERKING FOREVERRR AND EVERRR!!]], by [[Akathris|Akathris]]
+- [[Gunless Gunzerk|Gunless Gunzerk]], by [[FromDarkHell|FromDarkHell]]
 - [[Sal the Invincible|Sal the Invincible]], by [[Akathris|Akathris]]
 - [[Salvador|Salvador]], by [[B33PB00PJOE|B33PB00PJOE]]

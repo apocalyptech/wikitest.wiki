@@ -7,6 +7,7 @@
 - [[Divergence (1340 Shield Replacer)|Divergence (1340 Shield Replacer)]], by [[Freya|Freya]]
 - [[Electro|Electro]], by [[AngrierPat|AngrierPat]]
 - [[Feral Rage (Order)|Feral Rage (Order)]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[Gundropper|Gundropper]], by [[FromDarkHell|FromDarkHell]]
 - [[ModPack|ModPack]], by [[AngrierPat|AngrierPat]]
 - [[WTF 2 Supplydrop|WTF 2 Supplydrop]], by [[Ethel|Ethel]]
 - [[Zero Capacity Manly Man Shield|Zero Capacity Manly Man Shield]], by [[Coleby|Coleby]]
