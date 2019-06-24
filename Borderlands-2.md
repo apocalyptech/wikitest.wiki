@@ -5,16 +5,21 @@
 Categories:
 - General Gameplay and Balance
   - [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
+  - [[Elements and Damage Types|BL2 General Gameplay and Balance: Elements and Damage Types]]
   - [[Quest Changes|BL2 General Gameplay and Balance: Quest Changes]]
 - Characters and Skills
   - [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
   - [[Skill System Changes|BL2 Characters and Skills: Skill System Changes]]
+  - [[Axton Changes|BL2 Characters and Skills: Axton Changes]]
   - [[Gaige Changes|BL2 Characters and Skills: Gaige Changes]]
+  - [[Krieg Changes|BL2 Characters and Skills: Krieg Changes]]
   - [[Maya Changes|BL2 Characters and Skills: Maya Changes]]
   - [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]]
+  - [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]]
   - [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
 - Weapons/Gear
   - [[General|BL2 Weapons Gear: General]]
+  - [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]]
   - [[Packs|BL2 Weapons Gear: Packs]]
   - [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
   - [[Pistols|BL2 Weapons Gear: Pistols]]
@@ -50,6 +55,7 @@ Categories:
 - Other
   - [[Bugfixes|BL2 Other: Bugfixes]]
   - [[Cheat Mods|BL2 Other: Cheat Mods]]
+  - [[Mod Packs|BL2 Other: Mod Packs]]
   - [[Translations|BL2 Other: Translations]]
   - [[Joke Mods|BL2 Other: Joke Mods]]
   - [[Resource Mods|BL2 Other: Resource Mods]]

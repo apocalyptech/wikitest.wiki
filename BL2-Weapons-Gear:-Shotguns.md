@@ -9,5 +9,8 @@
 - [[HeartStopper|HeartStopper]], by [[AngrierPat|AngrierPat]]
 - [[Landscaper No Self-Damage v1.0.0|Landscaper No Self-Damage v1.0.0]], by [[Astor|Astor]]
 - [[Newfoundlands|Newfoundlands]], by [[AngrierPat|AngrierPat]]
+- [[Ororo (Commerce)|Ororo (Commerce)]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[Reaper'sShotguns|Reaper'sShotguns]], by [[Blockier|Blockier]]
 - [[The Fat Bitch|The Fat Bitch]], by [[00Schmidt|00Schmidt]]
+- [[Weapon X (Triqueta)|Weapon X (Triqueta)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[rocketjump|rocketjump]], by [[00Schmidt|00Schmidt]]

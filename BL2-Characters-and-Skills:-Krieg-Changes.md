@@ -1,0 +1,6 @@
+# Borderlands 2: Characters and Skills: Krieg Changes
+
+[[← Go Back|Borderlands 2]]
+
+
+- [[Krieg|Krieg]], by [[B33PB00PJOE|B33PB00PJOE]]

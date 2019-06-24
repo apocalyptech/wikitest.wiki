@@ -1,0 +1,29 @@
+# Disable Pickup Equip and Down Suicide
+
+**Author:** [[Checometer|Checometer]]
+
+**Last Updated:** April 19, 2018
+
+**In Categories:** [[General QoL|BL2 Quality of Life: General QoL]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Checometer/Disable%20Pickup%20Equip%20and%20Down%20Suicide.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Checometer/Disable%20Pickup%20Equip%20and%20Down%20Suicide.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>

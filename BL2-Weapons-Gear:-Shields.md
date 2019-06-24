@@ -5,4 +5,5 @@
 
 - [[CandyBag|CandyBag]], by [[AngrierPat|AngrierPat]]
 - [[Electro|Electro]], by [[AngrierPat|AngrierPat]]
+- [[Feral Rage (Order)|Feral Rage (Order)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[ModPack|ModPack]], by [[AngrierPat|AngrierPat]]

@@ -4,6 +4,12 @@
 
 
 - [[Always Elemental Sandhawk|Always Elemental Sandhawk]], by [[Alex|Alex]]
+- [[Dark Phoenix (Sandhawk)|Dark Phoenix (Sandhawk)]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[Elemental Heartbreakers|Elemental Heartbreakers]], by [[BatManisgood|BatManisgood]]
+- [[Elysium|Elysium]], by [[CMD_Obvious|CMD_Obvious]]
+- [[Florentine 2.0|Florentine 2.0]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[Lightning Bolt v1|Lightning Bolt v1]], by [[Blockier|Blockier]]
+- [[Photon|Photon]], by [[CMD_Obvious|CMD_Obvious]]
 - [[Plasma Caster Dahl Prototype SX-1 v1.0.1|Plasma Caster Dahl Prototype SX-1 v1.0.1]], by [[Astor|Astor]]
 - [[Plasma Caster Hyperion Finesse - Circuit Board Edition v1.0.2|Plasma Caster Hyperion Finesse - Circuit Board Edition v1.0.2]], by [[Astor|Astor]]
 - [[Plasma Caster Hyperion Finesse - Moxxi Edition v1.0.3|Plasma Caster Hyperion Finesse - Moxxi Edition v1.0.3]], by [[Astor|Astor]]
@@ -12,3 +18,4 @@
 - [[SMG Hyperion Splish Splash - Stendhal Edition v1.0.0|SMG Hyperion Splish Splash - Stendhal Edition v1.0.0]], by [[Astor|Astor]]
 - [[TinglingSensation|TinglingSensation]], by [[AngrierPat|AngrierPat]]
 - [[Tsunami|Tsunami]], by [[vWolvenn|vWolvenn]]
+- [[Yellowjacket2.0|Yellowjacket2.0]], by [[B33PB00PJOE|B33PB00PJOE]]
