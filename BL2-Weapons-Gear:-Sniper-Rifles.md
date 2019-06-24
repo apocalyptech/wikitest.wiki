@@ -15,6 +15,7 @@
 - [[MaliwanGodSnipers|MaliwanGodSnipers]], by [[Dashiku|Dashiku]]
 - [[Mod|Mod]], by [[Greem|Greem]]
 - [[Perforator|Perforator]], by [[Dalekin31|Dalekin31]]
+- [[Post Scriptum|Post Scriptum]], by [[soze|soze]]
 - [[Ranger|Ranger]], by [[CzRSpecV|CzRSpecV]]
 - [[SemiAutoDahlSnipers|SemiAutoDahlSnipers]], by [[Edvartsen|Edvartsen]]
 - [[Sniper Acc 2 Gamble|Sniper Acc 2 Gamble]], by [[Ethel|Ethel]]

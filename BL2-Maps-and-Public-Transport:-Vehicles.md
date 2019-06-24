@@ -6,5 +6,6 @@
 - [[CarAnywhere|CarAnywhere]], by [[FromDarkHell|FromDarkHell]]
 - [[Configurable Catch-A-Ride|Configurable Catch-A-Ride]], by [[Apocalyptech|Apocalyptech]]
 - [[Configurable Vehicles|Configurable Vehicles]], by [[FromDarkHell|FromDarkHell]]
+- [[Faster Runner MG|Faster Runner MG]], by [[soze|soze]]
 - [[More Vehicles|More Vehicles]], by [[FromDarkHell|FromDarkHell]]
 - [[Speedier Sandskiffs|Speedier Sandskiffs]], by [[Apocalyptech|Apocalyptech]]

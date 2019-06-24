@@ -20,6 +20,7 @@
 - [[Lightning Bolt v1|Lightning Bolt v1]], by [[Blockier|Blockier]]
 - [[Maelstrom|Maelstrom]], by [[Dashiku|Dashiku]]
 - [[Maya'sBFF|Maya'sBFF]], by [[Greem|Greem]]
+- [[Moonsight|Moonsight]], by [[soze|soze]]
 - [[Nightshade|Nightshade]], by [[CzRSpecV|CzRSpecV]]
 - [[Photon|Photon]], by [[CMD_Obvious|CMD_Obvious]]
 - [[Plasma Caster Dahl Prototype SX-1 v1.0.1|Plasma Caster Dahl Prototype SX-1 v1.0.1]], by [[Astor|Astor]]

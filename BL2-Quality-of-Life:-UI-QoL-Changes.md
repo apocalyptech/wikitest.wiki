@@ -9,3 +9,4 @@
 - [[CatapultFirst|CatapultFirst]], by [[FromDarkHell|FromDarkHell]]
 - [[Grenade Status Chance Displayer|Grenade Status Chance Displayer]], by [[apple1417|apple1417]]
 - [[Item Part Notifier|Item Part Notifier]], by [[FromDarkHell|FromDarkHell]]
+- [[fuckreloadmessages|fuckreloadmessages]], by [[soze|soze]]

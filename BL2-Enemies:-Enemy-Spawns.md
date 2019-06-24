@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[4xspawns|4xspawns]], by [[soze|soze]]
 - [[Aegrus Not-So-Rare Monsters|Aegrus Not-So-Rare Monsters]], by [[Apocalyptech|Apocalyptech]]
 - [[Changeable Peak|Changeable Peak]], by [[FromDarkHell|FromDarkHell]]
 - [[Enemy / Object Derandomizer|Enemy   Object Derandomizer]], by [[FromDarkHell|FromDarkHell]]
