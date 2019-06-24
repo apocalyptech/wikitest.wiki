@@ -4,3 +4,5 @@
 
 
 - [[Dahl Shotgun Snipers|Dahl Shotgun Snipers]], by [[Checometer|Checometer]]
+- [[Jakobs Clockwork Rifles|Jakobs Clockwork Rifles]], by [[Coleby|Coleby]]
+- [[RedoneVladofRL|RedoneVladofRL]], by [[CzRSpecV|CzRSpecV]]

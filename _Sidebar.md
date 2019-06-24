@@ -40,6 +40,7 @@
   - [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
   - [[Slot Machines|BL2 Farming and Looting: Slot Machines]]
   - [[Quest Rewards|BL2 Farming and Looting: Quest Rewards]]
+  - [[Other Loot Sources|BL2 Farming and Looting: Other Loot Sources]]
 - Enemies
   - [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
   - [[Enemy Changes|BL2 Enemies: Enemy Changes]]

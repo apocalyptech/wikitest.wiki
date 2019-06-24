@@ -3,11 +3,16 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[AK-47|AK-47]], by [[Coleby|Coleby]]
 - [[Ajax Ogre|Ajax Ogre]], by [[Alex|Alex]]
 - [[BossNova|BossNova]], by [[Checometer|Checometer]]
 - [[Cyclops (Stomper)|Cyclops (Stomper)]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[DAHL-Earth Alliance|DAHL-Earth Alliance]], by [[Coleby|Coleby]]
+- [[Darwin|Darwin]], by [[Coleby|Coleby]]
 - [[GatlingHBV2|GatlingHBV2]], by [[00Schmidt|00Schmidt]]
 - [[Hail (Kitty)|Hail (Kitty)]], by [[Akathris|Akathris]]
+- [[Jakobs Clockwork Rifles|Jakobs Clockwork Rifles]], by [[Coleby|Coleby]]
 - [[M392 DMR|M392 DMR]], by [[Akathris|Akathris]]
+- [[Memoriam|Memoriam]], by [[CzRSpecV|CzRSpecV]]
 - [[Roku|Roku]], by [[AxxroyTovu|AxxroyTovu]]
 - [[Vladof_Bloodletter|Vladof_Bloodletter]], by [[Battle-Bee|Battle-Bee]]

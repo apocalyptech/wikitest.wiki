@@ -5,4 +5,6 @@
 
 - [[Cloud Kill Dynamic Nerf|Cloud Kill Dynamic Nerf]], by [[55tumbl|55tumbl]]
 - [[Constant Reaper|Constant Reaper]], by [[Akathris|Akathris]]
+- [[Longer Phaselock Duration|Longer Phaselock Duration]], by [[Coleby|Coleby]]
 - [[Phaselock Tweaks|Phaselock Tweaks]], by [[55tumbl|55tumbl]]
+- [[Phaselock in FFYL|Phaselock in FFYL]], by [[Coleby|Coleby]]
