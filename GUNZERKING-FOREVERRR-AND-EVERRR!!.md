@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Akathris/README.md)
+
 ## Description (from inside mod)
 
     say This is kinda OP, have fun killing everything slightly easier than before

@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Astor/Quests%20Improvement/Sir%20Hammerlock%20Jakobs%20Sponsor/ReadMe.md)
+
 ## Description (from inside mod)
 
     Mod author: Astor

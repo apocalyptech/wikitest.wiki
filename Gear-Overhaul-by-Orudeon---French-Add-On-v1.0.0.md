@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Astor/French%20Translation/Gears%20%26%20Brands%20Overhauls/Gears%20Overhaul%20by%20Orudeon%20-%20French%20Add-On/ReadMe.md)
+
 ## Description (from inside mod)
 
     say Le Mod de traduction Française pour "Orudeon's Gear Overhaul" est activé.

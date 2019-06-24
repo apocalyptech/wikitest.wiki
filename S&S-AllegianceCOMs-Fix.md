@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Elfy/ReadME.txt)
+
 ## Description (from inside mod)
 
     This Mod changes the Bandit Allegiance COMs From Aarons Allegiance COMs mod to have names that fit into the S&S Forver/Lite Mod made BY Aaron

@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Astor/Quests%20Improvement/Dr%20Zed%20E-Tech%20Geek/ReadMe.md)
+
 ## Description (from inside mod)
 
     Mod author: Astor

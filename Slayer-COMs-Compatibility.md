@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/EchoingZen/readme.md)
+
 ## Description (from inside mod)
 
     Description: This mod provides compatibility between apocalyptech's Better Loot mod and Aaron0000's SlayerCOMs mod.

@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/CzRSpecV/Warframe%20Weapon%20Pack/ReadMe.txt)
+
 ## Description (from inside mod)
 
     | CzRSpecV's Warframe Weapon Pack V1 |

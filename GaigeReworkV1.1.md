@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/Skill%20Changes/reAdMe.me)
+
 ## Description (from inside mod)
 
     Thank you for all the help the_Nocturni, LightChaosman, Teyru, Mike, and more!

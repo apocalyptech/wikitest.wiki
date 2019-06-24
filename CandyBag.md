@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/Readme.md)
+
 ## Description (from inside mod)
 
     The Candy Bag

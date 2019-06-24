@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/Readme.md)
+
 ## Description (from inside mod)
 
     This is a little project Ive been working on to make the HHPacks a more valuable experience by adding dedicated drops to them!

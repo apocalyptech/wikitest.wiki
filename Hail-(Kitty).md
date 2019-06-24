@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Akathris/README.md)
+
 ## Description (from inside mod)
 
     Kitty<3 {Replaces Hail: Unique Vladof Assault Rifle} V.2.0
