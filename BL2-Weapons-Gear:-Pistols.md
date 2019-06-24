@@ -7,6 +7,7 @@
 - [[Better E-Tech Pistols|Better E-Tech Pistols]], by [[Battle-Bee|Battle-Bee]]
 - [[ChimeraV2|ChimeraV2]], by [[CzRSpecV|CzRSpecV]]
 - [[DashikusRepeater|DashikusRepeater]], by [[Dashiku|Dashiku]]
+- [[DevastatorRedone|DevastatorRedone]], by [[Greem|Greem]]
 - [[Gizzmo|Gizzmo]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Jurisdiction|Jurisdiction]], by [[Dashiku|Dashiku]]
 - [[LexPrime|LexPrime]], by [[CzRSpecV|CzRSpecV]]
@@ -31,4 +32,5 @@
 - [[X-23 (Law)|X-23 (Law)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[Ye Oldy Getting Around Pistol|Ye Oldy Getting Around Pistol]], by [[Dashiku|Dashiku]]
 - [[YippeeKiYay|YippeeKiYay]], by [[AngrierPat|AngrierPat]]
+- [[brokeninfinityV3|brokeninfinityV3]], by [[Greem|Greem]]
 - [[partyporter|partyporter]], by [[Ethel|Ethel]]

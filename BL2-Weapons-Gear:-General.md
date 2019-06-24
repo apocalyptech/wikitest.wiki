@@ -8,4 +8,6 @@
 - [[More Ammo|More Ammo]], by [[Coleby|Coleby]]
 - [[No More Moxxi Lifesteal v1.0|No More Moxxi Lifesteal v1.0]], by [[Akathris|Akathris]]
 - [[Prefix Rework V2.1a by AngrierPat|Prefix Rework V2.1a by AngrierPat]], by [[AngrierPat|AngrierPat]]
+- [[RarityChanges|RarityChanges]], by [[Greem|Greem]]
 - [[Scopeless Snipers|Scopeless Snipers]], by [[FromDarkHell|FromDarkHell]]
+- [[SeraphimEdit|SeraphimEdit]], by [[Greem|Greem]]

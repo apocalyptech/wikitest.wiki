@@ -5,7 +5,9 @@
 
 - [[Accreate Shotty Boolets|Accreate Shotty Boolets]], by [[Akathris|Akathris]]
 - [[BFB|BFB]], by [[AxxroyTovu|AxxroyTovu]]
+- [[ButcherRocketJump|ButcherRocketJump]], by [[Greem|Greem]]
 - [[Capacitor|Capacitor]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[Cleaver|Cleaver]], by [[Greem|Greem]]
 - [[FyreFeind|FyreFeind]], by [[Dashiku|Dashiku]]
 - [[Gun?|Gun?]], by [[FromDarkHell|FromDarkHell]]
 - [[HAL|HAL]], by [[00Schmidt|00Schmidt]]

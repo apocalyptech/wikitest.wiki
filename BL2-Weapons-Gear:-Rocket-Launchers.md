@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[BadassasaurusRex|BadassasaurusRex]], by [[Greem|Greem]]
 - [[Commando2|Commando2]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Conflagration|Conflagration]], by [[Dashiku|Dashiku]]
 - [[CrisisManagement|CrisisManagement]], by [[Dashiku|Dashiku]]

@@ -3,8 +3,11 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[ActualizerV2|ActualizerV2]], by [[Greem|Greem]]
 - [[Always Elemental Sandhawk|Always Elemental Sandhawk]], by [[Alex|Alex]]
 - [[BUG ZAPPER|BUG ZAPPER]], by [[Dr Dapper|Dr Dapper]]
+- [[BabyMakerSpam|BabyMakerSpam]], by [[Greem|Greem]]
+- [[BitchSlayer9000|BitchSlayer9000]], by [[Greem|Greem]]
 - [[Bloodwing|Bloodwing]], by [[CzRSpecV|CzRSpecV]]
 - [[Bone Shredder Buff|Bone Shredder Buff]], by [[Edvartsen|Edvartsen]]
 - [[Dark Phoenix (Sandhawk)|Dark Phoenix (Sandhawk)]], by [[B33PB00PJOE|B33PB00PJOE]]
@@ -13,8 +16,10 @@
 - [[Elysium|Elysium]], by [[CMD_Obvious|CMD_Obvious]]
 - [[Florentine 2.0|Florentine 2.0]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[Hades|Hades]], by [[CzRSpecV|CzRSpecV]]
+- [[Hellfire|Hellfire]], by [[Greem|Greem]]
 - [[Lightning Bolt v1|Lightning Bolt v1]], by [[Blockier|Blockier]]
 - [[Maelstrom|Maelstrom]], by [[Dashiku|Dashiku]]
+- [[Maya'sBFF|Maya'sBFF]], by [[Greem|Greem]]
 - [[Nightshade|Nightshade]], by [[CzRSpecV|CzRSpecV]]
 - [[Photon|Photon]], by [[CMD_Obvious|CMD_Obvious]]
 - [[Plasma Caster Dahl Prototype SX-1 v1.0.1|Plasma Caster Dahl Prototype SX-1 v1.0.1]], by [[Astor|Astor]]
