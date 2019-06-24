@@ -8,6 +8,7 @@
 - [[Dashiku's Arsenal|Dashiku's Arsenal]], by [[Dashiku|Dashiku]]
 - [[Hawklauncher|Hawklauncher]], by [[Dave|Dave]]
 - [[Hitman|Hitman]], by [[FromDarkHell|FromDarkHell]]
+- [[RiseOfTheSeraphs|RiseOfTheSeraphs]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[TPSGunsV2|TPSGunsV2]], by [[FromDarkHell|FromDarkHell]]
 - [[UtilityPack|UtilityPack]], by [[AxxroyTovu|AxxroyTovu]]
 - [[WarframeGunsV1|WarframeGunsV1]], by [[CzRSpecV|CzRSpecV]]

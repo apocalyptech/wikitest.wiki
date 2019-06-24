@@ -19,6 +19,7 @@
 - [[Supremacy_purps|Supremacy_purps]], by [[Dave|Dave]]
 - [[Swagneto|Swagneto]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[The Diesel|The Diesel]], by [[vWolvenn|vWolvenn]]
+- [[Vacation|Vacation]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[VectisPrime|VectisPrime]], by [[CzRSpecV|CzRSpecV]]
 - [[Veldt|Veldt]], by [[CMD_Obvious|CMD_Obvious]]
 - [[Velocity|Velocity]], by [[Dashiku|Dashiku]]

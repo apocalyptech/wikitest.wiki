@@ -3,12 +3,16 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Boss Rush|Boss Rush]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[CandyBag|CandyBag]], by [[AngrierPat|AngrierPat]]
 - [[Divergence (1340 Shield Replacer)|Divergence (1340 Shield Replacer)]], by [[Freya|Freya]]
 - [[Electro|Electro]], by [[AngrierPat|AngrierPat]]
 - [[Feral Rage (Order)|Feral Rage (Order)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[Gundropper|Gundropper]], by [[FromDarkHell|FromDarkHell]]
+- [[JavaPowerhouse|JavaPowerhouse]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[ModPack|ModPack]], by [[AngrierPat|AngrierPat]]
+- [[Pocket Money|Pocket Money]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[Super Movesâ¢|Super Movesâ¢]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[WTF 2 Supplydrop|WTF 2 Supplydrop]], by [[Ethel|Ethel]]
 - [[Zero Capacity Manly Man Shield|Zero Capacity Manly Man Shield]], by [[Coleby|Coleby]]
 - [[all shield parts|all shield parts]], by [[Ethel|Ethel]]

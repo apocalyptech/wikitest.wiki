@@ -5,6 +5,7 @@
 
 - [[Accreate Shotty Boolets|Accreate Shotty Boolets]], by [[Akathris|Akathris]]
 - [[BFB|BFB]], by [[AxxroyTovu|AxxroyTovu]]
+- [[Capacitor|Capacitor]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[FyreFeind|FyreFeind]], by [[Dashiku|Dashiku]]
 - [[Gun?|Gun?]], by [[FromDarkHell|FromDarkHell]]
 - [[Gun?|Gun?]], by [[FromDarkHell|FromDarkHell]]
@@ -18,6 +19,8 @@
 - [[Penance (Teeth of Terra Replacer)|Penance (Teeth of Terra Replacer)]], by [[Freya|Freya]]
 - [[Rainfall|Rainfall]], by [[CzRSpecV|CzRSpecV]]
 - [[Reaper'sShotguns|Reaper'sShotguns]], by [[Blockier|Blockier]]
+- [[Sneezy Peezy|Sneezy Peezy]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[SwitchIt|SwitchIt]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[The Fat Bitch|The Fat Bitch]], by [[00Schmidt|00Schmidt]]
 - [[TigrisPrime|TigrisPrime]], by [[CzRSpecV|CzRSpecV]]
 - [[Weapon X (Triqueta)|Weapon X (Triqueta)]], by [[B33PB00PJOE|B33PB00PJOE]]

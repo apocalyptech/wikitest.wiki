@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[AGLLoader|AGLLoader]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Atlas AllegianceCOMs Fix|Atlas AllegianceCOMs Fix]], by [[Elfy|Elfy]]
 - [[DoT Presentation Renames|DoT Presentation Renames]], by [[Freya|Freya]]
 - [[I Never Square (Swear)|I Never Square (Swear)]], by [[Facade|Facade]]
