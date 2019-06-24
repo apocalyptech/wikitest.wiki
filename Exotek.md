@@ -1,0 +1,20 @@
+# Mods by Exotek
+
+
+
+## Borderlands 2
+
+[(Go directly to Exotek's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Exotek)
+
+
+- [[christmas_in_borderlands_|christmas_in_borderlands_]]
+- [[legendary_class_mods+_|legendary_class_mods+_]]
+- [[no_more_orders_|no_more_orders_]]
+- [[optional_objectives+_|optional_objectives+_]]
+- [[shoot_me_|shoot_me_]]
+- [[SKINSHIELD_-ABSORPTION|SKINSHIELD_-ABSORPTION]]
+- [[SKINSHIELD_-ADAPTIVE_(CHIMERA)|SKINSHIELD_-ADAPTIVE_(CHIMERA)]]
+- [[SKINSHIELD_-AMPLIFY_(IMPACT)|SKINSHIELD_-AMPLIFY_(IMPACT)]]
+- [[SKINSHIELD_-BOOSTER|SKINSHIELD_-BOOSTER]]
+- [[SKINSHIELD_-TURTLE_(JUGGERNAUT)|SKINSHIELD_-TURTLE_(JUGGERNAUT)]]
+

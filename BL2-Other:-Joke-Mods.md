@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[A good mod|A good mod]], by [[expletivedeleted|expletivedeleted]]
 - [[Apyr|Apyr]], by [[dagossj999|dagossj999]]
 - [[Barrels 2 Vending machines|Barrels 2 Vending machines]], by [[Ethel|Ethel]]
 - [[INFINITY MASS DROP|INFINITY MASS DROP]], by [[Apocalyptech|Apocalyptech]]

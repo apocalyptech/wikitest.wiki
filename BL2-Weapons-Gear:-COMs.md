@@ -13,3 +13,4 @@
 - [[LegendaryNinja|LegendaryNinja]], by [[Dashiku|Dashiku]]
 - [[LegendaryQuickscoper|LegendaryQuickscoper]], by [[Dashiku|Dashiku]]
 - [[LegendaryRifleman|LegendaryRifleman]], by [[Dashiku|Dashiku]]
+- [[legendary_class_mods+_|legendary_class_mods+_]], by [[Exotek|Exotek]]
