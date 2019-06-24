@@ -16,4 +16,5 @@
 - [[Quicker Shop Resets|Quicker Shop Resets]], by [[AngrierPat|AngrierPat]]
 - [[Shock and AUGH|Shock and AUGH]], by [[AngrierPat|AngrierPat]]
 - [[ShockinglyClear|ShockinglyClear]], by [[AngrierPat|AngrierPat]]
+- [[Shorter Fast Travel Waiting Time v1.0.0|Shorter Fast Travel Waiting Time v1.0.0]], by [[Astor|Astor]]
 - [[Throw Grenades in FFYL|Throw Grenades in FFYL]], by [[AngrierPat|AngrierPat]]

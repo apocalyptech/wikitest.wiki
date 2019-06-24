@@ -6,6 +6,7 @@
 - [[Accreate Shotty Boolets|Accreate Shotty Boolets]], by [[Akathris|Akathris]]
 - [[HAL|HAL]], by [[00Schmidt|00Schmidt]]
 - [[HeartStopper|HeartStopper]], by [[AngrierPat|AngrierPat]]
+- [[Landscaper No Self-Damage v1.0.0|Landscaper No Self-Damage v1.0.0]], by [[Astor|Astor]]
 - [[Newfoundlands|Newfoundlands]], by [[AngrierPat|AngrierPat]]
 - [[The Fat Bitch|The Fat Bitch]], by [[00Schmidt|00Schmidt]]
 - [[rocketjump|rocketjump]], by [[00Schmidt|00Schmidt]]

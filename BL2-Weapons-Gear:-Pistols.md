@@ -4,4 +4,5 @@
 
 
 - [[Salt Cannon|Salt Cannon]], by [[vWolvenn|vWolvenn]]
+- [[Stinger Four-Walls Rebouncing v1.0.0|Stinger Four-Walls Rebouncing v1.0.0]], by [[Astor|Astor]]
 - [[YippeeKiYay|YippeeKiYay]], by [[AngrierPat|AngrierPat]]

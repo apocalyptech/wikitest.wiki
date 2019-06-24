@@ -4,7 +4,7 @@
 
 **Last Updated:** December 30, 2018
 
-**In Categories:** [[Resource Mods|BL2 Other: Resource Mods]], [[Text Changes|BL2 Audio and Visual: Text Changes]]
+**In Categories:** [[Translations|BL2 Other: Translations]]
 
 ## Download Methods
 

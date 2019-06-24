@@ -69,6 +69,7 @@ current valid categories are:
 | `bugfix` | Other: Bugfixes
 | `cheat` | Other: Cheat Mods
 | `modpack` | Other: Mod Packs
+| `translation` | Other: Translations
 | `joke` | Other: Joke Mods
 | `resource` | Other: Resource Mods
 

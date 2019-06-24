@@ -8,6 +8,7 @@
 **Borderlands 2 Mods**
 - General Gameplay and Balance
   - [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
+  - [[Quest Changes|BL2 General Gameplay and Balance: Quest Changes]]
 - Characters and Skills
   - [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
   - [[Skill System Changes|BL2 Characters and Skills: Skill System Changes]]
@@ -32,6 +33,7 @@
   - [[Chest and Container Changes|BL2 Farming and Looting: Chest and Container Changes]]
   - [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
   - [[Slot Machines|BL2 Farming and Looting: Slot Machines]]
+  - [[Quest Rewards|BL2 Farming and Looting: Quest Rewards]]
 - Enemies
   - [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
   - [[Enemy Changes|BL2 Enemies: Enemy Changes]]
@@ -50,6 +52,7 @@
 - Other
   - [[Bugfixes|BL2 Other: Bugfixes]]
   - [[Cheat Mods|BL2 Other: Cheat Mods]]
+  - [[Translations|BL2 Other: Translations]]
   - [[Joke Mods|BL2 Other: Joke Mods]]
   - [[Resource Mods|BL2 Other: Resource Mods]]
 
