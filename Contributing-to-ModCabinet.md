@@ -13,6 +13,7 @@ current valid categories are:
 | `element` | General Gameplay and Balance: Elements and Damage Types
 | `quest-changes` | General Gameplay and Balance: Quest Changes
 | `currency` | General Gameplay and Balance: Currencies
+| `gameplay` | General Gameplay and Balance: Other Gameplay Changes
 | `char-overhaul` | Characters and Skills: Full Character Overhauls
 | `skill-system` | Characters and Skills: Skill System Changes
 | `char-axton` | Characters and Skills: Axton Changes
