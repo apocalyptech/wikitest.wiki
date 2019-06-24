@@ -11,6 +11,7 @@
 - [[Gundropper|Gundropper]], by [[FromDarkHell|FromDarkHell]]
 - [[JavaPowerhouse|JavaPowerhouse]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[ModPack|ModPack]], by [[AngrierPat|AngrierPat]]
+- [[OPSham|OPSham]], by [[Greem|Greem]]
 - [[Pocket Money|Pocket Money]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Super Movesâ¢|Super Movesâ¢]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[WTF 2 Supplydrop|WTF 2 Supplydrop]], by [[Ethel|Ethel]]

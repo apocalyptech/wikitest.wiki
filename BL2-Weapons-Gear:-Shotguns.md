@@ -22,6 +22,7 @@
 - [[Reaper'sShotguns|Reaper'sShotguns]], by [[Blockier|Blockier]]
 - [[Sneezy Peezy|Sneezy Peezy]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[SwitchIt|SwitchIt]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[SwordsplosionV2|SwordsplosionV2]], by [[Greem|Greem]]
 - [[The Fat Bitch|The Fat Bitch]], by [[00Schmidt|00Schmidt]]
 - [[TigrisPrime|TigrisPrime]], by [[CzRSpecV|CzRSpecV]]
 - [[Weapon X (Triqueta)|Weapon X (Triqueta)]], by [[B33PB00PJOE|B33PB00PJOE]]
