@@ -6,6 +6,7 @@
 - [[AestheticStocks|AestheticStocks]], by [[AngrierPat|AngrierPat]]
 - [[AmericanPatriot|AmericanPatriot]], by [[Akathris|Akathris]]
 - [[Bandit Skins V1|Bandit Skins V1]], by [[AngrierPat|AngrierPat]]
+- [[DAVE'S SKIN PACK i01|DAVE'S SKIN PACK i01]], by [[Dave|Dave]]
 - [[Dahl Skins V3|Dahl Skins V3]], by [[AngrierPat|AngrierPat]]
 - [[GalvanizingGemstones-v1-2-1|GalvanizingGemstones-v1-2-1]], by [[Battle-Bee|Battle-Bee]]
 - [[Moxxi Signature Classic Skin Pack v1.0.0|Moxxi Signature Classic Skin Pack v1.0.0]], by [[Astor|Astor]]

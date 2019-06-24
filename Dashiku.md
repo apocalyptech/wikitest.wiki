@@ -31,4 +31,11 @@
 - [[Maelstrom|Maelstrom]]
 - [[MaliwanGodSnipers|MaliwanGodSnipers]]
 - [[Ruin|Ruin]]
+- [[Shikurian|Shikurian]]
+- [[ShockStorm|ShockStorm]]
+- [[SpaceCowboy|SpaceCowboy]]
+- [[Stungun|Stungun]]
+- [[Velocity|Velocity]]
+- [[Wolf|Wolf]]
+- [[Ye Oldy Getting Around Pistol|Ye Oldy Getting Around Pistol]]
 

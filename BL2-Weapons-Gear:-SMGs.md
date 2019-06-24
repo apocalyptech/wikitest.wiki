@@ -4,6 +4,7 @@
 
 
 - [[Always Elemental Sandhawk|Always Elemental Sandhawk]], by [[Alex|Alex]]
+- [[BUG ZAPPER|BUG ZAPPER]], by [[Dr Dapper|Dr Dapper]]
 - [[Bloodwing|Bloodwing]], by [[CzRSpecV|CzRSpecV]]
 - [[Dark Phoenix (Sandhawk)|Dark Phoenix (Sandhawk)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[Elemental Heartbreakers|Elemental Heartbreakers]], by [[BatManisgood|BatManisgood]]
@@ -21,7 +22,9 @@
 - [[SMG Dahl Discord Solver - Bloody Edition v1.1.2|SMG Dahl Discord Solver - Bloody Edition v1.1.2]], by [[Astor|Astor]]
 - [[SMG Dahl Discord Solver - Moxxi Edition v1.1.5|SMG Dahl Discord Solver - Moxxi Edition v1.1.5]], by [[Astor|Astor]]
 - [[SMG Hyperion Splish Splash - Stendhal Edition v1.0.0|SMG Hyperion Splish Splash - Stendhal Edition v1.0.0]], by [[Astor|Astor]]
+- [[ShockStorm|ShockStorm]], by [[Dashiku|Dashiku]]
 - [[TinglingSensation|TinglingSensation]], by [[AngrierPat|AngrierPat]]
 - [[Tsunami|Tsunami]], by [[vWolvenn|vWolvenn]]
 - [[Yellowjacket2.0|Yellowjacket2.0]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[shark_NEW|shark_NEW]], by [[Dave|Dave]]
 - [[ï»¿DYNAMITE - Explosive Torgue SMG|ï»¿DYNAMITE - Explosive Torgue SMG]], by [[darkpouetman|darkpouetman]]

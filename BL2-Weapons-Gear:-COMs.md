@@ -3,6 +3,8 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[LEGENDARY CRUNCH COM|LEGENDARY CRUNCH COM]], by [[Dr Dapper|Dr Dapper]]
+- [[Legendary Banshee (Uses Kazy's skin replacer!)|Legendary Banshee (Uses Kazy's skin replacer!)]], by [[Dr Dapper|Dr Dapper]]
 - [[Legendary Trickster Com|Legendary Trickster Com]], by [[00Schmidt|00Schmidt]]
 - [[LegendaryCougar|LegendaryCougar]], by [[Dashiku|Dashiku]]
 - [[LegendaryGhost|LegendaryGhost]], by [[Dashiku|Dashiku]]
