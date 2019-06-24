@@ -6,6 +6,7 @@
 - [[Always Elemental Sandhawk|Always Elemental Sandhawk]], by [[Alex|Alex]]
 - [[BUG ZAPPER|BUG ZAPPER]], by [[Dr Dapper|Dr Dapper]]
 - [[Bloodwing|Bloodwing]], by [[CzRSpecV|CzRSpecV]]
+- [[Bone Shredder Buff|Bone Shredder Buff]], by [[Edvartsen|Edvartsen]]
 - [[Dark Phoenix (Sandhawk)|Dark Phoenix (Sandhawk)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[Elemental Heartbreakers|Elemental Heartbreakers]], by [[BatManisgood|BatManisgood]]
 - [[Elysium|Elysium]], by [[CMD_Obvious|CMD_Obvious]]

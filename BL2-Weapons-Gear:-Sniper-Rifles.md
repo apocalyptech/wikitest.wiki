@@ -12,6 +12,7 @@
 - [[MaliwanGodSnipers|MaliwanGodSnipers]], by [[Dashiku|Dashiku]]
 - [[Perforator|Perforator]], by [[Dalekin31|Dalekin31]]
 - [[Ranger|Ranger]], by [[CzRSpecV|CzRSpecV]]
+- [[SemiAutoDahlSnipers|SemiAutoDahlSnipers]], by [[Edvartsen|Edvartsen]]
 - [[SupremacyFF|SupremacyFF]], by [[Dave|Dave]]
 - [[Supremacy_purps|Supremacy_purps]], by [[Dave|Dave]]
 - [[Swagneto|Swagneto]], by [[B33PB00PJOE|B33PB00PJOE]]

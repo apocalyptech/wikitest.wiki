@@ -7,3 +7,4 @@
 - [[Jakobs Clockwork Rifles|Jakobs Clockwork Rifles]], by [[Coleby|Coleby]]
 - [[MaliwanGodSnipers|MaliwanGodSnipers]], by [[Dashiku|Dashiku]]
 - [[RedoneVladofRL|RedoneVladofRL]], by [[CzRSpecV|CzRSpecV]]
+- [[SemiAutoDahlSnipers|SemiAutoDahlSnipers]], by [[Edvartsen|Edvartsen]]

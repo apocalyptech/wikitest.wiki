@@ -3,4 +3,6 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Atlas AllegianceCOMs Fix|Atlas AllegianceCOMs Fix]], by [[Elfy|Elfy]]
+- <a href="S&amp;S AllegianceCOMs Fix">S&S AllegianceCOMs Fix</a>, by [[Elfy|Elfy]]
 - [[Text Fixes|Text Fixes]], by [[apple1417|apple1417]]
