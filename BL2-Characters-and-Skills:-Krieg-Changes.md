@@ -5,3 +5,4 @@
 
 - [[Krieg|Krieg]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[More Bloodlust Stacks|More Bloodlust Stacks]], by [[Coleby|Coleby]]
+- [[STV no self hit|STV no self hit]], by [[Ethel|Ethel]]

@@ -20,3 +20,4 @@
 - [[ShockinglyClear|ShockinglyClear]], by [[AngrierPat|AngrierPat]]
 - [[Shorter Fast Travel Waiting Time v1.0.0|Shorter Fast Travel Waiting Time v1.0.0]], by [[Astor|Astor]]
 - [[Throw Grenades in FFYL|Throw Grenades in FFYL]], by [[AngrierPat|AngrierPat]]
+- [[double auto pickup range|double auto pickup range]], by [[Ethel|Ethel]]

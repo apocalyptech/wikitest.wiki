@@ -8,3 +8,4 @@
 - [[Item Level Uncapper|Item Level Uncapper]], by [[apple1417|apple1417]]
 - [[NVHM/TVHM Area Scaling|NVHM TVHM Area Scaling]], by [[55tumbl|55tumbl]]
 - [[Skill Scaling Patch|Skill Scaling Patch]], by [[55tumbl|55tumbl]]
+- [[UVHM Beefcake|UVHM Beefcake]], by [[Ethel|Ethel]]

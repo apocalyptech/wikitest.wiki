@@ -4,3 +4,5 @@
 
 
 - [[ShockinglyClear|ShockinglyClear]], by [[AngrierPat|AngrierPat]]
+- [[no bore noise|no bore noise]], by [[Ethel|Ethel]]
+- [[silent amps|silent amps]], by [[Ethel|Ethel]]

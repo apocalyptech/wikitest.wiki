@@ -8,3 +8,4 @@
 - [[MaliwanGodSnipers|MaliwanGodSnipers]], by [[Dashiku|Dashiku]]
 - [[RedoneVladofRL|RedoneVladofRL]], by [[CzRSpecV|CzRSpecV]]
 - [[SemiAutoDahlSnipers|SemiAutoDahlSnipers]], by [[Edvartsen|Edvartsen]]
+- [[Unvaulted Eridian|Unvaulted Eridian]], by [[Ethel|Ethel]]

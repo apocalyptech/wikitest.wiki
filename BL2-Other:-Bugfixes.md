@@ -4,5 +4,7 @@
 
 
 - [[Bonerfart Quest Fix|Bonerfart Quest Fix]], by [[Ethel|Ethel]]
+- [[Seraph Vendor Compat Fix|Seraph Vendor Compat Fix]], by [[Ethel|Ethel]]
 - [[Skill Scaling Patch|Skill Scaling Patch]], by [[55tumbl|55tumbl]]
 - [[Text Fixes|Text Fixes]], by [[apple1417|apple1417]]
+- [[no more permaslag|no more permaslag]], by [[Ethel|Ethel]]

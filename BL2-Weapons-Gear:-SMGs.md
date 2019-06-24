@@ -8,6 +8,7 @@
 - [[Bloodwing|Bloodwing]], by [[CzRSpecV|CzRSpecV]]
 - [[Bone Shredder Buff|Bone Shredder Buff]], by [[Edvartsen|Edvartsen]]
 - [[Dark Phoenix (Sandhawk)|Dark Phoenix (Sandhawk)]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[Dull Squadspoon|Dull Squadspoon]], by [[Ethel|Ethel]]
 - [[Elemental Heartbreakers|Elemental Heartbreakers]], by [[BatManisgood|BatManisgood]]
 - [[Elysium|Elysium]], by [[CMD_Obvious|CMD_Obvious]]
 - [[Florentine 2.0|Florentine 2.0]], by [[B33PB00PJOE|B33PB00PJOE]]

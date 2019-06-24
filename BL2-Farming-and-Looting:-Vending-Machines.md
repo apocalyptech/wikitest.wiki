@@ -9,3 +9,5 @@
 - [[Firing Range Vendors|Firing Range Vendors]], by [[Ethel|Ethel]]
 - [[LegVendor|LegVendor]], by [[EmpireScum|EmpireScum]]
 - [[Quicker Shop Resets|Quicker Shop Resets]], by [[AngrierPat|AngrierPat]]
+- [[Seraph Vendor Compat Fix|Seraph Vendor Compat Fix]], by [[Ethel|Ethel]]
+- [[Unique Vendor|Unique Vendor]], by [[Ethel|Ethel]]
