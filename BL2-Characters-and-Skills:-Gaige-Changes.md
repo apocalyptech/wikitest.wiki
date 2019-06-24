@@ -12,6 +12,7 @@
 - [[Electrical Burn Buff|Electrical Burn Buff]], by [[AngrierPat|AngrierPat]]
 - [[GaigeReworkV1.1|GaigeReworkV1.1]], by [[AngrierPat|AngrierPat]]
 - [[Interspersed Outburst Buff|Interspersed Outburst Buff]], by [[AngrierPat|AngrierPat]]
+- [[Lazy Gaige Buffs|Lazy Gaige Buffs]], by [[Evanito|Evanito]]
 - [[Myelin Change|Myelin Change]], by [[AngrierPat|AngrierPat]]
 - [[Potent as a Pony Change|Potent as a Pony Change]], by [[AngrierPat|AngrierPat]]
 - [[RationalSMASHer|RationalSMASHer]], by [[AngrierPat|AngrierPat]]
