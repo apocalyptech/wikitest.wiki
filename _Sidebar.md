@@ -11,6 +11,7 @@
   - [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
   - [[Elements and Damage Types|BL2 General Gameplay and Balance: Elements and Damage Types]]
   - [[Quest Changes|BL2 General Gameplay and Balance: Quest Changes]]
+  - [[Other Gameplay Changes|BL2 General Gameplay and Balance: Other Gameplay Changes]]
 - Characters and Skills
   - [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
   - [[Skill System Changes|BL2 Characters and Skills: Skill System Changes]]

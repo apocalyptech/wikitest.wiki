@@ -3,5 +3,6 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Bonerfart Quest Fix|Bonerfart Quest Fix]], by [[Ethel|Ethel]]
 - [[Skill Scaling Patch|Skill Scaling Patch]], by [[55tumbl|55tumbl]]
 - [[Text Fixes|Text Fixes]], by [[apple1417|apple1417]]

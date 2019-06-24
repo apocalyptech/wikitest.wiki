@@ -9,6 +9,8 @@
 - [[BL2 Early Bloomer|BL2 Early Bloomer]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 Expanded Legendary Pools|BL2 Expanded Legendary Pools]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 No Wasted COMs|BL2 No Wasted COMs]], by [[Apocalyptech|Apocalyptech]]
+- [[Gemstones Gone Wild|Gemstones Gone Wild]], by [[Ethel|Ethel]]
 - [[SeperatePearlsAndECHOS|SeperatePearlsAndECHOS]], by [[Darkdemon8910|Darkdemon8910]]
 - [[Slayer COMs Compatibility|Slayer COMs Compatibility]], by [[EchoingZen|EchoingZen]]
 - [[UVHM2ComsWorldDrop|UVHM2ComsWorldDrop]], by [[Darkdemon8910|Darkdemon8910]]
+- [[no more fucking skin drops|no more fucking skin drops]], by [[Ethel|Ethel]]

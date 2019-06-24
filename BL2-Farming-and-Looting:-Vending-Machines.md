@@ -5,5 +5,7 @@
 
 - [[Cheaper Black Market|Cheaper Black Market]], by [[Coleby|Coleby]]
 - [[Cobra in Torgue Machine|Cobra in Torgue Machine]], by [[Alex|Alex]]
+- [[EZAmmoVendors|EZAmmoVendors]], by [[Ethel|Ethel]]
+- [[Firing Range Vendors|Firing Range Vendors]], by [[Ethel|Ethel]]
 - [[LegVendor|LegVendor]], by [[EmpireScum|EmpireScum]]
 - [[Quicker Shop Resets|Quicker Shop Resets]], by [[AngrierPat|AngrierPat]]
