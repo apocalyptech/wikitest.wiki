@@ -5,7 +5,10 @@
 
 - [[Better E-Tech Pistols|Better E-Tech Pistols]], by [[Battle-Bee|Battle-Bee]]
 - [[ChimeraV2|ChimeraV2]], by [[CzRSpecV|CzRSpecV]]
+- [[DashikusRepeater|DashikusRepeater]], by [[Dashiku|Dashiku]]
+- [[Jurisdiction|Jurisdiction]], by [[Dashiku|Dashiku]]
 - [[LexPrime|LexPrime]], by [[CzRSpecV|CzRSpecV]]
+- [[Locked|Locked]], by [[Dashiku|Dashiku]]
 - [[Pepperbox Projectile Multiplier|Pepperbox Projectile Multiplier]], by [[Checometer|Checometer]]
 - [[Rose|Rose]], by [[CzRSpecV|CzRSpecV]]
 - [[Salt Cannon|Salt Cannon]], by [[vWolvenn|vWolvenn]]

@@ -3,5 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[BL2VaultHunterGunPack|BL2VaultHunterGunPack]], by [[Dashiku|Dashiku]]
+- [[Dashiku's Arsenal|Dashiku's Arsenal]], by [[Dashiku|Dashiku]]
 - [[UtilityPack|UtilityPack]], by [[AxxroyTovu|AxxroyTovu]]
 - [[WarframeGunsV1|WarframeGunsV1]], by [[CzRSpecV|CzRSpecV]]
