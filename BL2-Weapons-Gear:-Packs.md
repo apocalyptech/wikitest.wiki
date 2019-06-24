@@ -4,3 +4,4 @@
 
 
 - [[UtilityPack|UtilityPack]], by [[AxxroyTovu|AxxroyTovu]]
+- [[WarframeGunsV1|WarframeGunsV1]], by [[CzRSpecV|CzRSpecV]]

@@ -8,3 +8,5 @@
 - [[BL2 Early Bloomer|BL2 Early Bloomer]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 Expanded Legendary Pools|BL2 Expanded Legendary Pools]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 No Wasted COMs|BL2 No Wasted COMs]], by [[Apocalyptech|Apocalyptech]]
+- [[SeperatePearlsAndECHOS|SeperatePearlsAndECHOS]], by [[Darkdemon8910|Darkdemon8910]]
+- [[UVHM2ComsWorldDrop|UVHM2ComsWorldDrop]], by [[Darkdemon8910|Darkdemon8910]]

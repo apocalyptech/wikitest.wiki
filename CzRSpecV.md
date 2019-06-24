@@ -22,4 +22,5 @@
 - [[Tanto|Tanto]]
 - [[TigrisPrime|TigrisPrime]]
 - [[VectisPrime|VectisPrime]]
+- [[WarframeGunsV1|WarframeGunsV1]]
 

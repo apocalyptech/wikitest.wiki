@@ -12,6 +12,7 @@
 - [[GatlingHBV2|GatlingHBV2]], by [[00Schmidt|00Schmidt]]
 - [[Hail (Kitty)|Hail (Kitty)]], by [[Akathris|Akathris]]
 - [[Jakobs Clockwork Rifles|Jakobs Clockwork Rifles]], by [[Coleby|Coleby]]
+- [[Lubricated Spinigun Barrels|Lubricated Spinigun Barrels]], by [[Coleby|Coleby]]
 - [[M392 DMR|M392 DMR]], by [[Akathris|Akathris]]
 - [[Memoriam|Memoriam]], by [[CzRSpecV|CzRSpecV]]
 - [[Roku|Roku]], by [[AxxroyTovu|AxxroyTovu]]

@@ -18,6 +18,8 @@
 - [[Jakobs Clockwork Rifles|Jakobs Clockwork Rifles]]
 - [[Longer Decepti0n Duration|Longer Decepti0n Duration]]
 - [[Longer Phaselock Duration|Longer Phaselock Duration]]
+- [[Longer Sabre Turret Duration|Longer Sabre Turret Duration]]
+- [[Lubricated Spinigun Barrels|Lubricated Spinigun Barrels]]
 - [[More Ammo|More Ammo]]
 - [[More Bloodlust Stacks|More Bloodlust Stacks]]
 - [[Phaselock in FFYL|Phaselock in FFYL]]

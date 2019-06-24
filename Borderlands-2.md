@@ -3,6 +3,7 @@
 [[← Go Back|Home]]
 
 Categories:
+- [[Major Overhauls and Mod Packs|BL2 Major Overhauls and Mod Packs]]
 - General Gameplay and Balance
   - [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
   - [[Elements and Damage Types|BL2 General Gameplay and Balance: Elements and Damage Types]]
@@ -27,6 +28,7 @@ Categories:
   - [[Shotguns|BL2 Weapons Gear: Shotguns]]
   - [[SMGs|BL2 Weapons Gear: SMGs]]
   - [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+  - [[Grenade Mods|BL2 Weapons Gear: Grenade Mods]]
   - [[COMs|BL2 Weapons Gear: COMs]]
   - [[Shields|BL2 Weapons Gear: Shields]]
   - [[Relics|BL2 Weapons Gear: Relics]]
