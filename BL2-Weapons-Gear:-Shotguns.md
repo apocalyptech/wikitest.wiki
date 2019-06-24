@@ -4,6 +4,7 @@
 
 
 - [[Accreate Shotty Boolets|Accreate Shotty Boolets]], by [[Akathris|Akathris]]
+- [[BFB|BFB]], by [[AxxroyTovu|AxxroyTovu]]
 - [[HAL|HAL]], by [[00Schmidt|00Schmidt]]
 - [[HeartStopper|HeartStopper]], by [[AngrierPat|AngrierPat]]
 - [[Landscaper No Self-Damage v1.0.0|Landscaper No Self-Damage v1.0.0]], by [[Astor|Astor]]

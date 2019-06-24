@@ -15,6 +15,7 @@ Categories:
   - [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
 - Weapons/Gear
   - [[General|BL2 Weapons Gear: General]]
+  - [[Packs|BL2 Weapons Gear: Packs]]
   - [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
   - [[Pistols|BL2 Weapons Gear: Pistols]]
   - [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
