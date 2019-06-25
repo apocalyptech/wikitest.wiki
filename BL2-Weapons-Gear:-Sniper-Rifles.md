@@ -15,6 +15,7 @@
 - [[Hyperion_Carnifex|Hyperion_Carnifex]], by [[Battle-Bee|Battle-Bee]]
 - [[LyudaBuff|LyudaBuff]], by [[Greem|Greem]]
 - [[MaliwanGodSnipers|MaliwanGodSnipers]], by [[Dashiku|Dashiku]]
+- [[Master|Master]], by [[Zma|Zma]]
 - [[Mod|Mod]], by [[Greem|Greem]]
 - [[Obsidiano|Obsidiano]], by [[koreakid02|koreakid02]]
 - [[Perforator|Perforator]], by [[Dalekin31|Dalekin31]]

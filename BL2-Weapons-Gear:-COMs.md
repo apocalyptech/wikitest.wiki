@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[AxtonSaboteur|AxtonSaboteur]], by [[Zma|Zma]]
 - [[Krieg Legendary Torch Com|Krieg Legendary Torch Com]], by [[Forkinator|Forkinator]]
 - [[LEGENDARY CRUNCH COM|LEGENDARY CRUNCH COM]], by [[Dr Dapper|Dr Dapper]]
 - [[Legendary Banshee (Uses Kazy's skin replacer!)|Legendary Banshee (Uses Kazy's skin replacer!)]], by [[Dr Dapper|Dr Dapper]]
@@ -22,7 +23,10 @@
 - [[LegendaryRaider|LegendaryRaider]], by [[Greem|Greem]]
 - [[LegendaryRifleman|LegendaryRifleman]], by [[Dashiku|Dashiku]]
 - [[LgdnryEngineer|LgdnryEngineer]], by [[Greem|Greem]]
+- [[MayaPathfinder|MayaPathfinder]], by [[Zma|Zma]]
 - [[Money Shot COM|Money Shot COM]], by [[Greem|Greem]]
+- [[SalvadorChieftain|SalvadorChieftain]], by [[Zma|Zma]]
 - [[Upgrade Legendary Ranger|Upgrade Legendary Ranger]], by [[johnrr6|johnrr6]]
 - [[Upgrade Legendary Soldier|Upgrade Legendary Soldier]], by [[johnrr6|johnrr6]]
+- [[ZeroDeadeye|ZeroDeadeye]], by [[Zma|Zma]]
 - <a href="legendary_class_mods+_">legendary_class_mods+_</a>, by [[Exotek|Exotek]]

@@ -26,6 +26,7 @@
 - [[Rainfall|Rainfall]], by [[CzRSpecV|CzRSpecV]]
 - [[Reaper'sShotguns|Reaper'sShotguns]], by [[Blockier|Blockier]]
 - [[Sneezy Peezy|Sneezy Peezy]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[Strax|Strax]], by [[Zma|Zma]]
 - [[Striker 2.0|Striker 2.0]], by [[silverxpenguin|silverxpenguin]]
 - [[SwitchIt|SwitchIt]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[SwordsplosionV2|SwordsplosionV2]], by [[Greem|Greem]]

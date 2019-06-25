@@ -4,6 +4,7 @@
 
 
 - [[Backbone of the Seraphs|Backbone of the Seraphs]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[HeartOfTheTardisRelic|HeartOfTheTardisRelic]], by [[Zma|Zma]]
 - [[Monster of the Seraphs|Monster of the Seraphs]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Profanity of the Seraphs|Profanity of the Seraphs]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[StoneMask|StoneMask]], by [[AngrierPat|AngrierPat]]
