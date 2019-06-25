@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Adds Grenade Damage to Cobra|Adds Grenade Damage to Cobra]], by [[johnrr6|johnrr6]]
 - [[AllorNothing|AllorNothing]], by [[Dave|Dave]]
 - [[Ancient (Pitchfork Replacer)|Ancient (Pitchfork Replacer)]], by [[Freya|Freya]]
 - [[Assassin_Railgun|Assassin_Railgun]], by [[smithxn|smithxn]]

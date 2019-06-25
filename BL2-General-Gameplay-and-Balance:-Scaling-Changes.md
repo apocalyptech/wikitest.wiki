@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[BL1 Scaling|BL1 Scaling]], by [[itsmedoggo|itsmedoggo]]
 - [[DoubleUVHMxp|DoubleUVHMxp]], by [[AxxroyTovu|AxxroyTovu]]
 - [[Higher Level Scaling Remover|Higher Level Scaling Remover]], by [[apple1417|apple1417]]
 - [[Item Level Uncapper|Item Level Uncapper]], by [[apple1417|apple1417]]

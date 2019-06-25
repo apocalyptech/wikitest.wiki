@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Adds Grenade Damage to Lil Evie|Adds Grenade Damage to Lil Evie]], by [[johnrr6|johnrr6]]
 - [[Adrenaline Rush|Adrenaline Rush]], by [[Dr Dapper|Dr Dapper]]
 - [[Better E-Tech Pistols|Better E-Tech Pistols]], by [[Battle-Bee|Battle-Bee]]
 - [[ChimeraV2|ChimeraV2]], by [[CzRSpecV|CzRSpecV]]
@@ -14,6 +15,7 @@
 - [[Hyperion Surprise|Hyperion Surprise]], by [[kunelsanders|kunelsanders]]
 - [[Jurisdiction|Jurisdiction]], by [[Dashiku|Dashiku]]
 - [[LexPrime|LexPrime]], by [[CzRSpecV|CzRSpecV]]
+- [[Lil Evie Buff|Lil Evie Buff]], by [[johnrr6|johnrr6]]
 - [[Locked|Locked]], by [[Dashiku|Dashiku]]
 - [[Peacekeeper|Peacekeeper]], by [[Dr Dapper|Dr Dapper]]
 - [[Pepperbox Projectile Multiplier|Pepperbox Projectile Multiplier]], by [[Checometer|Checometer]]
@@ -30,6 +32,7 @@
 - [[Stungun|Stungun]], by [[Dashiku|Dashiku]]
 - [[Tanto|Tanto]], by [[CzRSpecV|CzRSpecV]]
 - [[Thousand_Bees|Thousand_Bees]], by [[smithxn|smithxn]]
+- [[Thunderball Fists Buff|Thunderball Fists Buff]], by [[johnrr6|johnrr6]]
 - [[Torgue_Pulverizer|Torgue_Pulverizer]], by [[Battle-Bee|Battle-Bee]]
 - [[Unforgiven|Unforgiven]], by [[xilph3718|xilph3718]]
 - [[Unforgiven Masher|Unforgiven Masher]], by [[silverxpenguin|silverxpenguin]]

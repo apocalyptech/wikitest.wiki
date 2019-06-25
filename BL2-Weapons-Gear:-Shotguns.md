@@ -4,6 +4,7 @@
 
 
 - [[Accreate Shotty Boolets|Accreate Shotty Boolets]], by [[Akathris|Akathris]]
+- [[Adds Grenade Damage to Slow Hand|Adds Grenade Damage to Slow Hand]], by [[johnrr6|johnrr6]]
 - [[BFB|BFB]], by [[AxxroyTovu|AxxroyTovu]]
 - [[Beckett's' Flame Cannon|Beckett's' Flame Cannon]], by [[kunelsanders|kunelsanders]]
 - [[Broomstick|Broomstick]], by [[silverxpenguin|silverxpenguin]]
