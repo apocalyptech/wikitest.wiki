@@ -5,10 +5,12 @@
 
 - [[Accreate Shotty Boolets|Accreate Shotty Boolets]], by [[Akathris|Akathris]]
 - [[BFB|BFB]], by [[AxxroyTovu|AxxroyTovu]]
+- [[Beckett's' Flame Cannon|Beckett's' Flame Cannon]], by [[kunelsanders|kunelsanders]]
 - [[Broomstick|Broomstick]], by [[silverxpenguin|silverxpenguin]]
 - [[ButcherRocketJump|ButcherRocketJump]], by [[Greem|Greem]]
 - [[Capacitor|Capacitor]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Cleaver|Cleaver]], by [[Greem|Greem]]
+- [[Compensator|Compensator]], by [[kunelsanders|kunelsanders]]
 - [[FyreFeind|FyreFeind]], by [[Dashiku|Dashiku]]
 - [[Gun?|Gun?]], by [[FromDarkHell|FromDarkHell]]
 - [[HAL|HAL]], by [[00Schmidt|00Schmidt]]

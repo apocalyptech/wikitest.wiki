@@ -6,6 +6,7 @@
 - [[Krieg Legendary Torch Com|Krieg Legendary Torch Com]], by [[Forkinator|Forkinator]]
 - [[LEGENDARY CRUNCH COM|LEGENDARY CRUNCH COM]], by [[Dr Dapper|Dr Dapper]]
 - [[Legendary Banshee (Uses Kazy's skin replacer!)|Legendary Banshee (Uses Kazy's skin replacer!)]], by [[Dr Dapper|Dr Dapper]]
+- [[Legendary Duelist beta|Legendary Duelist beta]], by [[ninjahawk0824|ninjahawk0824]]
 - [[Legendary Gunner|Legendary Gunner]], by [[silverxpenguin|silverxpenguin]]
 - [[Legendary Trickster Com|Legendary Trickster Com]], by [[00Schmidt|00Schmidt]]
 - [[LegendaryBanshee|LegendaryBanshee]], by [[Greem|Greem]]

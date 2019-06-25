@@ -11,6 +11,7 @@
 - [[Dracula|Dracula]], by [[silverxpenguin|silverxpenguin]]
 - [[G18|G18]], by [[silverxpenguin|silverxpenguin]]
 - [[Gizzmo|Gizzmo]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[Hyperion Surprise|Hyperion Surprise]], by [[kunelsanders|kunelsanders]]
 - [[Jurisdiction|Jurisdiction]], by [[Dashiku|Dashiku]]
 - [[LexPrime|LexPrime]], by [[CzRSpecV|CzRSpecV]]
 - [[Locked|Locked]], by [[Dashiku|Dashiku]]
@@ -38,4 +39,5 @@
 - [[Ye Oldy Getting Around Pistol|Ye Oldy Getting Around Pistol]], by [[Dashiku|Dashiku]]
 - [[YippeeKiYay|YippeeKiYay]], by [[AngrierPat|AngrierPat]]
 - [[brokeninfinityV3|brokeninfinityV3]], by [[Greem|Greem]]
+- [[dahlmBUFF|dahlmBUFF]], by [[koreakid02|koreakid02]]
 - [[partyporter|partyporter]], by [[Ethel|Ethel]]
