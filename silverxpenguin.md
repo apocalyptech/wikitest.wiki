@@ -10,6 +10,7 @@
 - [[Agony|Agony]]
 - [[Broomstick|Broomstick]]
 - [[Cheater|Cheater]]
+- [[Chomp|Chomp]]
 - [[Dracula|Dracula]]
 - [[G18|G18]]
 - [[Kitten Buff|Kitten Buff]]

@@ -13,6 +13,7 @@
 - [[BossNova|BossNova]], by [[Checometer|Checometer]]
 - [[Buster Carbine|Buster Carbine]], by [[kunelsanders|kunelsanders]]
 - [[CONFIGURATION: SENTRY V2|CONFIGURATION: SENTRY V2]], by [[Dr Dapper|Dr Dapper]]
+- [[Chomp|Chomp]], by [[silverxpenguin|silverxpenguin]]
 - [[Cyclops (Stomper)|Cyclops (Stomper)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[DAHL-Earth Alliance|DAHL-Earth Alliance]], by [[Coleby|Coleby]]
 - [[Darwin|Darwin]], by [[Coleby|Coleby]]
