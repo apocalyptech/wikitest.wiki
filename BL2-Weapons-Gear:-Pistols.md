@@ -29,6 +29,7 @@
 - [[PistolsRedoneV1|PistolsRedoneV1]], by [[FabledSaiko|FabledSaiko]]
 - [[PocketKnife|PocketKnife]], by [[Dave|Dave]]
 - [[PocketVacuum|PocketVacuum]], by [[Dave|Dave]]
+- [[Powerhouse|Powerhouse]], by [[Juso|Juso]]
 - [[Rib Tycoon|Rib Tycoon]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Rose|Rose]], by [[CzRSpecV|CzRSpecV]]
 - [[Salt Cannon|Salt Cannon]], by [[vWolvenn|vWolvenn]]

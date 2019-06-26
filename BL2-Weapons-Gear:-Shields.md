@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Aid Station|Aid Station]], by [[Kazy|Kazy]]
 - [[Boss Rush|Boss Rush]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[CandyBag|CandyBag]], by [[AngrierPat|AngrierPat]]
 - [[Divergence (1340 Shield Replacer)|Divergence (1340 Shield Replacer)]], by [[Freya|Freya]]
@@ -15,8 +16,11 @@
 - [[ModPack|ModPack]], by [[AngrierPat|AngrierPat]]
 - [[OPSham|OPSham]], by [[Greem|Greem]]
 - [[Pocket Money|Pocket Money]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[Steel Meridian|Steel Meridian]], by [[Kazy|Kazy]]
 - [[Super Movesâ¢|Super Movesâ¢]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[The Cocky Hare|The Cocky Hare]], by [[Kazy|Kazy]]
 - [[WTF 2 Supplydrop|WTF 2 Supplydrop]], by [[Ethel|Ethel]]
+- [[White Wedding - Legendary Absorb Shield|White Wedding - Legendary Absorb Shield]], by [[Kazy|Kazy]]
 - [[Zero Capacity Manly Man Shield|Zero Capacity Manly Man Shield]], by [[Coleby|Coleby]]
 - [[all shield parts|all shield parts]], by [[Ethel|Ethel]]
 - [[shoot_me_|shoot_me_]], by [[Exotek|Exotek]]
