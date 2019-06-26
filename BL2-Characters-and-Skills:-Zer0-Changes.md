@@ -4,7 +4,9 @@
 
 
 - [[B0re Shield Bypass|B0re Shield Bypass]], by [[Coleby|Coleby]]
+- [[DeathBlossom +|DeathBlossom +]], by [[Hemaxhu|Hemaxhu]]
 - [[Longer Decepti0n Duration|Longer Decepti0n Duration]], by [[Coleby|Coleby]]
+- [[ManyMustFall +|ManyMustFall +]], by [[Hemaxhu|Hemaxhu]]
 - [[SingularityUnforeseen|SingularityUnforeseen]], by [[EmpireScum|EmpireScum]]
 - [[SlagUnforseen|SlagUnforseen]], by [[soze|soze]]
 - [[Swap Backstab and LikeTheWind|Swap Backstab and LikeTheWind]], by [[Checometer|Checometer]]

@@ -20,6 +20,7 @@
 - [[Norfleet Retex|Norfleet Retex]], by [[00Schmidt|00Schmidt]]
 - [[Patriotic Patriot|Patriotic Patriot]], by [[WarMocK|WarMocK]]
 - [[PimpedPimp|PimpedPimp]], by [[WarMocK|WarMocK]]
+- [[RARITYCHANGES|RARITYCHANGES]], by [[HolyHades|HolyHades]]
 - [[Rarity Frick|Rarity Frick]], by [[Facade|Facade]]
 - [[Rarity Level Color|Rarity Level Color]], by [[pyromaniac420710|pyromaniac420710]]
 - [[Sand Hawk|Sand Hawk]], by [[Greem|Greem]]

@@ -13,6 +13,7 @@
 - [[BL2 No Wasted COMs|BL2 No Wasted COMs]], by [[Apocalyptech|Apocalyptech]]
 - [[EveryLoot|EveryLoot]], by [[FromDarkHell|FromDarkHell]]
 - [[Gemstones Gone Wild|Gemstones Gone Wild]], by [[Ethel|Ethel]]
+- [[More Legendary Drops (x3)|More Legendary Drops (x3)]], by [[Hemaxhu|Hemaxhu]]
 - [[SeperatePearlsAndECHOS|SeperatePearlsAndECHOS]], by [[Darkdemon8910|Darkdemon8910]]
 - [[Slayer COMs Compatibility|Slayer COMs Compatibility]], by [[EchoingZen|EchoingZen]]
 - [[UVHM2ComsWorldDrop|UVHM2ComsWorldDrop]], by [[Darkdemon8910|Darkdemon8910]]

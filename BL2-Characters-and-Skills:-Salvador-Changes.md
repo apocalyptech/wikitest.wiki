@@ -3,7 +3,9 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[ComeAtMeBro +|ComeAtMeBro +]], by [[Hemaxhu|Hemaxhu]]
 - [[Filled to the Brim|Filled to the Brim]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[FistFulOfHurt +|FistFulOfHurt +]], by [[Hemaxhu|Hemaxhu]]
 - [[GUNZERKING FOREVERRR AND EVERRR!!|GUNZERKING FOREVERRR AND EVERRR!!]], by [[Akathris|Akathris]]
 - [[Gunless Gunzerk|Gunless Gunzerk]], by [[FromDarkHell|FromDarkHell]]
 - [[Sal Less Annoying Screaming|Sal Less Annoying Screaming]], by [[soze|soze]]

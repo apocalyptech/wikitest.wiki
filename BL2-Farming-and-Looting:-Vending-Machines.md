@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Better Vendors|Better Vendors]], by [[Hemaxhu|Hemaxhu]]
 - [[Cheaper Black Market|Cheaper Black Market]], by [[Coleby|Coleby]]
 - [[Cobra in Torgue Machine|Cobra in Torgue Machine]], by [[Alex|Alex]]
 - [[EZAmmoVendors|EZAmmoVendors]], by [[Ethel|Ethel]]

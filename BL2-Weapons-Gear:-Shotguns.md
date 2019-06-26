@@ -15,6 +15,7 @@
 - [[Cleaver|Cleaver]], by [[Greem|Greem]]
 - [[Compensator|Compensator]], by [[kunelsanders|kunelsanders]]
 - [[FyreFeind|FyreFeind]], by [[Dashiku|Dashiku]]
+- <a href="Grenade Launcher &amp; Kerblaster">Grenade Launcher & Kerblaster</a>, by [[Hemaxhu|Hemaxhu]]
 - [[Gun?|Gun?]], by [[FromDarkHell|FromDarkHell]]
 - [[HAL|HAL]], by [[00Schmidt|00Schmidt]]
 - [[HeartStopper|HeartStopper]], by [[AngrierPat|AngrierPat]]

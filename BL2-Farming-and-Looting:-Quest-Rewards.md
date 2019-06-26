@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Better Quests|Better Quests]], by [[Hemaxhu|Hemaxhu]]
 - [[Double Quests Rewards Redux v1.0.7|Double Quests Rewards Redux v1.0.7]], by [[Astor|Astor]]
 - [[Dr Zed E-Tech Geek|Dr Zed E-Tech Geek]], by [[Astor|Astor]]
 - [[Moxxi Battle Arena Sponsored v1.0.2|Moxxi Battle Arena Sponsored v1.0.2]], by [[Astor|Astor]]

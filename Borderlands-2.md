@@ -54,6 +54,7 @@ Categories:
   - [[Particles|BL2 Audio and Visual: Particles]]
   - [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
   - [[Character Visuals|BL2 Audio and Visual: Character Visuals]]
+  - [[Enemy Visuals|BL2 Audio and Visual: Enemy Visuals]]
   - [[Audio Changes|BL2 Audio and Visual: Audio Changes]]
   - [[Text Changes|BL2 Audio and Visual: Text Changes]]
 - Quality of Life

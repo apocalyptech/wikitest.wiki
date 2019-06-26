@@ -4,7 +4,10 @@
 
 
 - [[BL2 Cold Dead Hands|BL2 Cold Dead Hands]], by [[Apocalyptech|Apocalyptech]]
+- [[Better Enemy Shields [FilterTool]|Better Enemy Shields [FilterTool]]], by [[Hemaxhu|Hemaxhu]]
 - [[Guaranteed Varkid Evolution|Guaranteed Varkid Evolution]], by [[Apocalyptech|Apocalyptech]]
+- [[Kill3R J3NKN5 MK|Kill3R J3NKN5 MK]], by [[Hemaxhu|Hemaxhu]]
+- [[L00T L0AD3R|L00T L0AD3R]], by [[Hemaxhu|Hemaxhu]]
 - [[Saturn Crit spots|Saturn Crit spots]], by [[Ethel|Ethel]]
 - [[Stalkers Use Shields|Stalkers Use Shields]], by [[Apocalyptech|Apocalyptech]]
 - [[UVHM Beefcake|UVHM Beefcake]], by [[Ethel|Ethel]]
