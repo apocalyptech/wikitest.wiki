@@ -4,6 +4,7 @@
 
 
 - [[Anemia|Anemia]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[Dyn O' mite|Dyn O' mite]], by [[WarMocK|WarMocK]]
 - [[Grenade Unlocker|Grenade Unlocker]], by [[FromDarkHell|FromDarkHell]]
 - [[Lure|Lure]], by [[FromDarkHell|FromDarkHell]]
 - [[MagicMissilePlus|MagicMissilePlus]], by [[Darkdemon8910|Darkdemon8910]]
