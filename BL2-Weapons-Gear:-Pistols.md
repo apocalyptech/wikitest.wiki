@@ -42,5 +42,6 @@
 - [[Ye Oldy Getting Around Pistol|Ye Oldy Getting Around Pistol]], by [[Dashiku|Dashiku]]
 - [[YippeeKiYay|YippeeKiYay]], by [[AngrierPat|AngrierPat]]
 - [[brokeninfinityV3|brokeninfinityV3]], by [[Greem|Greem]]
+- [[cabinet|cabinet]], by [[Zatara|Zatara]]
 - [[dahlmBUFF|dahlmBUFF]], by [[koreakid02|koreakid02]]
 - [[partyporter|partyporter]], by [[Ethel|Ethel]]
