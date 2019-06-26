@@ -14,6 +14,7 @@
 - [[FriendlyAoN|FriendlyAoN]], by [[Dave|Dave]]
 - [[GyroJetCobra|GyroJetCobra]], by [[WarMocK|WarMocK]]
 - [[HighRisk-HighReward|HighRisk-HighReward]], by [[Greem|Greem]]
+- [[Hunter|Hunter]], by [[Juso|Juso]]
 - [[Hyperion_Carnifex|Hyperion_Carnifex]], by [[Battle-Bee|Battle-Bee]]
 - [[LyudaBuff|LyudaBuff]], by [[Greem|Greem]]
 - [[MaliwanGodSnipers|MaliwanGodSnipers]], by [[Dashiku|Dashiku]]

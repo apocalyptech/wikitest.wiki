@@ -16,6 +16,7 @@
 - [[Free Raid Boss Cost|Free Raid Boss Cost]], by [[Freya|Freya]]
 - [[Global Changes|Global Changes]], by [[Checometer|Checometer]]
 - [[Hide Undiscovered Missions|Hide Undiscovered Missions]], by [[AngrierPat|AngrierPat]]
+- [[Inertia/Weapon Sway|Inertia Weapon Sway]], by [[Juso|Juso]]
 - [[Less Death Cost|Less Death Cost]], by [[AngrierPat|AngrierPat]]
 - [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]], by [[Apocalyptech|Apocalyptech]]
 - [[No Death Cost|No Death Cost]], by [[AngrierPat|AngrierPat]]
@@ -27,4 +28,5 @@
 - [[ShockinglyClear|ShockinglyClear]], by [[AngrierPat|AngrierPat]]
 - [[Shorter Fast Travel Waiting Time v1.0.0|Shorter Fast Travel Waiting Time v1.0.0]], by [[Astor|Astor]]
 - [[Throw Grenades in FFYL|Throw Grenades in FFYL]], by [[AngrierPat|AngrierPat]]
+- [[Viewmodel|Viewmodel]], by [[Juso|Juso]]
 - [[double auto pickup range|double auto pickup range]], by [[Ethel|Ethel]]
