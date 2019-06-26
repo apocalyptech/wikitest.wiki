@@ -38,6 +38,7 @@
 - [[Velocity|Velocity]], by [[Dashiku|Dashiku]]
 - [[Vladof_Revenant|Vladof_Revenant]], by [[Battle-Bee|Battle-Bee]]
 - [[Voden's Shotbow|Voden's Shotbow]], by [[kunelsanders|kunelsanders]]
+- [[Zoom|Zoom]], by [[WarMocK|WarMocK]]
 - [[birdCF|birdCF]], by [[Dave|Dave]]
 - [[birdFF|birdFF]], by [[Dave|Dave]]
 - [[lyudarename|lyudarename]], by [[Greem|Greem]]

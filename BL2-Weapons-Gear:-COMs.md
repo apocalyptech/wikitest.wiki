@@ -28,5 +28,6 @@
 - [[SalvadorChieftain|SalvadorChieftain]], by [[Zma|Zma]]
 - [[Upgrade Legendary Ranger|Upgrade Legendary Ranger]], by [[johnrr6|johnrr6]]
 - [[Upgrade Legendary Soldier|Upgrade Legendary Soldier]], by [[johnrr6|johnrr6]]
+- [[Zer0-Slayer|Zer0-Slayer]], by [[WarMocK|WarMocK]]
 - [[ZeroDeadeye|ZeroDeadeye]], by [[Zma|Zma]]
 - <a href="legendary_class_mods+_">legendary_class_mods+_</a>, by [[Exotek|Exotek]]

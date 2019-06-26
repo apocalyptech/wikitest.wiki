@@ -9,6 +9,7 @@
 - [[Ajax Ogre|Ajax Ogre]], by [[Alex|Alex]]
 - [[Avelyn|Avelyn]], by [[Dashiku|Dashiku]]
 - [[Battlefront|Battlefront]], by [[Dashiku|Dashiku]]
+- [[Black Widow|Black Widow]], by [[WarMocK|WarMocK]]
 - [[Boom Puppy Buff|Boom Puppy Buff]], by [[johnrr6|johnrr6]]
 - [[BossNova|BossNova]], by [[Checometer|Checometer]]
 - [[Buster Carbine|Buster Carbine]], by [[kunelsanders|kunelsanders]]
