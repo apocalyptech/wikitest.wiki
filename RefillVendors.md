@@ -1,0 +1,37 @@
+# RefillVendors
+
+**Author:** [[Jim Raven|Jim Raven]]
+
+**Last Updated:** July 28, 2017
+
+**In Categories:** [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Jim%20Raven/Refill%20Vendors">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Jim%20Raven/Refill%20Vendors">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
+
+A mod that makes the ammo vendor Refill your ammo on Purchase. For example if you are playing a grenade axton build with 20/20 grenades
+and you reach 0/20 instead of having to buy grenades 7 times you only buy once to get back full. Customaziable. Install with filter tool unless you you know how to merge hotfixes yourself
+Compatible with #MakeVendorsGreatAgain2017
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Jim%20Raven/Readme.md)

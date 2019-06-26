@@ -8,6 +8,7 @@
 - [[All Enemies Respawn|All Enemies Respawn]], by [[Hal|Hal]]
 - [[Changeable Peak|Changeable Peak]], by [[FromDarkHell|FromDarkHell]]
 - [[Enemy / Object Derandomizer|Enemy   Object Derandomizer]], by [[FromDarkHell|FromDarkHell]]
+- [[FarmFest|FarmFest]], by [[Jim Raven|Jim Raven]]
 - [[Guaranteed Omnd-Omnd-Ohk|Guaranteed Omnd-Omnd-Ohk]], by [[Apocalyptech|Apocalyptech]]
 - [[Guaranteed Pimon|Guaranteed Pimon]], by [[FromDarkHell|FromDarkHell]]
 - [[Guaranteed Varkid Evolution|Guaranteed Varkid Evolution]], by [[Apocalyptech|Apocalyptech]]
@@ -18,4 +19,5 @@
 - [[More Muscles|More Muscles]], by [[Apocalyptech|Apocalyptech]]
 - [[More Rare Midgets|More Rare Midgets]], by [[Hemaxhu|Hemaxhu]]
 - [[No Haderax Despawn|No Haderax Despawn]], by [[apple1417|apple1417]]
+- [[RevertFarmFest|RevertFarmFest]], by [[Jim Raven|Jim Raven]]
 - [[World Spawn Loot Midgets|World Spawn Loot Midgets]], by [[Hemaxhu|Hemaxhu]]

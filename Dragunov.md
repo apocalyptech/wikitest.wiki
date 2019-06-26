@@ -1,0 +1,53 @@
+# Dragunov
+
+**Author:** [[HolyHades|HolyHades]]
+
+**Last Updated:** November 02, 2017
+
+**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/HolyHades/Real%20Life%20Guns/Dragunov">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/HolyHades/Real%20Life%20Guns/Dragunov">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    DRAGUNOV - HAWK EYE OVERHAUL
+    
+    by HolyHades
+    
+    DESCRIPTION:
+    
+    Replaces the Hawk Eye
+    
+    Buffed Damage
+    
+    Critical Hits will one-shot everything
+    
+    Nerfed Fire Rate
+    
+    100% Accuracy
+    
+    Gibbed Code: BL2(hwAAAADlSgSEiAMJBwGFgoJZAJMK0gVMBZj//2Rg/v+jgnQEcwry)
+    
+    CODE
+    
+    Weapon Title and Description

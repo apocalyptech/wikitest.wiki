@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Ammo Regen Accessories|Ammo Regen Accessories]], by [[HolyHades|HolyHades]]
 - [[E-tech AR Buff|E-tech AR Buff]], by [[Edvartsen|Edvartsen]]
 - [[GunUnlocker|GunUnlocker]], by [[FromDarkHell|FromDarkHell]]
 - [[More Ammo|More Ammo]], by [[Coleby|Coleby]]

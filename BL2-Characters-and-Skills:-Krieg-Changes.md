@@ -11,6 +11,7 @@
 - [[STV no self hit|STV no self hit]], by [[Ethel|Ethel]]
 - [[SilenceTheVoices +|SilenceTheVoices +]], by [[Hemaxhu|Hemaxhu]]
 - [[Slag Fiend|Slag Fiend]], by [[expletivedeleted|expletivedeleted]]
+- [[Slag Hellfire Halitosis|Slag Hellfire Halitosis]], by [[Jim Raven|Jim Raven]]
 - [[SlagHalitosis|SlagHalitosis]], by [[soze|soze]]
 - [[StVBlindness|StVBlindness]], by [[soze|soze]]
 - [[ToggleKrieg|ToggleKrieg]], by [[soze|soze]]

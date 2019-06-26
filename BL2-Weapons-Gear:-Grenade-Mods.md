@@ -11,4 +11,5 @@
 - [[Moxxi's Load (Rolling Thunder Replacement)|Moxxi's Load (Rolling Thunder Replacement)]], by [[Freya|Freya]]
 - [[Nasty Surprise|Nasty Surprise]], by [[silverxpenguin|silverxpenguin]]
 - [[Rocky Pebble|Rocky Pebble]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[RubberizedRemover|RubberizedRemover]], by [[Jim Raven|Jim Raven]]
 - [[Sleech|Sleech]], by [[WarMocK|WarMocK]]
