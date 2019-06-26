@@ -9,3 +9,4 @@
 - [[I Never Square (Swear)|I Never Square (Swear)]], by [[Facade|Facade]]
 - <a href="S&amp;S AllegianceCOMs Fix">S&S AllegianceCOMs Fix</a>, by [[Elfy|Elfy]]
 - [[Text Fixes|Text Fixes]], by [[apple1417|apple1417]]
+- [[The Red Text Inconsistency Patch|The Red Text Inconsistency Patch]], by [[Kazy|Kazy]]

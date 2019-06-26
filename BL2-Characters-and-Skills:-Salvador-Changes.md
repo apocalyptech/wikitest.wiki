@@ -10,6 +10,7 @@
 - [[Gunless Gunzerk|Gunless Gunzerk]], by [[FromDarkHell|FromDarkHell]]
 - [[Sal Less Annoying Screaming|Sal Less Annoying Screaming]], by [[soze|soze]]
 - [[Sal the Invincible|Sal the Invincible]], by [[Akathris|Akathris]]
+- [[Sal's a Rightie|Sal's a Rightie]], by [[Kazy|Kazy]]
 - [[Salvador|Salvador]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[ToggleSal|ToggleSal]], by [[soze|soze]]
 - [[cleanscreens|cleanscreens]], by [[soze|soze]]

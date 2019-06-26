@@ -15,6 +15,7 @@
 - [[Godfinger Jakobs Barrel|Godfinger Jakobs Barrel]], by [[Ethel|Ethel]]
 - [[Interfacer|Interfacer]], by [[HolyHades|HolyHades]]
 - [[JakobsSkinOverhaul|JakobsSkinOverhaul]], by [[IK4MS|IK4MS]]
+- [[Legendary COM Make-Over Pack|Legendary COM Make-Over Pack]], by [[Kazy|Kazy]]
 - [[Legendary Shield Skins|Legendary Shield Skins]], by [[Kazy|Kazy]]
 - [[Moxxi Signature Classic Skin Pack v1.0.0|Moxxi Signature Classic Skin Pack v1.0.0]], by [[Astor|Astor]]
 - [[Moxxi Signature Elegance Skin Pack v1.0.0|Moxxi Signature Elegance Skin Pack v1.0.0]], by [[Astor|Astor]]

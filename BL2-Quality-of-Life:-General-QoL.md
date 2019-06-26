@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Armored Deathtrap|Armored Deathtrap]], by [[Kazy|Kazy]]
 - [[BL2 Container TimeSaver XL|BL2 Container TimeSaver XL]], by [[Apocalyptech|Apocalyptech]]
 - [[Character Commands|Character Commands]], by [[AngrierPat|AngrierPat]]
 - [[Configurable Catch-A-Ride|Configurable Catch-A-Ride]], by [[Apocalyptech|Apocalyptech]]
@@ -22,6 +23,7 @@
 - [[No Death Cost|No Death Cost]], by [[AngrierPat|AngrierPat]]
 - [[No Respec Cost|No Respec Cost]], by [[AngrierPat|AngrierPat]]
 - [[No Self Damage|No Self Damage]], by [[AngrierPat|AngrierPat]]
+- [[Not as Bane-ful|Not as Bane-ful]], by [[Kazy|Kazy]]
 - [[Quicker Shop Resets|Quicker Shop Resets]], by [[AngrierPat|AngrierPat]]
 - [[Rendered Cutscene Disabler|Rendered Cutscene Disabler]], by [[FromDarkHell|FromDarkHell]]
 - [[Shock and AUGH|Shock and AUGH]], by [[AngrierPat|AngrierPat]]
@@ -30,3 +32,4 @@
 - [[Throw Grenades in FFYL|Throw Grenades in FFYL]], by [[AngrierPat|AngrierPat]]
 - [[Viewmodel|Viewmodel]], by [[Juso|Juso]]
 - [[double auto pickup range|double auto pickup range]], by [[Ethel|Ethel]]
+- [[slipless_crit|slipless_crit]], by [[Kazy|Kazy]]

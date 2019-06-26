@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Customization COMs|Customization COMs]], by [[Kazy|Kazy]]
 - [[Item Level Uncapper|Item Level Uncapper]], by [[apple1417|apple1417]]
 - [[SKINSHIELD_-ABSORPTION|SKINSHIELD_-ABSORPTION]], by [[Exotek|Exotek]]
 - [[SKINSHIELD_-ADAPTIVE_(CHIMERA)|SKINSHIELD_-ADAPTIVE_(CHIMERA)]], by [[Exotek|Exotek]]
