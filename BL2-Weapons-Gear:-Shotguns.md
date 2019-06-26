@@ -51,5 +51,8 @@
 - [[The Fat Bitch|The Fat Bitch]], by [[00Schmidt|00Schmidt]]
 - [[The Steel Meridian's Hekk-of-a Bundle|The Steel Meridian's Hekk-of-a Bundle]], by [[Kazy|Kazy]]
 - [[TigrisPrime|TigrisPrime]], by [[CzRSpecV|CzRSpecV]]
+- [[TwisterCorrosive|TwisterCorrosive]], by [[KuroPanther_M|KuroPanther_M]]
+- [[TwisterFire|TwisterFire]], by [[KuroPanther_M|KuroPanther_M]]
+- [[TwisterSlag|TwisterSlag]], by [[KuroPanther_M|KuroPanther_M]]
 - [[Weapon X (Triqueta)|Weapon X (Triqueta)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[rocketjump|rocketjump]], by [[00Schmidt|00Schmidt]]

@@ -4,6 +4,7 @@
 
 
 - [[Armored Deathtrap|Armored Deathtrap]], by [[Kazy|Kazy]]
+- [[BBBBAutoPickUp|BBBBAutoPickUp]], by [[KuroPanther_M|KuroPanther_M]]
 - [[BL2 Container TimeSaver XL|BL2 Container TimeSaver XL]], by [[Apocalyptech|Apocalyptech]]
 - [[Character Commands|Character Commands]], by [[AngrierPat|AngrierPat]]
 - [[Configurable Catch-A-Ride|Configurable Catch-A-Ride]], by [[Apocalyptech|Apocalyptech]]
@@ -29,6 +30,7 @@
 - [[Shock and AUGH|Shock and AUGH]], by [[AngrierPat|AngrierPat]]
 - [[ShockinglyClear|ShockinglyClear]], by [[AngrierPat|AngrierPat]]
 - [[Shorter Fast Travel Waiting Time v1.0.0|Shorter Fast Travel Waiting Time v1.0.0]], by [[Astor|Astor]]
+- [[Swordsplosion Fix|Swordsplosion Fix]], by [[Kieitrio|Kieitrio]]
 - [[Throw Grenades in FFYL|Throw Grenades in FFYL]], by [[AngrierPat|AngrierPat]]
 - [[Viewmodel|Viewmodel]], by [[Juso|Juso]]
 - [[double auto pickup range|double auto pickup range]], by [[Ethel|Ethel]]

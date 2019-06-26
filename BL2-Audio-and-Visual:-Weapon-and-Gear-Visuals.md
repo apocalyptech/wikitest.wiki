@@ -13,6 +13,7 @@
 - [[FOTFSkin|FOTFSkin]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[GalvanizingGemstones-v1-2-1|GalvanizingGemstones-v1-2-1]], by [[Battle-Bee|Battle-Bee]]
 - [[Godfinger Jakobs Barrel|Godfinger Jakobs Barrel]], by [[Ethel|Ethel]]
+- [[Grog Nozzle|Grog Nozzle]], by [[Kieitrio|Kieitrio]]
 - [[Interfacer|Interfacer]], by [[HolyHades|HolyHades]]
 - [[JakobsSkinOverhaul|JakobsSkinOverhaul]], by [[IK4MS|IK4MS]]
 - [[Legendary COM Make-Over Pack|Legendary COM Make-Over Pack]], by [[Kazy|Kazy]]

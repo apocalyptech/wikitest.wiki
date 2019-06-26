@@ -19,6 +19,7 @@
 - [[LegendaryGrenadier|LegendaryGrenadier]], by [[Dashiku|Dashiku]]
 - [[LegendaryGunslinger|LegendaryGunslinger]], by [[Dashiku|Dashiku]]
 - [[LegendaryMaya|LegendaryMaya]], by [[Greem|Greem]]
+- [[LegendaryMonk|LegendaryMonk]], by [[Kieitrio|Kieitrio]]
 - [[LegendaryNinja|LegendaryNinja]], by [[Dashiku|Dashiku]]
 - [[LegendaryQuickscoper|LegendaryQuickscoper]], by [[Dashiku|Dashiku]]
 - [[LegendaryRaider|LegendaryRaider]], by [[Greem|Greem]]

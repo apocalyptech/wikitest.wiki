@@ -4,6 +4,7 @@
 
 
 - [[Aid Station|Aid Station]], by [[Kazy|Kazy]]
+- [[BBBBAutoPickUp|BBBBAutoPickUp]], by [[KuroPanther_M|KuroPanther_M]]
 - [[Boss Rush|Boss Rush]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[CandyBag|CandyBag]], by [[AngrierPat|AngrierPat]]
 - [[Divergence (1340 Shield Replacer)|Divergence (1340 Shield Replacer)]], by [[Freya|Freya]]
