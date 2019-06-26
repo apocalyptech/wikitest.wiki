@@ -18,6 +18,7 @@
 - [[Master|Master]], by [[Zma|Zma]]
 - [[Mod|Mod]], by [[Greem|Greem]]
 - [[Obsidiano|Obsidiano]], by [[koreakid02|koreakid02]]
+- [[Oneshot|Oneshot]], by [[Yhorm|Yhorm]]
 - [[Perforator|Perforator]], by [[Dalekin31|Dalekin31]]
 - [[Post Scriptum|Post Scriptum]], by [[soze|soze]]
 - [[Ranger|Ranger]], by [[CzRSpecV|CzRSpecV]]

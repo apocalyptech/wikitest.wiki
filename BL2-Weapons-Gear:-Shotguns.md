@@ -5,10 +5,12 @@
 
 - [[Accreate Shotty Boolets|Accreate Shotty Boolets]], by [[Akathris|Akathris]]
 - [[Adds Grenade Damage to Slow Hand|Adds Grenade Damage to Slow Hand]], by [[johnrr6|johnrr6]]
+- [[Amaterasu|Amaterasu]], by [[Yhorm|Yhorm]]
 - [[BFB|BFB]], by [[AxxroyTovu|AxxroyTovu]]
 - [[Beckett's' Flame Cannon|Beckett's' Flame Cannon]], by [[kunelsanders|kunelsanders]]
 - [[Broomstick|Broomstick]], by [[silverxpenguin|silverxpenguin]]
 - [[ButcherRocketJump|ButcherRocketJump]], by [[Greem|Greem]]
+- [[CLFAC|CLFAC]], by [[Yaksher|Yaksher]]
 - [[Capacitor|Capacitor]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Cleaver|Cleaver]], by [[Greem|Greem]]
 - [[Compensator|Compensator]], by [[kunelsanders|kunelsanders]]
