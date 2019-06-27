@@ -10,6 +10,7 @@
 - [[SingularityUnforeseen|SingularityUnforeseen]], by [[EmpireScum|EmpireScum]]
 - [[SlagUnforseen|SlagUnforseen]], by [[soze|soze]]
 - [[Swap Backstab and LikeTheWind|Swap Backstab and LikeTheWind]], by [[Checometer|Checometer]]
+- [[THE Skill|THE Skill]], by [[mopioid|mopioid]]
 - [[ToggleZero|ToggleZero]], by [[soze|soze]]
 - [[Zer0 Rework|Zer0 Rework]], by [[Freya|Freya]]
 - [[Zero|Zero]], by [[soze|soze]]

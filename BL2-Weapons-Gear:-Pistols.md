@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[88_Fragnum|88_Fragnum]], by [[Natsu235|Natsu235]]
 - [[Adds Grenade Damage to Lil Evie|Adds Grenade Damage to Lil Evie]], by [[johnrr6|johnrr6]]
 - [[Adrenaline Rush|Adrenaline Rush]], by [[Dr Dapper|Dr Dapper]]
 - [[Anaconda|Anaconda]], by [[Kazy|Kazy]]
@@ -45,6 +46,7 @@
 - [[PocketVacuum|PocketVacuum]], by [[Dave|Dave]]
 - [[Powerhouse|Powerhouse]], by [[Juso|Juso]]
 - [[Predator|Predator]], by [[Kazy|Kazy]]
+- [[Probe|Probe]], by [[Natsu235|Natsu235]]
 - [[Protagonist - Very Rare Hyperion Pistol|Protagonist - Very Rare Hyperion Pistol]], by [[Kazy|Kazy]]
 - [[Rib Tycoon|Rib Tycoon]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Rose|Rose]], by [[CzRSpecV|CzRSpecV]]
@@ -76,4 +78,5 @@
 - [[cabinet|cabinet]], by [[Zatara|Zatara]]
 - [[dahlmBUFF|dahlmBUFF]], by [[koreakid02|koreakid02]]
 - [[eTech Infinity|eTech Infinity]], by [[Kazy|Kazy]]
+- [[lAy'Sr|lAy'Sr]], by [[Mintbloke|Mintbloke]]
 - [[partyporter|partyporter]], by [[Ethel|Ethel]]

@@ -8,5 +8,6 @@
 - [[Borderlands HUD Shifter|Borderlands HUD Shifter]], by [[FromDarkHell|FromDarkHell]]
 - [[CatapultFirst|CatapultFirst]], by [[FromDarkHell|FromDarkHell]]
 - [[Grenade Status Chance Displayer|Grenade Status Chance Displayer]], by [[apple1417|apple1417]]
+- [[HUD|HUD]], by [[Naarin|Naarin]]
 - [[Item Part Notifier|Item Part Notifier]], by [[FromDarkHell|FromDarkHell]]
 - [[fuckreloadmessages|fuckreloadmessages]], by [[soze|soze]]

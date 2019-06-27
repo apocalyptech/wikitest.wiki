@@ -1,6 +1,6 @@
-# ReK'r
+# Rekr
 
-**Author:** [[mintbloke|mintbloke]]
+**Author:** [[Mintbloke|Mintbloke]]
 
 **Last Updated:** August 04, 2017
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/mintbloke/ReK%27r">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Mintbloke/Rekr">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/mintbloke/ReK%27r">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Mintbloke/Rekr">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>

@@ -38,7 +38,7 @@
 - [[Railgun|Railgun]], by [[Kieitrio|Kieitrio]]
 - [[Railgunfix|Railgunfix]], by [[IK4MS|IK4MS]]
 - [[Ranger|Ranger]], by [[CzRSpecV|CzRSpecV]]
-- [[ReK'r|ReK'r]], by [[mintbloke|mintbloke]]
+- [[Rekr|Rekr]], by [[Mintbloke|Mintbloke]]
 - [[Revelation |Revelation ]], by [[silverxpenguin|silverxpenguin]]
 - [[SemiAutoDahlSnipers|SemiAutoDahlSnipers]], by [[Edvartsen|Edvartsen]]
 - [[Silent Morningstar Mod 1.3|Silent Morningstar Mod 1.3]], by [[LollosaurusRex|LollosaurusRex]]

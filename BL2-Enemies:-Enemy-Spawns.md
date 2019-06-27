@@ -13,6 +13,7 @@
 - [[Guaranteed Omnd-Omnd-Ohk|Guaranteed Omnd-Omnd-Ohk]], by [[Apocalyptech|Apocalyptech]]
 - [[Guaranteed Pimon|Guaranteed Pimon]], by [[FromDarkHell|FromDarkHell]]
 - [[Guaranteed Varkid Evolution|Guaranteed Varkid Evolution]], by [[Apocalyptech|Apocalyptech]]
+- [[Loot Midget World|Loot Midget World]], by [[mopioid|mopioid]]
 - [[More Animals On Pandora|More Animals On Pandora]], by [[Hemaxhu|Hemaxhu]]
 - [[More Chubbies|More Chubbies]], by [[Hemaxhu|Hemaxhu]]
 - [[More Loaders On Pandora 2|More Loaders On Pandora 2]], by [[Hemaxhu|Hemaxhu]]

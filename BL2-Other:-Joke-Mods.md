@@ -8,6 +8,7 @@
 - [[Baiterlands|Baiterlands]], by [[Facade|Facade]]
 - [[Barrels 2 Vending machines|Barrels 2 Vending machines]], by [[Ethel|Ethel]]
 - [[BigLands|BigLands]], by [[FromDarkHell|FromDarkHell]]
+- [[Booperlands|Booperlands]], by [[mopioid|mopioid]]
 - [[GiantLands|GiantLands]], by [[Hemaxhu|Hemaxhu]]
 - [[INFINITY MASS DROP|INFINITY MASS DROP]], by [[Apocalyptech|Apocalyptech]]
 - [[Jagermeister|Jagermeister]], by [[dagossj999|dagossj999]]

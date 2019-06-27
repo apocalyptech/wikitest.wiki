@@ -4,6 +4,7 @@
 
 
 - [[Aid Station|Aid Station]], by [[Kazy|Kazy]]
+- [[Antagonist_Slag_Icon|Antagonist_Slag_Icon]], by [[Natsu235|Natsu235]]
 - [[BBBBAutoPickUp|BBBBAutoPickUp]], by [[KuroPanther_M|KuroPanther_M]]
 - [[Boss Rush|Boss Rush]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[CandyBag|CandyBag]], by [[AngrierPat|AngrierPat]]

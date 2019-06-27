@@ -17,6 +17,7 @@
 - [[Myelin Change|Myelin Change]], by [[AngrierPat|AngrierPat]]
 - [[Potent as a Pony Change|Potent as a Pony Change]], by [[AngrierPat|AngrierPat]]
 - [[RationalSMASHer|RationalSMASHer]], by [[AngrierPat|AngrierPat]]
+- [[Rationaliest Anarchist|Rationaliest Anarchist]], by [[mopioid|mopioid]]
 - [[Roboteers Boost Deathtrap|Roboteers Boost Deathtrap]], by [[Kazy|Kazy]]
 - [[Shock Storm Change|Shock Storm Change]], by [[AngrierPat|AngrierPat]]
 - [[Slag Make it Sparkle|Slag Make it Sparkle]], by [[AngrierPat|AngrierPat]]

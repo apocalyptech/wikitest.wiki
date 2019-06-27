@@ -4,7 +4,7 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **June 27, 2019 02:50 AM +0000 (UTC)**
+this site was: **June 27, 2019 03:10 AM +0000 (UTC)**
 
 # Errors
 
@@ -17,3 +17,4 @@ this site was: **June 27, 2019 02:50 AM +0000 (UTC)**
 - ERROR: Borderlands 2 mods/LightChaosman/Game overhauls/ChaoticTeams v2.0.txt has the same name as an already-created mod
 - ERROR: Borderlands 2 mods/Malafolf Mom/Executioner.txt has the same name as an already-created mod
 - ERROR: Borderlands 2 mods/MagicGonads/Gundropper_BrokeScale.txt has the same name as an already-created mod
+- ERROR: Borderlands 2 mods/NB55NB/Hyperion Shotgun Overhaul (Vladof Style) V1.1 includes Uniques has the same name as an already-created mod

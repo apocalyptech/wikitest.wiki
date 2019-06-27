@@ -5,9 +5,12 @@
 
 - [[AGLLoader|AGLLoader]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Atlas AllegianceCOMs Fix|Atlas AllegianceCOMs Fix]], by [[Elfy|Elfy]]
+- [[Booperlands|Booperlands]], by [[mopioid|mopioid]]
+- [[Crossfire_Fuse_Time|Crossfire_Fuse_Time]], by [[Natsu235|Natsu235]]
 - [[DoT Presentation Renames|DoT Presentation Renames]], by [[Freya|Freya]]
 - [[Enemy name fixer|Enemy name fixer]], by [[LightChaosman|LightChaosman]]
 - [[I Never Square (Swear)|I Never Square (Swear)]], by [[Facade|Facade]]
 - <a href="S&amp;S AllegianceCOMs Fix">S&S AllegianceCOMs Fix</a>, by [[Elfy|Elfy]]
 - [[Text Fixes|Text Fixes]], by [[apple1417|apple1417]]
 - [[The Red Text Inconsistency Patch|The Red Text Inconsistency Patch]], by [[Kazy|Kazy]]
+- [[Yellow_Jacket_Red_Text_[FR]|Yellow_Jacket_Red_Text_[FR]]], by [[Natsu235|Natsu235]]

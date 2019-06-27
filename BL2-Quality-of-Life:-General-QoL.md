@@ -5,8 +5,10 @@
 
 - [[Armored Deathtrap|Armored Deathtrap]], by [[Kazy|Kazy]]
 - [[BBBBAutoPickUp|BBBBAutoPickUp]], by [[KuroPanther_M|KuroPanther_M]]
+- [[BL1_Boundary_Turrets|BL1_Boundary_Turrets]], by [[Natsu235|Natsu235]]
 - [[BL2 Container TimeSaver XL|BL2 Container TimeSaver XL]], by [[Apocalyptech|Apocalyptech]]
 - [[Character Commands|Character Commands]], by [[AngrierPat|AngrierPat]]
+- [[Colored_Fibber_Barrels|Colored_Fibber_Barrels]], by [[Natsu235|Natsu235]]
 - [[Configurable Catch-A-Ride|Configurable Catch-A-Ride]], by [[Apocalyptech|Apocalyptech]]
 - [[Configurable Vehicles|Configurable Vehicles]], by [[FromDarkHell|FromDarkHell]]
 - [[DexiEridiumFix|DexiEridiumFix]], by [[FromDarkHell|FromDarkHell]]
@@ -20,6 +22,7 @@
 - [[Global Changes|Global Changes]], by [[Checometer|Checometer]]
 - [[Hide Undiscovered Missions|Hide Undiscovered Missions]], by [[AngrierPat|AngrierPat]]
 - [[Inertia/Weapon Sway|Inertia Weapon Sway]], by [[Juso|Juso]]
+- [[Keyboard_Commands|Keyboard_Commands]], by [[Natsu235|Natsu235]]
 - [[Less Death Cost|Less Death Cost]], by [[AngrierPat|AngrierPat]]
 - [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]], by [[Apocalyptech|Apocalyptech]]
 - [[No Death Cost|No Death Cost]], by [[AngrierPat|AngrierPat]]

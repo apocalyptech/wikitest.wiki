@@ -10,6 +10,7 @@
 - [[BUG ZAPPER|BUG ZAPPER]], by [[Dr Dapper|Dr Dapper]]
 - [[BabyMakerSpam|BabyMakerSpam]], by [[Greem|Greem]]
 - [[Backdraft|Backdraft]], by [[Kazy|Kazy]]
+- <a href="Bad_&amp;_Good_Touch_Rarity">Bad_&_Good_Touch_Rarity</a>, by [[Natsu235|Natsu235]]
 - [[BitchSlayer9000|BitchSlayer9000]], by [[Greem|Greem]]
 - [[Bloodwing|Bloodwing]], by [[CzRSpecV|CzRSpecV]]
 - [[Bone Shredder - Very Rare Tediore SMG|Bone Shredder - Very Rare Tediore SMG]], by [[Kazy|Kazy]]

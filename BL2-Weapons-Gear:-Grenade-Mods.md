@@ -4,6 +4,7 @@
 
 
 - [[Anemia|Anemia]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[Bandit_Nasty_Surprise|Bandit_Nasty_Surprise]], by [[Natsu235|Natsu235]]
 - [[Dyn O' mite|Dyn O' mite]], by [[WarMocK|WarMocK]]
 - [[Grenade Unlocker|Grenade Unlocker]], by [[FromDarkHell|FromDarkHell]]
 - [[Lure|Lure]], by [[FromDarkHell|FromDarkHell]]

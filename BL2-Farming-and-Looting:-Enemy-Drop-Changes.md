@@ -10,4 +10,5 @@
 - [[Fire Bee With Them|Fire Bee With Them]], by [[AngrierPat|AngrierPat]]
 - [[Rott for Me|Rott for Me]], by [[AngrierPat|AngrierPat]]
 - [[Seraphs Outside UVHM|Seraphs Outside UVHM]], by [[Ethel|Ethel]]
+- [[TurgeOgre|TurgeOgre]], by [[MrSpeedRunner1|MrSpeedRunner1]]
 - [[Unique Vendor|Unique Vendor]], by [[Ethel|Ethel]]

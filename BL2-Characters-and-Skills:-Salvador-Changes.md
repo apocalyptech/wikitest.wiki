@@ -14,5 +14,6 @@
 - [[Sal the Invincible|Sal the Invincible]], by [[Akathris|Akathris]]
 - [[Sal's a Rightie|Sal's a Rightie]], by [[Kazy|Kazy]]
 - [[Salvador|Salvador]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[Salvador_Lay_Waste_Skill_[EN]|Salvador_Lay_Waste_Skill_[EN]]], by [[Natsu235|Natsu235]]
 - [[ToggleSal|ToggleSal]], by [[soze|soze]]
 - [[cleanscreens|cleanscreens]], by [[soze|soze]]

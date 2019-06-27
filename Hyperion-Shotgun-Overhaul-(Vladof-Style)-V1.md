@@ -1,0 +1,40 @@
+# Hyperion Shotgun Overhaul (Vladof Style) V1
+
+**Author:** [[NB55NB|NB55NB]]
+
+**Last Updated:** April 28, 2018
+
+**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]], [[Shotguns|BL2 Weapons Gear: Shotguns]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/NB55NB/Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/NB55NB/Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    Changes Hyperion Shotguns to Vladof style shotguns
+    -DOES NOT edit any Uniques
+    -Currently the Hyperion reverse recoil is still in affect
+    -DOES change common through gemstone Hyperion shotguns
+    -Hyperion Shotguns: A 15% damage reduction, 30% clip size increase, and a 45% fire rate increase
+    
+    <Hyperion Shotguns>
+    <Common>
