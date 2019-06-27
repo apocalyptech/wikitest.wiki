@@ -43,7 +43,7 @@
 - [[Railgunfix|Railgunfix]], by [[IK4MS|IK4MS]]
 - [[Ranger|Ranger]], by [[CzRSpecV|CzRSpecV]]
 - [[Rekr|Rekr]], by [[Mintbloke|Mintbloke]]
-- [[Revelation |Revelation ]], by [[silverxpenguin|silverxpenguin]]
+- [[Revelation|Revelation]], by [[silverxpenguin|silverxpenguin]]
 - [[SemiAutoDahlSnipers|SemiAutoDahlSnipers]], by [[Edvartsen|Edvartsen]]
 - [[Silent Morningstar Mod 1.3|Silent Morningstar Mod 1.3]], by [[LollosaurusRex|LollosaurusRex]]
 - [[Sniper Acc 2 Gamble|Sniper Acc 2 Gamble]], by [[Ethel|Ethel]]

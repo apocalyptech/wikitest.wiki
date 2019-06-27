@@ -20,7 +20,7 @@
 - [[More Ammo, Bigger Bag|More Ammo, Bigger Bag]]
 - [[Nasty Surprise|Nasty Surprise]]
 - [[No Self Damage|No Self Damage]]
-- [[Revelation |Revelation ]]
+- [[Revelation|Revelation]]
 - [[Striker 2.0|Striker 2.0]]
 - [[Teelfron|Teelfron]]
 - [[Unforgiven Masher|Unforgiven Masher]]

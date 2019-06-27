@@ -1,4 +1,4 @@
-# Revelation 
+# Revelation
 
 **Author:** [[silverxpenguin|silverxpenguin]]
 

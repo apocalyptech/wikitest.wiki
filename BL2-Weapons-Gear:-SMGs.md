@@ -47,7 +47,7 @@
 - [[Plasma Caster Hyperion Finesse - Circuit Board Edition v1.0.2|Plasma Caster Hyperion Finesse - Circuit Board Edition v1.0.2]], by [[Astor|Astor]]
 - [[Plasma Caster Hyperion Finesse - Moxxi Edition v1.0.3|Plasma Caster Hyperion Finesse - Moxxi Edition v1.0.3]], by [[Astor|Astor]]
 - [[Plasma Cutter|Plasma Cutter]], by [[kunelsanders|kunelsanders]]
-- [[RIVET TRACER|RIVET TRACER]], by [[ii_HosT-_CL_-|ii_HosT-_CL_-]]
+- [[RIVET TRACER|RIVET TRACER]], by <a href="ii_HosT-_CL_-">ii_HosT-_CL_-</a>
 - [[Revamped Hellfire|Revamped Hellfire]], by [[Kieitrio|Kieitrio]]
 - [[Rigel|Rigel]], by [[Yhorm|Yhorm]]
 - [[Rigel_DahlVers|Rigel_DahlVers]], by [[Yhorm|Yhorm]]

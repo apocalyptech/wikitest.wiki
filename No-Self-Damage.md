@@ -1,17 +1,17 @@
 # No Self Damage
 
-**Author:** [[AngrierPat|AngrierPat]]
+**Author:** [[silverxpenguin|silverxpenguin]]
 
-**Last Updated:** July 13, 2017
+**Last Updated:** February 06, 2019
 
-**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]], [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]]
 
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes/No%20Self%20Damage">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/silverxpenguin/QOL/No%20Self%20Damage.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes/No%20Self%20Damage">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/silverxpenguin/QOL/No%20Self%20Damage.blcm">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -32,4 +32,11 @@
 
 
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes/rEAdmE.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/silverxpenguin/QOL/Readme)
+
+## Description (from inside mod)
+
+    As the title implies, you cannot hurt yourself.
+    I wouldn't recommend this for normal usage, but it can be nice.
+    Especially with anything that has large splash.
+    (Looking at you Norfleet, Nukem, Tunguska, Torgue Grenades)

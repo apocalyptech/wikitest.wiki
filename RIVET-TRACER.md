@@ -1,6 +1,6 @@
 # RIVET TRACER
 
-**Author:** [[ii_HosT-_CL_-|ii_HosT-_CL_-]]
+**Author:** <a href="ii_HosT-_CL_-">ii_HosT-_CL_-</a>
 
 **Last Updated:** June 11, 2019
 

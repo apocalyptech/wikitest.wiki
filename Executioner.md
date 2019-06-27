@@ -1,17 +1,17 @@
 # Executioner
 
-**Author:** [[Kazy|Kazy]]
+**Author:** [[Malafolf Mom|Malafolf Mom]]
 
-**Last Updated:** April 16, 2018
+**Last Updated:** May 04, 2017
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
 
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Mods/Gear/Weapons/Executioner.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Malafolf%20Mom/Executioner.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,9 +21,25 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Kazy/Mods/Gear/Weapons/Executioner.txt">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Malafolf%20Mom/Executioner.txt">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>
+
+## Description (from inside mod)
+
+    Executioner replacement for the Hydra
+    
+    Gun info:
+    
+    Fires explosive gyrojets
+    Massive splash radius
+    Quickened reload
+    
+    This has references, I will not state to what though. It's fairly easy to find though to be honest.
+    
+    Ammo cost tooltip still bugged, I'm not sure how to fix it
+    
+    NAME
