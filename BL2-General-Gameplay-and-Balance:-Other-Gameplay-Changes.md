@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[Better FFYL|Better FFYL]], by [[Ostrix|Ostrix]]
 - [[Candylands|Candylands]], by [[mopioid|mopioid]]
 - [[ChaoticTeams|ChaoticTeams]], by [[LightChaosman|LightChaosman]]
 - [[ChaoticTeams|ChaoticTeams]], by [[LightChaosman|LightChaosman]]
@@ -17,6 +18,7 @@
 - [[Peaceful|Peaceful]], by [[MagicGonads|MagicGonads]]
 - [[SecondWindStuff|SecondWindStuff]], by [[Hydrattler|Hydrattler]]
 - [[Simulate_More_Vault_Hunters|Simulate_More_Vault_Hunters]], by [[Naarin|Naarin]]
+- [[Skills Active In Vehicles|Skills Active In Vehicles]], by [[Ostrix|Ostrix]]
 - [[SuperAggressive|SuperAggressive]], by [[MagicGonads|MagicGonads]]
 - [[TeamBattle|TeamBattle]], by [[MagicGonads|MagicGonads]]
 - [[Unlimited Candies|Unlimited Candies]], by [[FromDarkHell|FromDarkHell]]

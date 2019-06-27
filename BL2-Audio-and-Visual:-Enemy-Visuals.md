@@ -4,4 +4,5 @@
 
 
 - [[MoreBlood|MoreBlood]], by [[Juso|Juso]]
+- [[No Blood|No Blood]], by [[Ostrix|Ostrix]]
 - [[Ragdoll Enabler for Corpses [Enables it; Selectable below]|Ragdoll Enabler for Corpses [Enables it; Selectable below]]], by [[Hemaxhu|Hemaxhu]]

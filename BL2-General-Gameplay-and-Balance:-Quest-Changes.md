@@ -5,6 +5,7 @@
 
 - [[Less Tedious Quest v1.0.0|Less Tedious Quest v1.0.0]], by [[Astor|Astor]]
 - [[Make Don't Copy That Floppy Repeatable|Make Don't Copy That Floppy Repeatable]], by [[LollosaurusRex|LollosaurusRex]]
+- [[No Blocked Missions|No Blocked Missions]], by [[Ostrix|Ostrix]]
 - [[Quest Fixes|Quest Fixes]], by [[FromDarkHell|FromDarkHell]]
 - [[RareMonsterFix|RareMonsterFix]], by [[FromDarkHell|FromDarkHell]]
 - [[Second Chances|Second Chances]], by [[Ethel|Ethel]]

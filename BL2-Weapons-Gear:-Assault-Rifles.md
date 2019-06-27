@@ -35,6 +35,7 @@
 - [[Hail_Arcless|Hail_Arcless]], by [[goldensun87|goldensun87]]
 - [[HeavyChaingun|HeavyChaingun]], by [[metalfokker|metalfokker]]
 - [[HeavyChaingunV4|HeavyChaingunV4]], by [[metalfokker|metalfokker]]
+- [[Instant Spiniguns|Instant Spiniguns]], by [[Ostrix|Ostrix]]
 - [[Interchanger|Interchanger]], by [[Dashiku|Dashiku]]
 - [[Iron Bear|Iron Bear]], by [[Dashiku|Dashiku]]
 - [[Jakobs Clockwork Rifles|Jakobs Clockwork Rifles]], by [[Coleby|Coleby]]

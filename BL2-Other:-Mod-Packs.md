@@ -4,3 +4,4 @@
 
 
 - [[Global Changes|Global Changes]], by [[Checometer|Checometer]]
+- [[Ostrix Complete Pack|Ostrix Complete Pack]], by [[Ostrix|Ostrix]]

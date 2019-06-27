@@ -47,6 +47,7 @@
 - [[Supremacy_purps|Supremacy_purps]], by [[Dave|Dave]]
 - [[Swagneto|Swagneto]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[The Diesel|The Diesel]], by [[vWolvenn|vWolvenn]]
+- [[The Longshot|The Longshot]], by [[Ostrix|Ostrix]]
 - [[Trojan|Trojan]], by [[soze|soze]]
 - [[Vacation|Vacation]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[VectisPrime|VectisPrime]], by [[CzRSpecV|CzRSpecV]]

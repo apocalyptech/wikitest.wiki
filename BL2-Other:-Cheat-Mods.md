@@ -15,5 +15,6 @@
 - [[No Respec Cost|No Respec Cost]], by [[AngrierPat|AngrierPat]]
 - [[No Self Damage|No Self Damage]], by [[silverxpenguin|silverxpenguin]]
 - [[No Self Damage|No Self Damage]], by [[AngrierPat|AngrierPat]]
+- [[Perfect Anarchy|Perfect Anarchy]], by [[Ostrix|Ostrix]]
 - [[Speedier Sandskiffs|Speedier Sandskiffs]], by [[Apocalyptech|Apocalyptech]]
 - [[TheMostOPModInExistence...|TheMostOPModInExistence...]], by [[Greem|Greem]]

@@ -10,6 +10,7 @@
 - [[LEGENDARY TEMPTRESS|LEGENDARY TEMPTRESS]], by [[Mors|Mors]]
 - [[Legendary Banshee (Uses Kazy's skin replacer!)|Legendary Banshee (Uses Kazy's skin replacer!)]], by [[Dr Dapper|Dr Dapper]]
 - [[Legendary Cat Overhaul|Legendary Cat Overhaul]], by [[HolyHades|HolyHades]]
+- [[Legendary Cataclyst|Legendary Cataclyst]], by [[Ostrix|Ostrix]]
 - [[Legendary Duelist beta|Legendary Duelist beta]], by [[ninjahawk0824|ninjahawk0824]]
 - [[Legendary Grenadier|Legendary Grenadier]], by [[johnrr6|johnrr6]]
 - [[Legendary Gunner|Legendary Gunner]], by [[silverxpenguin|silverxpenguin]]

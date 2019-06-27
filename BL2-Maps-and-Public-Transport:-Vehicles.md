@@ -8,4 +8,5 @@
 - [[Configurable Vehicles|Configurable Vehicles]], by [[FromDarkHell|FromDarkHell]]
 - [[Faster Runner MG|Faster Runner MG]], by [[soze|soze]]
 - [[More Vehicles|More Vehicles]], by [[FromDarkHell|FromDarkHell]]
+- [[Skills Active In Vehicles|Skills Active In Vehicles]], by [[Ostrix|Ostrix]]
 - [[Speedier Sandskiffs|Speedier Sandskiffs]], by [[Apocalyptech|Apocalyptech]]

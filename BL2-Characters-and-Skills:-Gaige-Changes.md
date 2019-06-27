@@ -15,6 +15,7 @@
 - [[Interspersed Outburst Buff|Interspersed Outburst Buff]], by [[AngrierPat|AngrierPat]]
 - [[Lazy Gaige Buffs|Lazy Gaige Buffs]], by [[Evanito|Evanito]]
 - [[Myelin Change|Myelin Change]], by [[AngrierPat|AngrierPat]]
+- [[Perfect Anarchy|Perfect Anarchy]], by [[Ostrix|Ostrix]]
 - [[Potent as a Pony Change|Potent as a Pony Change]], by [[AngrierPat|AngrierPat]]
 - [[RationalSMASHer|RationalSMASHer]], by [[AngrierPat|AngrierPat]]
 - [[Rationaliest Anarchist|Rationaliest Anarchist]], by [[mopioid|mopioid]]

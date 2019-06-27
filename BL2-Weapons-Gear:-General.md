@@ -5,6 +5,7 @@
 
 - [[(WIP) Common and Rare weapon overhaul|(WIP) Common and Rare weapon overhaul]], by [[NB55NB|NB55NB]]
 - [[(WIP) Unique Parts|(WIP) Unique Parts]], by [[NB55NB|NB55NB]]
+- [[Ammo Friendl-E-Techs|Ammo Friendl-E-Techs]], by [[Ostrix|Ostrix]]
 - [[Ammo Regen Accessories|Ammo Regen Accessories]], by [[HolyHades|HolyHades]]
 - [[Bayonet Enhancements V1.6 by Orudeon|Bayonet Enhancements V1.6 by Orudeon]], by [[Orudeon|Orudeon]]
 - [[E-tech AR Buff|E-tech AR Buff]], by [[Edvartsen|Edvartsen]]
