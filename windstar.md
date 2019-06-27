@@ -1,0 +1,51 @@
+# windstar
+
+**Author:** [[ozay3444|ozay3444]]
+
+**Last Updated:** August 31, 2017
+
+**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/ozay3444/windstar">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/ozay3444/windstar">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/ozay3444/%2B%2BREADME%21%2B%2B)
+
+## Description (from inside mod)
+
+    ===================================================================================================================
+    replace the Unforgiven
+    
+    the windstar
+    
+    5 burst fire laser pistol
+    
+    ***i use community patch, and if you want to play balance use it!***
+    
+    created by ozay (or oz yohay)
+    
+    ===================================================================================================================
+    skin

@@ -1,0 +1,58 @@
+# TheButterflyEffect
+
+**Author:** [[ozay3444|ozay3444]]
+
+**Last Updated:** September 20, 2017
+
+**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/ozay3444/TheButterflyEffect">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/ozay3444/TheButterflyEffect">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/ozay3444/%2B%2BREADME%21%2B%2B)
+
+## Description (from inside mod)
+
+    ===================================================================================================================
+    the butterfly effect
+    
+    replace the  Lead Storm
+    
+    braek the ConferenceCall
+    
+    very cool skin
+    
+    shots wird leser
+    
+    +damage
+    
+    +fire rate
+    
+    100% accuracy
+    
+    created by ozay (or oz yohay)
+    ===================================================================================================================
+    skin

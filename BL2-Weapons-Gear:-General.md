@@ -18,6 +18,7 @@
 - [[More Ammo|More Ammo]], by [[Coleby|Coleby]]
 - [[No More Moxxi Lifesteal v1.0|No More Moxxi Lifesteal v1.0]], by [[Akathris|Akathris]]
 - [[Non-Elemental Buff|Non-Elemental Buff]], by [[Orudeon|Orudeon]]
+- [[PartsFix|PartsFix]], by [[ozay3444|ozay3444]]
 - [[Prefix Rework V2.1a by AngrierPat|Prefix Rework V2.1a by AngrierPat]], by [[AngrierPat|AngrierPat]]
 - [[Prefix Rework V2.1a by AngrierPat|Prefix Rework V2.1a by AngrierPat]], by [[Orudeon|Orudeon]]
 - [[RarityChanges|RarityChanges]], by [[Greem|Greem]]

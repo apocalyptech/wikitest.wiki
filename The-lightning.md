@@ -1,0 +1,53 @@
+# The lightning
+
+**Author:** [[ozay3444|ozay3444]]
+
+**Last Updated:** July 16, 2017
+
+**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/ozay3444/The%20lightning">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/ozay3444/The%20lightning">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/ozay3444/%2B%2BREADME%21%2B%2B)
+
+## Description (from inside mod)
+
+    ==========================================
+    the lightning
+    
+    speed boost, jump boost, nova explosion, lightning shot, a sniper , and all in 1 shot in your magzin!
+    
+    my tactic is to jump up to the sky and shot group of enemis
+    
+    you will feel like a god
+    
+    101% FUN
+    
+    created by ozay(or oz youhay)
+    ===========================================
+    
+    parts

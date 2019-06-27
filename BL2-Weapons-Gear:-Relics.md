@@ -15,3 +15,4 @@
 - [[Profanity of the Seraphs|Profanity of the Seraphs]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Relic Overhaul V1.1b by Orudeon|Relic Overhaul V1.1b by Orudeon]], by [[Orudeon|Orudeon]]
 - [[StoneMask|StoneMask]], by [[AngrierPat|AngrierPat]]
+- [[TheTaestingRelic|TheTaestingRelic]], by [[ozay3444|ozay3444]]

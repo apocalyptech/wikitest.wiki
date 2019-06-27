@@ -4,11 +4,13 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **June 27, 2019 04:20 AM +0000 (UTC)**
+this site was: **June 27, 2019 04:30 AM +0000 (UTC)**
 
 # Errors
 
 
+- WARNING: Invalid category "gear-emperor" in Borderlands 2 mods/ozay3444/cabinet.info
+- ERROR: No categories found for Zelophehad! in Borderlands 2 mods/ozay3444/cabinet.info
 - ERROR: Borderlands 2 mods/silverxpenguin/QOL/No Self Damage.blcm has the same name as an already-created mod
 - ERROR: Borderlands 2 mods/Yaksher/Stretched Hexagon Harold has the same name as an already-created mod
 - ERROR: Borderlands 2 mods/WarMocK/Ghostrider/GhostriderBLC.txt has the same name as an already-created mod
