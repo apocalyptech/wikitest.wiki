@@ -3,8 +3,8 @@
 [[← Go Back|Borderlands 2]]
 
 
-- [[BL1 Style Classic Jakob ShotgunsV1|BL1 Style Classic Jakob ShotgunsV1]], by [[NB55NB|NB55NB]]
 - [[Bandit Brand Tweaks V1.21 by Orudeon|Bandit Brand Tweaks V1.21 by Orudeon]], by [[Orudeon|Orudeon]]
+- [[BL1 Style Classic Jakob ShotgunsV1|BL1 Style Classic Jakob ShotgunsV1]], by [[NB55NB|NB55NB]]
 - [[Dahl Brand Tweaks V1.2 by Orudeon|Dahl Brand Tweaks V1.2 by Orudeon]], by [[Orudeon|Orudeon]]
 - [[Dahl Shotgun Snipers|Dahl Shotgun Snipers]], by [[Checometer|Checometer]]
 - [[Hyperion Brand Tweaks V1.1a by Orudeon|Hyperion Brand Tweaks V1.1a by Orudeon]], by [[Orudeon|Orudeon]]

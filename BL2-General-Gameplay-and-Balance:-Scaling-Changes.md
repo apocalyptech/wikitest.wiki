@@ -3,11 +3,11 @@
 [[← Go Back|Borderlands 2]]
 
 
-- [[BL1 Scaling|BL1 Scaling]], by [[itsmedoggo|itsmedoggo]]
 - [[Better Progression In Digistruct Peak|Better Progression In Digistruct Peak]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+- [[BL1 Scaling|BL1 Scaling]], by [[itsmedoggo|itsmedoggo]]
 - [[DoubleUVHMxp|DoubleUVHMxp]], by [[AxxroyTovu|AxxroyTovu]]
-- [[EXP+|EXP+]], by [[Jim Raven|Jim Raven]]
 - [[EasierEarlyGameExperience|EasierEarlyGameExperience]], by [[LightChaosman|LightChaosman]]
+- [[EXP+|EXP+]], by [[Jim Raven|Jim Raven]]
 - [[Exp++|Exp++]], by [[Jim Raven|Jim Raven]]
 - [[Higher Level Scaling Remover|Higher Level Scaling Remover]], by [[apple1417|apple1417]]
 - [[Item Level Uncapper|Item Level Uncapper]], by [[apple1417|apple1417]]

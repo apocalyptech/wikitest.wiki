@@ -4,6 +4,7 @@
 
 
 - [[Aid Station|Aid Station]], by [[Kazy|Kazy]]
+- [[all shield parts|all shield parts]], by [[Ethel|Ethel]]
 - [[Antagonist_Slag_Icon|Antagonist_Slag_Icon]], by [[Natsu235|Natsu235]]
 - [[BBBBAutoPickUp|BBBBAutoPickUp]], by [[KuroPanther_M|KuroPanther_M]]
 - [[Better Bee|Better Bee]], by [[Ostrix|Ostrix]]
@@ -24,11 +25,10 @@
 - [[Pocket Money|Pocket Money]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Shield Behavior Overhaul V1.3a by Orudeon|Shield Behavior Overhaul V1.3a by Orudeon]], by [[Orudeon|Orudeon]]
 - [[Shield Stat Tweaks V1.1 by Orudeon|Shield Stat Tweaks V1.1 by Orudeon]], by [[Orudeon|Orudeon]]
+- [[shoot_me_|shoot_me_]], by [[Exotek|Exotek]]
 - [[Steel Meridian|Steel Meridian]], by [[Kazy|Kazy]]
 - [[Super Moves™|Super Moves™]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[The Cocky Hare|The Cocky Hare]], by [[Kazy|Kazy]]
-- [[WTF 2 Supplydrop|WTF 2 Supplydrop]], by [[Ethel|Ethel]]
 - [[White Wedding - Legendary Absorb Shield|White Wedding - Legendary Absorb Shield]], by [[Kazy|Kazy]]
+- [[WTF 2 Supplydrop|WTF 2 Supplydrop]], by [[Ethel|Ethel]]
 - [[Zero Capacity Manly Man Shield|Zero Capacity Manly Man Shield]], by [[Coleby|Coleby]]
-- [[all shield parts|all shield parts]], by [[Ethel|Ethel]]
-- [[shoot_me_|shoot_me_]], by [[Exotek|Exotek]]

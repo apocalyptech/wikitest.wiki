@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[aasFT|aasFT]], by [[soze|soze]]
 - [[BL1V1|BL1V1]], by [[FromDarkHell|FromDarkHell]]
 - [[BL2VaultHunterGunPack|BL2VaultHunterGunPack]], by [[Dashiku|Dashiku]]
 - [[Dashiku's Arsenal|Dashiku's Arsenal]], by [[Dashiku|Dashiku]]
@@ -14,4 +15,3 @@
 - [[TPSGunsV2|TPSGunsV2]], by [[FromDarkHell|FromDarkHell]]
 - [[UtilityPack|UtilityPack]], by [[AxxroyTovu|AxxroyTovu]]
 - [[WarframeGunsV1|WarframeGunsV1]], by [[CzRSpecV|CzRSpecV]]
-- [[aasFT|aasFT]], by [[soze|soze]]

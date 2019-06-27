@@ -3,8 +3,8 @@
 [[← Go Back|Borderlands 2]]
 
 
-- [[ARPG Style Loot Beams|ARPG Style Loot Beams]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
 - [[Armored Deathtrap|Armored Deathtrap]], by [[Kazy|Kazy]]
+- [[ARPG Style Loot Beams|ARPG Style Loot Beams]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
 - [[Auto Trash / Favorite Items|Auto Trash   Favorite Items]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
 - [[BBBBAutoPickUp|BBBBAutoPickUp]], by [[KuroPanther_M|KuroPanther_M]]
 - [[BL1_Boundary_Turrets|BL1_Boundary_Turrets]], by [[Natsu235|Natsu235]]
@@ -20,6 +20,7 @@
 - [[Dialog Remover|Dialog Remover]], by [[FromDarkHell|FromDarkHell]]
 - [[Disable Pickup Equip and Down Suicide|Disable Pickup Equip and Down Suicide]], by [[Checometer|Checometer]]
 - [[DoT Presentation Renames|DoT Presentation Renames]], by [[Freya|Freya]]
+- [[double auto pickup range|double auto pickup range]], by [[Ethel|Ethel]]
 - [[Enemy name fixer|Enemy name fixer]], by [[LightChaosman|LightChaosman]]
 - [[Fast Travel - Bank - Stash - Quick Change From Anywhere|Fast Travel - Bank - Stash - Quick Change From Anywhere]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
 - [[Fast Travel Portal Disabler|Fast Travel Portal Disabler]], by [[FromDarkHell|FromDarkHell]]
@@ -51,8 +52,7 @@
 - [[Shock and AUGH|Shock and AUGH]], by [[AngrierPat|AngrierPat]]
 - [[ShockinglyClear|ShockinglyClear]], by [[AngrierPat|AngrierPat]]
 - [[Shorter Fast Travel Waiting Time v1.0.0|Shorter Fast Travel Waiting Time v1.0.0]], by [[Astor|Astor]]
+- [[slipless_crit|slipless_crit]], by [[Kazy|Kazy]]
 - [[Swordsplosion Fix|Swordsplosion Fix]], by [[Kieitrio|Kieitrio]]
 - [[Throw Grenades in FFYL|Throw Grenades in FFYL]], by [[AngrierPat|AngrierPat]]
 - [[Viewmodel|Viewmodel]], by [[Juso|Juso]]
-- [[double auto pickup range|double auto pickup range]], by [[Ethel|Ethel]]
-- [[slipless_crit|slipless_crit]], by [[Kazy|Kazy]]

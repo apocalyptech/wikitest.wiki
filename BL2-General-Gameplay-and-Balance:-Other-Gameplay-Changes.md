@@ -4,6 +4,7 @@
 
 
 - [[#Bast mod ever!!!!!!!|#Bast mod ever!!!!!!!]], by [[ozay3444|ozay3444]]
+- [[actual duels|actual duels]], by [[Ethel|Ethel]]
 - [[Better FFYL|Better FFYL]], by [[Ostrix|Ostrix]]
 - [[Candylands|Candylands]], by [[mopioid|mopioid]]
 - [[ChaoticTeams|ChaoticTeams]], by [[LightChaosman|LightChaosman]]
@@ -23,4 +24,3 @@
 - [[SuperAggressive|SuperAggressive]], by [[MagicGonads|MagicGonads]]
 - [[TeamBattle|TeamBattle]], by [[MagicGonads|MagicGonads]]
 - [[Unlimited Candies|Unlimited Candies]], by [[FromDarkHell|FromDarkHell]]
-- [[actual duels|actual duels]], by [[Ethel|Ethel]]

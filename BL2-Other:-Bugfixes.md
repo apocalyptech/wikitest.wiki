@@ -12,6 +12,7 @@
 - [[Gemstone Loot Pools by Orudeon|Gemstone Loot Pools by Orudeon]], by [[Orudeon|Orudeon]]
 - [[Gunzerker - offhand amp fix|Gunzerker - offhand amp fix]], by [[LightChaosman|LightChaosman]]
 - <a href="Love_Thumper_&amp;_Deadly_Bloom_Skins">Love_Thumper_&_Deadly_Bloom_Skins</a>, by [[Natsu235|Natsu235]]
+- [[no more permaslag|no more permaslag]], by [[Ethel|Ethel]]
 - [[Pete Loot Pool Fixer|Pete Loot Pool Fixer]], by [[Freya|Freya]]
 - [[Physx Fix - Execute only in main menu|Physx Fix - Execute only in main menu]], by [[Hemaxhu|Hemaxhu]]
 - <a href="Salvador_Lay_Waste_Skill_[EN]">Salvador_Lay_Waste_Skill_[EN]</a>, by [[Natsu235|Natsu235]]
@@ -21,4 +22,3 @@
 - [[The Red Text Inconsistency Patch|The Red Text Inconsistency Patch]], by [[Kazy|Kazy]]
 - [[UHD_SR_Glowing_Textures|UHD_SR_Glowing_Textures]], by [[Natsu235|Natsu235]]
 - <a href="Yellow_Jacket_Red_Text_[FR]">Yellow_Jacket_Red_Text_[FR]</a>, by [[Natsu235|Natsu235]]
-- [[no more permaslag|no more permaslag]], by [[Ethel|Ethel]]

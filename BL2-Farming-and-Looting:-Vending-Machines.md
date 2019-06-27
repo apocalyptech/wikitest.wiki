@@ -3,8 +3,8 @@
 [[← Go Back|Borderlands 2]]
 
 
-- [[BL1 Vendors|BL1 Vendors]], by [[Jim Raven|Jim Raven]]
 - [[Better Vendors|Better Vendors]], by [[Hemaxhu|Hemaxhu]]
+- [[BL1 Vendors|BL1 Vendors]], by [[Jim Raven|Jim Raven]]
 - [[Cheaper Black Market|Cheaper Black Market]], by [[Coleby|Coleby]]
 - [[Cobra in Torgue Machine|Cobra in Torgue Machine]], by [[Alex|Alex]]
 - [[EZAmmoVendors|EZAmmoVendors]], by [[Ethel|Ethel]]

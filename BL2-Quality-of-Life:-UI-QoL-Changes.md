@@ -9,6 +9,7 @@
 - [[Borderlands HUD Remover|Borderlands HUD Remover]], by [[FromDarkHell|FromDarkHell]]
 - [[Borderlands HUD Shifter|Borderlands HUD Shifter]], by [[FromDarkHell|FromDarkHell]]
 - [[CatapultFirst|CatapultFirst]], by [[FromDarkHell|FromDarkHell]]
+- [[fuckreloadmessages|fuckreloadmessages]], by [[soze|soze]]
 - [[Grenade Status Chance Displayer|Grenade Status Chance Displayer]], by [[apple1417|apple1417]]
 - [[HUD|HUD]], by [[Naarin|Naarin]]
 - [[Item Part Notifier|Item Part Notifier]], by [[FromDarkHell|FromDarkHell]]
@@ -16,4 +17,3 @@
 - [[Player HUD Element Remover|Player HUD Element Remover]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
 - [[Teleport|Teleport]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
 - [[Uncapped Pause / Main Menu Settings|Uncapped Pause   Main Menu Settings]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[fuckreloadmessages|fuckreloadmessages]], by [[soze|soze]]
