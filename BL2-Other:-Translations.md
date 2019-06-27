@@ -1,26 +1,26 @@
 # Borderlands 2: Other: Translations
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Bandit Brand Tweaks by Orudeon - French Add-On v1.0.1|Bandit Brand Tweaks by Orudeon - French Add-On v1.0.1]], by [[Astor|Astor]]
-- [[Better Mysterious Amulet by Aaron0000 - French Add-On v1.0.0|Better Mysterious Amulet by Aaron0000 - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Gear Overhaul by Orudeon - French Add-On v1.0.0|Gear Overhaul by Orudeon - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Godspeed by Aaron0000 - French Add-On v1.0.0|Godspeed by Aaron0000 - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Jakobs Brand Tweaks by Orudeon - French Add-On v1.0.1|Jakobs Brand Tweaks by Orudeon - French Add-On v1.0.1]], by [[Astor|Astor]]
-- [[Magic Missile Plus by Darkdemon8910 - French Add-On v1.0.0|Magic Missile Plus by Darkdemon8910 - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Manufacturer Sorted Vending Machines by OLASGN - French Add-On v1.0.0|Manufacturer Sorted Vending Machines by OLASGN - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Marcus Gundropper by FromDarkHell - French Add-On v1.0.0|Marcus Gundropper by FromDarkHell - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Moxxi's Endowment (Health-Leech) by Aaron0000 - French Add-On v1.0.0|Moxxi's Endowment (Health-Leech) by Aaron0000 - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Prefix Rework by AngrierPat - French Add-On v1.0.1|Prefix Rework by AngrierPat - French Add-On v1.0.1]], by [[Astor|Astor]]
-- [[Profanity of the Seraphs by GoldenGizzmo - French Add-On v1.0.0|Profanity of the Seraphs by GoldenGizzmo - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Relic Overhaul by Orudeon - French Add-On v1.0.0|Relic Overhaul by Orudeon - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Revolvers by Aaron0000 - French Add-On v1.0.1|Revolvers by Aaron0000 - French Add-On v1.0.1]], by [[Astor|Astor]]
-- [[Shield Behavior Overhaul by Orudeon - French Add-On v1.0.1|Shield Behavior Overhaul by Orudeon - French Add-On v1.0.1]], by [[Astor|Astor]]
-- [[Shield Stat Tweaks by Orudeon - French Add-On v1.0.1|Shield Stat Tweaks by Orudeon - French Add-On v1.0.1]], by [[Astor|Astor]]
-- [[Slag Overhaul by B33PB00PJOE - French Add-On v1.0.0|Slag Overhaul by B33PB00PJOE - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Tediore Brand Overhaul by Orudeon - French Add-On v1.0.1|Tediore Brand Overhaul by Orudeon - French Add-On v1.0.1]], by [[Astor|Astor]]
-- [[Tough Assault Rifles by Aaron0000 - French Add-On v1.0.1|Tough Assault Rifles by Aaron0000 - French Add-On v1.0.1]], by [[Astor|Astor]]
-- [[UCP v4.1 - French Add-On v1.0.1|UCP v4.1 - French Add-On v1.0.1]], by [[Astor|Astor]]
-- [[UVHM-RB v2.2 by Aaron0000 - French Add-On v1.0.0|UVHM-RB v2.2 by Aaron0000 - French Add-On v1.0.0]], by [[Astor|Astor]]
-- [[Violator by Aaron0000 - French Add-On v1.0.0|Violator by Aaron0000 - French Add-On v1.0.0]], by [[Astor|Astor]]
+- <a href="Bandit Brand Tweaks by Orudeon - French Add-On v1.0.1">Bandit Brand Tweaks by Orudeon - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>
+- <a href="Better Mysterious Amulet by Aaron0000 - French Add-On v1.0.0">Better Mysterious Amulet by Aaron0000 - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Gear Overhaul by Orudeon - French Add-On v1.0.0">Gear Overhaul by Orudeon - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Godspeed by Aaron0000 - French Add-On v1.0.0">Godspeed by Aaron0000 - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Jakobs Brand Tweaks by Orudeon - French Add-On v1.0.1">Jakobs Brand Tweaks by Orudeon - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>
+- <a href="Magic Missile Plus by Darkdemon8910 - French Add-On v1.0.0">Magic Missile Plus by Darkdemon8910 - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Manufacturer Sorted Vending Machines by OLASGN - French Add-On v1.0.0">Manufacturer Sorted Vending Machines by OLASGN - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Marcus Gundropper by FromDarkHell - French Add-On v1.0.0">Marcus Gundropper by FromDarkHell - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Moxxi&#x27;s Endowment (Health-Leech) by Aaron0000 - French Add-On v1.0.0">Moxxi's Endowment (Health-Leech) by Aaron0000 - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Prefix Rework by AngrierPat - French Add-On v1.0.1">Prefix Rework by AngrierPat - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>
+- <a href="Profanity of the Seraphs by GoldenGizzmo - French Add-On v1.0.0">Profanity of the Seraphs by GoldenGizzmo - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Relic Overhaul by Orudeon - French Add-On v1.0.0">Relic Overhaul by Orudeon - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Revolvers by Aaron0000 - French Add-On v1.0.1">Revolvers by Aaron0000 - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>
+- <a href="Shield Behavior Overhaul by Orudeon - French Add-On v1.0.1">Shield Behavior Overhaul by Orudeon - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>
+- <a href="Shield Stat Tweaks by Orudeon - French Add-On v1.0.1">Shield Stat Tweaks by Orudeon - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>
+- <a href="Slag Overhaul by B33PB00PJOE - French Add-On v1.0.0">Slag Overhaul by B33PB00PJOE - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Tediore Brand Overhaul by Orudeon - French Add-On v1.0.1">Tediore Brand Overhaul by Orudeon - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>
+- <a href="Tough Assault Rifles by Aaron0000 - French Add-On v1.0.1">Tough Assault Rifles by Aaron0000 - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>
+- <a href="UCP v4.1 - French Add-On v1.0.1">UCP v4.1 - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>
+- <a href="UVHM-RB v2.2 by Aaron0000 - French Add-On v1.0.0">UVHM-RB v2.2 by Aaron0000 - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Violator by Aaron0000 - French Add-On v1.0.0">Violator by Aaron0000 - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>

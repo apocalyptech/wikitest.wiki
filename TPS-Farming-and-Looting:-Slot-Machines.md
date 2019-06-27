@@ -1,6 +1,6 @@
 # Pre-Sequel: Farming and Looting: Slot Machines
 
-[[← Go Back|Pre-Sequel]]
+<a href="Pre-Sequel">← Go Back</a>
 
 
-- [[TPS Configurable Slot Machines|TPS Configurable Slot Machines]], by [[Apocalyptech|Apocalyptech]]
+- <a href="TPS Configurable Slot Machines">TPS Configurable Slot Machines</a>, by <a href="Apocalyptech">Apocalyptech</a>

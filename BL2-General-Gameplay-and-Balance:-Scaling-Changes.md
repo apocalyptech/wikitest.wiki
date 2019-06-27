@@ -1,17 +1,17 @@
 # Borderlands 2: General Gameplay and Balance: Scaling Changes
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Better Progression In Digistruct Peak|Better Progression In Digistruct Peak]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[BL1 Scaling|BL1 Scaling]], by [[itsmedoggo|itsmedoggo]]
-- [[DoubleUVHMxp|DoubleUVHMxp]], by [[AxxroyTovu|AxxroyTovu]]
-- [[EasierEarlyGameExperience|EasierEarlyGameExperience]], by [[LightChaosman|LightChaosman]]
-- [[EXP+|EXP+]], by [[Jim Raven|Jim Raven]]
-- [[Exp++|Exp++]], by [[Jim Raven|Jim Raven]]
-- [[Higher Level Scaling Remover|Higher Level Scaling Remover]], by [[apple1417|apple1417]]
-- [[Item Level Uncapper|Item Level Uncapper]], by [[apple1417|apple1417]]
-- [[NVHM/TVHM Area Scaling|NVHM TVHM Area Scaling]], by [[55tumbl|55tumbl]]
-- [[Simulate_More_Vault_Hunters|Simulate_More_Vault_Hunters]], by [[Naarin|Naarin]]
-- [[Skill Scaling Patch|Skill Scaling Patch]], by [[55tumbl|55tumbl]]
-- [[UVHM Beefcake|UVHM Beefcake]], by [[Ethel|Ethel]]
+- <a href="Better Progression In Digistruct Peak">Better Progression In Digistruct Peak</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="BL1 Scaling">BL1 Scaling</a>, by <a href="itsmedoggo">itsmedoggo</a>
+- <a href="DoubleUVHMxp">DoubleUVHMxp</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
+- <a href="EasierEarlyGameExperience">EasierEarlyGameExperience</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="EXP+">EXP+</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="Exp++">Exp++</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="Higher Level Scaling Remover">Higher Level Scaling Remover</a>, by <a href="apple1417">apple1417</a>
+- <a href="Item Level Uncapper">Item Level Uncapper</a>, by <a href="apple1417">apple1417</a>
+- <a href="NVHM TVHM Area Scaling">NVHM/TVHM Area Scaling</a>, by <a href="55tumbl">55tumbl</a>
+- <a href="Simulate_More_Vault_Hunters">Simulate_More_Vault_Hunters</a>, by <a href="Naarin">Naarin</a>
+- <a href="Skill Scaling Patch">Skill Scaling Patch</a>, by <a href="55tumbl">55tumbl</a>
+- <a href="UVHM Beefcake">UVHM Beefcake</a>, by <a href="Ethel">Ethel</a>

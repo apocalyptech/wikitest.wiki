@@ -1,11 +1,11 @@
 # Borderlands 2: Characters and Skills: Axton Changes
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Axton Revisited|Axton Revisited]], by [[Ostrix|Ostrix]]
-- [[Axton the War Priest|Axton the War Priest]], by [[Juso|Juso]]
-- [[GloryHog|GloryHog]], by [[Kazy|Kazy]]
-- [[Longer Sabre Turret Duration|Longer Sabre Turret Duration]], by [[Coleby|Coleby]]
-- [[Overload|Overload]], by [[B33PB00PJOE|B33PB00PJOE]]
-- [[ToggleAxton|ToggleAxton]], by [[soze|soze]]
+- <a href="Axton Revisited">Axton Revisited</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="Axton the War Priest">Axton the War Priest</a>, by <a href="Juso">Juso</a>
+- <a href="GloryHog">GloryHog</a>, by <a href="Kazy">Kazy</a>
+- <a href="Longer Sabre Turret Duration">Longer Sabre Turret Duration</a>, by <a href="Coleby">Coleby</a>
+- <a href="Overload">Overload</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="ToggleAxton">ToggleAxton</a>, by <a href="soze">soze</a>

@@ -1,19 +1,19 @@
 # Borderlands 2: Characters and Skills: Salvador Changes
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[cleanscreens|cleanscreens]], by [[soze|soze]]
-- [[ComeAtMeBro +|ComeAtMeBro +]], by [[Hemaxhu|Hemaxhu]]
-- [[Filled to the Brim|Filled to the Brim]], by [[B33PB00PJOE|B33PB00PJOE]]
-- [[FistFulOfHurt +|FistFulOfHurt +]], by [[Hemaxhu|Hemaxhu]]
-- [[Gunless Gunzerk|Gunless Gunzerk]], by [[FromDarkHell|FromDarkHell]]
-- [[Gunzerker - offhand amp fix|Gunzerker - offhand amp fix]], by [[LightChaosman|LightChaosman]]
-- [[GUNZERKING FOREVERRR AND EVERRR!!|GUNZERKING FOREVERRR AND EVERRR!!]], by [[Akathris|Akathris]]
-- [[Nozerker|Nozerker]], by [[LightChaosman|LightChaosman]]
-- [[Sal Less Annoying Screaming|Sal Less Annoying Screaming]], by [[soze|soze]]
-- [[Sal the Invincible|Sal the Invincible]], by [[Akathris|Akathris]]
-- [[Sal's a Rightie|Sal's a Rightie]], by [[Kazy|Kazy]]
-- [[Salvador|Salvador]], by [[B33PB00PJOE|B33PB00PJOE]]
-- <a href="Salvador_Lay_Waste_Skill_[EN]">Salvador_Lay_Waste_Skill_[EN]</a>, by [[Natsu235|Natsu235]]
-- [[ToggleSal|ToggleSal]], by [[soze|soze]]
+- <a href="cleanscreens">cleanscreens</a>, by <a href="soze">soze</a>
+- <a href="ComeAtMeBro +">ComeAtMeBro +</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="Filled to the Brim">Filled to the Brim</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="FistFulOfHurt +">FistFulOfHurt +</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="Gunless Gunzerk">Gunless Gunzerk</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Gunzerker - offhand amp fix">Gunzerker - offhand amp fix</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="GUNZERKING FOREVERRR AND EVERRR!!">GUNZERKING FOREVERRR AND EVERRR!!</a>, by <a href="Akathris">Akathris</a>
+- <a href="Nozerker">Nozerker</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="Sal Less Annoying Screaming">Sal Less Annoying Screaming</a>, by <a href="soze">soze</a>
+- <a href="Sal the Invincible">Sal the Invincible</a>, by <a href="Akathris">Akathris</a>
+- <a href="Sal&#x27;s a Rightie">Sal's a Rightie</a>, by <a href="Kazy">Kazy</a>
+- <a href="Salvador">Salvador</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Salvador_Lay_Waste_Skill_[EN]">Salvador_Lay_Waste_Skill_[EN]</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="ToggleSal">ToggleSal</a>, by <a href="soze">soze</a>

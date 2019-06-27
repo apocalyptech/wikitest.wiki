@@ -1,6 +1,6 @@
 # Pre-Sequel: Enemies: Enemy Changes
 
-[[← Go Back|Pre-Sequel]]
+<a href="Pre-Sequel">← Go Back</a>
 
 
-- [[Easier ECLIPSE and EOS|Easier ECLIPSE and EOS]], by [[Apocalyptech|Apocalyptech]]
+- <a href="Easier ECLIPSE and EOS">Easier ECLIPSE and EOS</a>, by <a href="Apocalyptech">Apocalyptech</a>

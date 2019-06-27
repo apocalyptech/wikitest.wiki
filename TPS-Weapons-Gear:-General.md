@@ -1,6 +1,6 @@
 # Pre-Sequel: Weapons/Gear: General
 
-[[← Go Back|Pre-Sequel]]
+<a href="Pre-Sequel">← Go Back</a>
 
 
-- [[Luneshine on Uniques|Luneshine on Uniques]], by [[Apocalyptech|Apocalyptech]]
+- <a href="Luneshine on Uniques">Luneshine on Uniques</a>, by <a href="Apocalyptech">Apocalyptech</a>

@@ -1,32 +1,32 @@
 # Borderlands 2: Weapons/Gear: Rocket Launchers
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Acid_Rain|Acid_Rain]], by [[smithxn|smithxn]]
-- [[Acid_Rainv2|Acid_Rainv2]], by [[smithxn|smithxn]]
-- [[BadassasaurusRex|BadassasaurusRex]], by [[Greem|Greem]]
-- [[BL10|BL10]], by [[Malafolf Mom|Malafolf Mom]]
-- [[chopperhopper|chopperhopper]], by [[Laxlife|Laxlife]]
-- [[Commando2|Commando2]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[Conflagration|Conflagration]], by [[Dashiku|Dashiku]]
-- [[CrisisManagement|CrisisManagement]], by [[Dashiku|Dashiku]]
-- [[ErrorCode|ErrorCode]], by [[CzRSpecV|CzRSpecV]]
-- <a href="KaBAM![Ahab Replacement]">KaBAM![Ahab Replacement]</a>, by [[Laminatesnow|Laminatesnow]]
-- [[kaneda|kaneda]], by [[Dave|Dave]]
-- [[Keraphobia|Keraphobia]], by [[Kazy|Kazy]]
-- [[Koffee|Koffee]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[KrustyKraw|KrustyKraw]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[M00NSH0T|M00NSH0T]], by [[ozay3444|ozay3444]]
-- [[M00NSH0T(NoneCrushing)|M00NSH0T(NoneCrushing)]], by [[ozay3444|ozay3444]]
-- [[Maliwan Photon Cannon|Maliwan Photon Cannon]], by [[Kazy|Kazy]]
-- [[Nuka-Nuke|Nuka-Nuke]], by [[Hemaxhu|Hemaxhu]]
-- [[RedoneVladofRL|RedoneVladofRL]], by [[CzRSpecV|CzRSpecV]]
-- [[RoasterJumper|RoasterJumper]], by [[Edvartsen|Edvartsen]]
-- [[Rocket Barrel "Rework"|Rocket Barrel "Rework"]], by [[Kazy|Kazy]]
-- [[Rocket_BL1_Beta|Rocket_BL1_Beta]], by [[B33PB00PJOE|B33PB00PJOE]]
-- [[Teelfron|Teelfron]], by [[silverxpenguin|silverxpenguin]]
-- [[TheBoogyBlastAndTheZaeden Blaster|TheBoogyBlastAndTheZaeden Blaster]], by [[ozay3444|ozay3444]]
-- [[TheSpaceWeapon|TheSpaceWeapon]], by [[ozay3444|ozay3444]]
-- [[Vladof_Warmonger|Vladof_Warmonger]], by [[Battle-Bee|Battle-Bee]]
-- [[Wardcliff Coil|Wardcliff Coil]], by [[Alex|Alex]]
+- <a href="Acid_Rain">Acid_Rain</a>, by <a href="smithxn">smithxn</a>
+- <a href="Acid_Rainv2">Acid_Rainv2</a>, by <a href="smithxn">smithxn</a>
+- <a href="BadassasaurusRex">BadassasaurusRex</a>, by <a href="Greem">Greem</a>
+- <a href="BL10">BL10</a>, by <a href="Malafolf Mom">Malafolf Mom</a>
+- <a href="chopperhopper">chopperhopper</a>, by <a href="Laxlife">Laxlife</a>
+- <a href="Commando2">Commando2</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="Conflagration">Conflagration</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="CrisisManagement">CrisisManagement</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="ErrorCode">ErrorCode</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="KaBAM![Ahab Replacement]">KaBAM![Ahab Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="kaneda">kaneda</a>, by <a href="Dave">Dave</a>
+- <a href="Keraphobia">Keraphobia</a>, by <a href="Kazy">Kazy</a>
+- <a href="Koffee">Koffee</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="KrustyKraw">KrustyKraw</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="M00NSH0T">M00NSH0T</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="M00NSH0T(NoneCrushing)">M00NSH0T(NoneCrushing)</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Maliwan Photon Cannon">Maliwan Photon Cannon</a>, by <a href="Kazy">Kazy</a>
+- <a href="Nuka-Nuke">Nuka-Nuke</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="RedoneVladofRL">RedoneVladofRL</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="RoasterJumper">RoasterJumper</a>, by <a href="Edvartsen">Edvartsen</a>
+- <a href="Rocket Barrel &quot;Rework&quot;">Rocket Barrel "Rework"</a>, by <a href="Kazy">Kazy</a>
+- <a href="Rocket_BL1_Beta">Rocket_BL1_Beta</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Teelfron">Teelfron</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="TheBoogyBlastAndTheZaeden Blaster">TheBoogyBlastAndTheZaeden Blaster</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="TheSpaceWeapon">TheSpaceWeapon</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Vladof_Warmonger">Vladof_Warmonger</a>, by <a href="Battle-Bee">Battle-Bee</a>
+- <a href="Wardcliff Coil">Wardcliff Coil</a>, by <a href="Alex">Alex</a>

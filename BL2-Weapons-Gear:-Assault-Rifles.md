@@ -1,77 +1,77 @@
 # Borderlands 2: Weapons/Gear: Assault Rifles
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[A113V2|A113V2]], by [[smithxn|smithxn]]
-- [[Adds Grenade Damage to The Seeker|Adds Grenade Damage to The Seeker]], by [[johnrr6|johnrr6]]
-- [[Ajax|Ajax]], by [[HumbleWaterSalesman|HumbleWaterSalesman]]
-- [[Ajax Ogre|Ajax Ogre]], by [[Alex|Alex]]
-- [[AK-47|AK-47]], by [[Coleby|Coleby]]
-- [[Avelyn|Avelyn]], by [[Dashiku|Dashiku]]
-- [[Battlefront|Battlefront]], by [[Dashiku|Dashiku]]
-- [[Black Widow|Black Widow]], by [[WarMocK|WarMocK]]
-- [[Boom Puppy Buff|Boom Puppy Buff]], by [[johnrr6|johnrr6]]
-- [[BossNova|BossNova]], by [[Checometer|Checometer]]
-- [[buffedscorpio|buffedscorpio]], by [[saverius|saverius]]
-- [[BunnyRain|BunnyRain]], by [[HumbleWaterSalesman|HumbleWaterSalesman]]
-- [[Buster Carbine|Buster Carbine]], by [[kunelsanders|kunelsanders]]
-- [[Chomp|Chomp]], by [[silverxpenguin|silverxpenguin]]
-- [[Collaboration|Collaboration]], by [[Juso|Juso]]
-- [[Commando, Scorpio replacement|Commando, Scorpio replacement]], by [[Laminatesnow|Laminatesnow]]
-- [[CONFIGURATION: SENTRY V2|CONFIGURATION: SENTRY V2]], by [[Dr Dapper|Dr Dapper]]
-- [[Cyborg|Cyborg]], by [[Juso|Juso]]
-- [[Cyclops (Stomper)|Cyclops (Stomper)]], by [[B33PB00PJOE|B33PB00PJOE]]
-- [[DAHL-Earth Alliance|DAHL-Earth Alliance]], by [[Coleby|Coleby]]
-- [[Dalek|Dalek]], by [[Zma|Zma]]
-- [[Darwin|Darwin]], by [[Coleby|Coleby]]
-- [[DecimatorV4|DecimatorV4]], by [[Greem|Greem]]
-- [[Disclaimer|Disclaimer]], by [[Greem|Greem]]
-- [[Doctor|Doctor]], by [[Zma|Zma]]
-- [[EvilSmasher2|EvilSmasher2]], by [[johnrr6|johnrr6]]
-- [[Firecracker|Firecracker]], by [[Dashiku|Dashiku]]
-- [[flamethrower|flamethrower]], by [[ozay3444|ozay3444]]
-- [[GatlingHBV2|GatlingHBV2]], by [[00Schmidt|00Schmidt]]
-- [[Guerilla|Guerilla]], by [[soze|soze]]
-- [[Hail (Kitty)|Hail (Kitty)]], by [[Akathris|Akathris]]
-- [[Hail_Arcless|Hail_Arcless]], by [[goldensun87|goldensun87]]
-- [[HeavyChaingun|HeavyChaingun]], by [[metalfokker|metalfokker]]
-- [[HeavyChaingunV4|HeavyChaingunV4]], by [[metalfokker|metalfokker]]
-- [[HWACHA|HWACHA]], by [[ozay3444|ozay3444]]
-- [[if Axton was a gun|if Axton was a gun]], by [[Greem|Greem]]
-- [[Instant Spiniguns|Instant Spiniguns]], by [[Ostrix|Ostrix]]
-- [[Interchanger|Interchanger]], by [[Dashiku|Dashiku]]
-- [[Iron Bear|Iron Bear]], by [[Dashiku|Dashiku]]
-- [[Jakobs Clockwork Rifles|Jakobs Clockwork Rifles]], by [[Coleby|Coleby]]
-- [[Kitten|Kitten]], by [[Greem|Greem]]
-- [[Kitten Buff|Kitten Buff]], by [[silverxpenguin|silverxpenguin]]
-- [[Knavelyn|Knavelyn]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[L.O.V|L.O.V]], by [[ozay3444|ozay3444]]
-- [[Lover|Lover]], by [[Juso|Juso]]
-- [[Lubricated Spinigun Barrels|Lubricated Spinigun Barrels]], by [[Coleby|Coleby]]
-- [[M392 DMR|M392 DMR]], by [[Akathris|Akathris]]
-- [[Machine|Machine]], by [[Juso|Juso]]
-- [[Marco Polo|Marco Polo]], by [[silverxpenguin|silverxpenguin]]
-- [[Memoriam|Memoriam]], by [[CzRSpecV|CzRSpecV]]
-- [[Not-Even-A-Quarter-Assed AjaxOgre|Not-Even-A-Quarter-Assed AjaxOgre]], by [[Kazy|Kazy]]
-- [[OMGWTF|OMGWTF]], by [[Greem|Greem]]
-- <a href="Painbringer[Seeker Replacement]">Painbringer[Seeker Replacement]</a>, by [[Laminatesnow|Laminatesnow]]
-- [[Paparazzi|Paparazzi]], by [[GoldenGizzmo|GoldenGizzmo]]
-- <a href="Powerhous[Seraphim Replacement]">Powerhous[Seraphim Replacement]</a>, by [[Laminatesnow|Laminatesnow]]
-- <a href="Private[Veruc Replacement]">Private[Veruc Replacement]</a>, by [[Laminatesnow|Laminatesnow]]
-- [[Rapier With Life Steal|Rapier With Life Steal]], by [[goldensun87|goldensun87]]
-- [[Roku|Roku]], by [[AxxroyTovu|AxxroyTovu]]
-- [[Sabre Rifle|Sabre Rifle]], by [[Kazy|Kazy]]
-- [[Scorpio Buff|Scorpio Buff]], by [[johnrr6|johnrr6]]
-- [[Seeker|Seeker]], by [[Greem|Greem]]
-- [[Shikurian|Shikurian]], by [[Dashiku|Dashiku]]
-- [[The katana|The katana]], by [[ozay3444|ozay3444]]
-- [[The Mega Shaek|The Mega Shaek]], by [[ozay3444|ozay3444]]
-- [[TheBlessing|TheBlessing]], by [[ozay3444|ozay3444]]
-- [[TheButterflyEffect|TheButterflyEffect]], by [[ozay3444|ozay3444]]
-- [[TheForce|TheForce]], by [[ozay3444|ozay3444]]
-- [[TheMostOPModInExistence...|TheMostOPModInExistence...]], by [[Greem|Greem]]
-- [[Unstoppable Force|Unstoppable Force]], by [[Juso|Juso]]
-- [[Vladof_Bloodletter|Vladof_Bloodletter]], by [[Battle-Bee|Battle-Bee]]
-- [[Wolf|Wolf]], by [[Dashiku|Dashiku]]
-- [[Xiphos|Xiphos]], by [[Greem|Greem]]
+- <a href="A113V2">A113V2</a>, by <a href="smithxn">smithxn</a>
+- <a href="Adds Grenade Damage to The Seeker">Adds Grenade Damage to The Seeker</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Ajax">Ajax</a>, by <a href="HumbleWaterSalesman">HumbleWaterSalesman</a>
+- <a href="Ajax Ogre">Ajax Ogre</a>, by <a href="Alex">Alex</a>
+- <a href="AK-47">AK-47</a>, by <a href="Coleby">Coleby</a>
+- <a href="Avelyn">Avelyn</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Battlefront">Battlefront</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Black Widow">Black Widow</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="Boom Puppy Buff">Boom Puppy Buff</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="BossNova">BossNova</a>, by <a href="Checometer">Checometer</a>
+- <a href="buffedscorpio">buffedscorpio</a>, by <a href="saverius">saverius</a>
+- <a href="BunnyRain">BunnyRain</a>, by <a href="HumbleWaterSalesman">HumbleWaterSalesman</a>
+- <a href="Buster Carbine">Buster Carbine</a>, by <a href="kunelsanders">kunelsanders</a>
+- <a href="Chomp">Chomp</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Collaboration">Collaboration</a>, by <a href="Juso">Juso</a>
+- <a href="Commando, Scorpio replacement">Commando, Scorpio replacement</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="CONFIGURATION: SENTRY V2">CONFIGURATION: SENTRY V2</a>, by <a href="Dr Dapper">Dr Dapper</a>
+- <a href="Cyborg">Cyborg</a>, by <a href="Juso">Juso</a>
+- <a href="Cyclops (Stomper)">Cyclops (Stomper)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="DAHL-Earth Alliance">DAHL-Earth Alliance</a>, by <a href="Coleby">Coleby</a>
+- <a href="Dalek">Dalek</a>, by <a href="Zma">Zma</a>
+- <a href="Darwin">Darwin</a>, by <a href="Coleby">Coleby</a>
+- <a href="DecimatorV4">DecimatorV4</a>, by <a href="Greem">Greem</a>
+- <a href="Disclaimer">Disclaimer</a>, by <a href="Greem">Greem</a>
+- <a href="Doctor">Doctor</a>, by <a href="Zma">Zma</a>
+- <a href="EvilSmasher2">EvilSmasher2</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Firecracker">Firecracker</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="flamethrower">flamethrower</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="GatlingHBV2">GatlingHBV2</a>, by <a href="00Schmidt">00Schmidt</a>
+- <a href="Guerilla">Guerilla</a>, by <a href="soze">soze</a>
+- <a href="Hail (Kitty)">Hail (Kitty)</a>, by <a href="Akathris">Akathris</a>
+- <a href="Hail_Arcless">Hail_Arcless</a>, by <a href="goldensun87">goldensun87</a>
+- <a href="HeavyChaingun">HeavyChaingun</a>, by <a href="metalfokker">metalfokker</a>
+- <a href="HeavyChaingunV4">HeavyChaingunV4</a>, by <a href="metalfokker">metalfokker</a>
+- <a href="HWACHA">HWACHA</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="if Axton was a gun">if Axton was a gun</a>, by <a href="Greem">Greem</a>
+- <a href="Instant Spiniguns">Instant Spiniguns</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="Interchanger">Interchanger</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Iron Bear">Iron Bear</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Jakobs Clockwork Rifles">Jakobs Clockwork Rifles</a>, by <a href="Coleby">Coleby</a>
+- <a href="Kitten">Kitten</a>, by <a href="Greem">Greem</a>
+- <a href="Kitten Buff">Kitten Buff</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Knavelyn">Knavelyn</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="L.O.V">L.O.V</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Lover">Lover</a>, by <a href="Juso">Juso</a>
+- <a href="Lubricated Spinigun Barrels">Lubricated Spinigun Barrels</a>, by <a href="Coleby">Coleby</a>
+- <a href="M392 DMR">M392 DMR</a>, by <a href="Akathris">Akathris</a>
+- <a href="Machine">Machine</a>, by <a href="Juso">Juso</a>
+- <a href="Marco Polo">Marco Polo</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Memoriam">Memoriam</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Not-Even-A-Quarter-Assed AjaxOgre">Not-Even-A-Quarter-Assed AjaxOgre</a>, by <a href="Kazy">Kazy</a>
+- <a href="OMGWTF">OMGWTF</a>, by <a href="Greem">Greem</a>
+- <a href="Painbringer[Seeker Replacement]">Painbringer[Seeker Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="Paparazzi">Paparazzi</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="Powerhous[Seraphim Replacement]">Powerhous[Seraphim Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="Private[Veruc Replacement]">Private[Veruc Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="Rapier With Life Steal">Rapier With Life Steal</a>, by <a href="goldensun87">goldensun87</a>
+- <a href="Roku">Roku</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
+- <a href="Sabre Rifle">Sabre Rifle</a>, by <a href="Kazy">Kazy</a>
+- <a href="Scorpio Buff">Scorpio Buff</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Seeker">Seeker</a>, by <a href="Greem">Greem</a>
+- <a href="Shikurian">Shikurian</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="The katana">The katana</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="The Mega Shaek">The Mega Shaek</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="TheBlessing">TheBlessing</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="TheButterflyEffect">TheButterflyEffect</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="TheForce">TheForce</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="TheMostOPModInExistence...">TheMostOPModInExistence...</a>, by <a href="Greem">Greem</a>
+- <a href="Unstoppable Force">Unstoppable Force</a>, by <a href="Juso">Juso</a>
+- <a href="Vladof_Bloodletter">Vladof_Bloodletter</a>, by <a href="Battle-Bee">Battle-Bee</a>
+- <a href="Wolf">Wolf</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Xiphos">Xiphos</a>, by <a href="Greem">Greem</a>

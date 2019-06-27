@@ -1,75 +1,75 @@
 # Borderlands 2: Weapons/Gear: Sniper Rifles
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Adds Grenade Damage to Cobra|Adds Grenade Damage to Cobra]], by [[johnrr6|johnrr6]]
-- [[allfremington_5-1-2mingamestage|allfremington_5-1-2mingamestage]], by [[Kazy|Kazy]]
-- [[AllorNothing|AllorNothing]], by [[Dave|Dave]]
-- [[Ancient (Pitchfork Replacer)|Ancient (Pitchfork Replacer)]], by [[Freya|Freya]]
-- [[Assassin_Railgun|Assassin_Railgun]], by [[smithxn|smithxn]]
-- [[bessie|bessie]], by [[MegaCyber151|MegaCyber151]]
-- [[Bessie|Bessie]], by [[Kazy|Kazy]]
-- [[birdCF|birdCF]], by [[Dave|Dave]]
-- [[birdFF|birdFF]], by [[Dave|Dave]]
-- [[BlackDoveFF|BlackDoveFF]], by [[Dave|Dave]]
-- [[Brasil|Brasil]], by [[Coleby|Coleby]]
-- [[Daemic (Corrosive)|Daemic (Corrosive)]], by [[Kieitrio|Kieitrio]]
-- [[Daemic (Fire)|Daemic (Fire)]], by [[Kieitrio|Kieitrio]]
-- [[Daemic (Shock)|Daemic (Shock)]], by [[Kieitrio|Kieitrio]]
-- [[Daemic MkII|Daemic MkII]], by [[Kieitrio|Kieitrio]]
-- [[Davud|Davud]], by [[ozay3444|ozay3444]]
-- [[Decepti0n|Decepti0n]], by [[Kazy|Kazy]]
-- [[DiseaseDarts|DiseaseDarts]], by [[ozay3444|ozay3444]]
-- [[Dragunov|Dragunov]], by [[HolyHades|HolyHades]]
-- [[Executioner|Executioner]], by [[Kazy|Kazy]]
-- [[FalconFF|FalconFF]], by [[Dave|Dave]]
-- [[FriendlyAoN|FriendlyAoN]], by [[Dave|Dave]]
-- [[GyroJetCobra|GyroJetCobra]], by [[WarMocK|WarMocK]]
-- [[HexTheDeathLord|HexTheDeathLord]], by [[ozay3444|ozay3444]]
-- [[HighRisk-HighReward|HighRisk-HighReward]], by [[Greem|Greem]]
-- [[Hunter|Hunter]], by [[Juso|Juso]]
-- [[Hyperion_Carnifex|Hyperion_Carnifex]], by [[Battle-Bee|Battle-Bee]]
-- [[LyudaBuff|LyudaBuff]], by [[Greem|Greem]]
-- [[lyudarename|lyudarename]], by [[Greem|Greem]]
-- [[MaliwanGodSnipers|MaliwanGodSnipers]], by [[Dashiku|Dashiku]]
-- [[Master|Master]], by [[Zma|Zma]]
-- [[Obsidiano|Obsidiano]], by [[koreakid02|koreakid02]]
-- [[Oneshot|Oneshot]], by [[Yhorm|Yhorm]]
-- [[Orion|Orion]], by [[Jim Raven|Jim Raven]]
-- [[Orion|Orion]], by [[Kazy|Kazy]]
-- [[patriotrakehell|patriotrakehell]], by [[MegaCyber151|MegaCyber151]]
-- <a href="Penetrator[Patriot Repacement]">Penetrator[Patriot Repacement]</a>, by [[Laminatesnow|Laminatesnow]]
-- [[Perforator|Perforator]], by [[Dalekin31|Dalekin31]]
-- [[Pimpernel Customization Mod 2.1|Pimpernel Customization Mod 2.1]], by [[LollosaurusRex|LollosaurusRex]]
-- [[Pompeius|Pompeius]], by [[ozay3444|ozay3444]]
-- [[Post Scriptum|Post Scriptum]], by [[soze|soze]]
-- [[Railgun|Railgun]], by [[Kieitrio|Kieitrio]]
-- [[Railgunfix|Railgunfix]], by [[IK4MS|IK4MS]]
-- [[Ranger|Ranger]], by [[CzRSpecV|CzRSpecV]]
-- [[Rekr|Rekr]], by [[Mintbloke|Mintbloke]]
-- [[Revelation|Revelation]], by [[silverxpenguin|silverxpenguin]]
-- [[SemiAutoDahlSnipers|SemiAutoDahlSnipers]], by [[Edvartsen|Edvartsen]]
-- [[Silent Morningstar Mod 1.3|Silent Morningstar Mod 1.3]], by [[LollosaurusRex|LollosaurusRex]]
-- [[Sniper Acc 2 Gamble|Sniper Acc 2 Gamble]], by [[Ethel|Ethel]]
-- [[Supremacy_purps|Supremacy_purps]], by [[Dave|Dave]]
-- [[SupremacyFF|SupremacyFF]], by [[Dave|Dave]]
-- [[Swagneto|Swagneto]], by [[B33PB00PJOE|B33PB00PJOE]]
-- [[The Diesel|The Diesel]], by [[vWolvenn|vWolvenn]]
-- [[The lightning|The lightning]], by [[ozay3444|ozay3444]]
-- [[The lightning (None crushing)|The lightning (None crushing)]], by [[ozay3444|ozay3444]]
-- [[The Longshot|The Longshot]], by [[Ostrix|Ostrix]]
-- [[TheDragonBreath|TheDragonBreath]], by [[ozay3444|ozay3444]]
-- [[TheTalco|TheTalco]], by [[ozay3444|ozay3444]]
-- [[Trojan|Trojan]], by [[soze|soze]]
-- [[Vacation|Vacation]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[VectisPrime|VectisPrime]], by [[CzRSpecV|CzRSpecV]]
-- [[Veldt|Veldt]], by [[CMD_Obvious|CMD_Obvious]]
-- [[Velocity|Velocity]], by [[Dashiku|Dashiku]]
-- [[Viper|Viper]], by [[Malafolf Mom|Malafolf Mom]]
-- [[Vladof_Revenant|Vladof_Revenant]], by [[Battle-Bee|Battle-Bee]]
-- [[Voden's Shotbow|Voden's Shotbow]], by [[kunelsanders|kunelsanders]]
-- [[Volcano|Volcano]], by [[Greem|Greem]]
-- [[Whale  Killer|Whale  Killer]], by [[LightChaosman|LightChaosman]]
-- [[WhiteFeather|WhiteFeather]], by [[NIKITAzed|NIKITAzed]]
-- [[Zoom|Zoom]], by [[WarMocK|WarMocK]]
+- <a href="Adds Grenade Damage to Cobra">Adds Grenade Damage to Cobra</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="allfremington_5-1-2mingamestage">allfremington_5-1-2mingamestage</a>, by <a href="Kazy">Kazy</a>
+- <a href="AllorNothing">AllorNothing</a>, by <a href="Dave">Dave</a>
+- <a href="Ancient (Pitchfork Replacer)">Ancient (Pitchfork Replacer)</a>, by <a href="Freya">Freya</a>
+- <a href="Assassin_Railgun">Assassin_Railgun</a>, by <a href="smithxn">smithxn</a>
+- <a href="bessie">bessie</a>, by <a href="MegaCyber151">MegaCyber151</a>
+- <a href="Bessie">Bessie</a>, by <a href="Kazy">Kazy</a>
+- <a href="birdCF">birdCF</a>, by <a href="Dave">Dave</a>
+- <a href="birdFF">birdFF</a>, by <a href="Dave">Dave</a>
+- <a href="BlackDoveFF">BlackDoveFF</a>, by <a href="Dave">Dave</a>
+- <a href="Brasil">Brasil</a>, by <a href="Coleby">Coleby</a>
+- <a href="Daemic (Corrosive)">Daemic (Corrosive)</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Daemic (Fire)">Daemic (Fire)</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Daemic (Shock)">Daemic (Shock)</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Daemic MkII">Daemic MkII</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Davud">Davud</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Decepti0n">Decepti0n</a>, by <a href="Kazy">Kazy</a>
+- <a href="DiseaseDarts">DiseaseDarts</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Dragunov">Dragunov</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Executioner">Executioner</a>, by <a href="Kazy">Kazy</a>
+- <a href="FalconFF">FalconFF</a>, by <a href="Dave">Dave</a>
+- <a href="FriendlyAoN">FriendlyAoN</a>, by <a href="Dave">Dave</a>
+- <a href="GyroJetCobra">GyroJetCobra</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="HexTheDeathLord">HexTheDeathLord</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="HighRisk-HighReward">HighRisk-HighReward</a>, by <a href="Greem">Greem</a>
+- <a href="Hunter">Hunter</a>, by <a href="Juso">Juso</a>
+- <a href="Hyperion_Carnifex">Hyperion_Carnifex</a>, by <a href="Battle-Bee">Battle-Bee</a>
+- <a href="LyudaBuff">LyudaBuff</a>, by <a href="Greem">Greem</a>
+- <a href="lyudarename">lyudarename</a>, by <a href="Greem">Greem</a>
+- <a href="MaliwanGodSnipers">MaliwanGodSnipers</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Master">Master</a>, by <a href="Zma">Zma</a>
+- <a href="Obsidiano">Obsidiano</a>, by <a href="koreakid02">koreakid02</a>
+- <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>
+- <a href="Orion">Orion</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="Orion">Orion</a>, by <a href="Kazy">Kazy</a>
+- <a href="patriotrakehell">patriotrakehell</a>, by <a href="MegaCyber151">MegaCyber151</a>
+- <a href="Penetrator[Patriot Repacement]">Penetrator[Patriot Repacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="Perforator">Perforator</a>, by <a href="Dalekin31">Dalekin31</a>
+- <a href="Pimpernel Customization Mod 2.1">Pimpernel Customization Mod 2.1</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="Pompeius">Pompeius</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Post Scriptum">Post Scriptum</a>, by <a href="soze">soze</a>
+- <a href="Railgun">Railgun</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Railgunfix">Railgunfix</a>, by <a href="IK4MS">IK4MS</a>
+- <a href="Ranger">Ranger</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Rekr">Rekr</a>, by <a href="Mintbloke">Mintbloke</a>
+- <a href="Revelation">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="SemiAutoDahlSnipers">SemiAutoDahlSnipers</a>, by <a href="Edvartsen">Edvartsen</a>
+- <a href="Silent Morningstar Mod 1.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="Sniper Acc 2 Gamble">Sniper Acc 2 Gamble</a>, by <a href="Ethel">Ethel</a>
+- <a href="Supremacy_purps">Supremacy_purps</a>, by <a href="Dave">Dave</a>
+- <a href="SupremacyFF">SupremacyFF</a>, by <a href="Dave">Dave</a>
+- <a href="Swagneto">Swagneto</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="The Diesel">The Diesel</a>, by <a href="vWolvenn">vWolvenn</a>
+- <a href="The lightning">The lightning</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="The lightning (None crushing)">The lightning (None crushing)</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="The Longshot">The Longshot</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="TheDragonBreath">TheDragonBreath</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="TheTalco">TheTalco</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Trojan">Trojan</a>, by <a href="soze">soze</a>
+- <a href="Vacation">Vacation</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="VectisPrime">VectisPrime</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Veldt">Veldt</a>, by <a href="CMD_Obvious">CMD_Obvious</a>
+- <a href="Velocity">Velocity</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Viper">Viper</a>, by <a href="Malafolf Mom">Malafolf Mom</a>
+- <a href="Vladof_Revenant">Vladof_Revenant</a>, by <a href="Battle-Bee">Battle-Bee</a>
+- <a href="Voden&#x27;s Shotbow">Voden's Shotbow</a>, by <a href="kunelsanders">kunelsanders</a>
+- <a href="Volcano">Volcano</a>, by <a href="Greem">Greem</a>
+- <a href="Whale  Killer">Whale  Killer</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="WhiteFeather">WhiteFeather</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="Zoom">Zoom</a>, by <a href="WarMocK">WarMocK</a>

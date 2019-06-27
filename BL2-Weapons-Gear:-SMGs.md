@@ -1,82 +1,82 @@
 # Borderlands 2: Weapons/Gear: SMGs
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[319|319]], by [[ozay3444|ozay3444]]
-- [[ActualizerV2|ActualizerV2]], by [[Greem|Greem]]
-- [[Agony|Agony]], by [[silverxpenguin|silverxpenguin]]
-- [[Always Elemental Sandhawk|Always Elemental Sandhawk]], by [[Alex|Alex]]
-- <a href="Anarchy[Tattler Replacement]">Anarchy[Tattler Replacement]</a>, by [[Laminatesnow|Laminatesnow]]
-- [[Avenger No Self Damage|Avenger No Self Damage]], by [[Ostrix|Ostrix]]
-- [[BabyMakerSpam|BabyMakerSpam]], by [[Greem|Greem]]
-- [[Backdraft|Backdraft]], by [[Kazy|Kazy]]
-- <a href="Bad_&amp;_Good_Touch_Rarity">Bad_&_Good_Touch_Rarity</a>, by [[Natsu235|Natsu235]]
-- [[Better Baby Maker|Better Baby Maker]], by [[Ostrix|Ostrix]]
-- [[BitchSlayer9000|BitchSlayer9000]], by [[Greem|Greem]]
-- [[Bloodwing|Bloodwing]], by [[CzRSpecV|CzRSpecV]]
-- [[Bone Shredder - Very Rare Tediore SMG|Bone Shredder - Very Rare Tediore SMG]], by [[Kazy|Kazy]]
-- [[Bone Shredder Buff|Bone Shredder Buff]], by [[Edvartsen|Edvartsen]]
-- [[BUG ZAPPER|BUG ZAPPER]], by [[Dr Dapper|Dr Dapper]]
-- [[Chancellor|Chancellor]], by [[Juso|Juso]]
-- [[Cheater|Cheater]], by [[silverxpenguin|silverxpenguin]]
-- [[Dark Phoenix (Sandhawk)|Dark Phoenix (Sandhawk)]], by [[B33PB00PJOE|B33PB00PJOE]]
-- [[Demon|Demon]], by [[HolyHades|HolyHades]]
-- [[Dull Squadspoon|Dull Squadspoon]], by [[Ethel|Ethel]]
-- [[Echelon|Echelon]], by [[Kazy|Kazy]]
-- [[Elemental Heartbreakers|Elemental Heartbreakers]], by [[BatManisgood|BatManisgood]]
-- [[ElementalLascaux|ElementalLascaux]], by [[NIKITAzed|NIKITAzed]]
-- [[Elysium|Elysium]], by [[CMD_Obvious|CMD_Obvious]]
-- [[evilbane|evilbane]], by [[saverius|saverius]]
-- [[Florentine 2.0|Florentine 2.0]], by [[B33PB00PJOE|B33PB00PJOE]]
-- [[Hades|Hades]], by [[CzRSpecV|CzRSpecV]]
-- [[HandsomeSorcererFirePower|HandsomeSorcererFirePower]], by [[ozay3444|ozay3444]]
-- [[HandsomeSorcererPower|HandsomeSorcererPower]], by [[ozay3444|ozay3444]]
-- [[Hellfire|Hellfire]], by [[Greem|Greem]]
-- [[Less Annoying Bane|Less Annoying Bane]], by [[Orudeon|Orudeon]]
-- [[Light of the Firehawk|Light of the Firehawk]], by [[Kazy|Kazy]]
-- [[Lightning Bolt v1|Lightning Bolt v1]], by [[Blockier|Blockier]]
-- [[Maelstrom|Maelstrom]], by [[Dashiku|Dashiku]]
-- [[Maya'sBFF|Maya'sBFF]], by [[Greem|Greem]]
-- [[Moonsight|Moonsight]], by [[soze|soze]]
-- [[Moxxie's Crit|Moxxie's Crit]], by [[johnrr6|johnrr6]]
-- [[Nightshade|Nightshade]], by [[CzRSpecV|CzRSpecV]]
-- [[Not as Bane-ful|Not as Bane-ful]], by [[Kazy|Kazy]]
-- [[owl|owl]], by [[ozay3444|ozay3444]]
-- [[Phoenix|Phoenix]], by [[Kazy|Kazy]]
-- [[Photon|Photon]], by [[CMD_Obvious|CMD_Obvious]]
-- [[Plasma Caster Dahl Prototype SX-1 v1.0.1|Plasma Caster Dahl Prototype SX-1 v1.0.1]], by [[Astor|Astor]]
-- [[Plasma Caster Hyperion Finesse - Circuit Board Edition v1.0.2|Plasma Caster Hyperion Finesse - Circuit Board Edition v1.0.2]], by [[Astor|Astor]]
-- [[Plasma Caster Hyperion Finesse - Moxxi Edition v1.0.3|Plasma Caster Hyperion Finesse - Moxxi Edition v1.0.3]], by [[Astor|Astor]]
-- [[Plasma Cutter|Plasma Cutter]], by [[kunelsanders|kunelsanders]]
-- [[Revamped Hellfire|Revamped Hellfire]], by [[Kieitrio|Kieitrio]]
-- [[Rigel|Rigel]], by [[Yhorm|Yhorm]]
-- [[Rigel_DahlVers|Rigel_DahlVers]], by [[Yhorm|Yhorm]]
-- [[Rigel_NonblindVers|Rigel_NonblindVers]], by [[Yhorm|Yhorm]]
-- [[RIVET TRACER|RIVET TRACER]], by <a href="ii_HosT-_CL_-">ii_HosT-_CL_-</a>
-- [[Roadrunner|Roadrunner]], by [[Juso|Juso]]
-- [[Rose|Rose]], by [[Kieitrio|Kieitrio]]
-- [[Ruin|Ruin]], by [[Dashiku|Dashiku]]
-- [[SandHawkV1.1|SandHawkV1.1]], by [[Greem|Greem]]
-- [[shark_NEW|shark_NEW]], by [[Dave|Dave]]
-- [[ShockStorm|ShockStorm]], by [[Dashiku|Dashiku]]
-- [[slipless_crit|slipless_crit]], by [[Kazy|Kazy]]
-- [[SMG Dahl Discord Solver - Bloody Edition v1.1.2|SMG Dahl Discord Solver - Bloody Edition v1.1.2]], by [[Astor|Astor]]
-- [[SMG Dahl Discord Solver - Moxxi Edition v1.1.5|SMG Dahl Discord Solver - Moxxi Edition v1.1.5]], by [[Astor|Astor]]
-- [[SMG Hyperion Splish Splash - Stendhal Edition v1.0.0|SMG Hyperion Splish Splash - Stendhal Edition v1.0.0]], by [[Astor|Astor]]
-- [[TattlerSplatgun|TattlerSplatgun]], by [[Greem|Greem]]
-- [[Tempest|Tempest]], by [[ItsCoolDood|ItsCoolDood]]
-- [[The POISPOLSION!|The POISPOLSION!]], by [[ozay3444|ozay3444]]
-- [[The Shrader|The Shrader]], by [[ozay3444|ozay3444]]
-- [[The STORMSPOLSION!|The STORMSPOLSION!]], by [[ozay3444|ozay3444]]
-- [[The SUNSPOLSION!|The SUNSPOLSION!]], by [[ozay3444|ozay3444]]
-- [[TheFairyBluster|TheFairyBluster]], by [[ozay3444|ozay3444]]
-- [[TinglingSensation|TinglingSensation]], by [[AngrierPat|AngrierPat]]
-- [[Transfusion|Transfusion]], by [[HolyHades|HolyHades]]
-- [[Tsunami|Tsunami]], by [[vWolvenn|vWolvenn]]
-- [[Tsunami - Pearlescent SMG|Tsunami - Pearlescent SMG]], by [[Kazy|Kazy]]
-- [[Twin Annarki - Red Text Material / Barrel|Twin Annarki - Red Text Material   Barrel]], by [[Kazy|Kazy]]
-- [[YellowJacket Buff-Skin|YellowJacket Buff-Skin]], by [[johnrr6|johnrr6]]
-- [[Yellowjacket2.0|Yellowjacket2.0]], by [[B33PB00PJOE|B33PB00PJOE]]
-- [[Zelophehad!|Zelophehad!]], by [[ozay3444|ozay3444]]
-- [[﻿DYNAMITE - Explosive Torgue SMG|﻿DYNAMITE - Explosive Torgue SMG]], by [[darkpouetman|darkpouetman]]
+- <a href="319">319</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="ActualizerV2">ActualizerV2</a>, by <a href="Greem">Greem</a>
+- <a href="Agony">Agony</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Always Elemental Sandhawk">Always Elemental Sandhawk</a>, by <a href="Alex">Alex</a>
+- <a href="Anarchy[Tattler Replacement]">Anarchy[Tattler Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="Avenger No Self Damage">Avenger No Self Damage</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="BabyMakerSpam">BabyMakerSpam</a>, by <a href="Greem">Greem</a>
+- <a href="Backdraft">Backdraft</a>, by <a href="Kazy">Kazy</a>
+- <a href="Bad_&amp;_Good_Touch_Rarity">Bad_&_Good_Touch_Rarity</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Better Baby Maker">Better Baby Maker</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="BitchSlayer9000">BitchSlayer9000</a>, by <a href="Greem">Greem</a>
+- <a href="Bloodwing">Bloodwing</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Bone Shredder - Very Rare Tediore SMG">Bone Shredder - Very Rare Tediore SMG</a>, by <a href="Kazy">Kazy</a>
+- <a href="Bone Shredder Buff">Bone Shredder Buff</a>, by <a href="Edvartsen">Edvartsen</a>
+- <a href="BUG ZAPPER">BUG ZAPPER</a>, by <a href="Dr Dapper">Dr Dapper</a>
+- <a href="Chancellor">Chancellor</a>, by <a href="Juso">Juso</a>
+- <a href="Cheater">Cheater</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Dark Phoenix (Sandhawk)">Dark Phoenix (Sandhawk)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Demon">Demon</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Dull Squadspoon">Dull Squadspoon</a>, by <a href="Ethel">Ethel</a>
+- <a href="Echelon">Echelon</a>, by <a href="Kazy">Kazy</a>
+- <a href="Elemental Heartbreakers">Elemental Heartbreakers</a>, by <a href="BatManisgood">BatManisgood</a>
+- <a href="ElementalLascaux">ElementalLascaux</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="Elysium">Elysium</a>, by <a href="CMD_Obvious">CMD_Obvious</a>
+- <a href="evilbane">evilbane</a>, by <a href="saverius">saverius</a>
+- <a href="Florentine 2.0">Florentine 2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Hades">Hades</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="HandsomeSorcererFirePower">HandsomeSorcererFirePower</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="HandsomeSorcererPower">HandsomeSorcererPower</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Hellfire">Hellfire</a>, by <a href="Greem">Greem</a>
+- <a href="Less Annoying Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Light of the Firehawk">Light of the Firehawk</a>, by <a href="Kazy">Kazy</a>
+- <a href="Lightning Bolt v1">Lightning Bolt v1</a>, by <a href="Blockier">Blockier</a>
+- <a href="Maelstrom">Maelstrom</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Maya&#x27;sBFF">Maya'sBFF</a>, by <a href="Greem">Greem</a>
+- <a href="Moonsight">Moonsight</a>, by <a href="soze">soze</a>
+- <a href="Moxxie&#x27;s Crit">Moxxie's Crit</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Nightshade">Nightshade</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Not as Bane-ful">Not as Bane-ful</a>, by <a href="Kazy">Kazy</a>
+- <a href="owl">owl</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Phoenix">Phoenix</a>, by <a href="Kazy">Kazy</a>
+- <a href="Photon">Photon</a>, by <a href="CMD_Obvious">CMD_Obvious</a>
+- <a href="Plasma Caster Dahl Prototype SX-1 v1.0.1">Plasma Caster Dahl Prototype SX-1 v1.0.1</a>, by <a href="Astor">Astor</a>
+- <a href="Plasma Caster Hyperion Finesse - Circuit Board Edition v1.0.2">Plasma Caster Hyperion Finesse - Circuit Board Edition v1.0.2</a>, by <a href="Astor">Astor</a>
+- <a href="Plasma Caster Hyperion Finesse - Moxxi Edition v1.0.3">Plasma Caster Hyperion Finesse - Moxxi Edition v1.0.3</a>, by <a href="Astor">Astor</a>
+- <a href="Plasma Cutter">Plasma Cutter</a>, by <a href="kunelsanders">kunelsanders</a>
+- <a href="Revamped Hellfire">Revamped Hellfire</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Rigel">Rigel</a>, by <a href="Yhorm">Yhorm</a>
+- <a href="Rigel_DahlVers">Rigel_DahlVers</a>, by <a href="Yhorm">Yhorm</a>
+- <a href="Rigel_NonblindVers">Rigel_NonblindVers</a>, by <a href="Yhorm">Yhorm</a>
+- <a href="RIVET TRACER">RIVET TRACER</a>, by <a href="ii_HosT-_CL_-">ii_HosT-_CL_-</a>
+- <a href="Roadrunner">Roadrunner</a>, by <a href="Juso">Juso</a>
+- <a href="Rose">Rose</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Ruin">Ruin</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="SandHawkV1.1">SandHawkV1.1</a>, by <a href="Greem">Greem</a>
+- <a href="shark_NEW">shark_NEW</a>, by <a href="Dave">Dave</a>
+- <a href="ShockStorm">ShockStorm</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="slipless_crit">slipless_crit</a>, by <a href="Kazy">Kazy</a>
+- <a href="SMG Dahl Discord Solver - Bloody Edition v1.1.2">SMG Dahl Discord Solver - Bloody Edition v1.1.2</a>, by <a href="Astor">Astor</a>
+- <a href="SMG Dahl Discord Solver - Moxxi Edition v1.1.5">SMG Dahl Discord Solver - Moxxi Edition v1.1.5</a>, by <a href="Astor">Astor</a>
+- <a href="SMG Hyperion Splish Splash - Stendhal Edition v1.0.0">SMG Hyperion Splish Splash - Stendhal Edition v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="TattlerSplatgun">TattlerSplatgun</a>, by <a href="Greem">Greem</a>
+- <a href="Tempest">Tempest</a>, by <a href="ItsCoolDood">ItsCoolDood</a>
+- <a href="The POISPOLSION!">The POISPOLSION!</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="The Shrader">The Shrader</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="The STORMSPOLSION!">The STORMSPOLSION!</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="The SUNSPOLSION!">The SUNSPOLSION!</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="TheFairyBluster">TheFairyBluster</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="TinglingSensation">TinglingSensation</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Transfusion">Transfusion</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Tsunami">Tsunami</a>, by <a href="vWolvenn">vWolvenn</a>
+- <a href="Tsunami - Pearlescent SMG">Tsunami - Pearlescent SMG</a>, by <a href="Kazy">Kazy</a>
+- <a href="Twin Annarki - Red Text Material   Barrel">Twin Annarki - Red Text Material / Barrel</a>, by <a href="Kazy">Kazy</a>
+- <a href="YellowJacket Buff-Skin">YellowJacket Buff-Skin</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Yellowjacket2.0">Yellowjacket2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Zelophehad!">Zelophehad!</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="﻿DYNAMITE - Explosive Torgue SMG">﻿DYNAMITE - Explosive Torgue SMG</a>, by <a href="darkpouetman">darkpouetman</a>

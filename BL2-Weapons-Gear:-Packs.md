@@ -1,17 +1,17 @@
 # Borderlands 2: Weapons/Gear: Packs
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[aasFT|aasFT]], by [[soze|soze]]
-- [[BL1V1|BL1V1]], by [[FromDarkHell|FromDarkHell]]
-- [[BL2VaultHunterGunPack|BL2VaultHunterGunPack]], by [[Dashiku|Dashiku]]
-- [[Dashiku's Arsenal|Dashiku's Arsenal]], by [[Dashiku|Dashiku]]
-- <a href="Grenade Launcher &amp; Kerblaster">Grenade Launcher & Kerblaster</a>, by [[Hemaxhu|Hemaxhu]]
-- [[Hawklauncher|Hawklauncher]], by [[Dave|Dave]]
-- [[Hitman|Hitman]], by [[FromDarkHell|FromDarkHell]]
-- [[Mike's Weapon Mod|Mike's Weapon Mod]], by [[soze|soze]]
-- [[RiseOfTheSeraphs|RiseOfTheSeraphs]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[TPSGunsV2|TPSGunsV2]], by [[FromDarkHell|FromDarkHell]]
-- [[UtilityPack|UtilityPack]], by [[AxxroyTovu|AxxroyTovu]]
-- [[WarframeGunsV1|WarframeGunsV1]], by [[CzRSpecV|CzRSpecV]]
+- <a href="aasFT">aasFT</a>, by <a href="soze">soze</a>
+- <a href="BL1V1">BL1V1</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="BL2VaultHunterGunPack">BL2VaultHunterGunPack</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Dashiku&#x27;s Arsenal">Dashiku's Arsenal</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Grenade Launcher &amp; Kerblaster">Grenade Launcher & Kerblaster</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="Hawklauncher">Hawklauncher</a>, by <a href="Dave">Dave</a>
+- <a href="Hitman">Hitman</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Mike&#x27;s Weapon Mod">Mike's Weapon Mod</a>, by <a href="soze">soze</a>
+- <a href="RiseOfTheSeraphs">RiseOfTheSeraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="TPSGunsV2">TPSGunsV2</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="UtilityPack">UtilityPack</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
+- <a href="WarframeGunsV1">WarframeGunsV1</a>, by <a href="CzRSpecV">CzRSpecV</a>

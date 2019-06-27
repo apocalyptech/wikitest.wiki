@@ -1,57 +1,57 @@
 # Borderlands 2: Audio and Visual: Weapon and Gear Visuals
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[AestheticStocks|AestheticStocks]], by [[AngrierPat|AngrierPat]]
-- [[AmericanPatriot|AmericanPatriot]], by [[Akathris|Akathris]]
-- [[Baiterlands|Baiterlands]], by [[Facade|Facade]]
-- [[Bandit Skins V1|Bandit Skins V1]], by [[AngrierPat|AngrierPat]]
-- [[bekahmidas|bekahmidas]], by [[Laxlife|Laxlife]]
-- [[Colored_Fibber_Barrels|Colored_Fibber_Barrels]], by [[Natsu235|Natsu235]]
-- [[Dahl Skins V3|Dahl Skins V3]], by [[AngrierPat|AngrierPat]]
-- [[DAVE'S SKIN PACK i01|DAVE'S SKIN PACK i01]], by [[Dave|Dave]]
-- [[Elemental Resistance Shield Glows|Elemental Resistance Shield Glows]], by [[Kazy|Kazy]]
-- [[FOTFSkin|FOTFSkin]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[GalvanizingGemstones-v1-2-1|GalvanizingGemstones-v1-2-1]], by [[Battle-Bee|Battle-Bee]]
-- [[gemsglow|gemsglow]], by [[00Schmidt|00Schmidt]]
-- [[gemsnoglow|gemsnoglow]], by [[00Schmidt|00Schmidt]]
-- [[Godfinger Jakobs Barrel|Godfinger Jakobs Barrel]], by [[Ethel|Ethel]]
-- [[Grog Nozzle|Grog Nozzle]], by [[Kieitrio|Kieitrio]]
-- [[Hot Mama Barrel Customization Mod 1.1|Hot Mama Barrel Customization Mod 1.1]], by [[LollosaurusRex|LollosaurusRex]]
-- [[Interfacer|Interfacer]], by [[HolyHades|HolyHades]]
-- [[JakobsSkinOverhaul|JakobsSkinOverhaul]], by [[IK4MS|IK4MS]]
-- [[Legendary COM Make-Over Pack|Legendary COM Make-Over Pack]], by [[Kazy|Kazy]]
-- [[Legendary Shield Skins|Legendary Shield Skins]], by [[Kazy|Kazy]]
-- <a href="Love_Thumper_&amp;_Deadly_Bloom_Skins">Love_Thumper_&_Deadly_Bloom_Skins</a>, by [[Natsu235|Natsu235]]
-- [[morningstar|morningstar]], by [[WarMocK|WarMocK]]
-- [[Moxxi Signature Classic Skin Pack v1.0.0|Moxxi Signature Classic Skin Pack v1.0.0]], by [[Astor|Astor]]
-- [[Moxxi Signature Elegance Skin Pack v1.0.0|Moxxi Signature Elegance Skin Pack v1.0.0]], by [[Astor|Astor]]
-- [[Moxxi Signature Pinky Skin Pack v1.0.0|Moxxi Signature Pinky Skin Pack v1.0.0]], by [[Astor|Astor]]
-- [[No Fidget spinners|No Fidget spinners]], by [[Ethel|Ethel]]
-- [[No Muzzleflashes|No Muzzleflashes]], by [[Freya|Freya]]
-- [[Norfleet Retex|Norfleet Retex]], by [[00Schmidt|00Schmidt]]
-- [[Patriotic Patriot|Patriotic Patriot]], by [[WarMocK|WarMocK]]
-- [[PimpedPimp|PimpedPimp]], by [[WarMocK|WarMocK]]
-- [[Project: RE-Pearl|Project: RE-Pearl]], by [[Kazy|Kazy]]
-- [[Rarity Frick|Rarity Frick]], by [[Facade|Facade]]
-- [[Rarity Level Color|Rarity Level Color]], by [[pyromaniac420710|pyromaniac420710]]
-- [[RARITYCHANGES|RARITYCHANGES]], by [[HolyHades|HolyHades]]
-- [[Sand Hawk|Sand Hawk]], by [[Greem|Greem]]
-- [[Silent Morningstar Mod 1.3|Silent Morningstar Mod 1.3]], by [[LollosaurusRex|LollosaurusRex]]
-- [[Storm|Storm]], by [[Natsu235|Natsu235]]
-- [[TPS_Cheat_Code|TPS_Cheat_Code]], by [[Natsu235|Natsu235]]
-- [[TPS_Flayer|TPS_Flayer]], by [[Natsu235|Natsu235]]
-- [[TPS_Frostfire|TPS_Frostfire]], by [[Natsu235|Natsu235]]
-- [[TPS_M0RQ|TPS_M0RQ]], by [[Natsu235|Natsu235]]
-- [[TPS_Moonscaper|TPS_Moonscaper]], by [[Natsu235|Natsu235]]
-- [[TPS_Proletarian_Revolution|TPS_Proletarian_Revolution]], by [[Natsu235|Natsu235]]
-- [[TPS_Rerouter|TPS_Rerouter]], by [[Natsu235|Natsu235]]
-- [[TPS_Shooterang|TPS_Shooterang]], by [[Natsu235|Natsu235]]
-- [[TPS_Shredifier|TPS_Shredifier]], by [[Natsu235|Natsu235]]
-- [[TPS_Skins|TPS_Skins]], by [[Natsu235|Natsu235]]
-- [[TPS_Torrent|TPS_Torrent]], by [[Natsu235|Natsu235]]
-- [[TPS_Wet_Week|TPS_Wet_Week]], by [[Natsu235|Natsu235]]
-- [[UHD_SR_Glowing_Textures|UHD_SR_Glowing_Textures]], by [[Natsu235|Natsu235]]
-- [[VolcanoReskin|VolcanoReskin]], by [[IK4MS|IK4MS]]
-- [[whiteCall|whiteCall]], by [[Laxlife|Laxlife]]
+- <a href="AestheticStocks">AestheticStocks</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="AmericanPatriot">AmericanPatriot</a>, by <a href="Akathris">Akathris</a>
+- <a href="Baiterlands">Baiterlands</a>, by <a href="Facade">Facade</a>
+- <a href="Bandit Skins V1">Bandit Skins V1</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="bekahmidas">bekahmidas</a>, by <a href="Laxlife">Laxlife</a>
+- <a href="Colored_Fibber_Barrels">Colored_Fibber_Barrels</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Dahl Skins V3">Dahl Skins V3</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="DAVE&#x27;S SKIN PACK i01">DAVE'S SKIN PACK i01</a>, by <a href="Dave">Dave</a>
+- <a href="Elemental Resistance Shield Glows">Elemental Resistance Shield Glows</a>, by <a href="Kazy">Kazy</a>
+- <a href="FOTFSkin">FOTFSkin</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="GalvanizingGemstones-v1-2-1">GalvanizingGemstones-v1-2-1</a>, by <a href="Battle-Bee">Battle-Bee</a>
+- <a href="gemsglow">gemsglow</a>, by <a href="00Schmidt">00Schmidt</a>
+- <a href="gemsnoglow">gemsnoglow</a>, by <a href="00Schmidt">00Schmidt</a>
+- <a href="Godfinger Jakobs Barrel">Godfinger Jakobs Barrel</a>, by <a href="Ethel">Ethel</a>
+- <a href="Grog Nozzle">Grog Nozzle</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Hot Mama Barrel Customization Mod 1.1">Hot Mama Barrel Customization Mod 1.1</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="Interfacer">Interfacer</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="JakobsSkinOverhaul">JakobsSkinOverhaul</a>, by <a href="IK4MS">IK4MS</a>
+- <a href="Legendary COM Make-Over Pack">Legendary COM Make-Over Pack</a>, by <a href="Kazy">Kazy</a>
+- <a href="Legendary Shield Skins">Legendary Shield Skins</a>, by <a href="Kazy">Kazy</a>
+- <a href="Love_Thumper_&amp;_Deadly_Bloom_Skins">Love_Thumper_&_Deadly_Bloom_Skins</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="morningstar">morningstar</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="Moxxi Signature Classic Skin Pack v1.0.0">Moxxi Signature Classic Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Moxxi Signature Elegance Skin Pack v1.0.0">Moxxi Signature Elegance Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Moxxi Signature Pinky Skin Pack v1.0.0">Moxxi Signature Pinky Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="No Fidget spinners">No Fidget spinners</a>, by <a href="Ethel">Ethel</a>
+- <a href="No Muzzleflashes">No Muzzleflashes</a>, by <a href="Freya">Freya</a>
+- <a href="Norfleet Retex">Norfleet Retex</a>, by <a href="00Schmidt">00Schmidt</a>
+- <a href="Patriotic Patriot">Patriotic Patriot</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="PimpedPimp">PimpedPimp</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="Project: RE-Pearl">Project: RE-Pearl</a>, by <a href="Kazy">Kazy</a>
+- <a href="Rarity Frick">Rarity Frick</a>, by <a href="Facade">Facade</a>
+- <a href="Rarity Level Color">Rarity Level Color</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
+- <a href="RARITYCHANGES">RARITYCHANGES</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Sand Hawk">Sand Hawk</a>, by <a href="Greem">Greem</a>
+- <a href="Silent Morningstar Mod 1.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="Storm">Storm</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Cheat_Code">TPS_Cheat_Code</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Flayer">TPS_Flayer</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Frostfire">TPS_Frostfire</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_M0RQ">TPS_M0RQ</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Moonscaper">TPS_Moonscaper</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Proletarian_Revolution">TPS_Proletarian_Revolution</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Rerouter">TPS_Rerouter</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Shooterang">TPS_Shooterang</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Shredifier">TPS_Shredifier</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Skins">TPS_Skins</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Torrent">TPS_Torrent</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="TPS_Wet_Week">TPS_Wet_Week</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="UHD_SR_Glowing_Textures">UHD_SR_Glowing_Textures</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="VolcanoReskin">VolcanoReskin</a>, by <a href="IK4MS">IK4MS</a>
+- <a href="whiteCall">whiteCall</a>, by <a href="Laxlife">Laxlife</a>

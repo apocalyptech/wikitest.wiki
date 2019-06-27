@@ -1,6 +1,6 @@
 # Pre-Sequel: Characters and Skills: Other Character Changes
 
-[[← Go Back|Pre-Sequel]]
+<a href="Pre-Sequel">← Go Back</a>
 
 
-- [[TPS Movement Speed Cheats|TPS Movement Speed Cheats]], by [[Apocalyptech|Apocalyptech]]
+- <a href="TPS Movement Speed Cheats">TPS Movement Speed Cheats</a>, by <a href="Apocalyptech">Apocalyptech</a>

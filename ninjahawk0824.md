@@ -7,5 +7,5 @@
 [(Go directly to ninjahawk0824's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/ninjahawk0824)
 
 
-- [[Legendary Duelist beta|Legendary Duelist beta]]
+- <a href="Legendary Duelist beta">Legendary Duelist beta</a>
 

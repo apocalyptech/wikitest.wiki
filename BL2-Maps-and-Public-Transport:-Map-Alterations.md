@@ -1,17 +1,17 @@
 # Borderlands 2: Maps and Public Transport: Map Alterations
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Arena Overhauls|Arena Overhauls]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Better Progression In Digistruct Peak|Better Progression In Digistruct Peak]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[BL1 Chest Farm Recreation|BL1 Chest Farm Recreation]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Blocking Door Removal|Blocking Door Removal]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[christmas_in_borderlands_|christmas_in_borderlands_]], by [[Exotek|Exotek]]
-- [[Compact Sanctuary|Compact Sanctuary]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[DexiEridiumFix|DexiEridiumFix]], by [[FromDarkHell|FromDarkHell]]
-- [[Disable_Boundary_Turrets|Disable_Boundary_Turrets]], by [[Natsu235|Natsu235]]
-- [[Firing Range Vendors|Firing Range Vendors]], by [[Ethel|Ethel]]
-- [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]], by [[Apocalyptech|Apocalyptech]]
-- [[no more barrels|no more barrels]], by [[Ethel|Ethel]]
-- [[Teleport|Teleport]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+- <a href="Arena Overhauls">Arena Overhauls</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Better Progression In Digistruct Peak">Better Progression In Digistruct Peak</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="BL1 Chest Farm Recreation">BL1 Chest Farm Recreation</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Blocking Door Removal">Blocking Door Removal</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="christmas_in_borderlands_">christmas_in_borderlands_</a>, by <a href="Exotek">Exotek</a>
+- <a href="Compact Sanctuary">Compact Sanctuary</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="DexiEridiumFix">DexiEridiumFix</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Disable_Boundary_Turrets">Disable_Boundary_Turrets</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Firing Range Vendors">Firing Range Vendors</a>, by <a href="Ethel">Ethel</a>
+- <a href="No Crushers in Lair of Infinite Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="no more barrels">no more barrels</a>, by <a href="Ethel">Ethel</a>
+- <a href="Teleport">Teleport</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

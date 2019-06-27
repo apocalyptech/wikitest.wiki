@@ -1,26 +1,26 @@
 # Borderlands 2: Enemies: Enemy Spawns
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[4xspawns|4xspawns]], by [[soze|soze]]
-- [[Aegrus Not-So-Rare Monsters|Aegrus Not-So-Rare Monsters]], by [[Apocalyptech|Apocalyptech]]
-- [[All Enemies Respawn|All Enemies Respawn]], by [[Hal|Hal]]
-- [[Changeable Peak|Changeable Peak]], by [[FromDarkHell|FromDarkHell]]
-- [[Enemy / Object Derandomizer|Enemy   Object Derandomizer]], by [[FromDarkHell|FromDarkHell]]
-- [[Enemy_Randomizer|Enemy_Randomizer]], by [[LightChaosman|LightChaosman]]
-- [[FarmFest|FarmFest]], by [[Jim Raven|Jim Raven]]
-- [[Guaranteed Omnd-Omnd-Ohk|Guaranteed Omnd-Omnd-Ohk]], by [[Apocalyptech|Apocalyptech]]
-- [[Guaranteed Pimon|Guaranteed Pimon]], by [[FromDarkHell|FromDarkHell]]
-- [[Guaranteed Varkid Evolution|Guaranteed Varkid Evolution]], by [[Apocalyptech|Apocalyptech]]
-- [[Loot Midget World|Loot Midget World]], by [[mopioid|mopioid]]
-- [[More Animals On Pandora|More Animals On Pandora]], by [[Hemaxhu|Hemaxhu]]
-- [[More Chubbies|More Chubbies]], by [[Hemaxhu|Hemaxhu]]
-- [[More Loaders On Pandora 2|More Loaders On Pandora 2]], by [[Hemaxhu|Hemaxhu]]
-- [[More Loot Midget Containers|More Loot Midget Containers]], by [[Apocalyptech|Apocalyptech]]
-- [[More Muscles|More Muscles]], by [[Apocalyptech|Apocalyptech]]
-- [[More Rare Midgets|More Rare Midgets]], by [[Hemaxhu|Hemaxhu]]
-- [[No Haderax Despawn|No Haderax Despawn]], by [[apple1417|apple1417]]
-- [[No Spawn Limit|No Spawn Limit]], by [[LightChaosman|LightChaosman]]
-- [[RevertFarmFest|RevertFarmFest]], by [[Jim Raven|Jim Raven]]
-- [[World Spawn Loot Midgets|World Spawn Loot Midgets]], by [[Hemaxhu|Hemaxhu]]
+- <a href="4xspawns">4xspawns</a>, by <a href="soze">soze</a>
+- <a href="Aegrus Not-So-Rare Monsters">Aegrus Not-So-Rare Monsters</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="All Enemies Respawn">All Enemies Respawn</a>, by <a href="Hal">Hal</a>
+- <a href="Changeable Peak">Changeable Peak</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Enemy   Object Derandomizer">Enemy / Object Derandomizer</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Enemy_Randomizer">Enemy_Randomizer</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="FarmFest">FarmFest</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="Guaranteed Omnd-Omnd-Ohk">Guaranteed Omnd-Omnd-Ohk</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Guaranteed Pimon">Guaranteed Pimon</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Guaranteed Varkid Evolution">Guaranteed Varkid Evolution</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Loot Midget World">Loot Midget World</a>, by <a href="mopioid">mopioid</a>
+- <a href="More Animals On Pandora">More Animals On Pandora</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="More Chubbies">More Chubbies</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="More Loaders On Pandora 2">More Loaders On Pandora 2</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="More Loot Midget Containers">More Loot Midget Containers</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="More Muscles">More Muscles</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="More Rare Midgets">More Rare Midgets</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="No Haderax Despawn">No Haderax Despawn</a>, by <a href="apple1417">apple1417</a>
+- <a href="No Spawn Limit">No Spawn Limit</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="RevertFarmFest">RevertFarmFest</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="World Spawn Loot Midgets">World Spawn Loot Midgets</a>, by <a href="Hemaxhu">Hemaxhu</a>

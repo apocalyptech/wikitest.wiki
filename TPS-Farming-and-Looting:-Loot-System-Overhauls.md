@@ -1,10 +1,10 @@
 # Pre-Sequel: Farming and Looting: Loot System Overhauls
 
-[[← Go Back|Pre-Sequel]]
+<a href="Pre-Sequel">← Go Back</a>
 
 
-- [[TPS Better Loot Mod|TPS Better Loot Mod]], by [[Apocalyptech|Apocalyptech]]
-- [[TPS Cold Dead Hands|TPS Cold Dead Hands]], by [[Apocalyptech|Apocalyptech]]
-- [[TPS Early Bloomer|TPS Early Bloomer]], by [[Apocalyptech|Apocalyptech]]
-- [[TPS Expanded Legendary Pools|TPS Expanded Legendary Pools]], by [[Apocalyptech|Apocalyptech]]
-- [[TPS No Wasted COMs|TPS No Wasted COMs]], by [[Apocalyptech|Apocalyptech]]
+- <a href="TPS Better Loot Mod">TPS Better Loot Mod</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="TPS Cold Dead Hands">TPS Cold Dead Hands</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="TPS Early Bloomer">TPS Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="TPS Expanded Legendary Pools">TPS Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="TPS No Wasted COMs">TPS No Wasted COMs</a>, by <a href="Apocalyptech">Apocalyptech</a>

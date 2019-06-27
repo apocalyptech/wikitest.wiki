@@ -1,19 +1,19 @@
 # Borderlands 2: Quality of Life: UI QoL Changes
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- <a href="Bank &amp; Backpack Space Activator (Part 1)">Bank & Backpack Space Activator (Part 1)</a>, by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- <a href="Bank &amp; Backpack Space Customizer (Part 2)">Bank & Backpack Space Customizer (Part 2)</a>, by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Bigger is not always better|Bigger is not always better]], by [[apple1417|apple1417]]
-- [[Borderlands HUD Remover|Borderlands HUD Remover]], by [[FromDarkHell|FromDarkHell]]
-- [[Borderlands HUD Shifter|Borderlands HUD Shifter]], by [[FromDarkHell|FromDarkHell]]
-- [[CatapultFirst|CatapultFirst]], by [[FromDarkHell|FromDarkHell]]
-- [[fuckreloadmessages|fuckreloadmessages]], by [[soze|soze]]
-- [[Grenade Status Chance Displayer|Grenade Status Chance Displayer]], by [[apple1417|apple1417]]
-- [[HUD|HUD]], by [[Naarin|Naarin]]
-- [[Item Part Notifier|Item Part Notifier]], by [[FromDarkHell|FromDarkHell]]
-- [[Loot Radar|Loot Radar]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Player HUD Element Remover|Player HUD Element Remover]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Teleport|Teleport]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Uncapped Pause / Main Menu Settings|Uncapped Pause   Main Menu Settings]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+- <a href="Bank &amp; Backpack Space Activator (Part 1)">Bank & Backpack Space Activator (Part 1)</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Bank &amp; Backpack Space Customizer (Part 2)">Bank & Backpack Space Customizer (Part 2)</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Bigger is not always better">Bigger is not always better</a>, by <a href="apple1417">apple1417</a>
+- <a href="Borderlands HUD Remover">Borderlands HUD Remover</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Borderlands HUD Shifter">Borderlands HUD Shifter</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="CatapultFirst">CatapultFirst</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="fuckreloadmessages">fuckreloadmessages</a>, by <a href="soze">soze</a>
+- <a href="Grenade Status Chance Displayer">Grenade Status Chance Displayer</a>, by <a href="apple1417">apple1417</a>
+- <a href="HUD">HUD</a>, by <a href="Naarin">Naarin</a>
+- <a href="Item Part Notifier">Item Part Notifier</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Loot Radar">Loot Radar</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Player HUD Element Remover">Player HUD Element Remover</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Teleport">Teleport</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Uncapped Pause   Main Menu Settings">Uncapped Pause / Main Menu Settings</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

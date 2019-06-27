@@ -1,50 +1,50 @@
 # Borderlands 2: Weapons/Gear: COMs
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[AxtonSaboteur|AxtonSaboteur]], by [[Zma|Zma]]
-- [[Krieg Legendary Torch Com|Krieg Legendary Torch Com]], by [[Forkinator|Forkinator]]
-- [[Legendary Banshee (Uses Kazy's skin replacer!)|Legendary Banshee (Uses Kazy's skin replacer!)]], by [[Dr Dapper|Dr Dapper]]
-- [[Legendary Cat Overhaul|Legendary Cat Overhaul]], by [[HolyHades|HolyHades]]
-- [[Legendary Cataclyst|Legendary Cataclyst]], by [[Ostrix|Ostrix]]
-- [[LEGENDARY CRUNCH COM|LEGENDARY CRUNCH COM]], by [[Dr Dapper|Dr Dapper]]
-- [[Legendary Duelist beta|Legendary Duelist beta]], by [[ninjahawk0824|ninjahawk0824]]
-- [[Legendary Grenadier|Legendary Grenadier]], by [[johnrr6|johnrr6]]
-- [[Legendary Gunner|Legendary Gunner]], by [[silverxpenguin|silverxpenguin]]
-- [[LEGENDARY PISTOLERO|LEGENDARY PISTOLERO]], by [[Mors|Mors]]
-- [[LEGENDARY TEMPTRESS|LEGENDARY TEMPTRESS]], by [[Mors|Mors]]
-- [[Legendary Trickster Com|Legendary Trickster Com]], by [[00Schmidt|00Schmidt]]
-- [[Legendary_Anarchist|Legendary_Anarchist]], by [[Jim Raven|Jim Raven]]
-- <a href="legendary_class_mods+_">legendary_class_mods+_</a>, by [[Exotek|Exotek]]
-- [[LegendaryBanshee|LegendaryBanshee]], by [[Greem|Greem]]
-- [[LegendaryBlastMaster|LegendaryBlastMaster]], by [[Lftstrafe|Lftstrafe]]
-- [[LegendaryCougar|LegendaryCougar]], by [[Dashiku|Dashiku]]
-- [[LegendaryDemoman|LegendaryDemoman]], by [[silverxpenguin|silverxpenguin]]
-- [[LegendaryDemonessCOM|LegendaryDemonessCOM]], by [[Nytimz|Nytimz]]
-- [[LegendaryGhost|LegendaryGhost]], by [[Dashiku|Dashiku]]
-- [[LegendaryGrenadier|LegendaryGrenadier]], by [[Dashiku|Dashiku]]
-- [[LegendaryGunslinger|LegendaryGunslinger]], by [[Dashiku|Dashiku]]
-- [[LegendaryJavelineer|LegendaryJavelineer]], by [[Lftstrafe|Lftstrafe]]
-- [[LegendaryMaya|LegendaryMaya]], by [[Greem|Greem]]
-- [[LegendaryMonk|LegendaryMonk]], by [[Kieitrio|Kieitrio]]
-- [[LegendaryNinja|LegendaryNinja]], by [[Dashiku|Dashiku]]
-- [[LegendaryProfessional|LegendaryProfessional]], by [[NIKITAzed|NIKITAzed]]
-- [[LegendaryQuickscoper|LegendaryQuickscoper]], by [[Dashiku|Dashiku]]
-- [[LegendaryRaider|LegendaryRaider]], by [[Greem|Greem]]
-- [[LegendaryRifleman|LegendaryRifleman]], by [[Dashiku|Dashiku]]
-- [[LegendaryStrike|LegendaryStrike]], by [[Lftstrafe|Lftstrafe]]
-- [[LegendarySupport_1|LegendarySupport_1]], by [[Luther78|Luther78]]
-- [[LegendarySupport_2|LegendarySupport_2]], by [[Luther78|Luther78]]
-- [[LgdnryEngineer|LgdnryEngineer]], by [[Greem|Greem]]
-- [[MayaPathfinder|MayaPathfinder]], by [[Zma|Zma]]
-- [[Money Shot COM|Money Shot COM]], by [[Greem|Greem]]
-- [[PurpleComBuff|PurpleComBuff]], by [[Jim Raven|Jim Raven]]
-- [[Refactored Hoarder COM|Refactored Hoarder COM]], by [[MW2366|MW2366]]
-- [[SalvadorChieftain|SalvadorChieftain]], by [[Zma|Zma]]
-- [[THE Skill|THE Skill]], by [[mopioid|mopioid]]
-- [[Upgrade Legendary Ranger|Upgrade Legendary Ranger]], by [[johnrr6|johnrr6]]
-- [[Upgrade Legendary Soldier|Upgrade Legendary Soldier]], by [[johnrr6|johnrr6]]
-- [[wraith|wraith]], by [[MegaCyber151|MegaCyber151]]
-- [[Zer0-Slayer|Zer0-Slayer]], by [[WarMocK|WarMocK]]
-- [[ZeroDeadeye|ZeroDeadeye]], by [[Zma|Zma]]
+- <a href="AxtonSaboteur">AxtonSaboteur</a>, by <a href="Zma">Zma</a>
+- <a href="Krieg Legendary Torch Com">Krieg Legendary Torch Com</a>, by <a href="Forkinator">Forkinator</a>
+- <a href="Legendary Banshee (Uses Kazy&#x27;s skin replacer!)">Legendary Banshee (Uses Kazy's skin replacer!)</a>, by <a href="Dr Dapper">Dr Dapper</a>
+- <a href="Legendary Cat Overhaul">Legendary Cat Overhaul</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Legendary Cataclyst">Legendary Cataclyst</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="LEGENDARY CRUNCH COM">LEGENDARY CRUNCH COM</a>, by <a href="Dr Dapper">Dr Dapper</a>
+- <a href="Legendary Duelist beta">Legendary Duelist beta</a>, by <a href="ninjahawk0824">ninjahawk0824</a>
+- <a href="Legendary Grenadier">Legendary Grenadier</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Legendary Gunner">Legendary Gunner</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="LEGENDARY PISTOLERO">LEGENDARY PISTOLERO</a>, by <a href="Mors">Mors</a>
+- <a href="LEGENDARY TEMPTRESS">LEGENDARY TEMPTRESS</a>, by <a href="Mors">Mors</a>
+- <a href="Legendary Trickster Com">Legendary Trickster Com</a>, by <a href="00Schmidt">00Schmidt</a>
+- <a href="Legendary_Anarchist">Legendary_Anarchist</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="legendary_class_mods+_">legendary_class_mods+_</a>, by <a href="Exotek">Exotek</a>
+- <a href="LegendaryBanshee">LegendaryBanshee</a>, by <a href="Greem">Greem</a>
+- <a href="LegendaryBlastMaster">LegendaryBlastMaster</a>, by <a href="Lftstrafe">Lftstrafe</a>
+- <a href="LegendaryCougar">LegendaryCougar</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryDemoman">LegendaryDemoman</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="LegendaryDemonessCOM">LegendaryDemonessCOM</a>, by <a href="Nytimz">Nytimz</a>
+- <a href="LegendaryGhost">LegendaryGhost</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryGrenadier">LegendaryGrenadier</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryGunslinger">LegendaryGunslinger</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryJavelineer">LegendaryJavelineer</a>, by <a href="Lftstrafe">Lftstrafe</a>
+- <a href="LegendaryMaya">LegendaryMaya</a>, by <a href="Greem">Greem</a>
+- <a href="LegendaryMonk">LegendaryMonk</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="LegendaryNinja">LegendaryNinja</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryProfessional">LegendaryProfessional</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="LegendaryQuickscoper">LegendaryQuickscoper</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryRaider">LegendaryRaider</a>, by <a href="Greem">Greem</a>
+- <a href="LegendaryRifleman">LegendaryRifleman</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryStrike">LegendaryStrike</a>, by <a href="Lftstrafe">Lftstrafe</a>
+- <a href="LegendarySupport_1">LegendarySupport_1</a>, by <a href="Luther78">Luther78</a>
+- <a href="LegendarySupport_2">LegendarySupport_2</a>, by <a href="Luther78">Luther78</a>
+- <a href="LgdnryEngineer">LgdnryEngineer</a>, by <a href="Greem">Greem</a>
+- <a href="MayaPathfinder">MayaPathfinder</a>, by <a href="Zma">Zma</a>
+- <a href="Money Shot COM">Money Shot COM</a>, by <a href="Greem">Greem</a>
+- <a href="PurpleComBuff">PurpleComBuff</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="Refactored Hoarder COM">Refactored Hoarder COM</a>, by <a href="MW2366">MW2366</a>
+- <a href="SalvadorChieftain">SalvadorChieftain</a>, by <a href="Zma">Zma</a>
+- <a href="THE Skill">THE Skill</a>, by <a href="mopioid">mopioid</a>
+- <a href="Upgrade Legendary Ranger">Upgrade Legendary Ranger</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Upgrade Legendary Soldier">Upgrade Legendary Soldier</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="wraith">wraith</a>, by <a href="MegaCyber151">MegaCyber151</a>
+- <a href="Zer0-Slayer">Zer0-Slayer</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="ZeroDeadeye">ZeroDeadeye</a>, by <a href="Zma">Zma</a>

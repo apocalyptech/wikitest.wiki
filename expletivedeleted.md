@@ -7,7 +7,7 @@
 [(Go directly to expletivedeleted's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/expletivedeleted)
 
 
-- [[A good mod|A good mod]]
-- [[Blight Phoenix|Blight Phoenix]]
-- [[Slag Fiend|Slag Fiend]]
+- <a href="A good mod">A good mod</a>
+- <a href="Blight Phoenix">Blight Phoenix</a>
+- <a href="Slag Fiend">Slag Fiend</a>
 

@@ -1,18 +1,18 @@
 # Borderlands 2: Weapons/Gear: Grenade Mods
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Anemia|Anemia]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[Bandit_Nasty_Surprise|Bandit_Nasty_Surprise]], by [[Natsu235|Natsu235]]
-- [[Better Magic Missile|Better Magic Missile]], by [[Ostrix|Ostrix]]
-- [[Blessing or Burden|Blessing or Burden]], by [[Ostrix|Ostrix]]
-- [[Dyn O' mite|Dyn O' mite]], by [[WarMocK|WarMocK]]
-- [[Grenade Unlocker|Grenade Unlocker]], by [[FromDarkHell|FromDarkHell]]
-- [[Lure|Lure]], by [[FromDarkHell|FromDarkHell]]
-- [[MagicMissilePlus|MagicMissilePlus]], by [[Darkdemon8910|Darkdemon8910]]
-- [[Moxxi's Load (Rolling Thunder Replacement)|Moxxi's Load (Rolling Thunder Replacement)]], by [[Freya|Freya]]
-- [[Nasty Surprise|Nasty Surprise]], by [[silverxpenguin|silverxpenguin]]
-- [[Rocky Pebble|Rocky Pebble]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[RubberizedRemover|RubberizedRemover]], by [[Jim Raven|Jim Raven]]
-- [[Sleech|Sleech]], by [[WarMocK|WarMocK]]
+- <a href="Anemia">Anemia</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="Bandit_Nasty_Surprise">Bandit_Nasty_Surprise</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Better Magic Missile">Better Magic Missile</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="Blessing or Burden">Blessing or Burden</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="Dyn O&#x27; mite">Dyn O' mite</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="Grenade Unlocker">Grenade Unlocker</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Lure">Lure</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="MagicMissilePlus">MagicMissilePlus</a>, by <a href="Darkdemon8910">Darkdemon8910</a>
+- <a href="Moxxi&#x27;s Load (Rolling Thunder Replacement)">Moxxi's Load (Rolling Thunder Replacement)</a>, by <a href="Freya">Freya</a>
+- <a href="Nasty Surprise">Nasty Surprise</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Rocky Pebble">Rocky Pebble</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="RubberizedRemover">RubberizedRemover</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="Sleech">Sleech</a>, by <a href="WarMocK">WarMocK</a>

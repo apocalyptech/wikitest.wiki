@@ -1,20 +1,20 @@
 # Borderlands 2: Other: Cheat Mods
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[BL2 Better Loot Mod|BL2 Better Loot Mod]], by [[Apocalyptech|Apocalyptech]]
-- [[BL2 Movement Speed Cheats|BL2 Movement Speed Cheats]], by [[Apocalyptech|Apocalyptech]]
-- [[Cheaper Gambling|Cheaper Gambling]], by [[AngrierPat|AngrierPat]]
-- [[FiringPatternFix|FiringPatternFix]], by [[Nytimz|Nytimz]]
-- [[Free Raid Boss Cost|Free Raid Boss Cost]], by [[Freya|Freya]]
-- [[God Mode|God Mode]], by [[AngrierPat|AngrierPat]]
-- [[Less Death Cost|Less Death Cost]], by [[AngrierPat|AngrierPat]]
-- [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]], by [[Apocalyptech|Apocalyptech]]
-- [[No Death Cost|No Death Cost]], by [[AngrierPat|AngrierPat]]
-- [[No Respec Cost|No Respec Cost]], by [[AngrierPat|AngrierPat]]
-- [[No Self Damage|No Self Damage]], by [[silverxpenguin|silverxpenguin]]
-- [[No Self Damage|No Self Damage]], by [[AngrierPat|AngrierPat]]
-- [[Perfect Anarchy|Perfect Anarchy]], by [[Ostrix|Ostrix]]
-- [[Speedier Sandskiffs|Speedier Sandskiffs]], by [[Apocalyptech|Apocalyptech]]
-- [[TheMostOPModInExistence...|TheMostOPModInExistence...]], by [[Greem|Greem]]
+- <a href="BL2 Better Loot Mod">BL2 Better Loot Mod</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="BL2 Movement Speed Cheats">BL2 Movement Speed Cheats</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Cheaper Gambling">Cheaper Gambling</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="FiringPatternFix">FiringPatternFix</a>, by <a href="Nytimz">Nytimz</a>
+- <a href="Free Raid Boss Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>
+- <a href="God Mode">God Mode</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Less Death Cost">Less Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="No Crushers in Lair of Infinite Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No Death Cost">No Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="No Respec Cost">No Respec Cost</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="No Self Damage">No Self Damage</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="No Self Damage">No Self Damage</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Perfect Anarchy">Perfect Anarchy</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="Speedier Sandskiffs">Speedier Sandskiffs</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="TheMostOPModInExistence...">TheMostOPModInExistence...</a>, by <a href="Greem">Greem</a>

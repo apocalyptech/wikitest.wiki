@@ -1,58 +1,58 @@
 # Borderlands 2: Quality of Life: General QoL
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Armored Deathtrap|Armored Deathtrap]], by [[Kazy|Kazy]]
-- [[ARPG Style Loot Beams|ARPG Style Loot Beams]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Auto Trash / Favorite Items|Auto Trash   Favorite Items]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[BBBBAutoPickUp|BBBBAutoPickUp]], by [[KuroPanther_M|KuroPanther_M]]
-- [[BL1_Boundary_Turrets|BL1_Boundary_Turrets]], by [[Natsu235|Natsu235]]
-- [[BL2 Container TimeSaver XL|BL2 Container TimeSaver XL]], by [[Apocalyptech|Apocalyptech]]
-- [[Blocking Door Removal|Blocking Door Removal]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Character Commands|Character Commands]], by [[AngrierPat|AngrierPat]]
-- [[Colored_Fibber_Barrels|Colored_Fibber_Barrels]], by [[Natsu235|Natsu235]]
-- [[Compact Sanctuary|Compact Sanctuary]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Configurable Catch-A-Ride|Configurable Catch-A-Ride]], by [[Apocalyptech|Apocalyptech]]
-- [[Configurable Vehicles|Configurable Vehicles]], by [[FromDarkHell|FromDarkHell]]
-- [[Customizable Player Audio Muter|Customizable Player Audio Muter]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[DexiEridiumFix|DexiEridiumFix]], by [[FromDarkHell|FromDarkHell]]
-- [[Dialog Remover|Dialog Remover]], by [[FromDarkHell|FromDarkHell]]
-- [[Disable Pickup Equip and Down Suicide|Disable Pickup Equip and Down Suicide]], by [[Checometer|Checometer]]
-- [[DoT Presentation Renames|DoT Presentation Renames]], by [[Freya|Freya]]
-- [[double auto pickup range|double auto pickup range]], by [[Ethel|Ethel]]
-- [[Enemy name fixer|Enemy name fixer]], by [[LightChaosman|LightChaosman]]
-- [[Fast Travel - Bank - Stash - Quick Change From Anywhere|Fast Travel - Bank - Stash - Quick Change From Anywhere]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Fast Travel Portal Disabler|Fast Travel Portal Disabler]], by [[FromDarkHell|FromDarkHell]]
-- [[Fragile Minecraft Blocks|Fragile Minecraft Blocks]], by [[Apocalyptech|Apocalyptech]]
-- [[Free Raid Boss Cost|Free Raid Boss Cost]], by [[Freya|Freya]]
-- [[Global Changes|Global Changes]], by [[Checometer|Checometer]]
-- [[Gunless Unique Drop Sound Notifier|Gunless Unique Drop Sound Notifier]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Hide Undiscovered Missions|Hide Undiscovered Missions]], by [[AngrierPat|AngrierPat]]
-- [[Inertia/Weapon Sway|Inertia Weapon Sway]], by [[Juso|Juso]]
-- [[Keyboard_Commands|Keyboard_Commands]], by [[Natsu235|Natsu235]]
-- [[Less Annoying Bane|Less Annoying Bane]], by [[Orudeon|Orudeon]]
-- [[Less Death Cost|Less Death Cost]], by [[AngrierPat|AngrierPat]]
-- [[Loot Despawner|Loot Despawner]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Manufacturer Sorted Vending Machines|Manufacturer Sorted Vending Machines]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[More Vehicles|More Vehicles]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[No Blocked Missions|No Blocked Missions]], by [[Ostrix|Ostrix]]
-- [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]], by [[Apocalyptech|Apocalyptech]]
-- [[No Death Cost|No Death Cost]], by [[AngrierPat|AngrierPat]]
-- [[No Mimics|No Mimics]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[No Respec Cost|No Respec Cost]], by [[AngrierPat|AngrierPat]]
-- [[No Self Damage|No Self Damage]], by [[AngrierPat|AngrierPat]]
-- [[NoDamageNumbers|NoDamageNumbers]], by [[LightChaosman|LightChaosman]]
-- [[Not as Bane-ful|Not as Bane-ful]], by [[Kazy|Kazy]]
-- [[Quicker Shop Resets|Quicker Shop Resets]], by [[AngrierPat|AngrierPat]]
-- [[Reborn - Gunless Unique Drop Sound Notifier|Reborn - Gunless Unique Drop Sound Notifier]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Rendered Cutscene Disabler|Rendered Cutscene Disabler]], by [[FromDarkHell|FromDarkHell]]
-- [[Respawning Enemies And Allies|Respawning Enemies And Allies]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Respawning Loot|Respawning Loot]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Shock and AUGH|Shock and AUGH]], by [[AngrierPat|AngrierPat]]
-- [[ShockinglyClear|ShockinglyClear]], by [[AngrierPat|AngrierPat]]
-- [[Shorter Fast Travel Waiting Time v1.0.0|Shorter Fast Travel Waiting Time v1.0.0]], by [[Astor|Astor]]
-- [[slipless_crit|slipless_crit]], by [[Kazy|Kazy]]
-- [[Swordsplosion Fix|Swordsplosion Fix]], by [[Kieitrio|Kieitrio]]
-- [[Throw Grenades in FFYL|Throw Grenades in FFYL]], by [[AngrierPat|AngrierPat]]
-- [[Viewmodel|Viewmodel]], by [[Juso|Juso]]
+- <a href="Armored Deathtrap">Armored Deathtrap</a>, by <a href="Kazy">Kazy</a>
+- <a href="ARPG Style Loot Beams">ARPG Style Loot Beams</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Auto Trash   Favorite Items">Auto Trash / Favorite Items</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="BBBBAutoPickUp">BBBBAutoPickUp</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
+- <a href="BL1_Boundary_Turrets">BL1_Boundary_Turrets</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="BL2 Container TimeSaver XL">BL2 Container TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Blocking Door Removal">Blocking Door Removal</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Character Commands">Character Commands</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Colored_Fibber_Barrels">Colored_Fibber_Barrels</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Compact Sanctuary">Compact Sanctuary</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Configurable Catch-A-Ride">Configurable Catch-A-Ride</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Configurable Vehicles">Configurable Vehicles</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Customizable Player Audio Muter">Customizable Player Audio Muter</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="DexiEridiumFix">DexiEridiumFix</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Dialog Remover">Dialog Remover</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Disable Pickup Equip and Down Suicide">Disable Pickup Equip and Down Suicide</a>, by <a href="Checometer">Checometer</a>
+- <a href="DoT Presentation Renames">DoT Presentation Renames</a>, by <a href="Freya">Freya</a>
+- <a href="double auto pickup range">double auto pickup range</a>, by <a href="Ethel">Ethel</a>
+- <a href="Enemy name fixer">Enemy name fixer</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="Fast Travel - Bank - Stash - Quick Change From Anywhere">Fast Travel - Bank - Stash - Quick Change From Anywhere</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Fast Travel Portal Disabler">Fast Travel Portal Disabler</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Fragile Minecraft Blocks">Fragile Minecraft Blocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Free Raid Boss Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>
+- <a href="Global Changes">Global Changes</a>, by <a href="Checometer">Checometer</a>
+- <a href="Gunless Unique Drop Sound Notifier">Gunless Unique Drop Sound Notifier</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Hide Undiscovered Missions">Hide Undiscovered Missions</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Inertia Weapon Sway">Inertia/Weapon Sway</a>, by <a href="Juso">Juso</a>
+- <a href="Keyboard_Commands">Keyboard_Commands</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Less Annoying Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Less Death Cost">Less Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Loot Despawner">Loot Despawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Manufacturer Sorted Vending Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="More Vehicles">More Vehicles</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="No Blocked Missions">No Blocked Missions</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="No Crushers in Lair of Infinite Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No Death Cost">No Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="No Mimics">No Mimics</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="No Respec Cost">No Respec Cost</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="No Self Damage">No Self Damage</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="NoDamageNumbers">NoDamageNumbers</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="Not as Bane-ful">Not as Bane-ful</a>, by <a href="Kazy">Kazy</a>
+- <a href="Quicker Shop Resets">Quicker Shop Resets</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Reborn - Gunless Unique Drop Sound Notifier">Reborn - Gunless Unique Drop Sound Notifier</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Rendered Cutscene Disabler">Rendered Cutscene Disabler</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Respawning Enemies And Allies">Respawning Enemies And Allies</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Respawning Loot">Respawning Loot</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Shock and AUGH">Shock and AUGH</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="ShockinglyClear">ShockinglyClear</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Shorter Fast Travel Waiting Time v1.0.0">Shorter Fast Travel Waiting Time v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="slipless_crit">slipless_crit</a>, by <a href="Kazy">Kazy</a>
+- <a href="Swordsplosion Fix">Swordsplosion Fix</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Throw Grenades in FFYL">Throw Grenades in FFYL</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Viewmodel">Viewmodel</a>, by <a href="Juso">Juso</a>

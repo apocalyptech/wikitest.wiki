@@ -7,35 +7,35 @@
 [(Go directly to Dashiku's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Dashiku)
 
 
-- [[Avelyn|Avelyn]]
-- [[Battlefront|Battlefront]]
-- [[BL2VaultHunterGunPack|BL2VaultHunterGunPack]]
-- [[Conflagration|Conflagration]]
-- [[CrisisManagement|CrisisManagement]]
-- [[Dashiku's Arsenal|Dashiku's Arsenal]]
-- [[DashikusRepeater|DashikusRepeater]]
-- [[Firecracker|Firecracker]]
-- [[FyreFeind|FyreFeind]]
-- [[Interchanger|Interchanger]]
-- [[Iron Bear|Iron Bear]]
-- [[Jurisdiction|Jurisdiction]]
-- [[Killbot|Killbot]]
-- [[LegendaryCougar|LegendaryCougar]]
-- [[LegendaryGhost|LegendaryGhost]]
-- [[LegendaryGrenadier|LegendaryGrenadier]]
-- [[LegendaryGunslinger|LegendaryGunslinger]]
-- [[LegendaryNinja|LegendaryNinja]]
-- [[LegendaryQuickscoper|LegendaryQuickscoper]]
-- [[LegendaryRifleman|LegendaryRifleman]]
-- [[Locked|Locked]]
-- [[Maelstrom|Maelstrom]]
-- [[MaliwanGodSnipers|MaliwanGodSnipers]]
-- [[Ruin|Ruin]]
-- [[Shikurian|Shikurian]]
-- [[ShockStorm|ShockStorm]]
-- [[SpaceCowboy|SpaceCowboy]]
-- [[Stungun|Stungun]]
-- [[Velocity|Velocity]]
-- [[Wolf|Wolf]]
-- [[Ye Oldy Getting Around Pistol|Ye Oldy Getting Around Pistol]]
+- <a href="Avelyn">Avelyn</a>
+- <a href="Battlefront">Battlefront</a>
+- <a href="BL2VaultHunterGunPack">BL2VaultHunterGunPack</a>
+- <a href="Conflagration">Conflagration</a>
+- <a href="CrisisManagement">CrisisManagement</a>
+- <a href="Dashiku&#x27;s Arsenal">Dashiku's Arsenal</a>
+- <a href="DashikusRepeater">DashikusRepeater</a>
+- <a href="Firecracker">Firecracker</a>
+- <a href="FyreFeind">FyreFeind</a>
+- <a href="Interchanger">Interchanger</a>
+- <a href="Iron Bear">Iron Bear</a>
+- <a href="Jurisdiction">Jurisdiction</a>
+- <a href="Killbot">Killbot</a>
+- <a href="LegendaryCougar">LegendaryCougar</a>
+- <a href="LegendaryGhost">LegendaryGhost</a>
+- <a href="LegendaryGrenadier">LegendaryGrenadier</a>
+- <a href="LegendaryGunslinger">LegendaryGunslinger</a>
+- <a href="LegendaryNinja">LegendaryNinja</a>
+- <a href="LegendaryQuickscoper">LegendaryQuickscoper</a>
+- <a href="LegendaryRifleman">LegendaryRifleman</a>
+- <a href="Locked">Locked</a>
+- <a href="Maelstrom">Maelstrom</a>
+- <a href="MaliwanGodSnipers">MaliwanGodSnipers</a>
+- <a href="Ruin">Ruin</a>
+- <a href="Shikurian">Shikurian</a>
+- <a href="ShockStorm">ShockStorm</a>
+- <a href="SpaceCowboy">SpaceCowboy</a>
+- <a href="Stungun">Stungun</a>
+- <a href="Velocity">Velocity</a>
+- <a href="Wolf">Wolf</a>
+- <a href="Ye Oldy Getting Around Pistol">Ye Oldy Getting Around Pistol</a>
 

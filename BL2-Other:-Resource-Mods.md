@@ -1,14 +1,14 @@
 # Borderlands 2: Other: Resource Mods
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Customization COMs|Customization COMs]], by [[Kazy|Kazy]]
-- [[Item Level Uncapper|Item Level Uncapper]], by [[apple1417|apple1417]]
-- [[Keyboard_Commands|Keyboard_Commands]], by [[Natsu235|Natsu235]]
-- [[SKINSHIELD_-ABSORPTION|SKINSHIELD_-ABSORPTION]], by [[Exotek|Exotek]]
-- [[SKINSHIELD_-ADAPTIVE_(CHIMERA)|SKINSHIELD_-ADAPTIVE_(CHIMERA)]], by [[Exotek|Exotek]]
-- [[SKINSHIELD_-AMPLIFY_(IMPACT)|SKINSHIELD_-AMPLIFY_(IMPACT)]], by [[Exotek|Exotek]]
-- [[SKINSHIELD_-BOOSTER|SKINSHIELD_-BOOSTER]], by [[Exotek|Exotek]]
-- [[SKINSHIELD_-TURTLE_(JUGGERNAUT)|SKINSHIELD_-TURTLE_(JUGGERNAUT)]], by [[Exotek|Exotek]]
-- [[Text Formatting Demo|Text Formatting Demo]], by [[apple1417|apple1417]]
+- <a href="Customization COMs">Customization COMs</a>, by <a href="Kazy">Kazy</a>
+- <a href="Item Level Uncapper">Item Level Uncapper</a>, by <a href="apple1417">apple1417</a>
+- <a href="Keyboard_Commands">Keyboard_Commands</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="SKINSHIELD_-ABSORPTION">SKINSHIELD_-ABSORPTION</a>, by <a href="Exotek">Exotek</a>
+- <a href="SKINSHIELD_-ADAPTIVE_(CHIMERA)">SKINSHIELD_-ADAPTIVE_(CHIMERA)</a>, by <a href="Exotek">Exotek</a>
+- <a href="SKINSHIELD_-AMPLIFY_(IMPACT)">SKINSHIELD_-AMPLIFY_(IMPACT)</a>, by <a href="Exotek">Exotek</a>
+- <a href="SKINSHIELD_-BOOSTER">SKINSHIELD_-BOOSTER</a>, by <a href="Exotek">Exotek</a>
+- <a href="SKINSHIELD_-TURTLE_(JUGGERNAUT)">SKINSHIELD_-TURTLE_(JUGGERNAUT)</a>, by <a href="Exotek">Exotek</a>
+- <a href="Text Formatting Demo">Text Formatting Demo</a>, by <a href="apple1417">apple1417</a>

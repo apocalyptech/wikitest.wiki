@@ -1,16 +1,16 @@
 # Borderlands 2: Characters and Skills: Maya Changes
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Blight Phoenix|Blight Phoenix]], by [[expletivedeleted|expletivedeleted]]
-- [[Chain Reaction Mod 1.0|Chain Reaction Mod 1.0]], by [[LollosaurusRex|LollosaurusRex]]
-- [[Cloud Kill Dynamic Nerf|Cloud Kill Dynamic Nerf]], by [[55tumbl|55tumbl]]
-- [[Constant Reaper|Constant Reaper]], by [[Akathris|Akathris]]
-- [[Longer Phaselock Duration|Longer Phaselock Duration]], by [[Coleby|Coleby]]
-- [[No Phase-Loss|No Phase-Loss]], by [[Ostrix|Ostrix]]
-- [[Phaselock in FFYL|Phaselock in FFYL]], by [[Coleby|Coleby]]
-- [[Phaselock Tweaks|Phaselock Tweaks]], by [[55tumbl|55tumbl]]
-- [[RefundSubSequence|RefundSubSequence]], by [[LightChaosman|LightChaosman]]
-- [[Scorn_Unleashed|Scorn_Unleashed]], by [[Laxlife|Laxlife]]
-- [[ToggleMaya|ToggleMaya]], by [[soze|soze]]
+- <a href="Blight Phoenix">Blight Phoenix</a>, by <a href="expletivedeleted">expletivedeleted</a>
+- <a href="Chain Reaction Mod 1.0">Chain Reaction Mod 1.0</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="Cloud Kill Dynamic Nerf">Cloud Kill Dynamic Nerf</a>, by <a href="55tumbl">55tumbl</a>
+- <a href="Constant Reaper">Constant Reaper</a>, by <a href="Akathris">Akathris</a>
+- <a href="Longer Phaselock Duration">Longer Phaselock Duration</a>, by <a href="Coleby">Coleby</a>
+- <a href="No Phase-Loss">No Phase-Loss</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="Phaselock in FFYL">Phaselock in FFYL</a>, by <a href="Coleby">Coleby</a>
+- <a href="Phaselock Tweaks">Phaselock Tweaks</a>, by <a href="55tumbl">55tumbl</a>
+- <a href="RefundSubSequence">RefundSubSequence</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="Scorn_Unleashed">Scorn_Unleashed</a>, by <a href="Laxlife">Laxlife</a>
+- <a href="ToggleMaya">ToggleMaya</a>, by <a href="soze">soze</a>

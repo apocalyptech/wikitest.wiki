@@ -1,81 +1,81 @@
 # Borderlands 2: Weapons/Gear: Shotguns
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Accreate Shotty Boolets|Accreate Shotty Boolets]], by [[Akathris|Akathris]]
-- [[Adds Grenade Damage to Slow Hand|Adds Grenade Damage to Slow Hand]], by [[johnrr6|johnrr6]]
-- [[Amaterasu|Amaterasu]], by [[Yhorm|Yhorm]]
-- [[Aster|Aster]], by [[HolyHades|HolyHades]]
-- [[Averse Collaboration - Elemental Hyperion Shotgun|Averse Collaboration - Elemental Hyperion Shotgun]], by [[Kazy|Kazy]]
-- [[Beckett|Beckett]], by [[Lftstrafe|Lftstrafe]]
-- [[Beckett's' Flame Cannon|Beckett's' Flame Cannon]], by [[kunelsanders|kunelsanders]]
-- [[beeholder|beeholder]], by [[Mohl97|Mohl97]]
-- [[benwaV2|benwaV2]], by [[Laxlife|Laxlife]]
-- [[Better Splatguns V1.4c by Orudeon|Better Splatguns V1.4c by Orudeon]], by [[Orudeon|Orudeon]]
-- [[BFB|BFB]], by [[AxxroyTovu|AxxroyTovu]]
-- [[Bianca|Bianca]], by [[Kazy|Kazy]]
-- [[BL1 Style Classic Jakob ShotgunsV1|BL1 Style Classic Jakob ShotgunsV1]], by [[NB55NB|NB55NB]]
-- [[Blowjobs|Blowjobs]], by [[NIKITAzed|NIKITAzed]]
-- [[Blunderbuss|Blunderbuss]], by [[Juso|Juso]]
-- [[Broomstick|Broomstick]], by [[silverxpenguin|silverxpenguin]]
-- [[Bull|Bull]], by [[MegaCyber151|MegaCyber151]]
-- [[Business Maker|Business Maker]], by [[Juso|Juso]]
-- [[ButcherRocketJump|ButcherRocketJump]], by [[Greem|Greem]]
-- [[Capacitor|Capacitor]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[Cleaver|Cleaver]], by [[Greem|Greem]]
-- [[CLFAC|CLFAC]], by [[Yaksher|Yaksher]]
-- [[Compensator|Compensator]], by [[kunelsanders|kunelsanders]]
-- [[Crux|Crux]], by [[Kazy|Kazy]]
-- [[Defender|Defender]], by [[Kazy|Kazy]]
-- [[Destruction|Destruction]], by [[Juso|Juso]]
-- [[Executioner|Executioner]], by [[Malafolf Mom|Malafolf Mom]]
-- [[FAT STACKS|FAT STACKS]], by [[Laxlife|Laxlife]]
-- [[Flakker|Flakker]], by [[Juso|Juso]]
-- [[FyreFeind|FyreFeind]], by [[Dashiku|Dashiku]]
-- <a href="Grenade Launcher &amp; Kerblaster">Grenade Launcher & Kerblaster</a>, by [[Hemaxhu|Hemaxhu]]
-- [[GrenadeLuncher|GrenadeLuncher]], by [[ozay3444|ozay3444]]
-- [[Gun?|Gun?]], by [[FromDarkHell|FromDarkHell]]
-- [[HAL|HAL]], by [[00Schmidt|00Schmidt]]
-- [[HeartStopper|HeartStopper]], by [[AngrierPat|AngrierPat]]
-- [[Hekk|Hekk]], by [[Kazy|Kazy]]
-- [[Hyperion Shotgun Overhaul (Vladof Style) V1|Hyperion Shotgun Overhaul (Vladof Style) V1]], by [[NB55NB|NB55NB]]
-- [[Hyperion Shotgun Overhaul (Vladof Style) V1|Hyperion Shotgun Overhaul (Vladof Style) V1]], by [[NB55NB|NB55NB]]
-- [[Killbot|Killbot]], by [[Dashiku|Dashiku]]
-- [[Landscaper|Landscaper]], by [[WarMocK|WarMocK]]
-- [[Landscaper No Self-Damage v1.0.0|Landscaper No Self-Damage v1.0.0]], by [[Astor|Astor]]
-- [[Marxist - Unique Double-Tap Shotgun|Marxist - Unique Double-Tap Shotgun]], by [[Kazy|Kazy]]
-- [[Newfoundlands|Newfoundlands]], by [[AngrierPat|AngrierPat]]
-- [[Night Striker|Night Striker]], by [[DarkFirePVP|DarkFirePVP]]
-- [[OokaTikiOokaTiki|OokaTikiOokaTiki]], by [[ozay3444|ozay3444]]
-- [[Ororo (Commerce)|Ororo (Commerce)]], by [[B33PB00PJOE|B33PB00PJOE]]
-- [[PartyLine V1|PartyLine V1]], by [[MegaCyber151|MegaCyber151]]
-- [[Penance (Teeth of Terra Replacer)|Penance (Teeth of Terra Replacer)]], by [[Freya|Freya]]
-- <a href="Pile O&#x27; F*ck">Pile O' F*ck</a>, by [[Kazy|Kazy]]
-- [[Plague|Plague]], by [[Kazy|Kazy]]
-- [[Plus|Plus]], by [[soze|soze]]
-- [[Praetor|Praetor]], by [[WarMocK|WarMocK]]
-- [[Rainfall|Rainfall]], by [[CzRSpecV|CzRSpecV]]
-- [[Reaper'sShotguns|Reaper'sShotguns]], by [[Blockier|Blockier]]
-- [[rocketjump|rocketjump]], by [[00Schmidt|00Schmidt]]
-- [[Sledgehammer|Sledgehammer]], by [[NIKITAzed|NIKITAzed]]
-- [[Sneezy Peezy|Sneezy Peezy]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[Strax|Strax]], by [[Zma|Zma]]
-- [[Striker 2.0|Striker 2.0]], by [[silverxpenguin|silverxpenguin]]
-- [[SwarmV2|SwarmV2]], by [[ozay3444|ozay3444]]
-- [[SwitchIt|SwitchIt]], by [[GoldenGizzmo|GoldenGizzmo]]
-- [[SwordsplosionV2|SwordsplosionV2]], by [[Greem|Greem]]
-- <a href="The [Name]">The [Name]</a>, by [[ozay3444|ozay3444]]
-- [[The Fat Bitch|The Fat Bitch]], by [[00Schmidt|00Schmidt]]
-- [[The Steel Meridian's Hekk-of-a Bundle|The Steel Meridian's Hekk-of-a Bundle]], by [[Kazy|Kazy]]
-- [[TheChayad|TheChayad]], by [[ozay3444|ozay3444]]
-- [[TheShootingStar|TheShootingStar]], by [[ozay3444|ozay3444]]
-- [[TigrisPrime|TigrisPrime]], by [[CzRSpecV|CzRSpecV]]
-- [[TooScoops|TooScoops]], by [[Lftstrafe|Lftstrafe]]
-- [[TwisterCorrosive|TwisterCorrosive]], by [[KuroPanther_M|KuroPanther_M]]
-- [[TwisterFire|TwisterFire]], by [[KuroPanther_M|KuroPanther_M]]
-- [[TwisterSlag|TwisterSlag]], by [[KuroPanther_M|KuroPanther_M]]
-- [[Viral_Marketer|Viral_Marketer]], by [[Natsu235|Natsu235]]
-- [[Viral_Marketer (all elements)|Viral_Marketer (all elements)]], by [[Natsu235|Natsu235]]
-- [[Weapon X (Triqueta)|Weapon X (Triqueta)]], by [[B33PB00PJOE|B33PB00PJOE]]
-- [[WTFG|WTFG]], by [[ozay3444|ozay3444]]
+- <a href="Accreate Shotty Boolets">Accreate Shotty Boolets</a>, by <a href="Akathris">Akathris</a>
+- <a href="Adds Grenade Damage to Slow Hand">Adds Grenade Damage to Slow Hand</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Amaterasu">Amaterasu</a>, by <a href="Yhorm">Yhorm</a>
+- <a href="Aster">Aster</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Averse Collaboration - Elemental Hyperion Shotgun">Averse Collaboration - Elemental Hyperion Shotgun</a>, by <a href="Kazy">Kazy</a>
+- <a href="Beckett">Beckett</a>, by <a href="Lftstrafe">Lftstrafe</a>
+- <a href="Beckett&#x27;s&#x27; Flame Cannon">Beckett's' Flame Cannon</a>, by <a href="kunelsanders">kunelsanders</a>
+- <a href="beeholder">beeholder</a>, by <a href="Mohl97">Mohl97</a>
+- <a href="benwaV2">benwaV2</a>, by <a href="Laxlife">Laxlife</a>
+- <a href="Better Splatguns V1.4c by Orudeon">Better Splatguns V1.4c by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="BFB">BFB</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
+- <a href="Bianca">Bianca</a>, by <a href="Kazy">Kazy</a>
+- <a href="BL1 Style Classic Jakob ShotgunsV1">BL1 Style Classic Jakob ShotgunsV1</a>, by <a href="NB55NB">NB55NB</a>
+- <a href="Blowjobs">Blowjobs</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="Blunderbuss">Blunderbuss</a>, by <a href="Juso">Juso</a>
+- <a href="Broomstick">Broomstick</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Bull">Bull</a>, by <a href="MegaCyber151">MegaCyber151</a>
+- <a href="Business Maker">Business Maker</a>, by <a href="Juso">Juso</a>
+- <a href="ButcherRocketJump">ButcherRocketJump</a>, by <a href="Greem">Greem</a>
+- <a href="Capacitor">Capacitor</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="Cleaver">Cleaver</a>, by <a href="Greem">Greem</a>
+- <a href="CLFAC">CLFAC</a>, by <a href="Yaksher">Yaksher</a>
+- <a href="Compensator">Compensator</a>, by <a href="kunelsanders">kunelsanders</a>
+- <a href="Crux">Crux</a>, by <a href="Kazy">Kazy</a>
+- <a href="Defender">Defender</a>, by <a href="Kazy">Kazy</a>
+- <a href="Destruction">Destruction</a>, by <a href="Juso">Juso</a>
+- <a href="Executioner">Executioner</a>, by <a href="Malafolf Mom">Malafolf Mom</a>
+- <a href="FAT STACKS">FAT STACKS</a>, by <a href="Laxlife">Laxlife</a>
+- <a href="Flakker">Flakker</a>, by <a href="Juso">Juso</a>
+- <a href="FyreFeind">FyreFeind</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Grenade Launcher &amp; Kerblaster">Grenade Launcher & Kerblaster</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="GrenadeLuncher">GrenadeLuncher</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Gun?">Gun?</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="HAL">HAL</a>, by <a href="00Schmidt">00Schmidt</a>
+- <a href="HeartStopper">HeartStopper</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Hekk">Hekk</a>, by <a href="Kazy">Kazy</a>
+- <a href="Hyperion Shotgun Overhaul (Vladof Style) V1">Hyperion Shotgun Overhaul (Vladof Style) V1</a>, by <a href="NB55NB">NB55NB</a>
+- <a href="Hyperion Shotgun Overhaul (Vladof Style) V1">Hyperion Shotgun Overhaul (Vladof Style) V1</a>, by <a href="NB55NB">NB55NB</a>
+- <a href="Killbot">Killbot</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Landscaper">Landscaper</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="Landscaper No Self-Damage v1.0.0">Landscaper No Self-Damage v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Marxist - Unique Double-Tap Shotgun">Marxist - Unique Double-Tap Shotgun</a>, by <a href="Kazy">Kazy</a>
+- <a href="Newfoundlands">Newfoundlands</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Night Striker">Night Striker</a>, by <a href="DarkFirePVP">DarkFirePVP</a>
+- <a href="OokaTikiOokaTiki">OokaTikiOokaTiki</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Ororo (Commerce)">Ororo (Commerce)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="PartyLine V1">PartyLine V1</a>, by <a href="MegaCyber151">MegaCyber151</a>
+- <a href="Penance (Teeth of Terra Replacer)">Penance (Teeth of Terra Replacer)</a>, by <a href="Freya">Freya</a>
+- <a href="Pile O&#x27; F*ck">Pile O' F*ck</a>, by <a href="Kazy">Kazy</a>
+- <a href="Plague">Plague</a>, by <a href="Kazy">Kazy</a>
+- <a href="Plus">Plus</a>, by <a href="soze">soze</a>
+- <a href="Praetor">Praetor</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="Rainfall">Rainfall</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Reaper&#x27;sShotguns">Reaper'sShotguns</a>, by <a href="Blockier">Blockier</a>
+- <a href="rocketjump">rocketjump</a>, by <a href="00Schmidt">00Schmidt</a>
+- <a href="Sledgehammer">Sledgehammer</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="Sneezy Peezy">Sneezy Peezy</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="Strax">Strax</a>, by <a href="Zma">Zma</a>
+- <a href="Striker 2.0">Striker 2.0</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="SwarmV2">SwarmV2</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="SwitchIt">SwitchIt</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="SwordsplosionV2">SwordsplosionV2</a>, by <a href="Greem">Greem</a>
+- <a href="The [Name]">The [Name]</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="The Fat Bitch">The Fat Bitch</a>, by <a href="00Schmidt">00Schmidt</a>
+- <a href="The Steel Meridian&#x27;s Hekk-of-a Bundle">The Steel Meridian's Hekk-of-a Bundle</a>, by <a href="Kazy">Kazy</a>
+- <a href="TheChayad">TheChayad</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="TheShootingStar">TheShootingStar</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="TigrisPrime">TigrisPrime</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="TooScoops">TooScoops</a>, by <a href="Lftstrafe">Lftstrafe</a>
+- <a href="TwisterCorrosive">TwisterCorrosive</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
+- <a href="TwisterFire">TwisterFire</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
+- <a href="TwisterSlag">TwisterSlag</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
+- <a href="Viral_Marketer">Viral_Marketer</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Viral_Marketer (all elements)">Viral_Marketer (all elements)</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Weapon X (Triqueta)">Weapon X (Triqueta)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="WTFG">WTFG</a>, by <a href="ozay3444">ozay3444</a>

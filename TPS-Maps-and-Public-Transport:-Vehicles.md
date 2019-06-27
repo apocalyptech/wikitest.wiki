@@ -1,7 +1,7 @@
 # Pre-Sequel: Maps and Public Transport: Vehicles
 
-[[← Go Back|Pre-Sequel]]
+<a href="Pre-Sequel">← Go Back</a>
 
 
-- [[Speedier Moon Buggies|Speedier Moon Buggies]], by [[Apocalyptech|Apocalyptech]]
-- [[Speedier Stingrays|Speedier Stingrays]], by [[Apocalyptech|Apocalyptech]]
+- <a href="Speedier Moon Buggies">Speedier Moon Buggies</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Speedier Stingrays">Speedier Stingrays</a>, by <a href="Apocalyptech">Apocalyptech</a>

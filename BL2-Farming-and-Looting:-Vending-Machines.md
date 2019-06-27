@@ -1,22 +1,22 @@
 # Borderlands 2: Farming and Looting: Vending Machines
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Better Vendors|Better Vendors]], by [[Hemaxhu|Hemaxhu]]
-- [[BL1 Vendors|BL1 Vendors]], by [[Jim Raven|Jim Raven]]
-- [[Cheaper Black Market|Cheaper Black Market]], by [[Coleby|Coleby]]
-- [[Cobra in Torgue Machine|Cobra in Torgue Machine]], by [[Alex|Alex]]
-- [[EZAmmoVendors|EZAmmoVendors]], by [[Ethel|Ethel]]
-- [[Firing Range Vendors|Firing Range Vendors]], by [[Ethel|Ethel]]
-- [[LegVendor|LegVendor]], by [[EmpireScum|EmpireScum]]
-- [[MakeRefillVendorsGreatAgainCOMBOBREAKER|MakeRefillVendorsGreatAgainCOMBOBREAKER]], by [[Jim Raven|Jim Raven]]
-- [[Manufacturer Sorted Vending Machines|Manufacturer Sorted Vending Machines]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[OPWeaponVendors|OPWeaponVendors]], by [[Greem|Greem]]
-- [[Quicker Shop Resets|Quicker Shop Resets]], by [[AngrierPat|AngrierPat]]
-- [[RefillVendors|RefillVendors]], by [[Jim Raven|Jim Raven]]
-- [[Seraph Vendor Compat Fix|Seraph Vendor Compat Fix]], by [[Ethel|Ethel]]
-- [[Seraphs Sell for Crystals V1.0 by Mike|Seraphs Sell for Crystals V1.0 by Mike]], by [[Orudeon|Orudeon]]
-- [[Torgue Modified New U And Fast Travel Stations|Torgue Modified New U And Fast Travel Stations]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
-- [[Unique Vendor|Unique Vendor]], by [[Ethel|Ethel]]
-- [[VendorsMod|VendorsMod]], by [[Jim Raven|Jim Raven]]
+- <a href="Better Vendors">Better Vendors</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="BL1 Vendors">BL1 Vendors</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="Cheaper Black Market">Cheaper Black Market</a>, by <a href="Coleby">Coleby</a>
+- <a href="Cobra in Torgue Machine">Cobra in Torgue Machine</a>, by <a href="Alex">Alex</a>
+- <a href="EZAmmoVendors">EZAmmoVendors</a>, by <a href="Ethel">Ethel</a>
+- <a href="Firing Range Vendors">Firing Range Vendors</a>, by <a href="Ethel">Ethel</a>
+- <a href="LegVendor">LegVendor</a>, by <a href="EmpireScum">EmpireScum</a>
+- <a href="MakeRefillVendorsGreatAgainCOMBOBREAKER">MakeRefillVendorsGreatAgainCOMBOBREAKER</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="Manufacturer Sorted Vending Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="OPWeaponVendors">OPWeaponVendors</a>, by <a href="Greem">Greem</a>
+- <a href="Quicker Shop Resets">Quicker Shop Resets</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="RefillVendors">RefillVendors</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="Seraph Vendor Compat Fix">Seraph Vendor Compat Fix</a>, by <a href="Ethel">Ethel</a>
+- <a href="Seraphs Sell for Crystals V1.0 by Mike">Seraphs Sell for Crystals V1.0 by Mike</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Torgue Modified New U And Fast Travel Stations">Torgue Modified New U And Fast Travel Stations</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Unique Vendor">Unique Vendor</a>, by <a href="Ethel">Ethel</a>
+- <a href="VendorsMod">VendorsMod</a>, by <a href="Jim Raven">Jim Raven</a>

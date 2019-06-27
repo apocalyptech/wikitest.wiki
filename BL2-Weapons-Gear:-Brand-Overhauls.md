@@ -1,27 +1,27 @@
 # Borderlands 2: Weapons/Gear: Brand Overhauls
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands 2">← Go Back</a>
 
 
-- [[Bandit Brand Tweaks V1.21 by Orudeon|Bandit Brand Tweaks V1.21 by Orudeon]], by [[Orudeon|Orudeon]]
-- [[BL1 Style Classic Jakob ShotgunsV1|BL1 Style Classic Jakob ShotgunsV1]], by [[NB55NB|NB55NB]]
-- [[Dahl Brand Tweaks V1.2 by Orudeon|Dahl Brand Tweaks V1.2 by Orudeon]], by [[Orudeon|Orudeon]]
-- [[Dahl Shotgun Snipers|Dahl Shotgun Snipers]], by [[Checometer|Checometer]]
-- [[Hyperion Brand Tweaks V1.1a by Orudeon|Hyperion Brand Tweaks V1.1a by Orudeon]], by [[Orudeon|Orudeon]]
-- [[Hyperion Shotgun Overhaul (Vladof Style) V1|Hyperion Shotgun Overhaul (Vladof Style) V1]], by [[NB55NB|NB55NB]]
-- [[Hyperion Shotgun Overhaul (Vladof Style) V1|Hyperion Shotgun Overhaul (Vladof Style) V1]], by [[NB55NB|NB55NB]]
-- [[Jakobs Brand Tweaks V1.4 by Orudeon|Jakobs Brand Tweaks V1.4 by Orudeon]], by [[Orudeon|Orudeon]]
-- [[Jakobs Clockwork Rifles|Jakobs Clockwork Rifles]], by [[Coleby|Coleby]]
-- [[Lightly Mashing|Lightly Mashing]], by [[Kazy|Kazy]]
-- [[Maliwan Barrels Are Special|Maliwan Barrels Are Special]], by [[Xarathos517|Xarathos517]]
-- [[Maliwan Brand Tweaks V1.2a by Orudeon|Maliwan Brand Tweaks V1.2a by Orudeon]], by [[Orudeon|Orudeon]]
-- [[Maliwan Photon Cannon|Maliwan Photon Cannon]], by [[Kazy|Kazy]]
-- [[MaliwanGodSnipers|MaliwanGodSnipers]], by [[Dashiku|Dashiku]]
-- [[Pepperboxes|Pepperboxes]], by [[Xarathos517|Xarathos517]]
-- [[RedoneVladofRL|RedoneVladofRL]], by [[CzRSpecV|CzRSpecV]]
-- [[Regenerative Tediores|Regenerative Tediores]], by [[Kazy|Kazy]]
-- [[SemiAutoDahlSnipers|SemiAutoDahlSnipers]], by [[Edvartsen|Edvartsen]]
-- [[Tediore Brand Overhaul V1.35a by Orudeon|Tediore Brand Overhaul V1.35a by Orudeon]], by [[Orudeon|Orudeon]]
-- [[Torgue Brand Tweaks V 1.1a by Orudeon|Torgue Brand Tweaks V 1.1a by Orudeon]], by [[Orudeon|Orudeon]]
-- [[Unvaulted Eridian|Unvaulted Eridian]], by [[Ethel|Ethel]]
-- [[Vladof Brand Tweaks V1.1a by Orudeon|Vladof Brand Tweaks V1.1a by Orudeon]], by [[Orudeon|Orudeon]]
+- <a href="Bandit Brand Tweaks V1.21 by Orudeon">Bandit Brand Tweaks V1.21 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="BL1 Style Classic Jakob ShotgunsV1">BL1 Style Classic Jakob ShotgunsV1</a>, by <a href="NB55NB">NB55NB</a>
+- <a href="Dahl Brand Tweaks V1.2 by Orudeon">Dahl Brand Tweaks V1.2 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Dahl Shotgun Snipers">Dahl Shotgun Snipers</a>, by <a href="Checometer">Checometer</a>
+- <a href="Hyperion Brand Tweaks V1.1a by Orudeon">Hyperion Brand Tweaks V1.1a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Hyperion Shotgun Overhaul (Vladof Style) V1">Hyperion Shotgun Overhaul (Vladof Style) V1</a>, by <a href="NB55NB">NB55NB</a>
+- <a href="Hyperion Shotgun Overhaul (Vladof Style) V1">Hyperion Shotgun Overhaul (Vladof Style) V1</a>, by <a href="NB55NB">NB55NB</a>
+- <a href="Jakobs Brand Tweaks V1.4 by Orudeon">Jakobs Brand Tweaks V1.4 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Jakobs Clockwork Rifles">Jakobs Clockwork Rifles</a>, by <a href="Coleby">Coleby</a>
+- <a href="Lightly Mashing">Lightly Mashing</a>, by <a href="Kazy">Kazy</a>
+- <a href="Maliwan Barrels Are Special">Maliwan Barrels Are Special</a>, by <a href="Xarathos517">Xarathos517</a>
+- <a href="Maliwan Brand Tweaks V1.2a by Orudeon">Maliwan Brand Tweaks V1.2a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Maliwan Photon Cannon">Maliwan Photon Cannon</a>, by <a href="Kazy">Kazy</a>
+- <a href="MaliwanGodSnipers">MaliwanGodSnipers</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Pepperboxes">Pepperboxes</a>, by <a href="Xarathos517">Xarathos517</a>
+- <a href="RedoneVladofRL">RedoneVladofRL</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Regenerative Tediores">Regenerative Tediores</a>, by <a href="Kazy">Kazy</a>
+- <a href="SemiAutoDahlSnipers">SemiAutoDahlSnipers</a>, by <a href="Edvartsen">Edvartsen</a>
+- <a href="Tediore Brand Overhaul V1.35a by Orudeon">Tediore Brand Overhaul V1.35a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Torgue Brand Tweaks V 1.1a by Orudeon">Torgue Brand Tweaks V 1.1a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Unvaulted Eridian">Unvaulted Eridian</a>, by <a href="Ethel">Ethel</a>
+- <a href="Vladof Brand Tweaks V1.1a by Orudeon">Vladof Brand Tweaks V1.1a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>

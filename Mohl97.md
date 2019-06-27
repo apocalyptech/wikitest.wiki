@@ -7,5 +7,5 @@
 [(Go directly to Mohl97's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Mohl97)
 
 
-- [[beeholder|beeholder]]
+- <a href="beeholder">beeholder</a>
 
