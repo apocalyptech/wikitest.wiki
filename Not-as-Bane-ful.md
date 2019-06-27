@@ -32,8 +32,8 @@
 
     by Kazy
     Makes the Bane more bearable, while keeping (most) of its negatives.
-    â¢ Screaming when firing removed, and can be muted by game volume
-    â¢ Movement Speed now improved to only 50% slower than most weapons (rather than 500% slower)!
-    â¢ Accuracy and Spread not as atrocious, and gains accuracy slightly quicker
-    â¢ Added an option [Default: On], that gives the Bane +50% Critical Hit, so it can compete with UVHM and OP Levels better.
-    â¢ There's an option [Default: Off], that removes the +50% Critical Hit, if you feel it is unneeded.
+    • Screaming when firing removed, and can be muted by game volume
+    • Movement Speed now improved to only 50% slower than most weapons (rather than 500% slower)!
+    • Accuracy and Spread not as atrocious, and gains accuracy slightly quicker
+    • Added an option [Default: On], that gives the Bane +50% Critical Hit, so it can compete with UVHM and OP Levels better.
+    • There's an option [Default: Off], that removes the +50% Critical Hit, if you feel it is unneeded.

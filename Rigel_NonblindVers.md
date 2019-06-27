@@ -30,7 +30,7 @@
 
 ## Description (from inside mod)
 
-    ï»¿Made by Yhorm
+    ﻿Made by Yhorm
     Replaces the Commerce SMG
     High Crit, fire rate, Mag Size, above average base damage
     Elemental Unlcocks the commerce(can only spawn non elemental versions)

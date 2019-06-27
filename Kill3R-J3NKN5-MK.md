@@ -33,10 +33,10 @@
     Borderlands 2 - Jimmy Jenkins Changer.
     
     Changes:
-    â¢ Different Size.
-    â¢ Name.
-    â¢ Health, Damage.
-    â¢ Movement Speed.
-    â¢ Now drops x2 loot midgets loot.
-    â¢ Added chubby loot pool.
-    â¢ He is dangerous. And small.
+    • Different Size.
+    • Name.
+    • Health, Damage.
+    • Movement Speed.
+    • Now drops x2 loot midgets loot.
+    • Added chubby loot pool.
+    • He is dangerous. And small.

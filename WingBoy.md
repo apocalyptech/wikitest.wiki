@@ -38,4 +38,4 @@
     
     Gives +100% additive jump height
     Thanks Aaron and Nocturni for figuring out how to get the jump height working
-    Note - Really breaks tenacity relics, donât use if you like the Heart of the Ancients.
+    Note - Really breaks tenacity relics, don’t use if you like the Heart of the Ancients.

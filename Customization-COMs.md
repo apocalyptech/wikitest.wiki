@@ -70,16 +70,16 @@
     credit goes to shadowevil1996 for fine-tuning some portions of the code
     
     This overhaul allows you to turn the Customization Skin of your choice into a Class Mod. This includes the following features:
-    â¢ The ability for the skin to be equipped, rather than consumed
-    â¢ The ability to run effects and skill boosts on the skin
-    â¢ The ability to change the appearance of the skin to that of a class mod
-    â¢ The ability to give the skin a manufacturer
-    â¢ The ability to give the skin a Damage Type Icon (seen on weapons and Krieg's Torch class mod)
-    â¢ The ability to change the skin's rarity
-    â¢ The ability to place the skin in a lootpool
-    â¢ The ability to have the skin  drop with a level requirewment
-    â¢ The ability to have the skin drop with a class requirement
-    â¢ Sound effects and display information displaying as a COM rather than a skin
+    • The ability for the skin to be equipped, rather than consumed
+    • The ability to run effects and skill boosts on the skin
+    • The ability to change the appearance of the skin to that of a class mod
+    • The ability to give the skin a manufacturer
+    • The ability to give the skin a Damage Type Icon (seen on weapons and Krieg's Torch class mod)
+    • The ability to change the skin's rarity
+    • The ability to place the skin in a lootpool
+    • The ability to have the skin  drop with a level requirewment
+    • The ability to have the skin drop with a class requirement
+    • Sound effects and display information displaying as a COM rather than a skin
     
     Note: This file MUST be run prior to entering a session, or you risk losing the item due to the Sanity Check (Not that this is a surprise)
     

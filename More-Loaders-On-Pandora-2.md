@@ -33,16 +33,16 @@
     Borderlands 2 - More Loaders On Pandora. Now it's actually works.
     
     This mod changes:
-    â¢ Loaders spawn limit.
-    â¢ Amount of Loaders per spawn.
-    â¢ Wilhelm Health.
+    • Loaders spawn limit.
+    • Amount of Loaders per spawn.
+    • Wilhelm Health.
     And Adds:
-    â¢ New Loader's spawn list to a Wilhelm.
+    • New Loader's spawn list to a Wilhelm.
     Affected Maps:
-    â¢ Almost all maps.
+    • Almost all maps.
     
     Affected DLC:
-    â¢ Torgue DLC.
+    • Torgue DLC.
     
     Affected NPC's:
-    â¢Loaders
+    •Loaders

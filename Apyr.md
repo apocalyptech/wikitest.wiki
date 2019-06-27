@@ -32,6 +32,6 @@
 
     <Apyr>
     <Description>
-    Silly mod that changes "Droog" to "Apyr", referencing the Ð´ÑÑÐ³ meme. It would've been written in russian writing, but the game can't handle it.
+    Silly mod that changes "Droog" to "Apyr", referencing the друг meme. It would've been written in russian writing, but the game can't handle it.
     </Description>
     <Code>

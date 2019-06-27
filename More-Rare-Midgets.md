@@ -34,4 +34,4 @@
     
     -Changes:
     
-    â¢ Increased rare midgets spawn chance (Loot Midget Goliath, Loot Midget Psycho, etc.)
+    • Increased rare midgets spawn chance (Loot Midget Goliath, Loot Midget Psycho, etc.)

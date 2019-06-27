@@ -34,9 +34,9 @@
     Mashers by Aaron0000
     Ports to the Infinity and Infinity Double Accessory by Kazy
     The Vengeance from Borderlands makes a return, taking the place of the Infinity as the Vladof Legendary Pistol. The Vengeance boasts the following:
-    â¢ High Fire Rate
-    â¢ Large Magazine
-    â¢ A 40% Chance to bypass enemey shields
+    • High Fire Rate
+    • Large Magazine
+    • A 40% Chance to bypass enemey shields
     This weapon can come in any element, and can come with any accessory.
     In addition, the original Dva Infinity Double Accessory has been transformed into the Masher accessory.
     Mashers have a minor penalty in critical damage.

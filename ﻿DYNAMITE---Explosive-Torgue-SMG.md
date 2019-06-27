@@ -1,4 +1,4 @@
-# ï»¿DYNAMITE - Explosive Torgue SMG
+# ﻿DYNAMITE - Explosive Torgue SMG
 
 **Author:** [[darkpouetman|darkpouetman]]
 

@@ -79,4 +79,4 @@
 - [[owl|owl]], by [[ozay3444|ozay3444]]
 - [[shark_NEW|shark_NEW]], by [[Dave|Dave]]
 - [[slipless_crit|slipless_crit]], by [[Kazy|Kazy]]
-- [[ï»¿DYNAMITE - Explosive Torgue SMG|ï»¿DYNAMITE - Explosive Torgue SMG]], by [[darkpouetman|darkpouetman]]
+- [[﻿DYNAMITE - Explosive Torgue SMG|﻿DYNAMITE - Explosive Torgue SMG]], by [[darkpouetman|darkpouetman]]

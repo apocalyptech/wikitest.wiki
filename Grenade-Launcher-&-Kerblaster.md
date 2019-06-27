@@ -33,18 +33,18 @@
     Borderlands 2 - Landscaper & KerBlaster changer.
     
     -Landscaper:
-    â¢ Huge Damage Buff
-    â¢ It shoots fastballs.
-    â¢ Custom Skin
-    â¢ Pearlescent Rarity
-    â¢ Pearlescent loot pool.
-    â¢ 'Custom' weapon barrel and stock.
-    â¢ Always spawns with vertical grip
-    â¢ Always spawns with sight
-    !â¢! Breaks Old Kerblaster.
+    • Huge Damage Buff
+    • It shoots fastballs.
+    • Custom Skin
+    • Pearlescent Rarity
+    • Pearlescent loot pool.
+    • 'Custom' weapon barrel and stock.
+    • Always spawns with vertical grip
+    • Always spawns with sight
+    !•! Breaks Old Kerblaster.
     
     -KerBlaster
-    â¢ Now it's a E-Tech weapon.
-    â¢ Custom Skin.
-    â¢ Damage Buff
-    â¢ Firerate buff
+    • Now it's a E-Tech weapon.
+    • Custom Skin.
+    • Damage Buff
+    • Firerate buff

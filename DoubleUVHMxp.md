@@ -36,5 +36,5 @@
     
     NOTE: Removes the DOT damage increase from the Community Patch since removing enemy regen essentially does the same thing.
     
-    Similar to Jim Ravenâs UVHM Plus, right now only doubles XP in UVHM, but you can edit the numbers as you see fit.
-    V2.0 - Removed enemy regen in UVHM and boosted badass health. Now Badasses should feel more dangerous and there shouldnât be health regeneration.
+    Similar to Jim Raven’s UVHM Plus, right now only doubles XP in UVHM, but you can edit the numbers as you see fit.
+    V2.0 - Removed enemy regen in UVHM and boosted badass health. Now Badasses should feel more dangerous and there shouldn’t be health regeneration.

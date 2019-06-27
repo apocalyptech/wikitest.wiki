@@ -30,6 +30,6 @@
 
 ## Description (from inside mod)
 
-    ï»¿Made by Yhorm
+    ﻿Made by Yhorm
     Replaces Sand Hawk
     High Crit, fire rate, Mag Size, above average base damage

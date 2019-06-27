@@ -31,10 +31,10 @@
 ## Description (from inside mod)
 
     Legendary Drop Chance Increase
-    â¢ X3 drop rate
-    â¢ Affects World Drops
-    â¢ Chests
-    â¢ And probably pearlescent gear to drop from a badass enemies.
+    • X3 drop rate
+    • Affects World Drops
+    • Chests
+    • And probably pearlescent gear to drop from a badass enemies.
     
     Does NOT increases:
-    â¢ Legendary Drops from unique Enemies (Example: Savage Lee)
+    • Legendary Drops from unique Enemies (Example: Savage Lee)

@@ -34,22 +34,22 @@
     
     This mod increases:
     
-    â¢ Animals spawn limit.
+    • Animals spawn limit.
     
-    â¢ Amount of Animals per spawn.
+    • Amount of Animals per spawn.
     
     Affected Maps:
     
-    â¢ Almost all maps.
+    • Almost all maps.
     
-    â¢ Affects some Dlc's, but not all of them. (Not sure about: Torgue, Scarlett)
+    • Affects some Dlc's, but not all of them. (Not sure about: Torgue, Scarlett)
     Affected NPC's:
-    â¢ Stalkers
-    â¢ Threshers
-    â¢ Skags
-    â¢ Spiderants
-    â¢ Rakks
-    â¢ BullyMongs
+    • Stalkers
+    • Threshers
+    • Skags
+    • Spiderants
+    • Rakks
+    • BullyMongs
     
     -Fixed 1st liar's berg mission bug. (Deleted additional spawns)
     -Fixed Multiple Mothrakks

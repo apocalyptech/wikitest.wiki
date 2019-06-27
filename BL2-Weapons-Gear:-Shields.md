@@ -25,7 +25,7 @@
 - [[Shield Behavior Overhaul V1.3a by Orudeon|Shield Behavior Overhaul V1.3a by Orudeon]], by [[Orudeon|Orudeon]]
 - [[Shield Stat Tweaks V1.1 by Orudeon|Shield Stat Tweaks V1.1 by Orudeon]], by [[Orudeon|Orudeon]]
 - [[Steel Meridian|Steel Meridian]], by [[Kazy|Kazy]]
-- [[Super Movesâ¢|Super Movesâ¢]], by [[GoldenGizzmo|GoldenGizzmo]]
+- [[Super Moves™|Super Moves™]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[The Cocky Hare|The Cocky Hare]], by [[Kazy|Kazy]]
 - [[WTF 2 Supplydrop|WTF 2 Supplydrop]], by [[Ethel|Ethel]]
 - [[White Wedding - Legendary Absorb Shield|White Wedding - Legendary Absorb Shield]], by [[Kazy|Kazy]]

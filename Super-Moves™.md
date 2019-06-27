@@ -1,4 +1,4 @@
-# Super Movesâ¢
+# Super Moves™
 
 **Author:** [[GoldenGizzmo|GoldenGizzmo]]
 

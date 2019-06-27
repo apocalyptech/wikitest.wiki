@@ -35,7 +35,7 @@
     No longer requires UCP for legendary drops.
     
     Changes:
-    â¢ Now drops Blues and Purples.
-    â¢ Name.
-    â¢ More hp.
-    â¢ Any legendary drop chance. (10%)
+    • Now drops Blues and Purples.
+    • Name.
+    • More hp.
+    • Any legendary drop chance. (10%)

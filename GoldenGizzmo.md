@@ -27,7 +27,7 @@
 - [[RiseOfTheSeraphs|RiseOfTheSeraphs]]
 - [[Rocky Pebble|Rocky Pebble]]
 - [[Sneezy Peezy|Sneezy Peezy]]
-- [[Super Movesâ¢|Super Movesâ¢]]
+- [[Super Moves™|Super Moves™]]
 - [[SwitchIt|SwitchIt]]
 - [[Vacation|Vacation]]
 

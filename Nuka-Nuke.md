@@ -32,11 +32,11 @@
 
     Borderlands 2 - Nukem changer.
     -Nukem:
-    â¢ Custom explosion color.
-    â¢ Custom rocket color. (Probably affects other rockets too.)
+    • Custom explosion color.
+    • Custom rocket color. (Probably affects other rockets too.)
     
-    â¢ Now deals corrosive damage over time.
-    â¢ Now can kill you even more easily.
-    â¢ Custom skin.
-    â¢ Consumes 5 ammo per shot.
-    â¢ 'custom' weapon parts (sometimes may look a bit weird with different parts)
+    • Now deals corrosive damage over time.
+    • Now can kill you even more easily.
+    • Custom skin.
+    • Consumes 5 ammo per shot.
+    • 'custom' weapon parts (sometimes may look a bit weird with different parts)

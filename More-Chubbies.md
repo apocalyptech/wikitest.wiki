@@ -33,11 +33,11 @@
     ChubbySpawnRates+
     
     -Changes:
-    â¢Increased Chubby Spawn Rates.
+    •Increased Chubby Spawn Rates.
     
     Affected Chubbies:
-    â¢Chubby Skeleton    |Castle Keep +60% spawn chance|, |Docks +80% spawn chance|,|Other locations +50% spawn chance|
-    â¢Chubby Skag        | +60% spawn chance|
-    â¢Chubby Stalker     | +250% spawn chance|
-    â¢Chubby Rakk        | x16 spawn chance, because he was TOO rare|
-    â¢Chubby Spiderant   | +100% spawn chance|
+    •Chubby Skeleton    |Castle Keep +60% spawn chance|, |Docks +80% spawn chance|,|Other locations +50% spawn chance|
+    •Chubby Skag        | +60% spawn chance|
+    •Chubby Stalker     | +250% spawn chance|
+    •Chubby Rakk        | x16 spawn chance, because he was TOO rare|
+    •Chubby Spiderant   | +100% spawn chance|
