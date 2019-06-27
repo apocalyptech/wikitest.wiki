@@ -23,6 +23,7 @@
 - [[Hide Undiscovered Missions|Hide Undiscovered Missions]], by [[AngrierPat|AngrierPat]]
 - [[Inertia/Weapon Sway|Inertia Weapon Sway]], by [[Juso|Juso]]
 - [[Keyboard_Commands|Keyboard_Commands]], by [[Natsu235|Natsu235]]
+- [[Less Annoying Bane|Less Annoying Bane]], by [[Orudeon|Orudeon]]
 - [[Less Death Cost|Less Death Cost]], by [[AngrierPat|AngrierPat]]
 - [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]], by [[Apocalyptech|Apocalyptech]]
 - [[No Death Cost|No Death Cost]], by [[AngrierPat|AngrierPat]]

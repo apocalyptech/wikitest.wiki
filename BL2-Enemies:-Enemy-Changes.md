@@ -9,6 +9,7 @@
 - [[Kill3R J3NKN5 MK|Kill3R J3NKN5 MK]], by [[Hemaxhu|Hemaxhu]]
 - [[L00T L0AD3R|L00T L0AD3R]], by [[Hemaxhu|Hemaxhu]]
 - [[Saturn Crit spots|Saturn Crit spots]], by [[Ethel|Ethel]]
+- [[Skeletons Suck Less|Skeletons Suck Less]], by [[Orudeon|Orudeon]]
 - [[Stalkers Use Shields|Stalkers Use Shields]], by [[Apocalyptech|Apocalyptech]]
 - [[UVHM Beefcake|UVHM Beefcake]], by [[Ethel|Ethel]]
 - [[VarkidOverhaul|VarkidOverhaul]], by [[LightChaosman|LightChaosman]]

@@ -56,6 +56,7 @@
 - [[Vladof_Revenant|Vladof_Revenant]], by [[Battle-Bee|Battle-Bee]]
 - [[Voden's Shotbow|Voden's Shotbow]], by [[kunelsanders|kunelsanders]]
 - [[Whale  Killer|Whale  Killer]], by [[LightChaosman|LightChaosman]]
+- [[WhiteFeather|WhiteFeather]], by [[NIKITAzed|NIKITAzed]]
 - [[Zoom|Zoom]], by [[WarMocK|WarMocK]]
 - [[allfremington_5-1-2mingamestage|allfremington_5-1-2mingamestage]], by [[Kazy|Kazy]]
 - [[bessie|bessie]], by [[MegaCyber151|MegaCyber151]]

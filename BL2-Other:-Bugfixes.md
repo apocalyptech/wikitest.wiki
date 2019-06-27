@@ -9,6 +9,7 @@
 - [[Crossfire_Fuse_Time|Crossfire_Fuse_Time]], by [[Natsu235|Natsu235]]
 - [[Enemy lootpool adjuster|Enemy lootpool adjuster]], by [[LightChaosman|LightChaosman]]
 - [[Fight_for_Sanctuary_Weapons|Fight_for_Sanctuary_Weapons]], by [[Natsu235|Natsu235]]
+- [[Gemstone Loot Pools by Orudeon|Gemstone Loot Pools by Orudeon]], by [[Orudeon|Orudeon]]
 - [[Gunzerker - offhand amp fix|Gunzerker - offhand amp fix]], by [[LightChaosman|LightChaosman]]
 - <a href="Love_Thumper_&amp;_Deadly_Bloom_Skins">Love_Thumper_&_Deadly_Bloom_Skins</a>, by [[Natsu235|Natsu235]]
 - [[Pete Loot Pool Fixer|Pete Loot Pool Fixer]], by [[Freya|Freya]]

@@ -15,4 +15,5 @@
 - [[Quicker Shop Resets|Quicker Shop Resets]], by [[AngrierPat|AngrierPat]]
 - [[RefillVendors|RefillVendors]], by [[Jim Raven|Jim Raven]]
 - [[Seraph Vendor Compat Fix|Seraph Vendor Compat Fix]], by [[Ethel|Ethel]]
+- [[Seraphs Sell for Crystals V1.0 by Mike|Seraphs Sell for Crystals V1.0 by Mike]], by [[Orudeon|Orudeon]]
 - [[Unique Vendor|Unique Vendor]], by [[Ethel|Ethel]]

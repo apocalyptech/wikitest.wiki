@@ -4,3 +4,7 @@
 
 
 - [[Remove Health Regeneration in UVHM|Remove Health Regeneration in UVHM]], by [[Freya|Freya]]
+- [[UVHM Rebalance|UVHM Rebalance]], by [[Nifsara|Nifsara]]
+- [[UVHM Rebalance|UVHM Rebalance]], by [[Nifsara|Nifsara]]
+- [[UVHM Rebalance|UVHM Rebalance]], by [[Nifsara|Nifsara]]
+- [[UVHM Rebalance|UVHM Rebalance]], by [[Nifsara|Nifsara]]

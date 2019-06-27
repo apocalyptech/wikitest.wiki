@@ -6,6 +6,7 @@
 - [[BL2 Better Loot Mod|BL2 Better Loot Mod]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 Movement Speed Cheats|BL2 Movement Speed Cheats]], by [[Apocalyptech|Apocalyptech]]
 - [[Cheaper Gambling|Cheaper Gambling]], by [[AngrierPat|AngrierPat]]
+- [[FiringPatternFix|FiringPatternFix]], by [[Nytimz|Nytimz]]
 - [[Free Raid Boss Cost|Free Raid Boss Cost]], by [[Freya|Freya]]
 - [[God Mode|God Mode]], by [[AngrierPat|AngrierPat]]
 - [[Less Death Cost|Less Death Cost]], by [[AngrierPat|AngrierPat]]

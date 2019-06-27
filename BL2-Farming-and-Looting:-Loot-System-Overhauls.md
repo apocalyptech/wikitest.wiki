@@ -14,6 +14,7 @@
 - [[BL2 No Wasted COMs|BL2 No Wasted COMs]], by [[Apocalyptech|Apocalyptech]]
 - [[EveryLoot|EveryLoot]], by [[FromDarkHell|FromDarkHell]]
 - [[FarmFest|FarmFest]], by [[Jim Raven|Jim Raven]]
+- [[Gemstone Loot Pools by Orudeon|Gemstone Loot Pools by Orudeon]], by [[Orudeon|Orudeon]]
 - [[Gemstones Gone Wild|Gemstones Gone Wild]], by [[Ethel|Ethel]]
 - [[More Legendary Drops (x3)|More Legendary Drops (x3)]], by [[Hemaxhu|Hemaxhu]]
 - [[RevertFarmFest|RevertFarmFest]], by [[Jim Raven|Jim Raven]]

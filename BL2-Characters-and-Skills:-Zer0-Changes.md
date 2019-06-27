@@ -12,6 +12,7 @@
 - [[Swap Backstab and LikeTheWind|Swap Backstab and LikeTheWind]], by [[Checometer|Checometer]]
 - [[THE Skill|THE Skill]], by [[mopioid|mopioid]]
 - [[ToggleZero|ToggleZero]], by [[soze|soze]]
+- [[Tw0 Fang Fix|Tw0 Fang Fix]], by [[Nifsara|Nifsara]]
 - [[Zer0 Rework|Zer0 Rework]], by [[Freya|Freya]]
 - [[Zero|Zero]], by [[soze|soze]]
 - [[ZeroMovSpeed|ZeroMovSpeed]], by [[soze|soze]]
