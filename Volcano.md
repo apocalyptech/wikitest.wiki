@@ -1,4 +1,4 @@
-# Mod
+# Volcano
 
 **Author:** [[Greem|Greem]]
 

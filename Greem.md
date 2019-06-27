@@ -28,7 +28,6 @@
 - [[LyudaBuff|LyudaBuff]]
 - [[lyudarename|lyudarename]]
 - [[Maya'sBFF|Maya'sBFF]]
-- [[Mod|Mod]]
 - [[Money Shot COM|Money Shot COM]]
 - [[OMGWTF|OMGWTF]]
 - [[OPSham|OPSham]]
@@ -41,5 +40,6 @@
 - [[SwordsplosionV2|SwordsplosionV2]]
 - [[TattlerSplatgun|TattlerSplatgun]]
 - [[TheMostOPModInExistence...|TheMostOPModInExistence...]]
+- [[Volcano|Volcano]]
 - [[Xiphos|Xiphos]]
 

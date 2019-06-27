@@ -8,6 +8,6 @@
 
 
 - [[JakobsSkinOverhaul|JakobsSkinOverhaul]]
-- [[Patch|Patch]]
 - [[Railgunfix|Railgunfix]]
+- [[VolcanoReskin|VolcanoReskin]]
 
