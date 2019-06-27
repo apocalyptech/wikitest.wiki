@@ -1,6 +1,6 @@
 # Pre-Sequel: Farming and Looting: Loot System Overhauls
 
-<a href="Pre-Sequel">← Go Back</a>
+[[← Go Back|Pre-Sequel]]
 
 
 - <a href="TPS Better Loot Mod">TPS Better Loot Mod</a>, by <a href="Apocalyptech">Apocalyptech</a>

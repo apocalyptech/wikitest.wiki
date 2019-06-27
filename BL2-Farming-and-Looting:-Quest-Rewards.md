@@ -1,6 +1,6 @@
 # Borderlands 2: Farming and Looting: Quest Rewards
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Better Quests">Better Quests</a>, by <a href="Hemaxhu">Hemaxhu</a>

@@ -1,6 +1,6 @@
 # Borderlands 2: Quality of Life: General QoL
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Armored Deathtrap">Armored Deathtrap</a>, by <a href="Kazy">Kazy</a>

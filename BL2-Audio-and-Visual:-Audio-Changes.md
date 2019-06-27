@@ -1,6 +1,6 @@
 # Borderlands 2: Audio and Visual: Audio Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Gunless Unique Drop Sound Notifier">Gunless Unique Drop Sound Notifier</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

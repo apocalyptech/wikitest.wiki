@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: Shields
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Aid Station">Aid Station</a>, by <a href="Kazy">Kazy</a>

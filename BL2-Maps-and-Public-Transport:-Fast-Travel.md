@@ -1,6 +1,6 @@
 # Borderlands 2: Maps and Public Transport: Fast Travel
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Anemone Fast Travels">Anemone Fast Travels</a>, by <a href="apple1417">apple1417</a>

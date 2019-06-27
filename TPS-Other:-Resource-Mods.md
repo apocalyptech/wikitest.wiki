@@ -1,6 +1,6 @@
 # Pre-Sequel: Other: Resource Mods
 
-<a href="Pre-Sequel">← Go Back</a>
+[[← Go Back|Pre-Sequel]]
 
 
 - <a href="TPS Skinpool Reassignments">TPS Skinpool Reassignments</a>, by <a href="Apocalyptech">Apocalyptech</a>

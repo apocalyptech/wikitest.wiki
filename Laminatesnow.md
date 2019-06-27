@@ -8,7 +8,7 @@
 
 
 - <a href="Anarchy[Tattler Replacement]">Anarchy[Tattler Replacement]</a>
-- <a href="Commando, Scorpio replacement">Commando, Scorpio replacement</a>
+- [[Commando, Scorpio replacement|Commando, Scorpio replacement]]
 - <a href="KaBAM![Ahab Replacement]">KaBAM![Ahab Replacement]</a>
 - <a href="Medic [Infection replacement]">Medic [Infection replacement]</a>
 - <a href="Painbringer[Seeker Replacement]">Painbringer[Seeker Replacement]</a>

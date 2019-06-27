@@ -1,6 +1,6 @@
 # Borderlands 2: Characters and Skills: Axton Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Axton Revisited">Axton Revisited</a>, by <a href="Ostrix">Ostrix</a>

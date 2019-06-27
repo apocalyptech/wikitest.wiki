@@ -1,6 +1,6 @@
 # Borderlands 2: Audio and Visual: Particles
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="cleanscreens">cleanscreens</a>, by <a href="soze">soze</a>

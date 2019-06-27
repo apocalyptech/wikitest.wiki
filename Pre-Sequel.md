@@ -4,25 +4,25 @@
 
 Categories:
 - General Gameplay and Balance
-  - <a href="TPS General Gameplay and Balance: Scaling Changes">Scaling Changes</a>
+  - [[Scaling Changes|TPS General Gameplay and Balance: Scaling Changes]]
 - Characters and Skills
-  - <a href="TPS Characters and Skills: Other Character Changes">Other Character Changes</a>
+  - [[Other Character Changes|TPS Characters and Skills: Other Character Changes]]
 - Weapons/Gear
-  - <a href="TPS Weapons Gear: General">General</a>
+  - [[General|TPS Weapons Gear: General]]
 - Farming and Looting
-  - <a href="TPS Farming and Looting: Loot System Overhauls">Loot System Overhauls</a>
-  - <a href="TPS Farming and Looting: Chest and Container Changes">Chest and Container Changes</a>
-  - <a href="TPS Farming and Looting: Slot Machines">Slot Machines</a>
-  - <a href="TPS Farming and Looting: Other Loot Sources">Other Loot Sources</a>
+  - [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
+  - [[Chest and Container Changes|TPS Farming and Looting: Chest and Container Changes]]
+  - [[Slot Machines|TPS Farming and Looting: Slot Machines]]
+  - [[Other Loot Sources|TPS Farming and Looting: Other Loot Sources]]
 - Enemies
-  - <a href="TPS Enemies: Enemy Spawns">Enemy Spawns</a>
-  - <a href="TPS Enemies: Enemy Changes">Enemy Changes</a>
+  - [[Enemy Spawns|TPS Enemies: Enemy Spawns]]
+  - [[Enemy Changes|TPS Enemies: Enemy Changes]]
 - Maps and Public Transport
-  - <a href="TPS Maps and Public Transport: Vehicles">Vehicles</a>
-  - <a href="TPS Maps and Public Transport: Map Alterations">Map Alterations</a>
+  - [[Vehicles|TPS Maps and Public Transport: Vehicles]]
+  - [[Map Alterations|TPS Maps and Public Transport: Map Alterations]]
 - Quality of Life
-  - <a href="TPS Quality of Life: General QoL">General QoL</a>
+  - [[General QoL|TPS Quality of Life: General QoL]]
 - Other
-  - <a href="TPS Other: Bugfixes">Bugfixes</a>
-  - <a href="TPS Other: Cheat Mods">Cheat Mods</a>
-  - <a href="TPS Other: Resource Mods">Resource Mods</a>
+  - [[Bugfixes|TPS Other: Bugfixes]]
+  - [[Cheat Mods|TPS Other: Cheat Mods]]
+  - [[Resource Mods|TPS Other: Resource Mods]]

@@ -3,68 +3,68 @@
 [[← Go Back|Home]]
 
 Categories:
-- <a href="BL2 Major Overhauls and Mod Packs">Major Overhauls and Mod Packs</a>
+- [[Major Overhauls and Mod Packs|BL2 Major Overhauls and Mod Packs]]
 - General Gameplay and Balance
-  - <a href="BL2 General Gameplay and Balance: Game Mode Balance">Game Mode Balance</a>
-  - <a href="BL2 General Gameplay and Balance: Scaling Changes">Scaling Changes</a>
-  - <a href="BL2 General Gameplay and Balance: Elements and Damage Types">Elements and Damage Types</a>
-  - <a href="BL2 General Gameplay and Balance: Quest Changes">Quest Changes</a>
-  - <a href="BL2 General Gameplay and Balance: Other Gameplay Changes">Other Gameplay Changes</a>
+  - [[Game Mode Balance|BL2 General Gameplay and Balance: Game Mode Balance]]
+  - [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
+  - [[Elements and Damage Types|BL2 General Gameplay and Balance: Elements and Damage Types]]
+  - [[Quest Changes|BL2 General Gameplay and Balance: Quest Changes]]
+  - [[Other Gameplay Changes|BL2 General Gameplay and Balance: Other Gameplay Changes]]
 - Characters and Skills
-  - <a href="BL2 Characters and Skills: Full Character Overhauls">Full Character Overhauls</a>
-  - <a href="BL2 Characters and Skills: Skill System Changes">Skill System Changes</a>
-  - <a href="BL2 Characters and Skills: Axton Changes">Axton Changes</a>
-  - <a href="BL2 Characters and Skills: Gaige Changes">Gaige Changes</a>
-  - <a href="BL2 Characters and Skills: Krieg Changes">Krieg Changes</a>
-  - <a href="BL2 Characters and Skills: Maya Changes">Maya Changes</a>
-  - <a href="BL2 Characters and Skills: Salvador Changes">Salvador Changes</a>
-  - <a href="BL2 Characters and Skills: Zer0 Changes">Zer0 Changes</a>
-  - <a href="BL2 Characters and Skills: Other Character Changes">Other Character Changes</a>
+  - [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
+  - [[Skill System Changes|BL2 Characters and Skills: Skill System Changes]]
+  - [[Axton Changes|BL2 Characters and Skills: Axton Changes]]
+  - [[Gaige Changes|BL2 Characters and Skills: Gaige Changes]]
+  - [[Krieg Changes|BL2 Characters and Skills: Krieg Changes]]
+  - [[Maya Changes|BL2 Characters and Skills: Maya Changes]]
+  - [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]]
+  - [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]]
+  - [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
 - Weapons/Gear
-  - <a href="BL2 Weapons Gear: General">General</a>
-  - <a href="BL2 Weapons Gear: Brand Overhauls">Brand Overhauls</a>
-  - <a href="BL2 Weapons Gear: Packs">Packs</a>
-  - <a href="BL2 Weapons Gear: Assault Rifles">Assault Rifles</a>
-  - <a href="BL2 Weapons Gear: Pistols">Pistols</a>
-  - <a href="BL2 Weapons Gear: Rocket Launchers">Rocket Launchers</a>
-  - <a href="BL2 Weapons Gear: Shotguns">Shotguns</a>
-  - <a href="BL2 Weapons Gear: SMGs">SMGs</a>
-  - <a href="BL2 Weapons Gear: Sniper Rifles">Sniper Rifles</a>
-  - <a href="BL2 Weapons Gear: Grenade Mods">Grenade Mods</a>
-  - <a href="BL2 Weapons Gear: COMs">COMs</a>
-  - <a href="BL2 Weapons Gear: Shields">Shields</a>
-  - <a href="BL2 Weapons Gear: Relics">Relics</a>
+  - [[General|BL2 Weapons Gear: General]]
+  - [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]]
+  - [[Packs|BL2 Weapons Gear: Packs]]
+  - [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+  - [[Pistols|BL2 Weapons Gear: Pistols]]
+  - [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
+  - [[Shotguns|BL2 Weapons Gear: Shotguns]]
+  - [[SMGs|BL2 Weapons Gear: SMGs]]
+  - [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+  - [[Grenade Mods|BL2 Weapons Gear: Grenade Mods]]
+  - [[COMs|BL2 Weapons Gear: COMs]]
+  - [[Shields|BL2 Weapons Gear: Shields]]
+  - [[Relics|BL2 Weapons Gear: Relics]]
 - Farming and Looting
-  - <a href="BL2 Farming and Looting: Loot System Overhauls">Loot System Overhauls</a>
-  - <a href="BL2 Farming and Looting: Enemy Drop Changes">Enemy Drop Changes</a>
-  - <a href="BL2 Farming and Looting: Chest and Container Changes">Chest and Container Changes</a>
-  - <a href="BL2 Farming and Looting: Vending Machines">Vending Machines</a>
-  - <a href="BL2 Farming and Looting: Slot Machines">Slot Machines</a>
-  - <a href="BL2 Farming and Looting: Quest Rewards">Quest Rewards</a>
-  - <a href="BL2 Farming and Looting: Other Loot Sources">Other Loot Sources</a>
+  - [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
+  - [[Enemy Drop Changes|BL2 Farming and Looting: Enemy Drop Changes]]
+  - [[Chest and Container Changes|BL2 Farming and Looting: Chest and Container Changes]]
+  - [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
+  - [[Slot Machines|BL2 Farming and Looting: Slot Machines]]
+  - [[Quest Rewards|BL2 Farming and Looting: Quest Rewards]]
+  - [[Other Loot Sources|BL2 Farming and Looting: Other Loot Sources]]
 - Enemies
-  - <a href="BL2 Enemies: Enemy Spawns">Enemy Spawns</a>
-  - <a href="BL2 Enemies: Enemy Changes">Enemy Changes</a>
+  - [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
+  - [[Enemy Changes|BL2 Enemies: Enemy Changes]]
 - Maps and Public Transport
-  - <a href="BL2 Maps and Public Transport: Vehicles">Vehicles</a>
-  - <a href="BL2 Maps and Public Transport: Fast Travel">Fast Travel</a>
-  - <a href="BL2 Maps and Public Transport: Map Alterations">Map Alterations</a>
+  - [[Vehicles|BL2 Maps and Public Transport: Vehicles]]
+  - [[Fast Travel|BL2 Maps and Public Transport: Fast Travel]]
+  - [[Map Alterations|BL2 Maps and Public Transport: Map Alterations]]
 - Audio and Visual
-  - <a href="BL2 Audio and Visual: General A V Settings">General A/V Settings</a>
-  - <a href="BL2 Audio and Visual: Particles">Particles</a>
-  - <a href="BL2 Audio and Visual: Weapon and Gear Visuals">Weapon and Gear Visuals</a>
-  - <a href="BL2 Audio and Visual: Character Visuals">Character Visuals</a>
-  - <a href="BL2 Audio and Visual: Enemy Visuals">Enemy Visuals</a>
-  - <a href="BL2 Audio and Visual: Audio Changes">Audio Changes</a>
-  - <a href="BL2 Audio and Visual: Text Changes">Text Changes</a>
+  - [[General A/V Settings|BL2 Audio and Visual: General A V Settings]]
+  - [[Particles|BL2 Audio and Visual: Particles]]
+  - [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
+  - [[Character Visuals|BL2 Audio and Visual: Character Visuals]]
+  - [[Enemy Visuals|BL2 Audio and Visual: Enemy Visuals]]
+  - [[Audio Changes|BL2 Audio and Visual: Audio Changes]]
+  - [[Text Changes|BL2 Audio and Visual: Text Changes]]
 - Quality of Life
-  - <a href="BL2 Quality of Life: General QoL">General QoL</a>
-  - <a href="BL2 Quality of Life: UI QoL Changes">UI QoL Changes</a>
-  - <a href="BL2 Quality of Life: Inventory Bank Changes">Inventory/Bank Changes</a>
+  - [[General QoL|BL2 Quality of Life: General QoL]]
+  - [[UI QoL Changes|BL2 Quality of Life: UI QoL Changes]]
+  - [[Inventory/Bank Changes|BL2 Quality of Life: Inventory Bank Changes]]
 - Other
-  - <a href="BL2 Other: Bugfixes">Bugfixes</a>
-  - <a href="BL2 Other: Cheat Mods">Cheat Mods</a>
-  - <a href="BL2 Other: Mod Packs">Mod Packs</a>
-  - <a href="BL2 Other: Translations">Translations</a>
-  - <a href="BL2 Other: Joke Mods">Joke Mods</a>
-  - <a href="BL2 Other: Resource Mods">Resource Mods</a>
+  - [[Bugfixes|BL2 Other: Bugfixes]]
+  - [[Cheat Mods|BL2 Other: Cheat Mods]]
+  - [[Mod Packs|BL2 Other: Mod Packs]]
+  - [[Translations|BL2 Other: Translations]]
+  - [[Joke Mods|BL2 Other: Joke Mods]]
+  - [[Resource Mods|BL2 Other: Resource Mods]]

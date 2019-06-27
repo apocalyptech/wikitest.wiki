@@ -7,5 +7,5 @@
 [(Go directly to Evanito's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Evanito)
 
 
-- <a href="Lazy Gaige Buffs">Lazy Gaige Buffs</a>
+- [[Lazy Gaige Buffs|Lazy Gaige Buffs]]
 

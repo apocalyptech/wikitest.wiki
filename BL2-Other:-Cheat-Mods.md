@@ -1,6 +1,6 @@
 # Borderlands 2: Other: Cheat Mods
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="BL2 Better Loot Mod">BL2 Better Loot Mod</a>, by <a href="Apocalyptech">Apocalyptech</a>

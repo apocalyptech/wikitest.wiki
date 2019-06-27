@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: Sniper Rifles
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Adds Grenade Damage to Cobra">Adds Grenade Damage to Cobra</a>, by <a href="johnrr6">johnrr6</a>

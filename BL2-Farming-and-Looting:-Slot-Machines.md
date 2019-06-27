@@ -1,6 +1,6 @@
 # Borderlands 2: Farming and Looting: Slot Machines
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Better Slot Machines">Better Slot Machines</a>, by <a href="Hemaxhu">Hemaxhu</a>

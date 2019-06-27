@@ -1,6 +1,6 @@
 # Borderlands 2: Farming and Looting: Loot System Overhauls
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Add Dragon Keep &quot;Alignment&quot; Class Mods to Global and Rare Drop Pool">Add Dragon Keep "Alignment" Class Mods to Global and Rare Drop Pool</a>, by <a href="pyromaniac420710">pyromaniac420710</a>

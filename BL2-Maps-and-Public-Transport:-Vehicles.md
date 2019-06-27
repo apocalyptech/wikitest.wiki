@@ -1,6 +1,6 @@
 # Borderlands 2: Maps and Public Transport: Vehicles
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="CarAnywhere">CarAnywhere</a>, by <a href="FromDarkHell">FromDarkHell</a>

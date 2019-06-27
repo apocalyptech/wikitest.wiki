@@ -1,6 +1,6 @@
 # Borderlands 2: General Gameplay and Balance: Scaling Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Better Progression In Digistruct Peak">Better Progression In Digistruct Peak</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

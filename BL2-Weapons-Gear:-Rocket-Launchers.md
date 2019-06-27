@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: Rocket Launchers
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Acid_Rain">Acid_Rain</a>, by <a href="smithxn">smithxn</a>

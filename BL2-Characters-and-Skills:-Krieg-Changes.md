@@ -1,6 +1,6 @@
 # Borderlands 2: Characters and Skills: Krieg Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Brick">Brick</a>, by <a href="FromDarkHell">FromDarkHell</a>

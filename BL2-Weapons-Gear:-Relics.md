@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: Relics
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Backbone of the Seraphs">Backbone of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>

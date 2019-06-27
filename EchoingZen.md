@@ -7,5 +7,5 @@
 [(Go directly to EchoingZen's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/EchoingZen)
 
 
-- <a href="Slayer COMs Compatibility">Slayer COMs Compatibility</a>
+- [[Slayer COMs Compatibility|Slayer COMs Compatibility]]
 

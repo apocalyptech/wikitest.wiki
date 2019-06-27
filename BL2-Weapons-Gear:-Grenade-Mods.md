@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: Grenade Mods
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Anemia">Anemia</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>

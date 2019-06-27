@@ -1,6 +1,6 @@
 # Borderlands 2: Maps and Public Transport: Map Alterations
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Arena Overhauls">Arena Overhauls</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

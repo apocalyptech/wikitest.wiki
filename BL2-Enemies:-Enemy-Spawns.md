@@ -1,6 +1,6 @@
 # Borderlands 2: Enemies: Enemy Spawns
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="4xspawns">4xspawns</a>, by <a href="soze">soze</a>

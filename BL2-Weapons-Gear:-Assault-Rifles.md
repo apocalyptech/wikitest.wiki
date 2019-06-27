@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: Assault Rifles
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="A113V2">A113V2</a>, by <a href="smithxn">smithxn</a>

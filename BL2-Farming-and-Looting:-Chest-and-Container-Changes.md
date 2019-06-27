@@ -1,6 +1,6 @@
 # Borderlands 2: Farming and Looting: Chest and Container Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="BL1 Chest Farm Recreation">BL1 Chest Farm Recreation</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

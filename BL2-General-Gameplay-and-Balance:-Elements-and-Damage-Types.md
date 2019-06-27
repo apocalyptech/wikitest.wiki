@@ -1,6 +1,6 @@
 # Borderlands 2: General Gameplay and Balance: Elements and Damage Types
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="NovApocalypse">NovApocalypse</a>, by <a href="Checometer">Checometer</a>

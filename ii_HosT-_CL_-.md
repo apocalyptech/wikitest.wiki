@@ -7,5 +7,5 @@
 [(Go directly to ii_HosT-_CL_-'s BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/ii_HosT-_CL_-)
 
 
-- <a href="RIVET TRACER">RIVET TRACER</a>
+- [[RIVET TRACER|RIVET TRACER]]
 

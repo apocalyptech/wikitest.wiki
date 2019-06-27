@@ -1,6 +1,6 @@
 # Borderlands 2: Characters and Skills: Skill System Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="antibar">antibar</a>, by <a href="Ethel">Ethel</a>

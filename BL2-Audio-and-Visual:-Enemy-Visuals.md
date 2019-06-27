@@ -1,6 +1,6 @@
 # Borderlands 2: Audio and Visual: Enemy Visuals
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="MoreBlood">MoreBlood</a>, by <a href="Juso">Juso</a>

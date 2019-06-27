@@ -1,6 +1,6 @@
 # Borderlands 2: General Gameplay and Balance: Game Mode Balance
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Remove Health Regeneration in UVHM">Remove Health Regeneration in UVHM</a>, by <a href="Freya">Freya</a>

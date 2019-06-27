@@ -1,6 +1,6 @@
 # Borderlands 2: Characters and Skills: Zer0 Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="B0re Shield Bypass">B0re Shield Bypass</a>, by <a href="Coleby">Coleby</a>

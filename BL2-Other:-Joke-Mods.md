@@ -1,6 +1,6 @@
 # Borderlands 2: Other: Joke Mods
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="A good mod">A good mod</a>, by <a href="expletivedeleted">expletivedeleted</a>

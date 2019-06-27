@@ -1,6 +1,6 @@
 # Borderlands 2: Farming and Looting: Vending Machines
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Better Vendors">Better Vendors</a>, by <a href="Hemaxhu">Hemaxhu</a>

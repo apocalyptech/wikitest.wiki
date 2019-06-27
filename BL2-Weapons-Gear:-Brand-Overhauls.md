@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: Brand Overhauls
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Bandit Brand Tweaks V1.21 by Orudeon">Bandit Brand Tweaks V1.21 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>

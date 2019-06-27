@@ -1,6 +1,6 @@
 # Borderlands 2: General Gameplay and Balance: Quest Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Less Tedious Quest v1.0.0">Less Tedious Quest v1.0.0</a>, by <a href="Astor">Astor</a>

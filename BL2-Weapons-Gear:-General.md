@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: General
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="(WIP) Common and Rare weapon overhaul">(WIP) Common and Rare weapon overhaul</a>, by <a href="NB55NB">NB55NB</a>

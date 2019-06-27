@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: COMs
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="AxtonSaboteur">AxtonSaboteur</a>, by <a href="Zma">Zma</a>

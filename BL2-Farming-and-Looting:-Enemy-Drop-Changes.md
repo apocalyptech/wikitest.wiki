@@ -1,6 +1,6 @@
 # Borderlands 2: Farming and Looting: Enemy Drop Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="$1000 Loot Hunt">$1000 Loot Hunt</a>, by <a href="FromDarkHell">FromDarkHell</a>

@@ -1,6 +1,6 @@
 # Borderlands 2: Other: Resource Mods
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Customization COMs">Customization COMs</a>, by <a href="Kazy">Kazy</a>

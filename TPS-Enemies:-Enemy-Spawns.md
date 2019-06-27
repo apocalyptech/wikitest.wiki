@@ -1,6 +1,6 @@
 # Pre-Sequel: Enemies: Enemy Spawns
 
-<a href="Pre-Sequel">← Go Back</a>
+[[← Go Back|Pre-Sequel]]
 
 
 - <a href="Guaranteed Phonic">Guaranteed Phonic</a>, by <a href="Apocalyptech">Apocalyptech</a>

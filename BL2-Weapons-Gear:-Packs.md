@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: Packs
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="aasFT">aasFT</a>, by <a href="soze">soze</a>

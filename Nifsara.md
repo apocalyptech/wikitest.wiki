@@ -7,6 +7,6 @@
 [(Go directly to Nifsara's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Nifsara)
 
 
-- <a href="Tw0 Fang Fix">Tw0 Fang Fix</a>
-- <a href="UVHM Rebalance">UVHM Rebalance</a>
+- [[Tw0 Fang Fix|Tw0 Fang Fix]]
+- [[UVHM Rebalance|UVHM Rebalance]]
 

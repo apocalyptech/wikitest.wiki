@@ -1,6 +1,6 @@
 # Borderlands 2: Audio and Visual: Weapon and Gear Visuals
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="AestheticStocks">AestheticStocks</a>, by <a href="AngrierPat">AngrierPat</a>

@@ -1,6 +1,6 @@
 # Borderlands 2: Audio and Visual: Character Visuals
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Head And Skin Usability Unlocker">Head And Skin Usability Unlocker</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

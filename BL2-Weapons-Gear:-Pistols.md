@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: Pistols
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="88_Fragnum">88_Fragnum</a>, by <a href="Natsu235">Natsu235</a>

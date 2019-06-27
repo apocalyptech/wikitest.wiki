@@ -1,6 +1,6 @@
 # Borderlands 2: Characters and Skills: Salvador Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="cleanscreens">cleanscreens</a>, by <a href="soze">soze</a>

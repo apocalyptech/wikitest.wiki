@@ -1,6 +1,6 @@
 # Borderlands 2: Other: Translations
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Bandit Brand Tweaks by Orudeon - French Add-On v1.0.1">Bandit Brand Tweaks by Orudeon - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>

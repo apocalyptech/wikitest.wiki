@@ -1,6 +1,6 @@
 # Borderlands 2: Enemies: Enemy Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Better Enemy Shields [FilterTool]">Better Enemy Shields [FilterTool]</a>, by <a href="Hemaxhu">Hemaxhu</a>

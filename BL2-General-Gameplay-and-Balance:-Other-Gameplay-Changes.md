@@ -1,6 +1,6 @@
 # Borderlands 2: General Gameplay and Balance: Other Gameplay Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="#Bast mod ever!!!!!!!">#Bast mod ever!!!!!!!</a>, by <a href="ozay3444">ozay3444</a>

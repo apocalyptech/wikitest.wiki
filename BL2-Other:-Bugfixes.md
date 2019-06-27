@@ -1,6 +1,6 @@
 # Borderlands 2: Other: Bugfixes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Bad_&amp;_Good_Touch_Rarity">Bad_&_Good_Touch_Rarity</a>, by <a href="Natsu235">Natsu235</a>

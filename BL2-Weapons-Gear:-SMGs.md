@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: SMGs
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="319">319</a>, by <a href="ozay3444">ozay3444</a>

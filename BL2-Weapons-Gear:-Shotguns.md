@@ -1,6 +1,6 @@
 # Borderlands 2: Weapons/Gear: Shotguns
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Accreate Shotty Boolets">Accreate Shotty Boolets</a>, by <a href="Akathris">Akathris</a>

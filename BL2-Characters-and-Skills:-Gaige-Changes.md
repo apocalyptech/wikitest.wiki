@@ -1,6 +1,6 @@
 # Borderlands 2: Characters and Skills: Gaige Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="Anarchy Rework">Anarchy Rework</a>, by <a href="AngrierPat">AngrierPat</a>

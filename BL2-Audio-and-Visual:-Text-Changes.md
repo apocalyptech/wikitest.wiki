@@ -1,6 +1,6 @@
 # Borderlands 2: Audio and Visual: Text Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="AGLLoader">AGLLoader</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>

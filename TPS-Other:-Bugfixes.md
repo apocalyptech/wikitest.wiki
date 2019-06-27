@@ -1,6 +1,6 @@
 # Pre-Sequel: Other: Bugfixes
 
-<a href="Pre-Sequel">← Go Back</a>
+[[← Go Back|Pre-Sequel]]
 
 
 - <a href="Guaranteed M0RQ, Cutie Killer, and Heartfull Splodger">Guaranteed M0RQ, Cutie Killer, and Heartfull Splodger</a>, by <a href="Apocalyptech">Apocalyptech</a>

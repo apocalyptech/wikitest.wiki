@@ -1,6 +1,6 @@
 # Pre-Sequel: Maps and Public Transport: Vehicles
 
-<a href="Pre-Sequel">← Go Back</a>
+[[← Go Back|Pre-Sequel]]
 
 
 - <a href="Speedier Moon Buggies">Speedier Moon Buggies</a>, by <a href="Apocalyptech">Apocalyptech</a>

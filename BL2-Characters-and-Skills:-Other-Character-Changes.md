@@ -1,6 +1,6 @@
 # Borderlands 2: Characters and Skills: Other Character Changes
 
-<a href="Borderlands 2">← Go Back</a>
+[[← Go Back|Borderlands 2]]
 
 
 - <a href="BAR Modifications v2.fuk me">BAR Modifications v2.fuk me</a>, by <a href="Akathris">Akathris</a>
