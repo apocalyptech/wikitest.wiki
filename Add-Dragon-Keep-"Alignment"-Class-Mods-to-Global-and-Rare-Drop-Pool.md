@@ -1,4 +1,4 @@
-# Add Dragon Keep \
+# Add Dragon Keep "Alignment" Class Mods to Global and Rare Drop Pool
 
 **Author:** [[pyromaniac420710|pyromaniac420710]]
 

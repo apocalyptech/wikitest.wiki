@@ -3,7 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
-- [[Add Dragon Keep \|Add Dragon Keep \]], by [[pyromaniac420710|pyromaniac420710]]
+- [[Add Dragon Keep "Alignment" Class Mods to Global and Rare Drop Pool|Add Dragon Keep "Alignment" Class Mods to Global and Rare Drop Pool]], by [[pyromaniac420710|pyromaniac420710]]
 - [[AlwaysPrefix|AlwaysPrefix]], by [[Edvartsen|Edvartsen]]
 - [[Ammo Mod 1.1 BL2|Ammo Mod 1.1 BL2]], by [[LollosaurusRex|LollosaurusRex]]
 - [[BL1Loot|BL1Loot]], by [[FromDarkHell|FromDarkHell]]
