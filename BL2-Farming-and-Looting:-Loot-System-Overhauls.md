@@ -17,6 +17,7 @@
 - [[Gemstone Loot Pools by Orudeon|Gemstone Loot Pools by Orudeon]], by [[Orudeon|Orudeon]]
 - [[Gemstones Gone Wild|Gemstones Gone Wild]], by [[Ethel|Ethel]]
 - [[More Legendary Drops (x3)|More Legendary Drops (x3)]], by [[Hemaxhu|Hemaxhu]]
+- [[No Level Requirement Gear|No Level Requirement Gear]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
 - [[RevertFarmFest|RevertFarmFest]], by [[Jim Raven|Jim Raven]]
 - [[SeperatePearlsAndECHOS|SeperatePearlsAndECHOS]], by [[Darkdemon8910|Darkdemon8910]]
 - [[Slayer COMs Compatibility|Slayer COMs Compatibility]], by [[EchoingZen|EchoingZen]]

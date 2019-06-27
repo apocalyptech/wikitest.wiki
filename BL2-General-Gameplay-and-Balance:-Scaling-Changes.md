@@ -4,6 +4,7 @@
 
 
 - [[BL1 Scaling|BL1 Scaling]], by [[itsmedoggo|itsmedoggo]]
+- [[Better Progression In Digistruct Peak|Better Progression In Digistruct Peak]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
 - [[DoubleUVHMxp|DoubleUVHMxp]], by [[AxxroyTovu|AxxroyTovu]]
 - [[EXP+|EXP+]], by [[Jim Raven|Jim Raven]]
 - [[EasierEarlyGameExperience|EasierEarlyGameExperience]], by [[LightChaosman|LightChaosman]]
