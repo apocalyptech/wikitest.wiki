@@ -7,7 +7,6 @@
 [(Go directly to Kazy's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Kazy)
 
 
-- [[<TPS Gaige>|<TPS Gaige>]]
 - [[Aid Station|Aid Station]]
 - [[allfremington_5-1-2mingamestage|allfremington_5-1-2mingamestage]]
 - [[Anaconda|Anaconda]]
@@ -61,6 +60,7 @@
 - [[The Cocky Hare|The Cocky Hare]]
 - [[The Red Text Inconsistency Patch|The Red Text Inconsistency Patch]]
 - [[The Steel Meridian's Hekk-of-a Bundle|The Steel Meridian's Hekk-of-a Bundle]]
+- [[TPS Gaige|TPS Gaige]]
 - [[Troll|Troll]]
 - [[Tsunami - Pearlescent SMG|Tsunami - Pearlescent SMG]]
 - [[Twin Annarki - Red Text Material / Barrel|Twin Annarki - Red Text Material   Barrel]]

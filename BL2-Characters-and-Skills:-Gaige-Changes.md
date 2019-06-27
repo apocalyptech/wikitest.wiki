@@ -3,7 +3,6 @@
 [[← Go Back|Borderlands 2]]
 
 
-- [[<TPS Gaige>|<TPS Gaige>]], by [[Kazy|Kazy]]
 - [[Anarchy Rework|Anarchy Rework]], by [[AngrierPat|AngrierPat]]
 - [[Cooking Up Trouble Change|Cooking Up Trouble Change]], by [[AngrierPat|AngrierPat]]
 - [[Death From Above Buff|Death From Above Buff]], by [[AngrierPat|AngrierPat]]
@@ -24,3 +23,4 @@
 - [[Slag Make it Sparkle|Slag Make it Sparkle]], by [[AngrierPat|AngrierPat]]
 - [[Smaller Lighter Faster Buff|Smaller Lighter Faster Buff]], by [[AngrierPat|AngrierPat]]
 - [[ToggleGaige|ToggleGaige]], by [[soze|soze]]
+- [[TPS Gaige|TPS Gaige]], by [[Kazy|Kazy]]

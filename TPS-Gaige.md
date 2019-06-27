@@ -1,4 +1,4 @@
-# <TPS Gaige>
+# TPS Gaige
 
 **Author:** [[Kazy|Kazy]]
 
