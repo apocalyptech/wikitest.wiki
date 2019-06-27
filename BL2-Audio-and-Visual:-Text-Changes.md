@@ -15,4 +15,4 @@
 - [[Text Fixes|Text Fixes]], by [[apple1417|apple1417]]
 - [[The Most Accurate Mod In Existence|The Most Accurate Mod In Existence]], by [[Ostrix|Ostrix]]
 - [[The Red Text Inconsistency Patch|The Red Text Inconsistency Patch]], by [[Kazy|Kazy]]
-- [[Yellow_Jacket_Red_Text_[FR]|Yellow_Jacket_Red_Text_[FR]]], by [[Natsu235|Natsu235]]
+- <a href="Yellow_Jacket_Red_Text_[FR]">Yellow_Jacket_Red_Text_[FR]</a>, by [[Natsu235|Natsu235]]

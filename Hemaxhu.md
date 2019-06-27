@@ -8,7 +8,7 @@
 
 
 - [[Better Chubby Loot|Better Chubby Loot]]
-- [[Better Enemy Shields [FilterTool]|Better Enemy Shields [FilterTool]]]
+- <a href="Better Enemy Shields [FilterTool]">Better Enemy Shields [FilterTool]</a>
 - [[Better Quests|Better Quests]]
 - [[Better Slot Machines|Better Slot Machines]]
 - [[Better Vendors|Better Vendors]]
@@ -30,7 +30,7 @@
 - [[More Rare Midgets|More Rare Midgets]]
 - [[Nuka-Nuke|Nuka-Nuke]]
 - [[Physx Fix - Execute only in main menu|Physx Fix - Execute only in main menu]]
-- [[Ragdoll Enabler for Corpses [Enables it; Selectable below]|Ragdoll Enabler for Corpses [Enables it; Selectable below]]]
+- <a href="Ragdoll Enabler for Corpses [Enables it; Selectable below]">Ragdoll Enabler for Corpses [Enables it; Selectable below]</a>
 - [[RavingRetribution+|RavingRetribution+]]
 - [[SilenceTheVoices +|SilenceTheVoices +]]
 - [[World Spawn Loot Midgets|World Spawn Loot Midgets]]

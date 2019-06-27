@@ -34,7 +34,7 @@
 - [[Oneshot|Oneshot]], by [[Yhorm|Yhorm]]
 - [[Orion|Orion]], by [[Jim Raven|Jim Raven]]
 - [[Orion|Orion]], by [[Kazy|Kazy]]
-- [[Penetrator[Patriot Repacement]|Penetrator[Patriot Repacement]]], by [[Laminatesnow|Laminatesnow]]
+- <a href="Penetrator[Patriot Repacement]">Penetrator[Patriot Repacement]</a>, by [[Laminatesnow|Laminatesnow]]
 - [[Perforator|Perforator]], by [[Dalekin31|Dalekin31]]
 - [[Pimpernel Customization Mod 2.1|Pimpernel Customization Mod 2.1]], by [[LollosaurusRex|LollosaurusRex]]
 - [[Pompeius|Pompeius]], by [[ozay3444|ozay3444]]

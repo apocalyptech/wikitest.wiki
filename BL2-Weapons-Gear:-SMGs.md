@@ -7,7 +7,7 @@
 - [[ActualizerV2|ActualizerV2]], by [[Greem|Greem]]
 - [[Agony|Agony]], by [[silverxpenguin|silverxpenguin]]
 - [[Always Elemental Sandhawk|Always Elemental Sandhawk]], by [[Alex|Alex]]
-- [[Anarchy[Tattler Replacement]|Anarchy[Tattler Replacement]]], by [[Laminatesnow|Laminatesnow]]
+- <a href="Anarchy[Tattler Replacement]">Anarchy[Tattler Replacement]</a>, by [[Laminatesnow|Laminatesnow]]
 - [[Avenger No Self Damage|Avenger No Self Damage]], by [[Ostrix|Ostrix]]
 - [[BUG ZAPPER|BUG ZAPPER]], by [[Dr Dapper|Dr Dapper]]
 - [[BabyMakerSpam|BabyMakerSpam]], by [[Greem|Greem]]

@@ -22,7 +22,7 @@
 - [[Keyboard_Commands|Keyboard_Commands]]
 - <a href="Love_Thumper_&amp;_Deadly_Bloom_Skins">Love_Thumper_&_Deadly_Bloom_Skins</a>
 - [[Probe|Probe]]
-- [[Salvador_Lay_Waste_Skill_[EN]|Salvador_Lay_Waste_Skill_[EN]]]
+- <a href="Salvador_Lay_Waste_Skill_[EN]">Salvador_Lay_Waste_Skill_[EN]</a>
 - [[Storm|Storm]]
 - [[TPS_Cheat_Code|TPS_Cheat_Code]]
 - [[TPS_Flayer|TPS_Flayer]]
@@ -39,5 +39,5 @@
 - [[UHD_SR_Glowing_Textures|UHD_SR_Glowing_Textures]]
 - [[Viral_Marketer|Viral_Marketer]]
 - [[Viral_Marketer (all elements)|Viral_Marketer (all elements)]]
-- [[Yellow_Jacket_Red_Text_[FR]|Yellow_Jacket_Red_Text_[FR]]]
+- <a href="Yellow_Jacket_Red_Text_[FR]">Yellow_Jacket_Red_Text_[FR]</a>
 

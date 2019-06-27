@@ -4,7 +4,7 @@
 
 
 - [[BL2 Cold Dead Hands|BL2 Cold Dead Hands]], by [[Apocalyptech|Apocalyptech]]
-- [[Better Enemy Shields [FilterTool]|Better Enemy Shields [FilterTool]]], by [[Hemaxhu|Hemaxhu]]
+- <a href="Better Enemy Shields [FilterTool]">Better Enemy Shields [FilterTool]</a>, by [[Hemaxhu|Hemaxhu]]
 - [[God-Liath to Absolute Unit|God-Liath to Absolute Unit]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
 - [[Guaranteed Varkid Evolution|Guaranteed Varkid Evolution]], by [[Apocalyptech|Apocalyptech]]
 - [[Kill3R J3NKN5 MK|Kill3R J3NKN5 MK]], by [[Hemaxhu|Hemaxhu]]

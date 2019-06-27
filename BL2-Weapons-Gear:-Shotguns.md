@@ -64,7 +64,7 @@
 - [[SwordsplosionV2|SwordsplosionV2]], by [[Greem|Greem]]
 - [[The Fat Bitch|The Fat Bitch]], by [[00Schmidt|00Schmidt]]
 - [[The Steel Meridian's Hekk-of-a Bundle|The Steel Meridian's Hekk-of-a Bundle]], by [[Kazy|Kazy]]
-- [[The [Name]|The [Name]]], by [[ozay3444|ozay3444]]
+- <a href="The [Name]">The [Name]</a>, by [[ozay3444|ozay3444]]
 - [[TheChayad|TheChayad]], by [[ozay3444|ozay3444]]
 - [[TheShootingStar|TheShootingStar]], by [[ozay3444|ozay3444]]
 - [[TigrisPrime|TigrisPrime]], by [[CzRSpecV|CzRSpecV]]

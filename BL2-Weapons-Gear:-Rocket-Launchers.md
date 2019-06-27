@@ -11,7 +11,7 @@
 - [[Conflagration|Conflagration]], by [[Dashiku|Dashiku]]
 - [[CrisisManagement|CrisisManagement]], by [[Dashiku|Dashiku]]
 - [[ErrorCode|ErrorCode]], by [[CzRSpecV|CzRSpecV]]
-- [[KaBAM![Ahab Replacement]|KaBAM![Ahab Replacement]]], by [[Laminatesnow|Laminatesnow]]
+- <a href="KaBAM![Ahab Replacement]">KaBAM![Ahab Replacement]</a>, by [[Laminatesnow|Laminatesnow]]
 - [[Keraphobia|Keraphobia]], by [[Kazy|Kazy]]
 - [[Koffee|Koffee]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[KrustyKraw|KrustyKraw]], by [[GoldenGizzmo|GoldenGizzmo]]
