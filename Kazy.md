@@ -46,7 +46,7 @@
 - [[Not-Even-A-Quarter-Assed AjaxOgre|Not-Even-A-Quarter-Assed AjaxOgre]]
 - [[Orion|Orion]]
 - [[Phoenix|Phoenix]]
-- [[Pile O' F*ck|Pile O' F*ck]]
+- <a href="Pile O&#x27; F*ck">Pile O' F*ck</a>
 - [[Plague|Plague]]
 - [[Predator|Predator]]
 - [[Project: RE-Pearl|Project: RE-Pearl]]

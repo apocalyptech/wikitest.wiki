@@ -49,7 +49,7 @@
 - [[Ororo (Commerce)|Ororo (Commerce)]], by [[B33PB00PJOE|B33PB00PJOE]]
 - [[PartyLine V1|PartyLine V1]], by [[MegaCyber151|MegaCyber151]]
 - [[Penance (Teeth of Terra Replacer)|Penance (Teeth of Terra Replacer)]], by [[Freya|Freya]]
-- [[Pile O' F*ck|Pile O' F*ck]], by [[Kazy|Kazy]]
+- <a href="Pile O&#x27; F*ck">Pile O' F*ck</a>, by [[Kazy|Kazy]]
 - [[Plague|Plague]], by [[Kazy|Kazy]]
 - [[Plus|Plus]], by [[soze|soze]]
 - [[Praetor|Praetor]], by [[WarMocK|WarMocK]]
