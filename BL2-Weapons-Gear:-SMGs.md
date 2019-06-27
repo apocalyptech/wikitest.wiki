@@ -74,6 +74,7 @@
 - [[Twin Annarki - Red Text Material / Barrel|Twin Annarki - Red Text Material   Barrel]], by [[Kazy|Kazy]]
 - [[YellowJacket Buff-Skin|YellowJacket Buff-Skin]], by [[johnrr6|johnrr6]]
 - [[Yellowjacket2.0|Yellowjacket2.0]], by [[B33PB00PJOE|B33PB00PJOE]]
+- [[Zelophehad!|Zelophehad!]], by [[ozay3444|ozay3444]]
 - [[evilbane|evilbane]], by [[saverius|saverius]]
 - [[owl|owl]], by [[ozay3444|ozay3444]]
 - [[shark_NEW|shark_NEW]], by [[Dave|Dave]]
