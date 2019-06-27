@@ -8,6 +8,8 @@
 - [[FistFulOfHurt +|FistFulOfHurt +]], by [[Hemaxhu|Hemaxhu]]
 - [[GUNZERKING FOREVERRR AND EVERRR!!|GUNZERKING FOREVERRR AND EVERRR!!]], by [[Akathris|Akathris]]
 - [[Gunless Gunzerk|Gunless Gunzerk]], by [[FromDarkHell|FromDarkHell]]
+- [[Gunzerker - offhand amp fix|Gunzerker - offhand amp fix]], by [[LightChaosman|LightChaosman]]
+- [[Nozerker|Nozerker]], by [[LightChaosman|LightChaosman]]
 - [[Sal Less Annoying Screaming|Sal Less Annoying Screaming]], by [[soze|soze]]
 - [[Sal the Invincible|Sal the Invincible]], by [[Akathris|Akathris]]
 - [[Sal's a Rightie|Sal's a Rightie]], by [[Kazy|Kazy]]

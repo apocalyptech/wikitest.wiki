@@ -10,6 +10,7 @@
 - [[Conflagration|Conflagration]], by [[Dashiku|Dashiku]]
 - [[CrisisManagement|CrisisManagement]], by [[Dashiku|Dashiku]]
 - [[ErrorCode|ErrorCode]], by [[CzRSpecV|CzRSpecV]]
+- [[KaBAM![Ahab Replacement]|KaBAM![Ahab Replacement]]], by [[Laminatesnow|Laminatesnow]]
 - [[Keraphobia|Keraphobia]], by [[Kazy|Kazy]]
 - [[Koffee|Koffee]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[KrustyKraw|KrustyKraw]], by [[GoldenGizzmo|GoldenGizzmo]]
@@ -22,4 +23,5 @@
 - [[Teelfron|Teelfron]], by [[silverxpenguin|silverxpenguin]]
 - [[Vladof_Warmonger|Vladof_Warmonger]], by [[Battle-Bee|Battle-Bee]]
 - [[Wardcliff Coil|Wardcliff Coil]], by [[Alex|Alex]]
+- [[chopperhopper|chopperhopper]], by [[Laxlife|Laxlife]]
 - [[kaneda|kaneda]], by [[Dave|Dave]]

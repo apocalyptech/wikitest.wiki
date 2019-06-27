@@ -6,6 +6,7 @@
 - [[ActualizerV2|ActualizerV2]], by [[Greem|Greem]]
 - [[Agony|Agony]], by [[silverxpenguin|silverxpenguin]]
 - [[Always Elemental Sandhawk|Always Elemental Sandhawk]], by [[Alex|Alex]]
+- [[Anarchy[Tattler Replacement]|Anarchy[Tattler Replacement]]], by [[Laminatesnow|Laminatesnow]]
 - [[BUG ZAPPER|BUG ZAPPER]], by [[Dr Dapper|Dr Dapper]]
 - [[BabyMakerSpam|BabyMakerSpam]], by [[Greem|Greem]]
 - [[Backdraft|Backdraft]], by [[Kazy|Kazy]]

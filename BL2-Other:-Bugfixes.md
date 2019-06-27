@@ -4,6 +4,8 @@
 
 
 - [[Bonerfart Quest Fix|Bonerfart Quest Fix]], by [[Ethel|Ethel]]
+- [[Enemy lootpool adjuster|Enemy lootpool adjuster]], by [[LightChaosman|LightChaosman]]
+- [[Gunzerker - offhand amp fix|Gunzerker - offhand amp fix]], by [[LightChaosman|LightChaosman]]
 - [[Pete Loot Pool Fixer|Pete Loot Pool Fixer]], by [[Freya|Freya]]
 - [[Physx Fix - Execute only in main menu|Physx Fix - Execute only in main menu]], by [[Hemaxhu|Hemaxhu]]
 - [[Seraph Vendor Compat Fix|Seraph Vendor Compat Fix]], by [[Ethel|Ethel]]

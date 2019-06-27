@@ -31,6 +31,7 @@
 - [[Oneshot|Oneshot]], by [[Yhorm|Yhorm]]
 - [[Orion|Orion]], by [[Jim Raven|Jim Raven]]
 - [[Orion|Orion]], by [[Kazy|Kazy]]
+- [[Penetrator[Patriot Repacement]|Penetrator[Patriot Repacement]]], by [[Laminatesnow|Laminatesnow]]
 - [[Perforator|Perforator]], by [[Dalekin31|Dalekin31]]
 - [[Post Scriptum|Post Scriptum]], by [[soze|soze]]
 - [[Railgun|Railgun]], by [[Kieitrio|Kieitrio]]

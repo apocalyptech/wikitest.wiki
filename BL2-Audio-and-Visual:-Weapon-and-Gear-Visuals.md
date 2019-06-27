@@ -32,6 +32,8 @@
 - [[Rarity Frick|Rarity Frick]], by [[Facade|Facade]]
 - [[Rarity Level Color|Rarity Level Color]], by [[pyromaniac420710|pyromaniac420710]]
 - [[Sand Hawk|Sand Hawk]], by [[Greem|Greem]]
+- [[bekahmidas|bekahmidas]], by [[Laxlife|Laxlife]]
 - [[gemsglow|gemsglow]], by [[00Schmidt|00Schmidt]]
 - [[gemsnoglow|gemsnoglow]], by [[00Schmidt|00Schmidt]]
 - [[morningstar|morningstar]], by [[WarMocK|WarMocK]]
+- [[whiteCall|whiteCall]], by [[Laxlife|Laxlife]]

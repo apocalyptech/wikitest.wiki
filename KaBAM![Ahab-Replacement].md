@@ -1,0 +1,40 @@
+# KaBAM![Ahab Replacement]
+
+**Author:** [[Laminatesnow|Laminatesnow]]
+
+**Last Updated:** June 11, 2019
+
+**In Categories:** [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Laminatesnow/KaBAM%21%5BAhab%20Replacement%5D.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Laminatesnow/KaBAM%21%5BAhab%20Replacement%5D.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    The KaBLAM!
+    Bandit Rocket Launcher, Ahab Replacement
+    
+    Code: BL2(hwAAAADpRgFDRwIAAwGFXqIAQzEGUACFG4oIFBgo/v/DAdRBQQbw)
+    
+    \/\/\/\/\/\
+    Name
+    \/\/\/\/\/\

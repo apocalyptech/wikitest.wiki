@@ -7,6 +7,7 @@
 - [[BBBBAutoPickUp|BBBBAutoPickUp]], by [[KuroPanther_M|KuroPanther_M]]
 - [[Boss Rush|Boss Rush]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[CandyBag|CandyBag]], by [[AngrierPat|AngrierPat]]
+- [[Continuous amp drain|Continuous amp drain]], by [[LightChaosman|LightChaosman]]
 - [[Divergence (1340 Shield Replacer)|Divergence (1340 Shield Replacer)]], by [[Freya|Freya]]
 - [[Electro|Electro]], by [[AngrierPat|AngrierPat]]
 - [[Feral Rage (Order)|Feral Rage (Order)]], by [[B33PB00PJOE|B33PB00PJOE]]

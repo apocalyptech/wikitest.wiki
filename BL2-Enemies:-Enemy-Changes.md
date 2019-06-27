@@ -11,4 +11,5 @@
 - [[Saturn Crit spots|Saturn Crit spots]], by [[Ethel|Ethel]]
 - [[Stalkers Use Shields|Stalkers Use Shields]], by [[Apocalyptech|Apocalyptech]]
 - [[UVHM Beefcake|UVHM Beefcake]], by [[Ethel|Ethel]]
+- [[VarkidOverhaul|VarkidOverhaul]], by [[LightChaosman|LightChaosman]]
 - [[removes badassasaurus rexs bullet reflection|removes badassasaurus rexs bullet reflection]], by [[Ethel|Ethel]]
