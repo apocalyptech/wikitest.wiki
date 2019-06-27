@@ -5,6 +5,7 @@
 
 - [[Add Dragon Keep \|Add Dragon Keep \]], by [[pyromaniac420710|pyromaniac420710]]
 - [[AlwaysPrefix|AlwaysPrefix]], by [[Edvartsen|Edvartsen]]
+- [[Ammo Mod 1.1 BL2|Ammo Mod 1.1 BL2]], by [[LollosaurusRex|LollosaurusRex]]
 - [[BL1Loot|BL1Loot]], by [[FromDarkHell|FromDarkHell]]
 - [[BL2 Better Loot Mod|BL2 Better Loot Mod]], by [[Apocalyptech|Apocalyptech]]
 - [[BL2 Cold Dead Hands|BL2 Cold Dead Hands]], by [[Apocalyptech|Apocalyptech]]

@@ -14,6 +14,7 @@
 - [[Ghostrider|Ghostrider]], by [[WarMocK|WarMocK]]
 - [[Ghostrider|Ghostrider]], by [[WarMocK|WarMocK]]
 - [[Gundropper|Gundropper]], by [[FromDarkHell|FromDarkHell]]
+- [[Gundropper|Gundropper]], by [[MagicGonads|MagicGonads]]
 - [[JavaPowerhouse|JavaPowerhouse]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[ModPack|ModPack]], by [[AngrierPat|AngrierPat]]
 - [[OPSham|OPSham]], by [[Greem|Greem]]

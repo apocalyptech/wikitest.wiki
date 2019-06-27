@@ -20,4 +20,5 @@
 - [[Nozerker|Nozerker]]
 - [[RefundSubSequence|RefundSubSequence]]
 - [[VarkidOverhaul|VarkidOverhaul]]
+- [[Whale  Killer|Whale  Killer]]
 

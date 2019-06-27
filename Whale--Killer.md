@@ -1,0 +1,36 @@
+# Whale  Killer
+
+**Author:** [[LightChaosman|LightChaosman]]
+
+**Last Updated:** October 05, 2018
+
+**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LightChaosman/Gear/Whale_Killer.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LightChaosman/Gear/Whale_Killer.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    Made by LightChaosman
+    Gibbed code: BL2(hwAAAACt9gSEiAMJBwEFgIJZAJMKkgUMBZj//19g/v+jgvwDcwry)
+    If it took more than one shot, you weren't using a Jakobs
+    Replaces the Hawk-Eye

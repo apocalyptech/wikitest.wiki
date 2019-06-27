@@ -1,0 +1,16 @@
+# Mods by LollosaurusRex
+
+
+
+## Borderlands 2
+
+[(Go directly to LollosaurusRex's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/LollosaurusRex)
+
+
+- [[Ammo Mod 1.1 BL2|Ammo Mod 1.1 BL2]]
+- [[Chain Reaction Mod 1.0|Chain Reaction Mod 1.0]]
+- [[Hot Mama Barrel Customization Mod 1.0|Hot Mama Barrel Customization Mod 1.0]]
+- [[Make Don't Copy That Floppy Repeatable|Make Don't Copy That Floppy Repeatable]]
+- [[Pimpernel Customization Mod 2.1|Pimpernel Customization Mod 2.1]]
+- [[Silent Morningstar Mod 1.3|Silent Morningstar Mod 1.3]]
+

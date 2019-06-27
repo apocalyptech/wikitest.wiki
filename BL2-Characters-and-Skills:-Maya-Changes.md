@@ -4,6 +4,7 @@
 
 
 - [[Blight Phoenix|Blight Phoenix]], by [[expletivedeleted|expletivedeleted]]
+- [[Chain Reaction Mod 1.0|Chain Reaction Mod 1.0]], by [[LollosaurusRex|LollosaurusRex]]
 - [[Cloud Kill Dynamic Nerf|Cloud Kill Dynamic Nerf]], by [[55tumbl|55tumbl]]
 - [[Constant Reaper|Constant Reaper]], by [[Akathris|Akathris]]
 - [[Longer Phaselock Duration|Longer Phaselock Duration]], by [[Coleby|Coleby]]

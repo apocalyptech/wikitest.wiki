@@ -27,6 +27,8 @@
 - [[LegendaryRaider|LegendaryRaider]], by [[Greem|Greem]]
 - [[LegendaryRifleman|LegendaryRifleman]], by [[Dashiku|Dashiku]]
 - [[LegendaryStrike|LegendaryStrike]], by [[Lftstrafe|Lftstrafe]]
+- [[LegendarySupport_1|LegendarySupport_1]], by [[Luther78|Luther78]]
+- [[LegendarySupport_2|LegendarySupport_2]], by [[Luther78|Luther78]]
 - [[Legendary_Anarchist|Legendary_Anarchist]], by [[Jim Raven|Jim Raven]]
 - [[LgdnryEngineer|LgdnryEngineer]], by [[Greem|Greem]]
 - [[MayaPathfinder|MayaPathfinder]], by [[Zma|Zma]]
@@ -38,3 +40,4 @@
 - [[Zer0-Slayer|Zer0-Slayer]], by [[WarMocK|WarMocK]]
 - [[ZeroDeadeye|ZeroDeadeye]], by [[Zma|Zma]]
 - <a href="legendary_class_mods+_">legendary_class_mods+_</a>, by [[Exotek|Exotek]]
+- [[wraith|wraith]], by [[MegaCyber151|MegaCyber151]]

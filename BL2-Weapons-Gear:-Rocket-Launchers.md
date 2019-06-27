@@ -5,6 +5,7 @@
 
 - [[Acid_Rain|Acid_Rain]], by [[smithxn|smithxn]]
 - [[Acid_Rainv2|Acid_Rainv2]], by [[smithxn|smithxn]]
+- [[BL10|BL10]], by [[Malafolf Mom|Malafolf Mom]]
 - [[BadassasaurusRex|BadassasaurusRex]], by [[Greem|Greem]]
 - [[Commando2|Commando2]], by [[GoldenGizzmo|GoldenGizzmo]]
 - [[Conflagration|Conflagration]], by [[Dashiku|Dashiku]]
