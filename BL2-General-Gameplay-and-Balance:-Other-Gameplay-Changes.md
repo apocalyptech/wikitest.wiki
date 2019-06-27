@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- [[#Bast mod ever!!!!!!!|#Bast mod ever!!!!!!!]], by [[ozay3444|ozay3444]]
 - [[Better FFYL|Better FFYL]], by [[Ostrix|Ostrix]]
 - [[Candylands|Candylands]], by [[mopioid|mopioid]]
 - [[ChaoticTeams|ChaoticTeams]], by [[LightChaosman|LightChaosman]]

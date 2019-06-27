@@ -19,3 +19,4 @@
 - [[Seraphs Sell for Crystals V1.0 by Mike|Seraphs Sell for Crystals V1.0 by Mike]], by [[Orudeon|Orudeon]]
 - [[Torgue Modified New U And Fast Travel Stations|Torgue Modified New U And Fast Travel Stations]], by [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
 - [[Unique Vendor|Unique Vendor]], by [[Ethel|Ethel]]
+- [[VendorsMod|VendorsMod]], by [[Jim Raven|Jim Raven]]

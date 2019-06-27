@@ -21,4 +21,5 @@
 - [[RevertFarmFest|RevertFarmFest]]
 - [[RubberizedRemover|RubberizedRemover]]
 - [[Slag Hellfire Halitosis|Slag Hellfire Halitosis]]
+- [[VendorsMod|VendorsMod]]
 
