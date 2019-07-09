@@ -3,6 +3,17 @@
 [[← Go Back|Borderlands 2]]
 
 
+- <a href="[COM]MayaLegendaryFirefly">[COM]MayaLegendaryFirefly</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="[COM]MayaLegendaryMercenary">[COM]MayaLegendaryMercenary</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="[COM]MayaLegendaryPistolera">[COM]MayaLegendaryPistolera</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="[COM]MayaLegendaryPlaguebearer">[COM]MayaLegendaryPlaguebearer</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="[COM]MayaLegendarySpecter">[COM]MayaLegendarySpecter</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="[COM]MayaLegendaryStormbringer">[COM]MayaLegendaryStormbringer</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="[COM]MayaLegendaryTormentor">[COM]MayaLegendaryTormentor</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="[COM]MayaLegendaryTrickster">[COM]MayaLegendaryTrickster</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="[COM]Zer0LegendaryPhantom">[COM]Zer0LegendaryPhantom</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="[COM]Zer0LegendarySaboteur">[COM]Zer0LegendarySaboteur</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="[COM]Zer0LegendaryVirus">[COM]Zer0LegendaryVirus</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="AxtonSaboteur">AxtonSaboteur</a>, by <a href="Zma">Zma</a>
 - <a href="Krieg Legendary Torch Com">Krieg Legendary Torch Com</a>, by <a href="Forkinator">Forkinator</a>
 - <a href="Legendary Banshee (Uses Kazy&#x27;s skin replacer!)">Legendary Banshee (Uses Kazy's skin replacer!)</a>, by <a href="Dr Dapper">Dr Dapper</a>

@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- <a href="[WEAPON]Dahl PenetratorV2">[WEAPON]Dahl PenetratorV2</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="Adds Grenade Damage to Cobra">Adds Grenade Damage to Cobra</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="allfremington_5-1-2mingamestage">allfremington_5-1-2mingamestage</a>, by <a href="Kazy">Kazy</a>
 - <a href="AllorNothing">AllorNothing</a>, by <a href="Dave">Dave</a>

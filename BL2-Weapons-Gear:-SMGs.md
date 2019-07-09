@@ -4,6 +4,7 @@
 
 
 - <a href="319">319</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="[WEAPON]Maliwan Tsunami">[WEAPON]Maliwan Tsunami</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="ActualizerV2">ActualizerV2</a>, by <a href="Greem">Greem</a>
 - <a href="Agony">Agony</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Always Elemental Sandhawk">Always Elemental Sandhawk</a>, by <a href="Alex">Alex</a>
