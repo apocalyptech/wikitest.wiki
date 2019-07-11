@@ -47,6 +47,7 @@
 - <a href="LexPrime">LexPrime</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Lil Evie Buff">Lil Evie Buff</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Locked">Locked</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Luminesence">Luminesence</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Medic [Infection replacement]">Medic [Infection replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Mustang &amp; Sally V2">Mustang & Sally V2</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="partyporter">partyporter</a>, by <a href="Ethel">Ethel</a>
@@ -56,10 +57,12 @@
 - <a href="PistolsRedoneV1">PistolsRedoneV1</a>, by <a href="FabledSaiko">FabledSaiko</a>
 - <a href="PocketKnife">PocketKnife</a>, by <a href="Dave">Dave</a>
 - <a href="PocketVacuum">PocketVacuum</a>, by <a href="Dave">Dave</a>
+- <a href="Poison">Poison</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Powerhouse">Powerhouse</a>, by <a href="Juso">Juso</a>
 - <a href="Predator">Predator</a>, by <a href="Kazy">Kazy</a>
 - <a href="Probe">Probe</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Protagonist - Very Rare Hyperion Pistol">Protagonist - Very Rare Hyperion Pistol</a>, by <a href="Kazy">Kazy</a>
+- <a href="Reaper(WIP)">Reaper(WIP)</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Rib Tycoon">Rib Tycoon</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Rose">Rose</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Sal&#x27;s a Rightie">Sal's a Rightie</a>, by <a href="Kazy">Kazy</a>

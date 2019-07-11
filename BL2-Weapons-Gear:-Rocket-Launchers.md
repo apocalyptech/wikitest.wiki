@@ -12,6 +12,7 @@
 - <a href="Conflagration">Conflagration</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="CrisisManagement">CrisisManagement</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="ErrorCode">ErrorCode</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Gjallarhorn">Gjallarhorn</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="KaBAM![Ahab Replacement]">KaBAM![Ahab Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="kaneda">kaneda</a>, by <a href="Dave">Dave</a>
 - <a href="Keraphobia">Keraphobia</a>, by <a href="Kazy">Kazy</a>

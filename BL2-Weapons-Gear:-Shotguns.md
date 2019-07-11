@@ -28,6 +28,7 @@
 - <a href="Compensator">Compensator</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="Crux">Crux</a>, by <a href="Kazy">Kazy</a>
 - <a href="Defender">Defender</a>, by <a href="Kazy">Kazy</a>
+- <a href="Demon&#x27;s_Bow">Demon's_Bow</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Destruction">Destruction</a>, by <a href="Juso">Juso</a>
 - <a href="Executioner">Executioner</a>, by <a href="Malafolf Mom">Malafolf Mom</a>
 - <a href="FAT STACKS">FAT STACKS</a>, by <a href="Laxlife">Laxlife</a>
@@ -53,6 +54,7 @@
 - <a href="Penance (Teeth of Terra Replacer)">Penance (Teeth of Terra Replacer)</a>, by <a href="Freya">Freya</a>
 - <a href="Pile O&#x27; F*ck">Pile O' F*ck</a>, by <a href="Kazy">Kazy</a>
 - <a href="Plague">Plague</a>, by <a href="Kazy">Kazy</a>
+- <a href="Plasma_Cutter">Plasma_Cutter</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Plus">Plus</a>, by <a href="soze">soze</a>
 - <a href="Praetor">Praetor</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Rainfall">Rainfall</a>, by <a href="CzRSpecV">CzRSpecV</a>

@@ -19,6 +19,7 @@
 - <a href="Bone Shredder - Very Rare Tediore SMG">Bone Shredder - Very Rare Tediore SMG</a>, by <a href="Kazy">Kazy</a>
 - <a href="Bone Shredder Buff">Bone Shredder Buff</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="BUG ZAPPER">BUG ZAPPER</a>, by <a href="Dr Dapper">Dr Dapper</a>
+- <a href="CH3M-X">CH3M-X</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Chancellor">Chancellor</a>, by <a href="Juso">Juso</a>
 - <a href="Cheater">Cheater</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Dark Phoenix (Sandhawk)">Dark Phoenix (Sandhawk)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>

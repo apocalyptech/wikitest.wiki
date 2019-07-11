@@ -20,9 +20,11 @@
 - <a href="Daemic (Shock)">Daemic (Shock)</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Daemic MkII">Daemic MkII</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Davud">Davud</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="DBSR-50">DBSR-50</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Decepti0n">Decepti0n</a>, by <a href="Kazy">Kazy</a>
 - <a href="DiseaseDarts">DiseaseDarts</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Dragunov">Dragunov</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Elegance">Elegance</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Executioner">Executioner</a>, by <a href="Kazy">Kazy</a>
 - <a href="FalconFF">FalconFF</a>, by <a href="Dave">Dave</a>
 - <a href="FriendlyAoN">FriendlyAoN</a>, by <a href="Dave">Dave</a>
@@ -42,9 +44,11 @@
 - <a href="patriotrakehell">patriotrakehell</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Penetrator[Patriot Repacement]">Penetrator[Patriot Repacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Perforator">Perforator</a>, by <a href="Dalekin31">Dalekin31</a>
+- <a href="PGM_Ultima_Ratio_Hecate_II">PGM_Ultima_Ratio_Hecate_II</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Pimpernel Customization Mod 2.1">Pimpernel Customization Mod 2.1</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Pompeius">Pompeius</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Post Scriptum">Post Scriptum</a>, by <a href="soze">soze</a>
+- <a href="PrismDancer">PrismDancer</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Railgun">Railgun</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Railgunfix">Railgunfix</a>, by <a href="IK4MS">IK4MS</a>
 - <a href="Ranger">Ranger</a>, by <a href="CzRSpecV">CzRSpecV</a>

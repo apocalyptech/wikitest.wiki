@@ -33,11 +33,13 @@
 - <a href="Norfleet Retex">Norfleet Retex</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Patriotic Patriot">Patriotic Patriot</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="PimpedPimp">PimpedPimp</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="Pimpernel reskin">Pimpernel reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Project: RE-Pearl">Project: RE-Pearl</a>, by <a href="Kazy">Kazy</a>
 - <a href="Rarity Frick">Rarity Frick</a>, by <a href="Facade">Facade</a>
 - <a href="Rarity Level Color">Rarity Level Color</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
 - <a href="RARITYCHANGES">RARITYCHANGES</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Sand Hawk">Sand Hawk</a>, by <a href="Greem">Greem</a>
+- <a href="Sandhawk Reskin">Sandhawk Reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Silent Morningstar Mod 1.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Storm">Storm</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="TPS_Cheat_Code">TPS_Cheat_Code</a>, by <a href="Natsu235">Natsu235</a>
@@ -52,6 +54,7 @@
 - <a href="TPS_Skins">TPS_Skins</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="TPS_Torrent">TPS_Torrent</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="TPS_Wet_Week">TPS_Wet_Week</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Twister Reskin">Twister Reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="UHD_SR_Glowing_Textures">UHD_SR_Glowing_Textures</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="VolcanoReskin">VolcanoReskin</a>, by <a href="IK4MS">IK4MS</a>
 - <a href="whiteCall">whiteCall</a>, by <a href="Laxlife">Laxlife</a>

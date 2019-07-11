@@ -14,4 +14,6 @@
 - <a href="RiseOfTheSeraphs">RiseOfTheSeraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="TPSGunsV2">TPSGunsV2</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="UtilityPack">UtilityPack</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
+- <a href="VoidPhoenix">VoidPhoenix</a>, by <a href="VoidRose">VoidRose</a>
+- <a href="VoidRose Weapon Pack">VoidRose Weapon Pack</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="WarframeGunsV1">WarframeGunsV1</a>, by <a href="CzRSpecV">CzRSpecV</a>
