@@ -3,6 +3,7 @@
 [[← Go Back|Pre-Sequel]]
 
 
+- <a href="Complete Loot Overhaul 2">Complete Loot Overhaul 2</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="ItemDropRates">ItemDropRates</a>, by <a href="azakhi">azakhi</a>
 - <a href="Pandemonium">Pandemonium</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="TPS Better Loot Mod">TPS Better Loot Mod</a>, by <a href="Apocalyptech">Apocalyptech</a>

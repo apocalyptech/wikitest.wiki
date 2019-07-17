@@ -22,3 +22,15 @@
 - [[Rose|Rose]]
 - [[Swordsplosion Fix|Swordsplosion Fix]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to Kieitrio's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Kieitrio)
+
+
+- [[Legendary Crapshooter|Legendary Crapshooter]]
+- [[Legendary Maelstrom|Legendary Maelstrom]]
+- [[Legendary Sapper|Legendary Sapper]]
+- [[Yakuzomoto|Yakuzomoto]]
+

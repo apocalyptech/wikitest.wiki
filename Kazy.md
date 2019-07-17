@@ -70,3 +70,16 @@
 - <a href="Vengeance &amp; Mashers">Vengeance & Mashers</a>
 - [[White Wedding - Legendary Absorb Shield|White Wedding - Legendary Absorb Shield]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to Kazy's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Kazy)
+
+
+- [[88.89% Less Luneshine|88.89% Less Luneshine]]
+- [[OlRosie|OlRosie]]
+- <a href="Razor Sharp [Luneshine]">Razor Sharp [Luneshine]</a>
+- [[Shut Up, Pickle Splodger!|Shut Up, Pickle Splodger!]]
+- [[Trafficker|Trafficker]]
+

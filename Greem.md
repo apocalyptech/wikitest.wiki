@@ -54,4 +54,5 @@
 - [[Infinity|Infinity]]
 - [[Logan'sGunMod|Logan'sGunMod]]
 - [[OPSMGMod|OPSMGMod]]
+- [[projmods|projmods]]
 

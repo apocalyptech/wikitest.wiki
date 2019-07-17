@@ -3,6 +3,7 @@
 [[← Go Back|Pre-Sequel]]
 
 
+- <a href="88.89% Less Luneshine">88.89% Less Luneshine</a>, by <a href="Kazy">Kazy</a>
 - <a href="Assault Shotguns">Assault Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Better Sights and Stocks">Better Sights and Stocks</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Burst-Fire Rockets">Burst-Fire Rockets</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -12,6 +13,8 @@
 - <a href="Luneshine on Uniques">Luneshine on Uniques</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mashers">Mashers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="More Ammo">More Ammo</a>, by <a href="Coleby">Coleby</a>
+- <a href="projmods">projmods</a>, by <a href="Greem">Greem</a>
+- <a href="Razor Sharp [Luneshine]">Razor Sharp [Luneshine]</a>, by <a href="Kazy">Kazy</a>
 - <a href="Regen Snipers">Regen Snipers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Revolvers">Revolvers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Slug Shotguns">Slug Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>

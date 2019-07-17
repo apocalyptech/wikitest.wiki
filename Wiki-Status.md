@@ -4,13 +4,12 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 07:40 PM +0000 (UTC)**
+this site was: **July 17, 2019 07:50 PM +0000 (UTC)**
 
 # Errors
 
 
 - ERROR: Invalid modfile `Revolvers(JakobsBarrelVersion).txt` specified in `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/cabinet.info`
-- ERROR: Unknown line "projmods.txt" inside `Pre Sequel Mods/Greem/cabinet.info`
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular with UVHM+)` has the same name as an already-created mod
@@ -112,3 +111,8 @@ this site was: **July 17, 2019 07:40 PM +0000 (UTC)**
 - ERROR: `Pre Sequel Mods/Coleby/Bigger Ammo SDUs` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Coleby/Lubricated Spinigun Barrels.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Community Patch/Community Patch 2.2/Patch` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Jim Raven/BL1 Orion WIP` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Jim Raven/EXP+` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Jim Raven/PurpleCoMBuff.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/iNSANE990/Weapon View Offset Code.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/itsmedoggo/BL1 Scaling TPS.txt` has the same name as an already-created mod

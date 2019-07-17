@@ -5,6 +5,7 @@
 Categories:
 - [[Major Overhauls and Mod Packs|TPS Major Overhauls and Mod Packs]]
 - General Gameplay and Balance
+  - [[Game Mode Balance|TPS General Gameplay and Balance: Game Mode Balance]]
   - [[Scaling Changes|TPS General Gameplay and Balance: Scaling Changes]]
   - [[Quest Changes|TPS General Gameplay and Balance: Quest Changes]]
   - [[Currencies|TPS General Gameplay and Balance: Currencies]]
@@ -21,6 +22,7 @@ Categories:
   - [[Brand Overhauls|TPS Weapons Gear: Brand Overhauls]]
   - [[Packs|TPS Weapons Gear: Packs]]
   - [[Assault Rifles|TPS Weapons Gear: Assault Rifles]]
+  - [[Lasers|TPS Weapons Gear: Lasers]]
   - [[Pistols|TPS Weapons Gear: Pistols]]
   - [[Rocket Launchers|TPS Weapons Gear: Rocket Launchers]]
   - [[Shotguns|TPS Weapons Gear: Shotguns]]
@@ -29,6 +31,7 @@ Categories:
   - [[Grenade Mods|TPS Weapons Gear: Grenade Mods]]
   - [[COMs|TPS Weapons Gear: COMs]]
   - [[Shields|TPS Weapons Gear: Shields]]
+  - [[Oz Kits|TPS Weapons Gear: Oz Kits]]
 - Farming and Looting
   - [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
   - [[Chest and Container Changes|TPS Farming and Looting: Chest and Container Changes]]
@@ -44,7 +47,10 @@ Categories:
   - [[Fast Travel|TPS Maps and Public Transport: Fast Travel]]
   - [[Map Alterations|TPS Maps and Public Transport: Map Alterations]]
 - Audio and Visual
+  - [[General A/V Settings|TPS Audio and Visual: General A V Settings]]
+  - [[UI Changes|TPS Audio and Visual: UI Changes]]
   - [[Weapon and Gear Visuals|TPS Audio and Visual: Weapon and Gear Visuals]]
+  - [[Audio Changes|TPS Audio and Visual: Audio Changes]]
 - Quality of Life
   - [[General QoL|TPS Quality of Life: General QoL]]
   - [[UI QoL Changes|TPS Quality of Life: UI QoL Changes]]

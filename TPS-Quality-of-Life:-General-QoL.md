@@ -9,8 +9,10 @@
 - <a href="No More Fast Travel Animation v1.0.0">No More Fast Travel Animation v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="No More Reload Messages v1.0.0">No More Reload Messages v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="No Respec Cost">No Respec Cost</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Removes Muffle From vaccum">Removes Muffle From vaccum</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="Respawnable Excalibastard">Respawnable Excalibastard</a>, by <a href="Freya">Freya</a>
 - <a href="Shorter Fast Travel Waiting Time v1.0.0">Shorter Fast Travel Waiting Time v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Shut Up, Pickle Splodger!">Shut Up, Pickle Splodger!</a>, by <a href="Kazy">Kazy</a>
 - <a href="Throw Grenades in FFYL v1.0.0">Throw Grenades in FFYL v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="TPS Container TimeSaver XL">TPS Container TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TPS Cutscene Disabler">TPS Cutscene Disabler</a>, by <a href="FromDarkHell">FromDarkHell</a>
