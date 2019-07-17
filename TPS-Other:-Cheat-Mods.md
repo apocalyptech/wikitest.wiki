@@ -5,6 +5,7 @@
 
 - <a href="Easier ECLIPSE and EOS">Easier ECLIPSE and EOS</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Infinite Air Boosts">Infinite Air Boosts</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Keyboard_Commands">Keyboard_Commands</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="No Respec Cost">No Respec Cost</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="OPSMGMod">OPSMGMod</a>, by <a href="Greem">Greem</a>
 - <a href="Speedier Moon Buggies">Speedier Moon Buggies</a>, by <a href="Apocalyptech">Apocalyptech</a>

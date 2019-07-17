@@ -4,7 +4,7 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 07:50 PM +0000 (UTC)**
+this site was: **July 17, 2019 08:07 PM +0000 (UTC)**
 
 # Errors
 
@@ -116,3 +116,13 @@ this site was: **July 17, 2019 07:50 PM +0000 (UTC)**
 - ERROR: `Pre Sequel Mods/Jim Raven/PurpleCoMBuff.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/iNSANE990/Weapon View Offset Code.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/itsmedoggo/BL1 Scaling TPS.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/NIKITAzed/Sledgehammer.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/NIKITAzed/WhiteFeather` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/LollosaurusRex/Increased Duchess Stacks/cabinet.info` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Laxlife/Punter.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Natsu235/BL2 Stuff/Shields/Blockade.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Natsu235/BL2 Stuff/Shields/Evolution.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Natsu235/BL2 Stuff/Grenades/Fastball.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Natsu235/Misc/Colored_Fibber_Barrels.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Natsu235/Misc/Disable_Boundary_Turrets.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Natsu235/Misc/Keyboard_Commands.txt` has the same name as an already-created mod

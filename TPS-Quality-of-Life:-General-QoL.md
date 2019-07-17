@@ -5,6 +5,8 @@
 
 - <a href="Better Handling Moon Buggy">Better Handling Moon Buggy</a>, by <a href="Freya">Freya</a>
 - <a href="Fast Travel Portal Disabler">Fast Travel Portal Disabler</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="FelicityBlastTurret">FelicityBlastTurret</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="Keyboard_Commands">Keyboard_Commands</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="More Pick-Up Radius v1.0.0">More Pick-Up Radius v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="No More Fast Travel Animation v1.0.0">No More Fast Travel Animation v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="No More Reload Messages v1.0.0">No More Reload Messages v1.0.0</a>, by <a href="Astor">Astor</a>

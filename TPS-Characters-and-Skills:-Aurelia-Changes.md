@@ -4,3 +4,4 @@
 
 
 - <a href="Aurelia - Cold as Ice in FFYL v1.0.0">Aurelia - Cold as Ice in FFYL v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="cabinet">cabinet</a>, by <a href="LollosaurusRex">LollosaurusRex</a>

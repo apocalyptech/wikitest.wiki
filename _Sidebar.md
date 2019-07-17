@@ -79,6 +79,7 @@
 - General Gameplay and Balance
   - [[Game Mode Balance|TPS General Gameplay and Balance: Game Mode Balance]]
   - [[Scaling Changes|TPS General Gameplay and Balance: Scaling Changes]]
+  - [[Elements and Damage Types|TPS General Gameplay and Balance: Elements and Damage Types]]
   - [[Quest Changes|TPS General Gameplay and Balance: Quest Changes]]
   - [[Currencies|TPS General Gameplay and Balance: Currencies]]
   - [[Other Gameplay Changes|TPS General Gameplay and Balance: Other Gameplay Changes]]
@@ -106,6 +107,7 @@
   - [[Oz Kits|TPS Weapons Gear: Oz Kits]]
 - Farming and Looting
   - [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
+  - [[Enemy Drop Changes|TPS Farming and Looting: Enemy Drop Changes]]
   - [[Chest and Container Changes|TPS Farming and Looting: Chest and Container Changes]]
   - [[Vending Machines|TPS Farming and Looting: Vending Machines]]
   - [[Slot Machines|TPS Farming and Looting: Slot Machines]]

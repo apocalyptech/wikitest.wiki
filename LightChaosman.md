@@ -22,3 +22,12 @@
 - [[VarkidOverhaul|VarkidOverhaul]]
 - [[Whale  Killer|Whale  Killer]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to LightChaosman's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/LightChaosman)
+
+
+- [[TPS ChaoticTeams|TPS ChaoticTeams]]
+

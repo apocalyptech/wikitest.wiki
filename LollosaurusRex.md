@@ -16,3 +16,13 @@
 - [[Silent Morningstar Mod 1.3|Silent Morningstar Mod 1.3]]
 - [[Swap Speed Accelerate 1.0|Swap Speed Accelerate 1.0]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to LollosaurusRex's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/LollosaurusRex)
+
+
+- [[Ammo Mod 1.1 TPS|Ammo Mod 1.1 TPS]]
+- [[cabinet|cabinet]]
+
