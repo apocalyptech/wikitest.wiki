@@ -1,8 +1,8 @@
 # Storm
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** [[PsychoPatate|PsychoPatate]]
 
-**Last Updated:** June 03, 2019
+**Last Updated:** January 08, 2019
 
 **In Categories:** [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Natsu235/Skins/Weapons/Storm.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/PsychoPatate/Skins%20-%20Weapons/Storm/Storm.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Natsu235/Skins/Weapons/Storm.txt">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/PsychoPatate/Skins%20-%20Weapons/Storm/Storm.txt">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -30,11 +30,17 @@
 
 ## README
 
-![Storm Skin](../../Images/Storm.jpg)
+![Image](https://i.imgur.com/0lzkOIQ.jpg)
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Natsu235/Skins/Weapons/README.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/PsychoPatate/Skins%20-%20Weapons/Storm/readme.md)
 
 ## Description (from inside mod)
 
-    Give a new custom skin to the "Storm"
-    Made by PhantomNatsu (Natsu235)
+    Storm Skin V.1.0 (09/12/18) by PsychoPatate
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/0lzkOIQ.jpg)](https://i.imgur.com/0lzkOIQ.jpg)
+
