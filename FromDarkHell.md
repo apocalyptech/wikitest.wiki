@@ -65,8 +65,10 @@
 - [[Mario Mode: Part 2 - The Pre-Sequel|Mario Mode: Part 2 - The Pre-Sequel]]
 - [[Moonrunes|Moonrunes]]
 - [[NoSpawnLimit|NoSpawnLimit]]
+- [[Old Hyperion Matching Effect Fixer|Old Hyperion Matching Effect Fixer]]
 - [[TPS - Upside Down Skill Trees|TPS - Upside Down Skill Trees]]
 - [[TPS Cutscene Disabler|TPS Cutscene Disabler]]
 - [[TPS MidgetLands - Thanks to Hemaxhu for writing the base code|TPS MidgetLands - Thanks to Hemaxhu for writing the base code]]
+- [[TPS Randomizer|TPS Randomizer]]
 - [[Unique Blues Fixer|Unique Blues Fixer]]
 

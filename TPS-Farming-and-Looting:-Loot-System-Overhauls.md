@@ -10,3 +10,4 @@
 - <a href="TPS Early Bloomer">TPS Early Bloomer</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TPS Expanded Legendary Pools">TPS Expanded Legendary Pools</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TPS No Wasted COMs">TPS No Wasted COMs</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="TPS Randomizer">TPS Randomizer</a>, by <a href="FromDarkHell">FromDarkHell</a>

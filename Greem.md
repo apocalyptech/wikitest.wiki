@@ -43,3 +43,15 @@
 - [[Volcano|Volcano]]
 - [[Xiphos|Xiphos]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to Greem's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Greem)
+
+
+- [[88FragnumMod|88FragnumMod]]
+- [[Infinity|Infinity]]
+- [[Logan'sGunMod|Logan'sGunMod]]
+- [[OPSMGMod|OPSMGMod]]
+

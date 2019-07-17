@@ -4,18 +4,13 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 07:30 PM +0000 (UTC)**
+this site was: **July 17, 2019 07:40 PM +0000 (UTC)**
 
 # Errors
 
 
-- WARNING: Invalid category "cabinet.info" in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
-- ERROR: No categories found for the mod in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
-- WARNING: Invalid category "hyperiongripfixer.txt" in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
-- ERROR: No categories found for the mod in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
-- WARNING: Invalid category "randomizer.txt" in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
-- ERROR: No categories found for the mod in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
 - ERROR: Invalid modfile `Revolvers(JakobsBarrelVersion).txt` specified in `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/cabinet.info`
+- ERROR: Unknown line "projmods.txt" inside `Pre Sequel Mods/Greem/cabinet.info`
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular with UVHM+)` has the same name as an already-created mod
