@@ -1,10 +1,10 @@
 # Less Dumb Visuals v3.2.0
 
-**Author:** [[Freya|Freya]]
+**Author:** <a href="Freya">Freya</a>
 
 **Last Updated:** July 03, 2019
 
-**In Categories:** [[General A/V Settings|BL2 Audio and Visual: General A V Settings]], [[Particles|BL2 Audio and Visual: Particles]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Particles">Particles</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Dyn O' mite
 
-**Author:** [[WarMocK|WarMocK]]
+**Author:** <a href="WarMocK">WarMocK</a>
 
 **Last Updated:** July 06, 2018
 
-**In Categories:** [[Grenade Mods|BL2 Weapons Gear: Grenade Mods]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Brick
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** May 14, 2018
 
-**In Categories:** [[Krieg Changes|BL2 Characters and Skills: Krieg Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Krieg%20Changes">Krieg Changes</a>
 
 ## Download Methods
 

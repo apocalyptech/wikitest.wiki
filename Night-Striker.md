@@ -1,10 +1,10 @@
 # Night Striker
 
-**Author:** [[DarkFirePVP|DarkFirePVP]]
+**Author:** <a href="DarkFirePVP">DarkFirePVP</a>
 
 **Last Updated:** June 20, 2018
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # 88_Fragnum
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 03, 2019
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

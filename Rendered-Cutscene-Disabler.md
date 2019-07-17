@@ -1,10 +1,10 @@
 # Rendered Cutscene Disabler
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** June 21, 2019
 
-**In Categories:** [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

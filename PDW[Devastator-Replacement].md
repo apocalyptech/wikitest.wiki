@@ -1,10 +1,10 @@
 # PDW[Devastator Replacement]
 
-**Author:** [[Laminatesnow|Laminatesnow]]
+**Author:** <a href="Laminatesnow">Laminatesnow</a>
 
 **Last Updated:** June 11, 2019
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

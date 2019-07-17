@@ -1,10 +1,10 @@
 # Enemy lootpool adjuster
 
-**Author:** [[LightChaosman|LightChaosman]]
+**Author:** <a href="LightChaosman">LightChaosman</a>
 
 **Last Updated:** October 09, 2018
 
-**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]], [[Enemy Drop Changes|BL2 Farming and Looting: Enemy Drop Changes]]
+**In Categories:** <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="BL2%20Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
 
 ## Download Methods
 

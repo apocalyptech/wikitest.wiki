@@ -1,10 +1,10 @@
 # Knife
 
-**Author:** [[ozay3444|ozay3444]]
+**Author:** <a href="ozay3444">ozay3444</a>
 
 **Last Updated:** August 08, 2017
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

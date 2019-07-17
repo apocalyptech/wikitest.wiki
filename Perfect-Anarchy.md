@@ -1,10 +1,10 @@
 # Perfect Anarchy
 
-**Author:** [[Ostrix|Ostrix]]
+**Author:** <a href="Ostrix">Ostrix</a>
 
 **Last Updated:** December 14, 2018
 
-**In Categories:** [[Gaige Changes|BL2 Characters and Skills: Gaige Changes]], [[Cheat Mods|BL2 Other: Cheat Mods]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>, <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Cheater
 
-**Author:** [[silverxpenguin|silverxpenguin]]
+**Author:** <a href="silverxpenguin">silverxpenguin</a>
 
 **Last Updated:** February 16, 2019
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

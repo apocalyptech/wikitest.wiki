@@ -1,10 +1,10 @@
 # SemiAutoDahlSnipers
 
-**Author:** [[Edvartsen|Edvartsen]]
+**Author:** <a href="Edvartsen">Edvartsen</a>
 
 **Last Updated:** April 02, 2018
 
-**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]], [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>, <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

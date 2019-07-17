@@ -1,10 +1,10 @@
 # No Spawn Limit
 
-**Author:** [[LightChaosman|LightChaosman]]
+**Author:** <a href="LightChaosman">LightChaosman</a>
 
 **Last Updated:** October 04, 2017
 
-**In Categories:** [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
+**In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
 
 ## Download Methods
 

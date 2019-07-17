@@ -1,10 +1,10 @@
 # Whale Killer
 
-**Author:** [[Laxlife|Laxlife]]
+**Author:** <a href="Laxlife">Laxlife</a>
 
 **Last Updated:** October 30, 2017
 
-**In Categories:** [[Sniper Rifles|TPS Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Zer0-Slayer
 
-**Author:** [[WarMocK|WarMocK]]
+**Author:** <a href="WarMocK">WarMocK</a>
 
 **Last Updated:** June 30, 2018
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # NovApocalypse
 
-**Author:** [[Checometer|Checometer]]
+**Author:** <a href="Checometer">Checometer</a>
 
 **Last Updated:** April 12, 2018
 
-**In Categories:** [[Elements and Damage Types|BL2 General Gameplay and Balance: Elements and Damage Types]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>
 
 ## Download Methods
 

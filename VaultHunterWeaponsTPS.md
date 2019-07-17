@@ -1,10 +1,10 @@
 # VaultHunterWeaponsTPS
 
-**Author:** [[DaShiku|DaShiku]]
+**Author:** <a href="DaShiku">DaShiku</a>
 
 **Last Updated:** March 18, 2018
 
-**In Categories:** [[Packs|TPS Weapons Gear: Packs]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Packs">Packs</a>
 
 ## Download Methods
 

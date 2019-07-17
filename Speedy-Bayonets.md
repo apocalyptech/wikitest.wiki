@@ -1,10 +1,10 @@
 # Speedy Bayonets
 
-**Author:** [[SentySent|SentySent]]
+**Author:** <a href="SentySent">SentySent</a>
 
 **Last Updated:** December 27, 2017
 
-**In Categories:** [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

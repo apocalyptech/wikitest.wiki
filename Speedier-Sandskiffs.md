@@ -1,10 +1,10 @@
 # Speedier Sandskiffs
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 27, 2018
 
-**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]], [[Vehicles|BL2 Maps and Public Transport: Vehicles]]
+**In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
 ## Download Methods
 

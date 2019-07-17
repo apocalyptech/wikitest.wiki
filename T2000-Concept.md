@@ -1,10 +1,10 @@
 # T2000-Concept
 
-**Author:** [[Tsunami|Tsunami]]
+**Author:** <a href="Tsunami">Tsunami</a>
 
 **Last Updated:** July 17, 2019
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

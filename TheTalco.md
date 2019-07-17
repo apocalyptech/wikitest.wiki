@@ -1,10 +1,10 @@
 # TheTalco
 
-**Author:** [[ozay3444|ozay3444]]
+**Author:** <a href="ozay3444">ozay3444</a>
 
 **Last Updated:** August 20, 2017
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # More Pick-Up Radius v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** November 23, 2018
 
-**In Categories:** [[General QoL|TPS Quality of Life: General QoL]]
+**In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

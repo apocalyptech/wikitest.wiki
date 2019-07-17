@@ -1,10 +1,10 @@
 # ButtStallion
 
-**Author:** [[EmpireScum|EmpireScum]]
+**Author:** <a href="EmpireScum">EmpireScum</a>
 
 **Last Updated:** August 28, 2017
 
-**In Categories:** [[Other Loot Sources|BL2 Farming and Looting: Other Loot Sources]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Other%20Loot%20Sources">Other Loot Sources</a>
 
 ## Download Methods
 

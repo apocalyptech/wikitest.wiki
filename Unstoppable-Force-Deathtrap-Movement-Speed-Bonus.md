@@ -1,10 +1,10 @@
 # Unstoppable Force Deathtrap Movement Speed Bonus
 
-**Author:** [[SentySent|SentySent]]
+**Author:** <a href="SentySent">SentySent</a>
 
 **Last Updated:** January 04, 2018
 
-**In Categories:** [[Gaige Changes|BL2 Characters and Skills: Gaige Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
 
 ## Download Methods
 

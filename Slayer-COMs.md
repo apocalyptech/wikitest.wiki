@@ -1,10 +1,10 @@
 # Slayer COMs
 
-**Author:** [[Aaron0000|Aaron0000]]
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
 **Last Updated:** June 14, 2019
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # LEGENDARY CRUNCH COM
 
-**Author:** [[Dr Dapper|Dr Dapper]]
+**Author:** <a href="Dr%20Dapper">Dr Dapper</a>
 
 **Last Updated:** April 19, 2017
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

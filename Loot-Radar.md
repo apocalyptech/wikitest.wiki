@@ -1,10 +1,10 @@
 # Loot Radar
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** June 02, 2019
 
-**In Categories:** [[UI QoL Changes|BL2 Quality of Life: UI QoL Changes]]
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # ToggleGaige
 
-**Author:** [[soze|soze]]
+**Author:** <a href="soze">soze</a>
 
 **Last Updated:** June 15, 2017
 
-**In Categories:** [[Gaige Changes|BL2 Characters and Skills: Gaige Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # No SpyBugs in The Cortex
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** August 04, 2018
 
-**In Categories:** [[Enemy Spawns|TPS Enemies: Enemy Spawns]]
+**In Categories:** <a href="TPS%20Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
 
 ## Download Methods
 

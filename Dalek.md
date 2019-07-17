@@ -1,10 +1,10 @@
 # Dalek
 
-**Author:** [[Zma|Zma]]
+**Author:** <a href="Zma">Zma</a>
 
 **Last Updated:** July 11, 2017
 
-**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

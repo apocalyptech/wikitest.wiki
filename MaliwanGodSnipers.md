@@ -1,10 +1,10 @@
 # MaliwanGodSnipers
 
-**Author:** [[Dashiku|Dashiku]]
+**Author:** <a href="Dashiku">Dashiku</a>
 
 **Last Updated:** June 11, 2019
 
-**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]], [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>, <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

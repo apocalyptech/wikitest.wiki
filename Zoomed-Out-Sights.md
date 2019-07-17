@@ -1,10 +1,10 @@
 # Zoomed Out Sights
 
-**Author:** [[TheDerpOfGames|TheDerpOfGames]]
+**Author:** <a href="TheDerpOfGames">TheDerpOfGames</a>
 
 **Last Updated:** January 20, 2018
 
-**In Categories:** [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

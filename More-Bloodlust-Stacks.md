@@ -1,10 +1,10 @@
 # More Bloodlust Stacks
 
-**Author:** [[Coleby|Coleby]]
+**Author:** <a href="Coleby">Coleby</a>
 
 **Last Updated:** September 23, 2018
 
-**In Categories:** [[Krieg Changes|BL2 Characters and Skills: Krieg Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Krieg%20Changes">Krieg Changes</a>
 
 ## Download Methods
 

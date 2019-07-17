@@ -1,10 +1,10 @@
 # Destroifier
 
-**Author:** [[The_Wanderer_2.0|The_Wanderer_2.0]]
+**Author:** <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 
 **Last Updated:** August 15, 2017
 
-**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

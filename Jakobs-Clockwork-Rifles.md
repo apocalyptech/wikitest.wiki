@@ -1,10 +1,10 @@
 # Jakobs Clockwork Rifles
 
-**Author:** [[Coleby|Coleby]]
+**Author:** <a href="Coleby">Coleby</a>
 
 **Last Updated:** January 01, 2019
 
-**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]], [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>, <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
 ## Download Methods
 

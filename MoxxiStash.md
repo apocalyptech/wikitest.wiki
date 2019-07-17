@@ -1,10 +1,10 @@
 # MoxxiStash
 
-**Author:** [[CzRSpecV|CzRSpecV]]
+**Author:** <a href="CzRSpecV">CzRSpecV</a>
 
 **Last Updated:** August 31, 2017
 
-**In Categories:** [[Other Loot Sources|BL2 Farming and Looting: Other Loot Sources]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Other%20Loot%20Sources">Other Loot Sources</a>
 
 ## Download Methods
 

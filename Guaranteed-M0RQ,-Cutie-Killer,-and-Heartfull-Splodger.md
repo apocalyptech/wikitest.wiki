@@ -1,10 +1,10 @@
 # Guaranteed M0RQ, Cutie Killer, and Heartfull Splodger
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** August 05, 2018
 
-**In Categories:** [[Bugfixes|TPS Other: Bugfixes]], [[Chest and Container Changes|TPS Farming and Looting: Chest and Container Changes]], [[Other Loot Sources|TPS Farming and Looting: Other Loot Sources]]
+**In Categories:** <a href="TPS%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="TPS%20Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>, <a href="TPS%20Farming%20and%20Looting%3A%20Other%20Loot%20Sources">Other Loot Sources</a>
 
 ## Download Methods
 

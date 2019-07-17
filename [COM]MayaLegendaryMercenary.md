@@ -1,10 +1,10 @@
 # [COM]MayaLegendaryMercenary
 
-**Author:** [[VulpesDolosus|VulpesDolosus]]
+**Author:** <a href="VulpesDolosus">VulpesDolosus</a>
 
 **Last Updated:** August 25, 2017
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # shoot_me_
 
-**Author:** [[Exotek|Exotek]]
+**Author:** <a href="Exotek">Exotek</a>
 
 **Last Updated:** February 06, 2019
 
-**In Categories:** [[Shields|BL2 Weapons Gear: Shields]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
 ## Download Methods
 

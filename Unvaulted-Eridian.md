@@ -1,10 +1,10 @@
 # Unvaulted Eridian
 
-**Author:** [[Ethel|Ethel]]
+**Author:** <a href="Ethel">Ethel</a>
 
 **Last Updated:** January 25, 2018
 
-**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
 ## Download Methods
 

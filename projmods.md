@@ -1,10 +1,10 @@
 # projmods
 
-**Author:** [[Greem|Greem]]
+**Author:** <a href="Greem">Greem</a>
 
 **Last Updated:** July 17, 2019
 
-**In Categories:** [[General|TPS Weapons Gear: General]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

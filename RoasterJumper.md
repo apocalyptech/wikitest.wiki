@@ -1,10 +1,10 @@
 # RoasterJumper
 
-**Author:** [[Edvartsen|Edvartsen]]
+**Author:** <a href="Edvartsen">Edvartsen</a>
 
 **Last Updated:** April 02, 2018
 
-**In Categories:** [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
 ## Download Methods
 

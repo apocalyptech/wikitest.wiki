@@ -1,10 +1,10 @@
 # B0re Shield Bypass
 
-**Author:** [[Coleby|Coleby]]
+**Author:** <a href="Coleby">Coleby</a>
 
 **Last Updated:** June 16, 2018
 
-**In Categories:** [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Zer0%20Changes">Zer0 Changes</a>
 
 ## Download Methods
 

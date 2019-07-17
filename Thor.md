@@ -1,10 +1,10 @@
 # Thor
 
-**Author:** [[The_Wanderer_2.0|The_Wanderer_2.0]]
+**Author:** <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 
 **Last Updated:** August 12, 2017
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Better Splatguns V1.4c by Orudeon
 
-**Author:** [[Orudeon|Orudeon]]
+**Author:** <a href="Orudeon">Orudeon</a>
 
 **Last Updated:** July 28, 2018
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # TPS Configurable Slot Machines
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** August 06, 2018
 
-**In Categories:** [[Slot Machines|TPS Farming and Looting: Slot Machines]]
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Slot%20Machines">Slot Machines</a>
 
 ## Download Methods
 

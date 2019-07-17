@@ -1,10 +1,10 @@
 # BL2 Expanded Legendary Pools
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 15, 2019
 
-**In Categories:** [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 ## Download Methods
 

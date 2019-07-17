@@ -1,10 +1,10 @@
 # BL2 Cold Dead Hands
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 16, 2019
 
-**In Categories:** [[Enemy Changes|BL2 Enemies: Enemy Changes]], [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
+**In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 ## Download Methods
 

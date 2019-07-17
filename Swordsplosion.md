@@ -1,10 +1,10 @@
 # Swordsplosion
 
-**Author:** [[Rhysand|Rhysand]]
+**Author:** <a href="Rhysand">Rhysand</a>
 
 **Last Updated:** December 29, 2017
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

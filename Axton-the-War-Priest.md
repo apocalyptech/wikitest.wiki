@@ -1,10 +1,10 @@
 # Axton the War Priest
 
-**Author:** [[Juso|Juso]]
+**Author:** <a href="Juso">Juso</a>
 
 **Last Updated:** September 11, 2018
 
-**In Categories:** [[Axton Changes|BL2 Characters and Skills: Axton Changes]], [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Axton%20Changes">Axton Changes</a>, <a href="BL2%20Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>
 
 ## Download Methods
 

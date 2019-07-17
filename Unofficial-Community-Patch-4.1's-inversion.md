@@ -1,10 +1,10 @@
 # Unofficial Community Patch 4.1's inversion
 
-**Author:** [[Shadowevil|Shadowevil]]
+**Author:** <a href="Shadowevil">Shadowevil</a>
 
 **Last Updated:** July 16, 2018
 
-**In Categories:** [[Resource Mods|BL2 Other: Resource Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Resource%20Mods">Resource Mods</a>
 
 ## Download Methods
 

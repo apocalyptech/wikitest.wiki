@@ -1,10 +1,10 @@
 # No Critical Ascenti0n Decay
 
-**Author:** [[HolyHades|HolyHades]]
+**Author:** <a href="HolyHades">HolyHades</a>
 
 **Last Updated:** July 06, 2019
 
-**In Categories:** [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Zer0%20Changes">Zer0 Changes</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # WTF 2 Supplydrop
 
-**Author:** [[Ethel|Ethel]]
+**Author:** <a href="Ethel">Ethel</a>
 
 **Last Updated:** February 02, 2018
 
-**In Categories:** [[Shields|BL2 Weapons Gear: Shields]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
 ## Download Methods
 

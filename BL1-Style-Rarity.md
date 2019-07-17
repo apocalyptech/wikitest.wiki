@@ -1,10 +1,10 @@
 # BL1-Style Rarity
 
-**Author:** [[Aaron0000|Aaron0000]]
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
 **Last Updated:** July 12, 2019
 
-**In Categories:** [[General A/V Settings|BL2 Audio and Visual: General A V Settings]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>
 
 ## Download Methods
 

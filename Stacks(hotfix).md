@@ -1,10 +1,10 @@
 # Stacks(hotfix)
 
-**Author:** [[theNocturni|theNocturni]]
+**Author:** <a href="theNocturni">theNocturni</a>
 
 **Last Updated:** April 15, 2017
 
-**In Categories:** [[Krieg Changes|BL2 Characters and Skills: Krieg Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Krieg%20Changes">Krieg Changes</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Multi-toned Garnet Weapon Skins
 
-**Author:** [[SentySent|SentySent]]
+**Author:** <a href="SentySent">SentySent</a>
 
 **Last Updated:** January 06, 2018
 
-**In Categories:** [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Guaranteed Omnd-Omnd-Ohk
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 27, 2018
 
-**In Categories:** [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
+**In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
 
 ## Download Methods
 

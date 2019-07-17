@@ -1,10 +1,10 @@
 # Colored_Fibber_Barrels
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 02, 2019
 
-**In Categories:** [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]], [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

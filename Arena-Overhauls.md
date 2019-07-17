@@ -1,10 +1,10 @@
 # Arena Overhauls
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** January 31, 2019
 
-**In Categories:** [[Map Alterations|BL2 Maps and Public Transport: Map Alterations]]
+**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 
 ## Download Methods
 

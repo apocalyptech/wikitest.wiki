@@ -1,10 +1,10 @@
 # Phaselock Tweaks
 
-**Author:** [[55tumbl|55tumbl]]
+**Author:** <a href="55tumbl">55tumbl</a>
 
 **Last Updated:** September 11, 2018
 
-**In Categories:** [[Maya Changes|BL2 Characters and Skills: Maya Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Maya%20Changes">Maya Changes</a>
 
 ## Download Methods
 

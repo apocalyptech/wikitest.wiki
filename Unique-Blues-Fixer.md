@@ -1,10 +1,10 @@
 # Unique Blues Fixer
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** June 04, 2019
 
-**In Categories:** [[Bugfixes|TPS Other: Bugfixes]]
+**In Categories:** <a href="TPS%20Other%3A%20Bugfixes">Bugfixes</a>
 
 ## Download Methods
 

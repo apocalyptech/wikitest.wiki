@@ -1,10 +1,10 @@
 # Non-Elemental Buff
 
-**Author:** [[Orudeon|Orudeon]]
+**Author:** <a href="Orudeon">Orudeon</a>
 
 **Last Updated:** July 10, 2017
 
-**In Categories:** [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

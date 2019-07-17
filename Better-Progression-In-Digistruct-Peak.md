@@ -1,10 +1,10 @@
 # Better Progression In Digistruct Peak
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** December 03, 2018
 
-**In Categories:** [[Map Alterations|BL2 Maps and Public Transport: Map Alterations]], [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
+**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>, <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
 ## Download Methods
 

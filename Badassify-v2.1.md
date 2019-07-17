@@ -1,10 +1,10 @@
 # Badassify v2.1
 
-**Author:** [[theNocturni|theNocturni]]
+**Author:** <a href="theNocturni">theNocturni</a>
 
 **Last Updated:** June 10, 2017
 
-**In Categories:** [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
+**In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Auto-booster v2
 
-**Author:** [[theNocturni|theNocturni]]
+**Author:** <a href="theNocturni">theNocturni</a>
 
 **Last Updated:** July 06, 2017
 
-**In Categories:** [[Shields|BL2 Weapons Gear: Shields]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
 ## Download Methods
 

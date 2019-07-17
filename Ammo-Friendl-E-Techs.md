@@ -1,10 +1,10 @@
 # Ammo Friendl-E-Techs
 
-**Author:** [[Ostrix|Ostrix]]
+**Author:** <a href="Ostrix">Ostrix</a>
 
 **Last Updated:** December 14, 2018
 
-**In Categories:** [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

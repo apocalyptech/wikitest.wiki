@@ -1,10 +1,10 @@
 # SilenceTheVoices +
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** July 26, 2017
 
-**In Categories:** [[Krieg Changes|BL2 Characters and Skills: Krieg Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Krieg%20Changes">Krieg Changes</a>
 
 ## Download Methods
 

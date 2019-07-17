@@ -1,10 +1,10 @@
 # Upgrade Legendary Soldier
 
-**Author:** [[johnrr6|johnrr6]]
+**Author:** <a href="johnrr6">johnrr6</a>
 
 **Last Updated:** May 22, 2017
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

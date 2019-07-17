@@ -1,10 +1,10 @@
 # No More Moxxi Lifesteal v1.0
 
-**Author:** [[Akathris|Akathris]]
+**Author:** <a href="Akathris">Akathris</a>
 
 **Last Updated:** August 27, 2018
 
-**In Categories:** [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

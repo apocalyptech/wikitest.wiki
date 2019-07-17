@@ -1,10 +1,10 @@
 # Vladof_Revenant
 
-**Author:** [[Battle-Bee|Battle-Bee]]
+**Author:** <a href="Battle-Bee">Battle-Bee</a>
 
 **Last Updated:** May 12, 2017
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

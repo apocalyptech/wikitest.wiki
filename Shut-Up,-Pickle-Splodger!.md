@@ -1,10 +1,10 @@
 # Shut Up, Pickle Splodger!
 
-**Author:** [[Kazy|Kazy]]
+**Author:** <a href="Kazy">Kazy</a>
 
 **Last Updated:** January 08, 2018
 
-**In Categories:** [[Audio Changes|TPS Audio and Visual: Audio Changes]], [[Lasers|TPS Weapons Gear: Lasers]], [[General QoL|TPS Quality of Life: General QoL]]
+**In Categories:** <a href="TPS%20Audio%20and%20Visual%3A%20Audio%20Changes">Audio Changes</a>, <a href="TPS%20Weapons%20Gear%3A%20Lasers">Lasers</a>, <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

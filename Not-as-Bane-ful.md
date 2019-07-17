@@ -1,10 +1,10 @@
 # Not as Bane-ful
 
-**Author:** [[Kazy|Kazy]]
+**Author:** <a href="Kazy">Kazy</a>
 
 **Last Updated:** April 06, 2018
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]], [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

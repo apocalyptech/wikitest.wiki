@@ -1,10 +1,10 @@
 # ElementalLascaux
 
-**Author:** [[NIKITAzed|NIKITAzed]]
+**Author:** <a href="NIKITAzed">NIKITAzed</a>
 
 **Last Updated:** April 20, 2017
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

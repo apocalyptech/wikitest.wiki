@@ -1,10 +1,10 @@
 # No Broken Chests Near Denial Subroutine
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** August 06, 2018
 
-**In Categories:** [[Bugfixes|TPS Other: Bugfixes]], [[Chest and Container Changes|TPS Farming and Looting: Chest and Container Changes]]
+**In Categories:** <a href="TPS%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="TPS%20Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
 
 ## Download Methods
 

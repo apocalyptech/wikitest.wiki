@@ -1,10 +1,10 @@
 # UCP 2.2 - French Add-On v1.0.1
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** December 26, 2018
 
-**In Categories:** [[Translations|TPS Other: Translations]]
+**In Categories:** <a href="TPS%20Other%3A%20Translations">Translations</a>
 
 ## Download Methods
 

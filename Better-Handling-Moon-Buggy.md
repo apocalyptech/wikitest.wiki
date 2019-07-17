@@ -1,10 +1,10 @@
 # Better Handling Moon Buggy
 
-**Author:** [[Freya|Freya]]
+**Author:** <a href="Freya">Freya</a>
 
 **Last Updated:** September 29, 2018
 
-**In Categories:** [[General QoL|TPS Quality of Life: General QoL]], [[Vehicles|TPS Maps and Public Transport: Vehicles]]
+**In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="TPS%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Overload
 
-**Author:** [[B33PB00PJOE|B33PB00PJOE]]
+**Author:** <a href="B33PB00PJOE">B33PB00PJOE</a>
 
 **Last Updated:** September 06, 2017
 
-**In Categories:** [[Axton Changes|BL2 Characters and Skills: Axton Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Axton%20Changes">Axton Changes</a>
 
 ## Download Methods
 

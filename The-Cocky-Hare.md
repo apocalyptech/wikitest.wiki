@@ -1,10 +1,10 @@
 # The Cocky Hare
 
-**Author:** [[Kazy|Kazy]]
+**Author:** <a href="Kazy">Kazy</a>
 
 **Last Updated:** June 25, 2019
 
-**In Categories:** [[Shields|BL2 Weapons Gear: Shields]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
 ## Download Methods
 

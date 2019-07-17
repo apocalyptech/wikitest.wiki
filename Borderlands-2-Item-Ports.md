@@ -1,10 +1,10 @@
 # Borderlands 2 Item Ports
 
-**Author:** [[Aaron0000|Aaron0000]]
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
 **Last Updated:** April 02, 2019
 
-**In Categories:** [[Packs|TPS Weapons Gear: Packs]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Packs">Packs</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Sabre Rifle
 
-**Author:** [[Kazy|Kazy]]
+**Author:** <a href="Kazy">Kazy</a>
 
 **Last Updated:** September 25, 2017
 
-**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

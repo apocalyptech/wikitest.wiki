@@ -1,10 +1,10 @@
 # Item Level Uncapper
 
-**Author:** [[apple1417|apple1417]]
+**Author:** <a href="apple1417">apple1417</a>
 
 **Last Updated:** June 11, 2019
 
-**In Categories:** [[Resource Mods|BL2 Other: Resource Mods]], [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
+**In Categories:** <a href="BL2%20Other%3A%20Resource%20Mods">Resource Mods</a>, <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
 ## Download Methods
 

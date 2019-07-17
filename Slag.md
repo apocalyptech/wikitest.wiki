@@ -1,10 +1,10 @@
 # Slag
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 03, 2019
 
-**In Categories:** [[Elements and Damage Types|TPS General Gameplay and Balance: Elements and Damage Types]]
+**In Categories:** <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>
 
 ## Download Methods
 

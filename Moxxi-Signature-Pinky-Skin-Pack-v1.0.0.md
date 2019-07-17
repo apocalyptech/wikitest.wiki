@@ -1,10 +1,10 @@
 # Moxxi Signature Pinky Skin Pack v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** December 10, 2018
 
-**In Categories:** [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
 ## Download Methods
 

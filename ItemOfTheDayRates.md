@@ -1,10 +1,10 @@
 # ItemOfTheDayRates
 
-**Author:** [[azakhi|azakhi]]
+**Author:** <a href="azakhi">azakhi</a>
 
 **Last Updated:** January 31, 2018
 
-**In Categories:** [[Vending Machines|TPS Farming and Looting: Vending Machines]]
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
 ## Download Methods
 

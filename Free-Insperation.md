@@ -1,10 +1,10 @@
 # Free Insperation
 
-**Author:** [[AngrierPat|AngrierPat]]
+**Author:** <a href="AngrierPat">AngrierPat</a>
 
 **Last Updated:** July 27, 2017
 
-**In Categories:** [[Jack Changes|TPS Characters and Skills: Jack Changes]]
+**In Categories:** <a href="TPS%20Characters%20and%20Skills%3A%20Jack%20Changes">Jack Changes</a>
 
 ## Download Methods
 

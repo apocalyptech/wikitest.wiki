@@ -1,10 +1,10 @@
 # Avenger No Self Damage
 
-**Author:** [[Ostrix|Ostrix]]
+**Author:** <a href="Ostrix">Ostrix</a>
 
 **Last Updated:** December 14, 2018
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # No Blocked Missions
 
-**Author:** [[Ostrix|Ostrix]]
+**Author:** <a href="Ostrix">Ostrix</a>
 
 **Last Updated:** December 14, 2018
 
-**In Categories:** [[General QoL|BL2 Quality of Life: General QoL]], [[Quest Changes|BL2 General Gameplay and Balance: Quest Changes]]
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
 
 ## Download Methods
 

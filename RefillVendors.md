@@ -1,10 +1,10 @@
 # RefillVendors
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** July 28, 2017
 
-**In Categories:** [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
 ## Download Methods
 

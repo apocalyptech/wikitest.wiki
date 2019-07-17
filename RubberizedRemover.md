@@ -1,10 +1,10 @@
 # RubberizedRemover
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** April 20, 2018
 
-**In Categories:** [[Grenade Mods|BL2 Weapons Gear: Grenade Mods]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Moxxi Shield
 
-**Author:** [[Robeth|Robeth]]
+**Author:** <a href="Robeth">Robeth</a>
 
 **Last Updated:** January 23, 2018
 
-**In Categories:** [[Shields|BL2 Weapons Gear: Shields]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
 ## Download Methods
 

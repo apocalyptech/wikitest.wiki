@@ -1,10 +1,10 @@
 # NoBreathing
 
-**Author:** [[soze|soze]]
+**Author:** <a href="soze">soze</a>
 
 **Last Updated:** March 14, 2018
 
-**In Categories:** [[Audio Changes|BL2 Audio and Visual: Audio Changes]], [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Audio%20Changes">Audio Changes</a>, <a href="BL2%20Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>
 
 ## Download Methods
 

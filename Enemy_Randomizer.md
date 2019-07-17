@@ -1,10 +1,10 @@
 # Enemy_Randomizer
 
-**Author:** [[LightChaosman|LightChaosman]]
+**Author:** <a href="LightChaosman">LightChaosman</a>
 
 **Last Updated:** October 05, 2018
 
-**In Categories:** [[Other Gameplay Changes|BL2 General Gameplay and Balance: Other Gameplay Changes]], [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="BL2%20Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
 
 ## Download Methods
 

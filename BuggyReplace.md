@@ -1,10 +1,10 @@
 # BuggyReplace
 
-**Author:** [[Laxlife|Laxlife]]
+**Author:** <a href="Laxlife">Laxlife</a>
 
 **Last Updated:** October 28, 2017
 
-**In Categories:** [[Vehicles|TPS Maps and Public Transport: Vehicles]]
+**In Categories:** <a href="TPS%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
 ## Download Methods
 

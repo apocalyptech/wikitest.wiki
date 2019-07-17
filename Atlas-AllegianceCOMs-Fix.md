@@ -1,10 +1,10 @@
 # Atlas AllegianceCOMs Fix
 
-**Author:** [[Elfy|Elfy]]
+**Author:** <a href="Elfy">Elfy</a>
 
 **Last Updated:** December 30, 2017
 
-**In Categories:** [[Text Changes|BL2 Audio and Visual: Text Changes]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
 
 ## Download Methods
 

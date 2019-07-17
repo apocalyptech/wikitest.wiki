@@ -1,10 +1,10 @@
 # Lemniscate
 
-**Author:** [[Ugyuu|Ugyuu]]
+**Author:** <a href="Ugyuu">Ugyuu</a>
 
 **Last Updated:** April 14, 2018
 
-**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Kiss of Death Unbridled v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** January 19, 2019
 
-**In Categories:** [[Grenade Mods|TPS Weapons Gear: Grenade Mods]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
 
 ## Download Methods
 

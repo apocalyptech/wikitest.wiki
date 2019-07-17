@@ -1,10 +1,10 @@
 # TPS Cutscene Disabler
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** December 26, 2018
 
-**In Categories:** [[General QoL|TPS Quality of Life: General QoL]]
+**In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

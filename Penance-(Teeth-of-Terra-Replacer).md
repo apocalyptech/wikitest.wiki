@@ -1,10 +1,10 @@
 # Penance (Teeth of Terra Replacer)
 
-**Author:** [[Freya|Freya]]
+**Author:** <a href="Freya">Freya</a>
 
 **Last Updated:** August 16, 2018
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

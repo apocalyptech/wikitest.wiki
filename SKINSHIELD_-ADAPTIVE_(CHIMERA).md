@@ -1,10 +1,10 @@
 # SKINSHIELD_-ADAPTIVE_(CHIMERA)
 
-**Author:** [[Exotek|Exotek]]
+**Author:** <a href="Exotek">Exotek</a>
 
 **Last Updated:** April 27, 2018
 
-**In Categories:** [[Resource Mods|BL2 Other: Resource Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Resource%20Mods">Resource Mods</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # HyperCv6
 
-**Author:** [[Ugyuu|Ugyuu]]
+**Author:** <a href="Ugyuu">Ugyuu</a>
 
 **Last Updated:** January 19, 2018
 
-**In Categories:** [[Sniper Rifles|TPS Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

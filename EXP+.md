@@ -1,10 +1,10 @@
 # EXP+
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** July 27, 2017
 
-**In Categories:** [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
 ## Download Methods
 

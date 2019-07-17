@@ -1,10 +1,10 @@
 # Wilhem - Wolf & Saint in FFYL v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** December 03, 2018
 
-**In Categories:** [[Wilhelm Changes|TPS Characters and Skills: Wilhelm Changes]]
+**In Categories:** <a href="TPS%20Characters%20and%20Skills%3A%20Wilhelm%20Changes">Wilhelm Changes</a>
 
 ## Download Methods
 

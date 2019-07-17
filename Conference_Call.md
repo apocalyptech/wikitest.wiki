@@ -1,10 +1,10 @@
 # Conference_Call
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 03, 2019
 
-**In Categories:** [[Shotguns|TPS Weapons Gear: Shotguns]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Probe_Element_Part_Data
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 03, 2019
 
-**In Categories:** [[Bugfixes|TPS Other: Bugfixes]]
+**In Categories:** <a href="TPS%20Other%3A%20Bugfixes">Bugfixes</a>
 
 ## Download Methods
 

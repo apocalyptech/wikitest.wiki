@@ -1,10 +1,10 @@
 # TPS MidgetLands - Thanks to Hemaxhu for writing the base code
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** July 11, 2018
 
-**In Categories:** [[Joke Mods|TPS Other: Joke Mods]]
+**In Categories:** <a href="TPS%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

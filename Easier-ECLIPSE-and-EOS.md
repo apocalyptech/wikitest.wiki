@@ -1,10 +1,10 @@
 # Easier ECLIPSE and EOS
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** August 14, 2018
 
-**In Categories:** [[Cheat Mods|TPS Other: Cheat Mods]], [[Enemy Changes|TPS Enemies: Enemy Changes]]
+**In Categories:** <a href="TPS%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="TPS%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
 
 ## Download Methods
 

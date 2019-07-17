@@ -1,10 +1,10 @@
 # Hyperion Shotgun Overhaul (Vladof Style) V1
 
-**Author:** [[NB55NB|NB55NB]]
+**Author:** <a href="NB55NB">NB55NB</a>
 
 **Last Updated:** April 28, 2018
 
-**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]], [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>, <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

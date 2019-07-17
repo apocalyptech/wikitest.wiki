@@ -1,10 +1,10 @@
 # Celestial Brotrap
 
-**Author:** [[Rhysand|Rhysand]]
+**Author:** <a href="Rhysand">Rhysand</a>
 
 **Last Updated:** June 16, 2018
 
-**In Categories:** [[COMs|TPS Weapons Gear: COMs]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

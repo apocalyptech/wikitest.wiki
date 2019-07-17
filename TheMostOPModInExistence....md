@@ -1,10 +1,10 @@
 # TheMostOPModInExistence...
 
-**Author:** [[Greem|Greem]]
+**Author:** <a href="Greem">Greem</a>
 
 **Last Updated:** July 05, 2017
 
-**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]], [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # UCP v4.1 - French Add-On v1.0.1
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** December 30, 2018
 
-**In Categories:** [[Translations|BL2 Other: Translations]]
+**In Categories:** <a href="BL2%20Other%3A%20Translations">Translations</a>
 
 ## Download Methods
 

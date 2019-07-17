@@ -1,10 +1,10 @@
 # Hawklauncher
 
-**Author:** [[Dave|Dave]]
+**Author:** <a href="Dave">Dave</a>
 
 **Last Updated:** August 30, 2017
 
-**In Categories:** [[Packs|BL2 Weapons Gear: Packs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
 ## Download Methods
 

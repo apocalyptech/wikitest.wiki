@@ -1,10 +1,10 @@
 # DoT Presentation Renames
 
-**Author:** [[Freya|Freya]]
+**Author:** <a href="Freya">Freya</a>
 
 **Last Updated:** August 16, 2018
 
-**In Categories:** [[General QoL|BL2 Quality of Life: General QoL]], [[Text Changes|BL2 Audio and Visual: Text Changes]]
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
 
 ## Download Methods
 

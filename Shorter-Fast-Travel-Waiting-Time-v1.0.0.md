@@ -1,10 +1,10 @@
 # Shorter Fast Travel Waiting Time v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** December 18, 2018
 
-**In Categories:** [[Fast Travel|BL2 Maps and Public Transport: Fast Travel]], [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

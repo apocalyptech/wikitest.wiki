@@ -1,10 +1,10 @@
 # PsychoPatch
 
-**Author:** [[PsychoPatate|PsychoPatate]]
+**Author:** <a href="PsychoPatate">PsychoPatate</a>
 
 **Last Updated:** January 29, 2019
 
-**In Categories:** [[General A/V Settings|BL2 Audio and Visual: General A V Settings]], [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
 ## Download Methods
 

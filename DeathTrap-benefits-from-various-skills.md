@@ -1,10 +1,10 @@
 # DeathTrap benefits from various skills
 
-**Author:** [[Coleby|Coleby]]
+**Author:** <a href="Coleby">Coleby</a>
 
 **Last Updated:** October 29, 2018
 
-**In Categories:** [[Gaige Changes|BL2 Characters and Skills: Gaige Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
 
 ## Download Methods
 

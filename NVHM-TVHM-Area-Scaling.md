@@ -1,10 +1,10 @@
 # NVHM/TVHM Area Scaling
 
-**Author:** [[55tumbl|55tumbl]]
+**Author:** <a href="55tumbl">55tumbl</a>
 
 **Last Updated:** October 07, 2018
 
-**In Categories:** [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
 ## Download Methods
 

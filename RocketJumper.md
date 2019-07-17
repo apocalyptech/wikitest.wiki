@@ -1,10 +1,10 @@
 # RocketJumper
 
-**Author:** [[NIKITAzed|NIKITAzed]]
+**Author:** <a href="NIKITAzed">NIKITAzed</a>
 
 **Last Updated:** April 24, 2017
 
-**In Categories:** [[Rocket Launchers|TPS Weapons Gear: Rocket Launchers]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
 ## Download Methods
 

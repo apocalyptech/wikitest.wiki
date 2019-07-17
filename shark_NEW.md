@@ -1,10 +1,10 @@
 # shark_NEW
 
-**Author:** [[Dave|Dave]]
+**Author:** <a href="Dave">Dave</a>
 
 **Last Updated:** April 23, 2017
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

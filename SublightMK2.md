@@ -1,10 +1,10 @@
 # SublightMK2
 
-**Author:** [[Sku11k1d1998|Sku11k1d1998]]
+**Author:** <a href="Sku11k1d1998">Sku11k1d1998</a>
 
 **Last Updated:** July 20, 2018
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

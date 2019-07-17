@@ -1,10 +1,10 @@
 # E-tech AR Buff
 
-**Author:** [[Edvartsen|Edvartsen]]
+**Author:** <a href="Edvartsen">Edvartsen</a>
 
 **Last Updated:** April 08, 2018
 
-**In Categories:** [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

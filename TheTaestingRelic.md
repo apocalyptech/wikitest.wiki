@@ -1,10 +1,10 @@
 # TheTaestingRelic
 
-**Author:** [[ozay3444|ozay3444]]
+**Author:** <a href="ozay3444">ozay3444</a>
 
 **Last Updated:** September 20, 2017
 
-**In Categories:** [[Relics|BL2 Weapons Gear: Relics]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
 ## Download Methods
 

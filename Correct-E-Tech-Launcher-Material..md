@@ -1,10 +1,10 @@
 # Correct E-Tech Launcher Material.
 
-**Author:** [[Shadowevil|Shadowevil]]
+**Author:** <a href="Shadowevil">Shadowevil</a>
 
 **Last Updated:** October 21, 2017
 
-**In Categories:** [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]], [[Bugfixes|BL2 Other: Bugfixes]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>, <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>
 
 ## Download Methods
 

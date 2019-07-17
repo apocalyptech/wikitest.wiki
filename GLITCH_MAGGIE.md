@@ -1,10 +1,10 @@
 # GLITCH_MAGGIE
 
-**Author:** [[Exotek|Exotek]]
+**Author:** <a href="Exotek">Exotek</a>
 
 **Last Updated:** March 15, 2018
 
-**In Categories:** [[Pistols|TPS Weapons Gear: Pistols]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

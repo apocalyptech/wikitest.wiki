@@ -1,10 +1,10 @@
 # Electro
 
-**Author:** [[AngrierPat|AngrierPat]]
+**Author:** <a href="AngrierPat">AngrierPat</a>
 
 **Last Updated:** July 08, 2017
 
-**In Categories:** [[Shields|BL2 Weapons Gear: Shields]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
 ## Download Methods
 

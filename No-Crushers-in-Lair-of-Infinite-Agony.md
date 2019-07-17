@@ -1,10 +1,10 @@
 # No Crushers in Lair of Infinite Agony
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** August 16, 2018
 
-**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]], [[Map Alterations|BL2 Maps and Public Transport: Map Alterations]], [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

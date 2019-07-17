@@ -1,10 +1,10 @@
 # NVHM/TVHM Area Scaling (TPS)
 
-**Author:** [[55tumbl|55tumbl]]
+**Author:** <a href="55tumbl">55tumbl</a>
 
 **Last Updated:** October 21, 2018
 
-**In Categories:** [[Scaling Changes|TPS General Gameplay and Balance: Scaling Changes]]
+**In Categories:** <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
 ## Download Methods
 

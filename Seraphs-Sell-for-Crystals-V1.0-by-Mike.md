@@ -1,10 +1,10 @@
 # Seraphs Sell for Crystals V1.0 by Mike
 
-**Author:** [[Orudeon|Orudeon]]
+**Author:** <a href="Orudeon">Orudeon</a>
 
 **Last Updated:** July 28, 2018
 
-**In Categories:** [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # TeamBattle
 
-**Author:** [[MagicGonads|MagicGonads]]
+**Author:** <a href="MagicGonads">MagicGonads</a>
 
 **Last Updated:** June 27, 2017
 
-**In Categories:** [[Other Gameplay Changes|BL2 General Gameplay and Balance: Other Gameplay Changes]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 
 ## Download Methods
 

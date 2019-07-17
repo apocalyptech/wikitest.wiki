@@ -1,10 +1,10 @@
 # Stinger Four-Walls Rebouncing v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** January 13, 2019
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

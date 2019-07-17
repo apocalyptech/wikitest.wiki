@@ -1,10 +1,10 @@
 # Old Hyperion Matching Effect Fixer
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** July 11, 2018
 
-**In Categories:** [[Brand Overhauls|TPS Weapons Gear: Brand Overhauls]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Bone
 
-**Author:** [[SirUmnei|SirUmnei]]
+**Author:** <a href="SirUmnei">SirUmnei</a>
 
 **Last Updated:** April 22, 2017
 
-**In Categories:** [[Relics|BL2 Weapons Gear: Relics]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
 ## Download Methods
 

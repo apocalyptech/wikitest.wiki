@@ -1,10 +1,10 @@
 # DeathBlossom +
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** August 16, 2017
 
-**In Categories:** [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Zer0%20Changes">Zer0 Changes</a>
 
 ## Download Methods
 

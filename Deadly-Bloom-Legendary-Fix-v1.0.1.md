@@ -1,10 +1,10 @@
 # Deadly Bloom Legendary Fix v1.0.1
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** December 07, 2018
 
-**In Categories:** [[Bugfixes|TPS Other: Bugfixes]]
+**In Categories:** <a href="TPS%20Other%3A%20Bugfixes">Bugfixes</a>
 
 ## Download Methods
 

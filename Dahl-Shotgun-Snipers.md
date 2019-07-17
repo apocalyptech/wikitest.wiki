@@ -1,10 +1,10 @@
 # Dahl Shotgun Snipers
 
-**Author:** [[Checometer|Checometer]]
+**Author:** <a href="Checometer">Checometer</a>
 
 **Last Updated:** April 12, 2018
 
-**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
 ## Download Methods
 

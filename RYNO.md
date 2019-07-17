@@ -1,10 +1,10 @@
 # RYNO
 
-**Author:** [[NIKITAzed|NIKITAzed]]
+**Author:** <a href="NIKITAzed">NIKITAzed</a>
 
 **Last Updated:** April 20, 2017
 
-**In Categories:** [[Assault Rifles|TPS Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Better Vehicles
 
-**Author:** [[Teratorn43906|Teratorn43906]]
+**Author:** <a href="Teratorn43906">Teratorn43906</a>
 
 **Last Updated:** April 15, 2018
 
-**In Categories:** [[Vehicles|BL2 Maps and Public Transport: Vehicles]]
+**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
 ## Download Methods
 

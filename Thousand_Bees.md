@@ -1,10 +1,10 @@
 # Thousand_Bees
 
-**Author:** [[smithxn|smithxn]]
+**Author:** <a href="smithxn">smithxn</a>
 
 **Last Updated:** June 23, 2017
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

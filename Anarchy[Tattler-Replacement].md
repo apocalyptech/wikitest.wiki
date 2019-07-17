@@ -1,10 +1,10 @@
 # Anarchy[Tattler Replacement]
 
-**Author:** [[Laminatesnow|Laminatesnow]]
+**Author:** <a href="Laminatesnow">Laminatesnow</a>
 
 **Last Updated:** June 11, 2019
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

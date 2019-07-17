@@ -1,10 +1,10 @@
 # Zer0 Rework
 
-**Author:** [[Freya|Freya]]
+**Author:** <a href="Freya">Freya</a>
 
 **Last Updated:** September 21, 2018
 
-**In Categories:** [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]], [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>, <a href="BL2%20Characters%20and%20Skills%3A%20Zer0%20Changes">Zer0 Changes</a>
 
 ## Download Methods
 

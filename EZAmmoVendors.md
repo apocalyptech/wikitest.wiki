@@ -1,10 +1,10 @@
 # EZAmmoVendors
 
-**Author:** [[Ethel|Ethel]]
+**Author:** <a href="Ethel">Ethel</a>
 
 **Last Updated:** February 02, 2018
 
-**In Categories:** [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
 ## Download Methods
 

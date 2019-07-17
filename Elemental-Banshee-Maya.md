@@ -1,10 +1,10 @@
 # Elemental Banshee Maya
 
-**Author:** [[55tumbl|55tumbl]]
+**Author:** <a href="55tumbl">55tumbl</a>
 
 **Last Updated:** March 29, 2019
 
-**In Categories:** [[Full Character Overhauls|BL2 Characters and Skills: Full Character Overhauls]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>
 
 ## Download Methods
 

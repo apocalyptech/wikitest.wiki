@@ -1,10 +1,10 @@
 # GrogNozzleMissionReward
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** July 27, 2017
 
-**In Categories:** [[Quest Rewards|BL2 Farming and Looting: Quest Rewards]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Quest%20Rewards">Quest Rewards</a>
 
 ## Download Methods
 

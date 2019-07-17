@@ -1,10 +1,10 @@
 # Rocket_BL1_Beta
 
-**Author:** [[B33PB00PJOE|B33PB00PJOE]]
+**Author:** <a href="B33PB00PJOE">B33PB00PJOE</a>
 
 **Last Updated:** October 23, 2017
 
-**In Categories:** [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
 ## Download Methods
 

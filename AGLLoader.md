@@ -1,10 +1,10 @@
 # AGLLoader
 
-**Author:** [[GoldenGizzmo|GoldenGizzmo]]
+**Author:** <a href="GoldenGizzmo">GoldenGizzmo</a>
 
 **Last Updated:** July 27, 2018
 
-**In Categories:** [[Text Changes|BL2 Audio and Visual: Text Changes]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
 
 ## Download Methods
 

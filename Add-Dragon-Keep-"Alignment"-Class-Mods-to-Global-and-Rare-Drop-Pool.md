@@ -1,10 +1,10 @@
 # Add Dragon Keep "Alignment" Class Mods to Global and Rare Drop Pool
 
-**Author:** [[pyromaniac420710|pyromaniac420710]]
+**Author:** <a href="pyromaniac420710">pyromaniac420710</a>
 
 **Last Updated:** May 12, 2019
 
-**In Categories:** [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 ## Download Methods
 

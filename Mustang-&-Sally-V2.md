@@ -1,10 +1,10 @@
 # Mustang & Sally V2
 
-**Author:** [[Kieitrio|Kieitrio]]
+**Author:** <a href="Kieitrio">Kieitrio</a>
 
 **Last Updated:** July 31, 2017
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

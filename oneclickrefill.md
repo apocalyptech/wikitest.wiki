@@ -1,10 +1,10 @@
 # oneclickrefill
 
-**Author:** [[Laxlife|Laxlife]]
+**Author:** <a href="Laxlife">Laxlife</a>
 
 **Last Updated:** October 01, 2017
 
-**In Categories:** [[Vending Machines|TPS Farming and Looting: Vending Machines]]
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
 ## Download Methods
 

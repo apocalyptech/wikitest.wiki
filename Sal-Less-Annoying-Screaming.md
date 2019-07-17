@@ -1,10 +1,10 @@
 # Sal Less Annoying Screaming
 
-**Author:** [[soze|soze]]
+**Author:** <a href="soze">soze</a>
 
 **Last Updated:** October 01, 2017
 
-**In Categories:** [[Audio Changes|BL2 Audio and Visual: Audio Changes]], [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Audio%20Changes">Audio Changes</a>, <a href="BL2%20Characters%20and%20Skills%3A%20Salvador%20Changes">Salvador Changes</a>
 
 ## Download Methods
 

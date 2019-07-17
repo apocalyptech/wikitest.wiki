@@ -1,10 +1,10 @@
 # Jakobs Brand Tweaks V1.4 by Orudeon
 
-**Author:** [[Orudeon|Orudeon]]
+**Author:** <a href="Orudeon">Orudeon</a>
 
 **Last Updated:** July 28, 2018
 
-**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
 ## Download Methods
 

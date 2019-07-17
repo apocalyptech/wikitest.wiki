@@ -1,10 +1,10 @@
 # shock_trooper
 
-**Author:** [[Tazercow|Tazercow]]
+**Author:** <a href="Tazercow">Tazercow</a>
 
 **Last Updated:** May 25, 2017
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

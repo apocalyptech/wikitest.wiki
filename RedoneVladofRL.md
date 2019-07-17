@@ -1,10 +1,10 @@
 # RedoneVladofRL
 
-**Author:** [[CzRSpecV|CzRSpecV]]
+**Author:** <a href="CzRSpecV">CzRSpecV</a>
 
 **Last Updated:** October 04, 2017
 
-**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]], [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>, <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
 ## Download Methods
 

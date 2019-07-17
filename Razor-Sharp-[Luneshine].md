@@ -1,10 +1,10 @@
 # Razor Sharp [Luneshine]
 
-**Author:** [[Kazy|Kazy]]
+**Author:** <a href="Kazy">Kazy</a>
 
 **Last Updated:** March 30, 2018
 
-**In Categories:** [[General|TPS Weapons Gear: General]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # christmas_in_borderlands_
 
-**Author:** [[Exotek|Exotek]]
+**Author:** <a href="Exotek">Exotek</a>
 
 **Last Updated:** December 17, 2018
 
-**In Categories:** [[Map Alterations|BL2 Maps and Public Transport: Map Alterations]]
+**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 
 ## Download Methods
 

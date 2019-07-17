@@ -1,10 +1,10 @@
 # TPS Rarity Color Fix
 
-**Author:** [[Koby|Koby]]
+**Author:** <a href="Koby">Koby</a>
 
 **Last Updated:** January 11, 2019
 
-**In Categories:** [[Weapon and Gear Visuals|TPS Audio and Visual: Weapon and Gear Visuals]]
+**In Categories:** <a href="TPS%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
 ## Download Methods
 

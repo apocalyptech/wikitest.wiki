@@ -1,10 +1,10 @@
 # God Mode
 
-**Author:** [[AngrierPat|AngrierPat]]
+**Author:** <a href="AngrierPat">AngrierPat</a>
 
 **Last Updated:** June 18, 2017
 
-**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
 ## Download Methods
 

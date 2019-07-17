@@ -1,10 +1,10 @@
 # Skill System Tweaks
 
-**Author:** [[Coleby|Coleby]]
+**Author:** <a href="Coleby">Coleby</a>
 
 **Last Updated:** June 04, 2018
 
-**In Categories:** [[Skill System Changes|BL2 Characters and Skills: Skill System Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
 
 ## Download Methods
 

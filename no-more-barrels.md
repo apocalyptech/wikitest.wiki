@@ -1,10 +1,10 @@
 # no more barrels
 
-**Author:** [[Ethel|Ethel]]
+**Author:** <a href="Ethel">Ethel</a>
 
 **Last Updated:** February 02, 2018
 
-**In Categories:** [[Map Alterations|BL2 Maps and Public Transport: Map Alterations]]
+**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 
 ## Download Methods
 

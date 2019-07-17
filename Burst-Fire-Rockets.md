@@ -1,10 +1,10 @@
 # Burst-Fire Rockets
 
-**Author:** [[Aaron0000|Aaron0000]]
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
 **Last Updated:** July 10, 2018
 
-**In Categories:** [[General|BL2 Weapons Gear: General]], [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>, <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
 ## Download Methods
 

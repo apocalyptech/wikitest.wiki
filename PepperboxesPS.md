@@ -1,10 +1,10 @@
 # PepperboxesPS
 
-**Author:** [[Xarathos517|Xarathos517]]
+**Author:** <a href="Xarathos517">Xarathos517</a>
 
 **Last Updated:** April 19, 2017
 
-**In Categories:** [[Pistols|TPS Weapons Gear: Pistols]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

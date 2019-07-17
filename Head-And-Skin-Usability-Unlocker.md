@@ -1,10 +1,10 @@
 # Head And Skin Usability Unlocker
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** February 10, 2019
 
-**In Categories:** [[Character Visuals|BL2 Audio and Visual: Character Visuals]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Character%20Visuals">Character Visuals</a>
 
 ## Download Methods
 

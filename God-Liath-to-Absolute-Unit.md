@@ -1,10 +1,10 @@
 # God-Liath to Absolute Unit
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** January 14, 2019
 
-**In Categories:** [[Enemy Changes|BL2 Enemies: Enemy Changes]]
+**In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
 
 ## Download Methods
 

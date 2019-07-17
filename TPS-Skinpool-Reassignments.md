@@ -1,10 +1,10 @@
 # TPS Skinpool Reassignments
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 28, 2018
 
-**In Categories:** [[Resource Mods|TPS Other: Resource Mods]]
+**In Categories:** <a href="TPS%20Other%3A%20Resource%20Mods">Resource Mods</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # 4xspawns
 
-**Author:** [[soze|soze]]
+**Author:** <a href="soze">soze</a>
 
 **Last Updated:** April 14, 2018
 
-**In Categories:** [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
+**In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
 
 ## Download Methods
 

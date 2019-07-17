@@ -1,10 +1,10 @@
 # BeamFix
 
-**Author:** [[MW2366|MW2366]]
+**Author:** <a href="MW2366">MW2366</a>
 
 **Last Updated:** May 25, 2017
 
-**In Categories:** [[Lasers|TPS Weapons Gear: Lasers]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Lasers">Lasers</a>
 
 ## Download Methods
 

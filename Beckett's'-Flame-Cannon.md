@@ -1,10 +1,10 @@
 # Beckett's' Flame Cannon
 
-**Author:** [[kunelsanders|kunelsanders]]
+**Author:** <a href="kunelsanders">kunelsanders</a>
 
 **Last Updated:** June 28, 2017
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

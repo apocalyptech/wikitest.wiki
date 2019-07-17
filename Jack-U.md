@@ -1,10 +1,10 @@
 # Jack U
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** December 03, 2018
 
-**In Categories:** [[Audio Changes|BL2 Audio and Visual: Audio Changes]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Audio%20Changes">Audio Changes</a>
 
 ## Download Methods
 

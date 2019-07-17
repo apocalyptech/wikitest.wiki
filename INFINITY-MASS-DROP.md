@@ -1,10 +1,10 @@
 # INFINITY MASS DROP
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 27, 2018
 
-**In Categories:** [[Joke Mods|BL2 Other: Joke Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

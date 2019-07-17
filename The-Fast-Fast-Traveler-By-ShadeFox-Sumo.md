@@ -1,10 +1,10 @@
 # The Fast Fast Traveler By ShadeFox-Sumo
 
-**Author:** [[ShadeFox-Sumo|ShadeFox-Sumo]]
+**Author:** <a href="ShadeFox-Sumo">ShadeFox-Sumo</a>
 
 **Last Updated:** August 17, 2017
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

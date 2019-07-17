@@ -1,10 +1,10 @@
 # Yellowjacket2.0
 
-**Author:** [[B33PB00PJOE|B33PB00PJOE]]
+**Author:** <a href="B33PB00PJOE">B33PB00PJOE</a>
 
 **Last Updated:** August 31, 2017
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

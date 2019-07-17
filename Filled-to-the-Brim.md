@@ -1,10 +1,10 @@
 # Filled to the Brim
 
-**Author:** [[B33PB00PJOE|B33PB00PJOE]]
+**Author:** <a href="B33PB00PJOE">B33PB00PJOE</a>
 
 **Last Updated:** September 06, 2017
 
-**In Categories:** [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Salvador%20Changes">Salvador Changes</a>
 
 ## Download Methods
 

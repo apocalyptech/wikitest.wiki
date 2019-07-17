@@ -1,10 +1,10 @@
 # Excalibastard Boosted Melee
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** May 07, 2017
 
-**In Categories:** [[Lasers|TPS Weapons Gear: Lasers]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Lasers">Lasers</a>
 
 ## Download Methods
 

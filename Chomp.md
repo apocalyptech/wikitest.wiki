@@ -1,10 +1,10 @@
 # Chomp
 
-**Author:** [[silverxpenguin|silverxpenguin]]
+**Author:** <a href="silverxpenguin">silverxpenguin</a>
 
 **Last Updated:** April 08, 2019
 
-**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

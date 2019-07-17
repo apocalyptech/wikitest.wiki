@@ -1,10 +1,10 @@
 # LegendaryGrenadier
 
-**Author:** [[Dashiku|Dashiku]]
+**Author:** <a href="Dashiku">Dashiku</a>
 
 **Last Updated:** May 13, 2017
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

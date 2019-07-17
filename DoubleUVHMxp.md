@@ -1,10 +1,10 @@
 # DoubleUVHMxp
 
-**Author:** [[AxxroyTovu|AxxroyTovu]]
+**Author:** <a href="AxxroyTovu">AxxroyTovu</a>
 
 **Last Updated:** May 12, 2017
 
-**In Categories:** [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
 ## Download Methods
 

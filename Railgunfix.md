@@ -1,10 +1,10 @@
 # Railgunfix
 
-**Author:** [[IK4MS|IK4MS]]
+**Author:** <a href="IK4MS">IK4MS</a>
 
 **Last Updated:** July 27, 2017
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

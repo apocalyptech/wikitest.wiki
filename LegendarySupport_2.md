@@ -1,10 +1,10 @@
 # LegendarySupport_2
 
-**Author:** [[Luther78|Luther78]]
+**Author:** <a href="Luther78">Luther78</a>
 
 **Last Updated:** May 25, 2017
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

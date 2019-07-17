@@ -1,10 +1,10 @@
 # Torgue_Pulverizer
 
-**Author:** [[Battle-Bee|Battle-Bee]]
+**Author:** <a href="Battle-Bee">Battle-Bee</a>
 
 **Last Updated:** May 07, 2017
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

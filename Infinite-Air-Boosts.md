@@ -1,10 +1,10 @@
 # Infinite Air Boosts
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** August 17, 2018
 
-**In Categories:** [[Cheat Mods|TPS Other: Cheat Mods]]
+**In Categories:** <a href="TPS%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
 ## Download Methods
 

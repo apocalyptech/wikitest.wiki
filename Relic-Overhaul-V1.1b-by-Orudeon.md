@@ -1,10 +1,10 @@
 # Relic Overhaul V1.1b by Orudeon
 
-**Author:** [[Orudeon|Orudeon]]
+**Author:** <a href="Orudeon">Orudeon</a>
 
 **Last Updated:** September 11, 2018
 
-**In Categories:** [[Relics|BL2 Weapons Gear: Relics]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
 ## Download Methods
 

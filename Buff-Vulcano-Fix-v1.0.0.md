@@ -1,10 +1,10 @@
 # Buff Vulcano Fix v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** November 23, 2018
 
-**In Categories:** [[Bugfixes|TPS Other: Bugfixes]], [[Sniper Rifles|TPS Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="TPS%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="TPS%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

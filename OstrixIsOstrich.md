@@ -1,10 +1,10 @@
 # OstrixIsOstrich
 
-**Author:** [[Ostrix|Ostrix]]
+**Author:** <a href="Ostrix">Ostrix</a>
 
 **Last Updated:** December 14, 2018
 
-**In Categories:** [[Joke Mods|BL2 Other: Joke Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # The Diesel
 
-**Author:** [[vWolvenn|vWolvenn]]
+**Author:** <a href="vWolvenn">vWolvenn</a>
 
 **Last Updated:** August 13, 2017
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

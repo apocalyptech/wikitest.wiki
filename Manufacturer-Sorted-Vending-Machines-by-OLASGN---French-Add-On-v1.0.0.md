@@ -1,10 +1,10 @@
 # Manufacturer Sorted Vending Machines by OLASGN - French Add-On v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** February 08, 2019
 
-**In Categories:** [[Translations|BL2 Other: Translations]]
+**In Categories:** <a href="BL2%20Other%3A%20Translations">Translations</a>
 
 ## Download Methods
 

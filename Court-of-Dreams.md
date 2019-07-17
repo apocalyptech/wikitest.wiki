@@ -1,10 +1,10 @@
 # Court of Dreams
 
-**Author:** [[Rhysand|Rhysand]]
+**Author:** <a href="Rhysand">Rhysand</a>
 
 **Last Updated:** December 24, 2017
 
-**In Categories:** [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
 ## Download Methods
 

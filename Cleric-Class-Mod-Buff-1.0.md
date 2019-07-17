@@ -1,10 +1,10 @@
 # Cleric Class Mod Buff 1.0
 
-**Author:** [[LollosaurusRex|LollosaurusRex]]
+**Author:** <a href="LollosaurusRex">LollosaurusRex</a>
 
 **Last Updated:** July 14, 2019
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

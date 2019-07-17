@@ -1,10 +1,10 @@
 # MoonStoneDropRates
 
-**Author:** [[azakhi|azakhi]]
+**Author:** <a href="azakhi">azakhi</a>
 
 **Last Updated:** January 31, 2018
 
-**In Categories:** [[Currencies|TPS General Gameplay and Balance: Currencies]]
+**In Categories:** <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Currencies">Currencies</a>
 
 ## Download Methods
 

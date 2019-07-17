@@ -1,10 +1,10 @@
 # (WIP) Unique Parts
 
-**Author:** [[NB55NB|NB55NB]]
+**Author:** <a href="NB55NB">NB55NB</a>
 
 **Last Updated:** May 02, 2018
 
-**In Categories:** [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

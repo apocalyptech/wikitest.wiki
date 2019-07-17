@@ -1,10 +1,10 @@
 # 15 min
 
-**Author:** [[pyromaniac420710|pyromaniac420710]]
+**Author:** <a href="pyromaniac420710">pyromaniac420710</a>
 
 **Last Updated:** July 14, 2019
 
-**In Categories:** [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Zer0%20Changes">Zer0 Changes</a>
 
 ## Download Methods
 

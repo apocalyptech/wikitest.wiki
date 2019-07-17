@@ -1,10 +1,10 @@
 # Higher Level Scaling Remover
 
-**Author:** [[apple1417|apple1417]]
+**Author:** <a href="apple1417">apple1417</a>
 
 **Last Updated:** April 21, 2019
 
-**In Categories:** [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
 ## Download Methods
 

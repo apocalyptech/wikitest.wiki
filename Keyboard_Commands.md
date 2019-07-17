@@ -1,10 +1,10 @@
 # Keyboard_Commands
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 02, 2019
 
-**In Categories:** [[General QoL|BL2 Quality of Life: General QoL]], [[Resource Mods|BL2 Other: Resource Mods]]
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="BL2%20Other%3A%20Resource%20Mods">Resource Mods</a>
 
 ## Download Methods
 

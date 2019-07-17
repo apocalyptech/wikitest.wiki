@@ -1,10 +1,10 @@
 # Breath_&_Blood_of_Terra_Rarity
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 03, 2019
 
-**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]], [[Relics|BL2 Weapons Gear: Relics]]
+**In Categories:** <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Lazy Gaige Buffs
 
-**Author:** [[Evanito|Evanito]]
+**Author:** <a href="Evanito">Evanito</a>
 
 **Last Updated:** March 05, 2019
 
-**In Categories:** [[Gaige Changes|BL2 Characters and Skills: Gaige Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
 
 ## Download Methods
 

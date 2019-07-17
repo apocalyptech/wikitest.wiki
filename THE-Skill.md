@@ -1,10 +1,10 @@
 # THE Skill
 
-**Author:** [[mopioid|mopioid]]
+**Author:** <a href="mopioid">mopioid</a>
 
 **Last Updated:** August 07, 2018
 
-**In Categories:** [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]], [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Zer0%20Changes">Zer0 Changes</a>, <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

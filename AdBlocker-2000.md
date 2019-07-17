@@ -1,10 +1,10 @@
 # AdBlocker 2000
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** August 03, 2018
 
-**In Categories:** [[Map Alterations|TPS Maps and Public Transport: Map Alterations]]
+**In Categories:** <a href="TPS%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 
 ## Download Methods
 

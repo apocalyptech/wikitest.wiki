@@ -1,10 +1,10 @@
 # Golden Chest Needs Eridium
 
-**Author:** [[Naarin|Naarin]]
+**Author:** <a href="Naarin">Naarin</a>
 
 **Last Updated:** August 06, 2017
 
-**In Categories:** [[Chest and Container Changes|BL2 Farming and Looting: Chest and Container Changes]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
 
 ## Download Methods
 

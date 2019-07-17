@@ -1,10 +1,10 @@
 # Tw0 Fang Fix
 
-**Author:** [[Nifsara|Nifsara]]
+**Author:** <a href="Nifsara">Nifsara</a>
 
 **Last Updated:** February 03, 2018
 
-**In Categories:** [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Zer0%20Changes">Zer0 Changes</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Mario Mode: Part 2 - The Pre-Sequel
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** July 11, 2018
 
-**In Categories:** [[Other Gameplay Changes|TPS General Gameplay and Balance: Other Gameplay Changes]], [[Joke Mods|TPS Other: Joke Mods]]
+**In Categories:** <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="TPS%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

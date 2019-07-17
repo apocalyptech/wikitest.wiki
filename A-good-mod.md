@@ -1,10 +1,10 @@
 # A good mod
 
-**Author:** [[expletivedeleted|expletivedeleted]]
+**Author:** <a href="expletivedeleted">expletivedeleted</a>
 
 **Last Updated:** May 08, 2018
 
-**In Categories:** [[General A/V Settings|BL2 Audio and Visual: General A V Settings]], [[Joke Mods|BL2 Other: Joke Mods]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>, <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

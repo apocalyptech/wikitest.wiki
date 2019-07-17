@@ -1,10 +1,10 @@
 # BAR Modifications v2.fuk me
 
-**Author:** [[Akathris|Akathris]]
+**Author:** <a href="Akathris">Akathris</a>
 
 **Last Updated:** December 23, 2018
 
-**In Categories:** [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>
 
 ## Download Methods
 

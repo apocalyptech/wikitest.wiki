@@ -1,10 +1,10 @@
 # STV no self hit
 
-**Author:** [[Ethel|Ethel]]
+**Author:** <a href="Ethel">Ethel</a>
 
 **Last Updated:** February 02, 2018
 
-**In Categories:** [[Krieg Changes|BL2 Characters and Skills: Krieg Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Krieg%20Changes">Krieg Changes</a>
 
 ## Download Methods
 

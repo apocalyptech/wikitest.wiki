@@ -1,10 +1,10 @@
 # TPS - Moxxi Signature Pinky Collection v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** December 15, 2018
 
-**In Categories:** [[Weapon and Gear Visuals|TPS Audio and Visual: Weapon and Gear Visuals]]
+**In Categories:** <a href="TPS%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Faster Runner MG
 
-**Author:** [[soze|soze]]
+**Author:** <a href="soze">soze</a>
 
 **Last Updated:** February 25, 2018
 
-**In Categories:** [[Vehicles|BL2 Maps and Public Transport: Vehicles]]
+**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
 ## Download Methods
 

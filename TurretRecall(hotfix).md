@@ -1,10 +1,10 @@
 # TurretRecall(hotfix)
 
-**Author:** [[theNocturni|theNocturni]]
+**Author:** <a href="theNocturni">theNocturni</a>
 
 **Last Updated:** April 07, 2018
 
-**In Categories:** [[Axton Changes|BL2 Characters and Skills: Axton Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Axton%20Changes">Axton Changes</a>
 
 ## Download Methods
 

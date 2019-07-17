@@ -1,10 +1,10 @@
 # Krieg
 
-**Author:** [[B33PB00PJOE|B33PB00PJOE]]
+**Author:** <a href="B33PB00PJOE">B33PB00PJOE</a>
 
 **Last Updated:** October 18, 2017
 
-**In Categories:** [[Krieg Changes|BL2 Characters and Skills: Krieg Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Krieg%20Changes">Krieg Changes</a>
 
 ## Download Methods
 

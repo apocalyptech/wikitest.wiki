@@ -1,10 +1,10 @@
 # Speedier Stingrays
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 27, 2018
 
-**In Categories:** [[Cheat Mods|TPS Other: Cheat Mods]], [[Vehicles|TPS Maps and Public Transport: Vehicles]]
+**In Categories:** <a href="TPS%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="TPS%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
 ## Download Methods
 

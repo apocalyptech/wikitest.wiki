@@ -1,10 +1,10 @@
 # Better Quests
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** November 07, 2017
 
-**In Categories:** [[Quest Rewards|BL2 Farming and Looting: Quest Rewards]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Quest%20Rewards">Quest Rewards</a>
 
 ## Download Methods
 

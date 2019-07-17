@@ -1,10 +1,10 @@
 # Landscaper
 
-**Author:** [[WarMocK|WarMocK]]
+**Author:** <a href="WarMocK">WarMocK</a>
 
 **Last Updated:** July 01, 2018
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

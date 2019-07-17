@@ -1,10 +1,10 @@
 # Better Enemy Shields [FilterTool]
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** January 18, 2018
 
-**In Categories:** [[Enemy Changes|BL2 Enemies: Enemy Changes]]
+**In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
 
 ## Download Methods
 

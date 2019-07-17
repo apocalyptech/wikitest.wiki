@@ -1,10 +1,10 @@
 # RareMonsterFix
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** January 06, 2018
 
-**In Categories:** [[Quest Changes|BL2 General Gameplay and Balance: Quest Changes]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
 
 ## Download Methods
 

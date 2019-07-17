@@ -1,10 +1,10 @@
 # TedioreCarnageV3
 
-**Author:** [[Ugyuu|Ugyuu]]
+**Author:** <a href="Ugyuu">Ugyuu</a>
 
 **Last Updated:** June 23, 2017
 
-**In Categories:** [[General|TPS Weapons Gear: General]], [[Shotguns|TPS Weapons Gear: Shotguns]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20General">General</a>, <a href="TPS%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

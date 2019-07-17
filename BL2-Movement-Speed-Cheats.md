@@ -1,10 +1,10 @@
 # BL2 Movement Speed Cheats
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 27, 2018
 
-**In Categories:** [[Other Character Changes|BL2 Characters and Skills: Other Character Changes]], [[Cheat Mods|BL2 Other: Cheat Mods]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>, <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
 ## Download Methods
 

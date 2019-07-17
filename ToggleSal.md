@@ -1,10 +1,10 @@
 # ToggleSal
 
-**Author:** [[soze|soze]]
+**Author:** <a href="soze">soze</a>
 
 **Last Updated:** June 14, 2017
 
-**In Categories:** [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Salvador%20Changes">Salvador Changes</a>
 
 ## Download Methods
 

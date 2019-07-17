@@ -1,10 +1,10 @@
 # FFYLTurret(hotfix)
 
-**Author:** [[theNocturni|theNocturni]]
+**Author:** <a href="theNocturni">theNocturni</a>
 
 **Last Updated:** July 03, 2017
 
-**In Categories:** [[Axton Changes|BL2 Characters and Skills: Axton Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Axton%20Changes">Axton Changes</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Aurelia - Cold as Ice in FFYL v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** November 26, 2018
 
-**In Categories:** [[Aurelia Changes|TPS Characters and Skills: Aurelia Changes]]
+**In Categories:** <a href="TPS%20Characters%20and%20Skills%3A%20Aurelia%20Changes">Aurelia Changes</a>
 
 ## Download Methods
 

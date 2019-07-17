@@ -1,10 +1,10 @@
 # Badass Rank Buff for Sabre Turret and Deathtrap
 
-**Author:** [[Teratorn43906|Teratorn43906]]
+**Author:** <a href="Teratorn43906">Teratorn43906</a>
 
 **Last Updated:** April 06, 2018
 
-**In Categories:** [[Axton Changes|BL2 Characters and Skills: Axton Changes]], [[Gaige Changes|BL2 Characters and Skills: Gaige Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Axton%20Changes">Axton Changes</a>, <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
 
 ## Download Methods
 

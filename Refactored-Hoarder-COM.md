@@ -1,10 +1,10 @@
 # Refactored Hoarder COM
 
-**Author:** [[MW2366|MW2366]]
+**Author:** <a href="MW2366">MW2366</a>
 
 **Last Updated:** May 06, 2017
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

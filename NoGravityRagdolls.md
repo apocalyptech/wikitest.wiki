@@ -1,10 +1,10 @@
 # NoGravityRagdolls
 
-**Author:** [[Aaron0000|Aaron0000]]
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
 **Last Updated:** June 19, 2019
 
-**In Categories:** [[Joke Mods|BL2 Other: Joke Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

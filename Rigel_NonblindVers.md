@@ -1,10 +1,10 @@
 # Rigel_NonblindVers
 
-**Author:** [[Yhorm|Yhorm]]
+**Author:** <a href="Yhorm">Yhorm</a>
 
 **Last Updated:** June 18, 2017
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

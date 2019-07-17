@@ -1,10 +1,10 @@
 # OPSMGMod
 
-**Author:** [[Greem|Greem]]
+**Author:** <a href="Greem">Greem</a>
 
 **Last Updated:** May 29, 2017
 
-**In Categories:** [[Cheat Mods|TPS Other: Cheat Mods]]
+**In Categories:** <a href="TPS%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
 ## Download Methods
 

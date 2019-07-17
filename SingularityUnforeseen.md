@@ -1,10 +1,10 @@
 # SingularityUnforeseen
 
-**Author:** [[EmpireScum|EmpireScum]]
+**Author:** <a href="EmpireScum">EmpireScum</a>
 
 **Last Updated:** August 17, 2017
 
-**In Categories:** [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Zer0%20Changes">Zer0 Changes</a>
 
 ## Download Methods
 

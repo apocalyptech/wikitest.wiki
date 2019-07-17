@@ -1,10 +1,10 @@
 # Booperlands
 
-**Author:** [[mopioid|mopioid]]
+**Author:** <a href="mopioid">mopioid</a>
 
 **Last Updated:** June 23, 2018
 
-**In Categories:** [[Joke Mods|BL2 Other: Joke Mods]], [[Text Changes|BL2 Audio and Visual: Text Changes]]
+**In Categories:** <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
 
 ## Download Methods
 

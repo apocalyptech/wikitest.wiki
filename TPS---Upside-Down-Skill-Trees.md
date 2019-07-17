@@ -1,10 +1,10 @@
 # TPS - Upside Down Skill Trees
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** July 11, 2018
 
-**In Categories:** [[Joke Mods|TPS Other: Joke Mods]], [[Skill System Changes|TPS Characters and Skills: Skill System Changes]]
+**In Categories:** <a href="TPS%20Other%3A%20Joke%20Mods">Joke Mods</a>, <a href="TPS%20Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
 
 ## Download Methods
 

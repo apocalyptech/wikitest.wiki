@@ -1,10 +1,10 @@
 # Lil Evie Buff
 
-**Author:** [[johnrr6|johnrr6]]
+**Author:** <a href="johnrr6">johnrr6</a>
 
 **Last Updated:** May 31, 2017
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

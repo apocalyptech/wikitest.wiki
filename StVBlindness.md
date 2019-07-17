@@ -1,10 +1,10 @@
 # StVBlindness
 
-**Author:** [[soze|soze]]
+**Author:** <a href="soze">soze</a>
 
 **Last Updated:** September 09, 2017
 
-**In Categories:** [[Krieg Changes|BL2 Characters and Skills: Krieg Changes]], [[Particles|BL2 Audio and Visual: Particles]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Krieg%20Changes">Krieg Changes</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Particles">Particles</a>
 
 ## Download Methods
 

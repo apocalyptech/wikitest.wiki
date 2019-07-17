@@ -1,10 +1,10 @@
 # BL1 Chest Farm Recreation
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** January 23, 2019
 
-**In Categories:** [[Chest and Container Changes|BL2 Farming and Looting: Chest and Container Changes]], [[Map Alterations|BL2 Maps and Public Transport: Map Alterations]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>, <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 
 ## Download Methods
 

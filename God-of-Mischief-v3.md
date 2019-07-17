@@ -1,10 +1,10 @@
 # God of Mischief v3
 
-**Author:** [[VariantLoki|VariantLoki]]
+**Author:** <a href="VariantLoki">VariantLoki</a>
 
 **Last Updated:** July 10, 2017
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

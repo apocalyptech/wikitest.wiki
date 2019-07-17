@@ -1,10 +1,10 @@
 # Larger Midget Containers
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** January 14, 2019
 
-**In Categories:** [[General A/V Settings|BL2 Audio and Visual: General A V Settings]], [[Chest and Container Changes|BL2 Farming and Looting: Chest and Container Changes]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>, <a href="BL2%20Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
 
 ## Download Methods
 

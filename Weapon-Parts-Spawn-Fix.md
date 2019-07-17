@@ -1,10 +1,10 @@
 # Weapon Parts Spawn Fix
 
-**Author:** [[VexilleSerra|VexilleSerra]]
+**Author:** <a href="VexilleSerra">VexilleSerra</a>
 
 **Last Updated:** June 11, 2019
 
-**In Categories:** [[General|BL2 Weapons Gear: General]], [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>, <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 ## Download Methods
 

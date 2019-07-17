@@ -1,10 +1,10 @@
 # Prefix Rework V2.1a by AngrierPat
 
-**Author:** [[AngrierPat|AngrierPat]]
+**Author:** <a href="AngrierPat">AngrierPat</a>
 
 **Last Updated:** September 11, 2018
 
-**In Categories:** [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

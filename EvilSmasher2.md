@@ -1,10 +1,10 @@
 # EvilSmasher2
 
-**Author:** [[johnrr6|johnrr6]]
+**Author:** <a href="johnrr6">johnrr6</a>
 
 **Last Updated:** May 22, 2017
 
-**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

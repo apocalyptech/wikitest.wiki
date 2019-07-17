@@ -1,10 +1,10 @@
 # FelicityBlastTurret
 
-**Author:** [[NIKITAzed|NIKITAzed]]
+**Author:** <a href="NIKITAzed">NIKITAzed</a>
 
 **Last Updated:** April 25, 2017
 
-**In Categories:** [[General QoL|TPS Quality of Life: General QoL]], [[Quest Changes|TPS General Gameplay and Balance: Quest Changes]]
+**In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Mario Mode
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** February 02, 2018
 
-**In Categories:** [[Other Gameplay Changes|BL2 General Gameplay and Balance: Other Gameplay Changes]], [[Joke Mods|BL2 Other: Joke Mods]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

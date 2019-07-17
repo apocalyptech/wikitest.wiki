@@ -1,10 +1,10 @@
 # FireThumper
 
-**Author:** [[SirUmnei|SirUmnei]]
+**Author:** <a href="SirUmnei">SirUmnei</a>
 
 **Last Updated:** April 10, 2017
 
-**In Categories:** [[Shields|BL2 Weapons Gear: Shields]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
 ## Download Methods
 

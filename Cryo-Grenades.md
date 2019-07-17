@@ -1,10 +1,10 @@
 # Cryo Grenades
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 03, 2019
 
-**In Categories:** [[Bugfixes|TPS Other: Bugfixes]], [[Grenade Mods|TPS Weapons Gear: Grenade Mods]]
+**In Categories:** <a href="TPS%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="TPS%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
 
 ## Download Methods
 

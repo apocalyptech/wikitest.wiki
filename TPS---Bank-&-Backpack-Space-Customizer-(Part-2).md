@@ -1,10 +1,10 @@
 # TPS - Bank & Backpack Space Customizer (Part 2)
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** April 03, 2019
 
-**In Categories:** [[Inventory/Bank Changes|TPS Quality of Life: Inventory Bank Changes]], [[UI QoL Changes|TPS Quality of Life: UI QoL Changes]]
+**In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20Inventory%20Bank%20Changes">Inventory/Bank Changes</a>, <a href="TPS%20Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
 
 ## Download Methods
 

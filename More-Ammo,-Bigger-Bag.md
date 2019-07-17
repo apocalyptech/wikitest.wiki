@@ -1,10 +1,10 @@
 # More Ammo, Bigger Bag
 
-**Author:** [[silverxpenguin|silverxpenguin]]
+**Author:** <a href="silverxpenguin">silverxpenguin</a>
 
 **Last Updated:** February 06, 2019
 
-**In Categories:** [[Inventory/Bank Changes|BL2 Quality of Life: Inventory Bank Changes]]
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20Inventory%20Bank%20Changes">Inventory/Bank Changes</a>
 
 ## Download Methods
 

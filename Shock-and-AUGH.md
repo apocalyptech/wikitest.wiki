@@ -1,10 +1,10 @@
 # Shock and AUGH
 
-**Author:** [[AngrierPat|AngrierPat]]
+**Author:** <a href="AngrierPat">AngrierPat</a>
 
 **Last Updated:** July 03, 2017
 
-**In Categories:** [[Character Visuals|BL2 Audio and Visual: Character Visuals]], [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Character%20Visuals">Character Visuals</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

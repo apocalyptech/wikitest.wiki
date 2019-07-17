@@ -1,10 +1,10 @@
 # COM_OverhaulV1
 
-**Author:** [[Ugyuu|Ugyuu]]
+**Author:** <a href="Ugyuu">Ugyuu</a>
 
 **Last Updated:** July 20, 2017
 
-**In Categories:** [[COMs|TPS Weapons Gear: COMs]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

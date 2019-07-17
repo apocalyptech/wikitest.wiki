@@ -1,10 +1,10 @@
 # Drops_Modifier
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 03, 2019
 
-**In Categories:** [[Enemy Drop Changes|TPS Farming and Looting: Enemy Drop Changes]]
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
 
 ## Download Methods
 

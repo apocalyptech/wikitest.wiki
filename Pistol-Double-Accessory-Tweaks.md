@@ -1,10 +1,10 @@
 # Pistol Double Accessory Tweaks
 
-**Author:** [[SentySent|SentySent]]
+**Author:** <a href="SentySent">SentySent</a>
 
 **Last Updated:** December 24, 2017
 
-**In Categories:** [[General|BL2 Weapons Gear: General]], [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>, <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

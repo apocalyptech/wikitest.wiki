@@ -1,10 +1,10 @@
 # Throw Grenades in FFYL v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** November 26, 2018
 
-**In Categories:** [[Other Character Changes|TPS Characters and Skills: Other Character Changes]], [[General QoL|TPS Quality of Life: General QoL]]
+**In Categories:** <a href="TPS%20Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>, <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

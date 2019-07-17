@@ -1,10 +1,10 @@
 # Fight_for_Sanctuary_Weapons
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 12, 2019
 
-**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]], [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

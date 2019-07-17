@@ -1,10 +1,10 @@
 # MidgetLands
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** October 13, 2017
 
-**In Categories:** [[Joke Mods|BL2 Other: Joke Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

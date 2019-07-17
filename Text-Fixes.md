@@ -1,10 +1,10 @@
 # Text Fixes
 
-**Author:** [[apple1417|apple1417]]
+**Author:** <a href="apple1417">apple1417</a>
 
 **Last Updated:** April 21, 2019
 
-**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]], [[Text Changes|BL2 Audio and Visual: Text Changes]]
+**In Categories:** <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Physx Fix - Execute only in main menu
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** July 22, 2018
 
-**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]]
+**In Categories:** <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>
 
 ## Download Methods
 

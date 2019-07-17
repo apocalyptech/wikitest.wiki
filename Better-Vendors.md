@@ -1,10 +1,10 @@
 # Better Vendors
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** October 03, 2017
 
-**In Categories:** [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
 ## Download Methods
 

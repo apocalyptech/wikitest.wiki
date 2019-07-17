@@ -1,10 +1,10 @@
 # Infuriating Beatdown
 
-**Author:** [[PsychoPatate|PsychoPatate]]
+**Author:** <a href="PsychoPatate">PsychoPatate</a>
 
 **Last Updated:** January 08, 2019
 
-**In Categories:** [[Enemy Drop Changes|BL2 Farming and Looting: Enemy Drop Changes]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
 
 ## Download Methods
 

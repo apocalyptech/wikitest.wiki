@@ -1,10 +1,10 @@
 # Slayer
 
-**Author:** [[Robeth|Robeth]]
+**Author:** <a href="Robeth">Robeth</a>
 
 **Last Updated:** January 23, 2018
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

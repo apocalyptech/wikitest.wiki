@@ -1,10 +1,10 @@
 # CONFIGURATION: SENTRY V2
 
-**Author:** [[Dr Dapper|Dr Dapper]]
+**Author:** <a href="Dr%20Dapper">Dr Dapper</a>
 
 **Last Updated:** April 22, 2017
 
-**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

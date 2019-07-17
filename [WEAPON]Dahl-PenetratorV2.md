@@ -1,10 +1,10 @@
 # [WEAPON]Dahl PenetratorV2
 
-**Author:** [[VulpesDolosus|VulpesDolosus]]
+**Author:** <a href="VulpesDolosus">VulpesDolosus</a>
 
 **Last Updated:** September 06, 2017
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

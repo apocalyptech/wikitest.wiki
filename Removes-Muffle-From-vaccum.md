@@ -1,10 +1,10 @@
 # Removes Muffle From vaccum
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** December 02, 2017
 
-**In Categories:** [[Audio Changes|TPS Audio and Visual: Audio Changes]], [[General QoL|TPS Quality of Life: General QoL]]
+**In Categories:** <a href="TPS%20Audio%20and%20Visual%3A%20Audio%20Changes">Audio Changes</a>, <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

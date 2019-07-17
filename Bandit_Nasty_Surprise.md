@@ -1,10 +1,10 @@
 # Bandit_Nasty_Surprise
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 02, 2019
 
-**In Categories:** [[Grenade Mods|BL2 Weapons Gear: Grenade Mods]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
 
 ## Download Methods
 

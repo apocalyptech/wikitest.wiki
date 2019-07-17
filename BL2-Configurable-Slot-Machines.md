@@ -1,10 +1,10 @@
 # BL2 Configurable Slot Machines
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** August 03, 2018
 
-**In Categories:** [[Slot Machines|BL2 Farming and Looting: Slot Machines]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Slot%20Machines">Slot Machines</a>
 
 ## Download Methods
 

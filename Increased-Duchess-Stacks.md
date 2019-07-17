@@ -1,10 +1,10 @@
 # Increased Duchess Stacks
 
-**Author:** [[LollosaurusRex|LollosaurusRex]]
+**Author:** <a href="LollosaurusRex">LollosaurusRex</a>
 
 **Last Updated:** September 28, 2018
 
-**In Categories:** [[Aurelia Changes|TPS Characters and Skills: Aurelia Changes]]
+**In Categories:** <a href="TPS%20Characters%20and%20Skills%3A%20Aurelia%20Changes">Aurelia Changes</a>
 
 ## Download Methods
 

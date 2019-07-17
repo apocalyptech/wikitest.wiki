@@ -1,10 +1,10 @@
 # BL2 Better Loot Mod
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 15, 2019
 
-**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]], [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
+**In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 ## Download Methods
 

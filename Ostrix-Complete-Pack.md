@@ -1,10 +1,10 @@
 # Ostrix Complete Pack
 
-**Author:** [[Ostrix|Ostrix]]
+**Author:** <a href="Ostrix">Ostrix</a>
 
 **Last Updated:** June 11, 2019
 
-**In Categories:** [[Mod Packs|BL2 Other: Mod Packs]]
+**In Categories:** <a href="BL2%20Other%3A%20Mod%20Packs">Mod Packs</a>
 
 ## Download Methods
 

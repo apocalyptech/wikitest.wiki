@@ -1,10 +1,10 @@
 # Manufacturer Sorted Vending Machines
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** February 21, 2019
 
-**In Categories:** [[General QoL|BL2 Quality of Life: General QoL]], [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="BL2%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
 ## Download Methods
 

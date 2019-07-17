@@ -1,10 +1,10 @@
 # Global Changes
 
-**Author:** [[Checometer|Checometer]]
+**Author:** <a href="Checometer">Checometer</a>
 
 **Last Updated:** April 19, 2018
 
-**In Categories:** [[Mod Packs|BL2 Other: Mod Packs]], [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** <a href="BL2%20Other%3A%20Mod%20Packs">Mod Packs</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

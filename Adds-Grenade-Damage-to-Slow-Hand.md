@@ -1,10 +1,10 @@
 # Adds Grenade Damage to Slow Hand
 
-**Author:** [[johnrr6|johnrr6]]
+**Author:** <a href="johnrr6">johnrr6</a>
 
 **Last Updated:** May 22, 2017
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

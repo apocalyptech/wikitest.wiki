@@ -1,10 +1,10 @@
 # Heart of the Ancients
 
-**Author:** [[WarMocK|WarMocK]]
+**Author:** <a href="WarMocK">WarMocK</a>
 
 **Last Updated:** June 15, 2018
 
-**In Categories:** [[Relics|BL2 Weapons Gear: Relics]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
 ## Download Methods
 

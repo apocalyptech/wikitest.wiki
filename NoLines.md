@@ -1,10 +1,10 @@
 # NoLines
 
-**Author:** [[Robeth|Robeth]]
+**Author:** <a href="Robeth">Robeth</a>
 
 **Last Updated:** February 06, 2018
 
-**In Categories:** [[General A/V Settings|BL2 Audio and Visual: General A V Settings]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>
 
 ## Download Methods
 

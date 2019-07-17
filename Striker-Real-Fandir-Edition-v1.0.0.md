@@ -1,10 +1,10 @@
 # Striker Real Fandir Edition v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** November 22, 2018
 
-**In Categories:** [[Shotguns|TPS Weapons Gear: Shotguns]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

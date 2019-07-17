@@ -1,10 +1,10 @@
 # Salvador_Lay_Waste_Skill_[EN]
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** May 04, 2018
 
-**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]], [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]]
+**In Categories:** <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="BL2%20Characters%20and%20Skills%3A%20Salvador%20Changes">Salvador Changes</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Bloodlust
 
-**Author:** [[DaShiku|DaShiku]]
+**Author:** <a href="DaShiku">DaShiku</a>
 
 **Last Updated:** April 15, 2018
 
-**In Categories:** [[Shotguns|TPS Weapons Gear: Shotguns]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

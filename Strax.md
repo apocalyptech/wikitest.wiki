@@ -1,10 +1,10 @@
 # Strax
 
-**Author:** [[Zma|Zma]]
+**Author:** <a href="Zma">Zma</a>
 
 **Last Updated:** June 21, 2017
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

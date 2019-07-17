@@ -1,10 +1,10 @@
 # CarAnywhere
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** June 12, 2019
 
-**In Categories:** [[Vehicles|BL2 Maps and Public Transport: Vehicles]]
+**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
 ## Download Methods
 

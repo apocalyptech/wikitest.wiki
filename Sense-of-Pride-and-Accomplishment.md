@@ -1,10 +1,10 @@
 # Sense of Pride and Accomplishment
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** November 27, 2017
 
-**In Categories:** [[Packs|TPS Weapons Gear: Packs]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Packs">Packs</a>
 
 ## Download Methods
 

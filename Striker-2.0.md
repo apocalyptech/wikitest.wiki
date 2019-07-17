@@ -1,10 +1,10 @@
 # Striker 2.0
 
-**Author:** [[silverxpenguin|silverxpenguin]]
+**Author:** <a href="silverxpenguin">silverxpenguin</a>
 
 **Last Updated:** February 06, 2019
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

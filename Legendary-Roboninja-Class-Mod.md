@@ -1,10 +1,10 @@
 # Legendary Roboninja Class Mod
 
-**Author:** [[Robo The Hobo|Robo The Hobo]]
+**Author:** <a href="Robo%20The%20Hobo">Robo The Hobo</a>
 
 **Last Updated:** January 05, 2018
 
-**In Categories:** [[COMs|TPS Weapons Gear: COMs]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

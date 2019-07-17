@@ -1,10 +1,10 @@
 # Vegeance
 
-**Author:** [[PulchraMors|PulchraMors]]
+**Author:** <a href="PulchraMors">PulchraMors</a>
 
 **Last Updated:** May 01, 2017
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

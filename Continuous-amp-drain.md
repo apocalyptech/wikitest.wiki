@@ -1,10 +1,10 @@
 # Continuous amp drain
 
-**Author:** [[LightChaosman|LightChaosman]]
+**Author:** <a href="LightChaosman">LightChaosman</a>
 
 **Last Updated:** October 05, 2018
 
-**In Categories:** [[Shields|BL2 Weapons Gear: Shields]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
 ## Download Methods
 

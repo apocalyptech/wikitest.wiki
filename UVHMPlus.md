@@ -1,10 +1,10 @@
 # UVHMPlus
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** December 01, 2017
 
-**In Categories:** [[Game Mode Balance|TPS General Gameplay and Balance: Game Mode Balance]]
+**In Categories:** <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
 
 ## Download Methods
 

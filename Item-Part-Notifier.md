@@ -1,10 +1,10 @@
 # Item Part Notifier
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** July 29, 2018
 
-**In Categories:** [[UI QoL Changes|BL2 Quality of Life: UI QoL Changes]]
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
 
 ## Download Methods
 

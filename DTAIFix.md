@@ -1,10 +1,10 @@
 # DTAIFix
 
-**Author:** [[Riftedge|Riftedge]]
+**Author:** <a href="Riftedge">Riftedge</a>
 
 **Last Updated:** July 23, 2018
 
-**In Categories:** [[Gaige Changes|BL2 Characters and Skills: Gaige Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
 
 ## Download Methods
 

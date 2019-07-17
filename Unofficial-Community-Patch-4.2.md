@@ -1,10 +1,10 @@
 # Unofficial Community Patch 4.2
 
-**Author:** [[Community Patch Team|Community Patch Team]]
+**Author:** <a href="Community%20Patch%20Team">Community Patch Team</a>
 
 **Last Updated:** June 11, 2019
 
-**In Categories:** [[Major Overhauls and Mod Packs|BL2 Major Overhauls and Mod Packs]]
+**In Categories:** <a href="BL2%20Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Anemone Fast Travels
 
-**Author:** [[apple1417|apple1417]]
+**Author:** <a href="apple1417">apple1417</a>
 
 **Last Updated:** June 25, 2019
 
-**In Categories:** [[Fast Travel|BL2 Maps and Public Transport: Fast Travel]]
+**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>
 
 ## Download Methods
 

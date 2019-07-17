@@ -1,10 +1,10 @@
 # Improve Regen relic
 
-**Author:** [[theNocturni|theNocturni]]
+**Author:** <a href="theNocturni">theNocturni</a>
 
 **Last Updated:** July 14, 2017
 
-**In Categories:** [[Relics|BL2 Weapons Gear: Relics]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
 ## Download Methods
 

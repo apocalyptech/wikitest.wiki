@@ -1,10 +1,10 @@
 # Skeletons Suck Less
 
-**Author:** [[Orudeon|Orudeon]]
+**Author:** <a href="Orudeon">Orudeon</a>
 
 **Last Updated:** July 29, 2018
 
-**In Categories:** [[Enemy Changes|BL2 Enemies: Enemy Changes]]
+**In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
 
 ## Download Methods
 

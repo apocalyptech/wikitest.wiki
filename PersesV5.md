@@ -1,10 +1,10 @@
 # PersesV5
 
-**Author:** [[Ugyuu|Ugyuu]]
+**Author:** <a href="Ugyuu">Ugyuu</a>
 
 **Last Updated:** October 28, 2017
 
-**In Categories:** [[Shotguns|TPS Weapons Gear: Shotguns]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

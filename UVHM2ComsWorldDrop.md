@@ -1,10 +1,10 @@
 # UVHM2ComsWorldDrop
 
-**Author:** [[Darkdemon8910|Darkdemon8910]]
+**Author:** <a href="Darkdemon8910">Darkdemon8910</a>
 
 **Last Updated:** June 02, 2017
 
-**In Categories:** [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 ## Download Methods
 

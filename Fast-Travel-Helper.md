@@ -1,10 +1,10 @@
 # Fast Travel Helper
 
-**Author:** [[apple1417|apple1417]]
+**Author:** <a href="apple1417">apple1417</a>
 
 **Last Updated:** November 20, 2018
 
-**In Categories:** [[Fast Travel|TPS Maps and Public Transport: Fast Travel]]
+**In Categories:** <a href="TPS%20Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>
 
 ## Download Methods
 

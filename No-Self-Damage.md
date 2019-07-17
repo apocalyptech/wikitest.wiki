@@ -1,10 +1,10 @@
 # No Self Damage
 
-**Author:** [[silverxpenguin|silverxpenguin]]
+**Author:** <a href="silverxpenguin">silverxpenguin</a>
 
 **Last Updated:** February 06, 2019
 
-**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
 ## Download Methods
 

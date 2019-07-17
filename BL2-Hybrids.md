@@ -1,10 +1,10 @@
 # BL2 Hybrids
 
-**Author:** [[Aaron0000|Aaron0000]]
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
 **Last Updated:** June 19, 2019
 
-**In Categories:** [[General|BL2 Weapons Gear: General]], [[Packs|BL2 Weapons Gear: Packs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>, <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
 ## Download Methods
 

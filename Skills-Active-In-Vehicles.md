@@ -1,10 +1,10 @@
 # Skills Active In Vehicles
 
-**Author:** [[Ostrix|Ostrix]]
+**Author:** <a href="Ostrix">Ostrix</a>
 
 **Last Updated:** December 14, 2018
 
-**In Categories:** [[Other Gameplay Changes|BL2 General Gameplay and Balance: Other Gameplay Changes]], [[Vehicles|BL2 Maps and Public Transport: Vehicles]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
 ## Download Methods
 

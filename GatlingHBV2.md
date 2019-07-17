@@ -1,10 +1,10 @@
 # GatlingHBV2
 
-**Author:** [[00Schmidt|00Schmidt]]
+**Author:** <a href="00Schmidt">00Schmidt</a>
 
 **Last Updated:** April 18, 2017
 
-**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

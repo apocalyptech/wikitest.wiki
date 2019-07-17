@@ -1,10 +1,10 @@
 # LegVendor
 
-**Author:** [[EmpireScum|EmpireScum]]
+**Author:** <a href="EmpireScum">EmpireScum</a>
 
 **Last Updated:** August 17, 2017
 
-**In Categories:** [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
 ## Download Methods
 

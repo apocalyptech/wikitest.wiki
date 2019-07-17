@@ -1,10 +1,10 @@
 # LegendaryProfessional
 
-**Author:** [[NIKITAzed|NIKITAzed]]
+**Author:** <a href="NIKITAzed">NIKITAzed</a>
 
 **Last Updated:** May 25, 2017
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

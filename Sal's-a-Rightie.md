@@ -1,10 +1,10 @@
 # Sal's a Rightie
 
-**Author:** [[Kazy|Kazy]]
+**Author:** <a href="Kazy">Kazy</a>
 
 **Last Updated:** July 14, 2018
 
-**In Categories:** [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]], [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Salvador%20Changes">Salvador Changes</a>, <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

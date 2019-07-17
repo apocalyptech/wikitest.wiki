@@ -1,10 +1,10 @@
 # Jurisdiction
 
-**Author:** [[Dashiku|Dashiku]]
+**Author:** <a href="Dashiku">Dashiku</a>
 
 **Last Updated:** June 04, 2017
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

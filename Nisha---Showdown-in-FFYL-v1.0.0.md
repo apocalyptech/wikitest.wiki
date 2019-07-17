@@ -1,10 +1,10 @@
 # Nisha - Showdown in FFYL v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** February 01, 2019
 
-**In Categories:** [[Nisha Changes|TPS Characters and Skills: Nisha Changes]]
+**In Categories:** <a href="TPS%20Characters%20and%20Skills%3A%20Nisha%20Changes">Nisha Changes</a>
 
 ## Download Methods
 

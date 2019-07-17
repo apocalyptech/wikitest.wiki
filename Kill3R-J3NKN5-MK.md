@@ -1,10 +1,10 @@
 # Kill3R J3NKN5 MK
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** October 16, 2017
 
-**In Categories:** [[Enemy Changes|BL2 Enemies: Enemy Changes]]
+**In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
 
 ## Download Methods
 

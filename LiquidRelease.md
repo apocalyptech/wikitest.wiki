@@ -1,10 +1,10 @@
 # LiquidRelease
 
-**Author:** [[MW2366|MW2366]]
+**Author:** <a href="MW2366">MW2366</a>
 
 **Last Updated:** May 06, 2017
 
-**In Categories:** [[Shields|TPS Weapons Gear: Shields]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Shields">Shields</a>
 
 ## Download Methods
 

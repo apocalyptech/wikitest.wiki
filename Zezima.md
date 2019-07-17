@@ -1,10 +1,10 @@
 # Zezima
 
-**Author:** [[Soze|Soze]]
+**Author:** <a href="Soze">Soze</a>
 
 **Last Updated:** June 26, 2017
 
-**In Categories:** [[Pistols|TPS Weapons Gear: Pistols]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

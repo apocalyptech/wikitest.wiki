@@ -1,10 +1,10 @@
 # Pepperbox Projectile Multiplier
 
-**Author:** [[Checometer|Checometer]]
+**Author:** <a href="Checometer">Checometer</a>
 
 **Last Updated:** April 06, 2018
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

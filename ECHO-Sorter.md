@@ -1,10 +1,10 @@
 # ECHO Sorter
 
-**Author:** [[FromDarkHell|FromDarkHell]]
+**Author:** <a href="FromDarkHell">FromDarkHell</a>
 
 **Last Updated:** April 28, 2019
 
-**In Categories:** [[Inventory/Bank Changes|TPS Quality of Life: Inventory Bank Changes]]
+**In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20Inventory%20Bank%20Changes">Inventory/Bank Changes</a>
 
 ## Download Methods
 

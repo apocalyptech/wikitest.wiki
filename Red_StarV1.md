@@ -1,10 +1,10 @@
 # Red_StarV1
 
-**Author:** [[Ugyuu|Ugyuu]]
+**Author:** <a href="Ugyuu">Ugyuu</a>
 
 **Last Updated:** October 28, 2017
 
-**In Categories:** [[Pistols|TPS Weapons Gear: Pistols]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

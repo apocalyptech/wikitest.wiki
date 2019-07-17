@@ -1,10 +1,10 @@
 # Complete Loot Overhaul 2
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** December 13, 2017
 
-**In Categories:** [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 ## Download Methods
 

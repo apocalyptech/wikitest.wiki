@@ -1,10 +1,10 @@
 # gemsglow
 
-**Author:** [[00Schmidt|00Schmidt]]
+**Author:** <a href="00Schmidt">00Schmidt</a>
 
 **Last Updated:** April 17, 2017
 
-**In Categories:** [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
 ## Download Methods
 

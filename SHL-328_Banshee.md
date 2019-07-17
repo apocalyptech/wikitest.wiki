@@ -1,10 +1,10 @@
 # SHL-328_Banshee
 
-**Author:** [[Sku11k1d1998|Sku11k1d1998]]
+**Author:** <a href="Sku11k1d1998">Sku11k1d1998</a>
 
 **Last Updated:** July 20, 2018
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

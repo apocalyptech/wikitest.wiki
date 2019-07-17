@@ -1,10 +1,10 @@
 # Perforator
 
-**Author:** [[Dalekin31|Dalekin31]]
+**Author:** <a href="Dalekin31">Dalekin31</a>
 
 **Last Updated:** August 10, 2018
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

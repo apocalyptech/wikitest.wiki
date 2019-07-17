@@ -1,10 +1,10 @@
 # Less Tedious Quests v1.0.3
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** January 11, 2019
 
-**In Categories:** [[Quest Changes|TPS General Gameplay and Balance: Quest Changes]]
+**In Categories:** <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
 
 ## Download Methods
 

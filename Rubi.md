@@ -1,10 +1,10 @@
 # Rubi
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 03, 2019
 
-**In Categories:** [[Pistols|TPS Weapons Gear: Pistols]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

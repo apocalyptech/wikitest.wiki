@@ -1,10 +1,10 @@
 # Second Chances
 
-**Author:** [[Ethel|Ethel]]
+**Author:** <a href="Ethel">Ethel</a>
 
 **Last Updated:** March 31, 2018
 
-**In Categories:** [[Quest Changes|BL2 General Gameplay and Balance: Quest Changes]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
 
 ## Download Methods
 

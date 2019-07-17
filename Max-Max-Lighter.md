@@ -1,10 +1,10 @@
 # Max Max Lighter
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** November 16, 2017
 
-**In Categories:** [[Lasers|TPS Weapons Gear: Lasers]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Lasers">Lasers</a>
 
 ## Download Methods
 

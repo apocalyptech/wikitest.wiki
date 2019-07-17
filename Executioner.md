@@ -1,10 +1,10 @@
 # Executioner
 
-**Author:** [[Malafolf Mom|Malafolf Mom]]
+**Author:** <a href="Malafolf%20Mom">Malafolf Mom</a>
 
 **Last Updated:** May 04, 2017
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

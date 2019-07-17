@@ -1,10 +1,10 @@
 # Ragdoll Enabler for Corpses [Enables it; Selectable below]
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** December 10, 2018
 
-**In Categories:** [[Enemy Visuals|BL2 Audio and Visual: Enemy Visuals]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Enemy%20Visuals">Enemy Visuals</a>
 
 ## Download Methods
 

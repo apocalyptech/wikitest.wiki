@@ -1,10 +1,10 @@
 # RussianSpy v1
 
-**Author:** [[VariantLoki|VariantLoki]]
+**Author:** <a href="VariantLoki">VariantLoki</a>
 
 **Last Updated:** June 11, 2019
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

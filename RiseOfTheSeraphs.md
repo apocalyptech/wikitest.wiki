@@ -1,10 +1,10 @@
 # RiseOfTheSeraphs
 
-**Author:** [[GoldenGizzmo|GoldenGizzmo]]
+**Author:** <a href="GoldenGizzmo">GoldenGizzmo</a>
 
 **Last Updated:** June 11, 2019
 
-**In Categories:** [[Packs|BL2 Weapons Gear: Packs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
 ## Download Methods
 

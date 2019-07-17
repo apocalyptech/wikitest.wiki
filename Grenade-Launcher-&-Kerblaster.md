@@ -1,10 +1,10 @@
 # Grenade Launcher & Kerblaster
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** October 02, 2017
 
-**In Categories:** [[Packs|BL2 Weapons Gear: Packs]], [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>, <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

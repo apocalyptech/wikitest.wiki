@@ -1,10 +1,10 @@
 # Better Marek's Mouth
 
-**Author:** [[Ugyuu|Ugyuu]]
+**Author:** <a href="Ugyuu">Ugyuu</a>
 
 **Last Updated:** June 14, 2019
 
-**In Categories:** [[SMGs|TPS Weapons Gear: SMGs]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

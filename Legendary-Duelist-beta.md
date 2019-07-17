@@ -1,10 +1,10 @@
 # Legendary Duelist beta
 
-**Author:** [[ninjahawk0824|ninjahawk0824]]
+**Author:** <a href="ninjahawk0824">ninjahawk0824</a>
 
 **Last Updated:** May 25, 2017
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

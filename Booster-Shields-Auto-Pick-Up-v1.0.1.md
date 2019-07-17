@@ -1,10 +1,10 @@
 # Booster Shields Auto Pick-Up v1.0.1
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** November 24, 2018
 
-**In Categories:** [[Shields|TPS Weapons Gear: Shields]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Shields">Shields</a>
 
 ## Download Methods
 

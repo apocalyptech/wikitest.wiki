@@ -1,10 +1,10 @@
 # BL1_Boundary_Turrets
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 02, 2019
 
-**In Categories:** [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

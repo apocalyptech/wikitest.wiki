@@ -1,10 +1,10 @@
 # Defense-Boosting Assault Rifle Accessory
 
-**Author:** [[Aaron0000|Aaron0000]]
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
 **Last Updated:** July 15, 2018
 
-**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]], [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>, <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

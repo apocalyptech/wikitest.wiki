@@ -1,10 +1,10 @@
 # No Level Requirement Gear - TPS
 
-**Author:** [[OurLordAndSaviorGabeNewell|OurLordAndSaviorGabeNewell]]
+**Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
 **Last Updated:** March 24, 2019
 
-**In Categories:** [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 ## Download Methods
 

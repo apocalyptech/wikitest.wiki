@@ -1,10 +1,10 @@
 # Ranger
 
-**Author:** [[CzRSpecV|CzRSpecV]]
+**Author:** <a href="CzRSpecV">CzRSpecV</a>
 
 **Last Updated:** August 25, 2017
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
 ## Download Methods
 

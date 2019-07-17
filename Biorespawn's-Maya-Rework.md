@@ -1,10 +1,10 @@
 # Biorespawn's Maya Rework
 
-**Author:** [[Riftedge|Riftedge]]
+**Author:** <a href="Riftedge">Riftedge</a>
 
 **Last Updated:** August 24, 2018
 
-**In Categories:** [[Maya Changes|BL2 Characters and Skills: Maya Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Maya%20Changes">Maya Changes</a>
 
 ## Download Methods
 

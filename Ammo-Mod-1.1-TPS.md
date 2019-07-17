@@ -1,10 +1,10 @@
 # Ammo Mod 1.1 TPS
 
-**Author:** [[LollosaurusRex|LollosaurusRex]]
+**Author:** <a href="LollosaurusRex">LollosaurusRex</a>
 
 **Last Updated:** September 09, 2018
 
-**In Categories:** [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 ## Download Methods
 

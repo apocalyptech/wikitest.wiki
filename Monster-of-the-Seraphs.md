@@ -1,10 +1,10 @@
 # Monster of the Seraphs
 
-**Author:** [[GoldenGizzmo|GoldenGizzmo]]
+**Author:** <a href="GoldenGizzmo">GoldenGizzmo</a>
 
 **Last Updated:** July 14, 2018
 
-**In Categories:** [[Relics|BL2 Weapons Gear: Relics]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # ChimeraV2
 
-**Author:** [[CzRSpecV|CzRSpecV]]
+**Author:** <a href="CzRSpecV">CzRSpecV</a>
 
 **Last Updated:** June 24, 2017
 
-**In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
 ## Download Methods
 

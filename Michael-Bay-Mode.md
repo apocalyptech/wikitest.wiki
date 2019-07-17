@@ -1,10 +1,10 @@
 # Michael Bay Mode
 
-**Author:** [[Ethel|Ethel]]
+**Author:** <a href="Ethel">Ethel</a>
 
 **Last Updated:** July 22, 2018
 
-**In Categories:** [[Joke Mods|BL2 Other: Joke Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

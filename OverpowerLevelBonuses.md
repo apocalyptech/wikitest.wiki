@@ -1,10 +1,10 @@
 # OverpowerLevelBonuses
 
-**Author:** [[Aaron0000|Aaron0000]]
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
 **Last Updated:** July 10, 2018
 
-**In Categories:** [[Game Mode Balance|BL2 General Gameplay and Balance: Game Mode Balance]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
 
 ## Download Methods
 

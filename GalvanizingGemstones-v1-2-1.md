@@ -1,10 +1,10 @@
 # GalvanizingGemstones-v1-2-1
 
-**Author:** [[Battle-Bee|Battle-Bee]]
+**Author:** <a href="Battle-Bee">Battle-Bee</a>
 
 **Last Updated:** January 05, 2018
 
-**In Categories:** [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
 ## Download Methods
 

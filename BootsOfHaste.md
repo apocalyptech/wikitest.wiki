@@ -1,10 +1,10 @@
 # BootsOfHaste
 
-**Author:** [[Robeth|Robeth]]
+**Author:** <a href="Robeth">Robeth</a>
 
 **Last Updated:** December 08, 2017
 
-**In Categories:** [[Relics|BL2 Weapons Gear: Relics]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
 ## Download Methods
 

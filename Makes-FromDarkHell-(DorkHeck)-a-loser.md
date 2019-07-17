@@ -1,10 +1,10 @@
 # Makes FromDarkHell (DorkHeck) a loser
 
-**Author:** [[Akathris|Akathris]]
+**Author:** <a href="Akathris">Akathris</a>
 
 **Last Updated:** August 02, 2018
 
-**In Categories:** [[Joke Mods|BL2 Other: Joke Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

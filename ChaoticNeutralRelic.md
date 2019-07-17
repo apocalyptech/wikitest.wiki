@@ -1,10 +1,10 @@
 # ChaoticNeutralRelic
 
-**Author:** [[Nytimz|Nytimz]]
+**Author:** <a href="Nytimz">Nytimz</a>
 
 **Last Updated:** May 23, 2017
 
-**In Categories:** [[Relics|BL2 Weapons Gear: Relics]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Moxxi's Load (Rolling Thunder Replacement)
 
-**Author:** [[Freya|Freya]]
+**Author:** <a href="Freya">Freya</a>
 
 **Last Updated:** August 16, 2018
 
-**In Categories:** [[Grenade Mods|BL2 Weapons Gear: Grenade Mods]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
 
 ## Download Methods
 

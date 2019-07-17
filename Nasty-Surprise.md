@@ -1,10 +1,10 @@
 # Nasty Surprise
 
-**Author:** [[silverxpenguin|silverxpenguin]]
+**Author:** <a href="silverxpenguin">silverxpenguin</a>
 
 **Last Updated:** February 06, 2019
 
-**In Categories:** [[Grenade Mods|BL2 Weapons Gear: Grenade Mods]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Pete Loot Pool Fixer
 
-**Author:** [[Freya|Freya]]
+**Author:** <a href="Freya">Freya</a>
 
 **Last Updated:** October 22, 2018
 
-**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]]
+**In Categories:** <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>
 
 ## Download Methods
 

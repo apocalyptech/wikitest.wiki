@@ -1,10 +1,10 @@
 # TPS Container TimeSaver XL
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** August 17, 2018
 
-**In Categories:** [[Chest and Container Changes|TPS Farming and Looting: Chest and Container Changes]], [[General QoL|TPS Quality of Life: General QoL]]
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>, <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

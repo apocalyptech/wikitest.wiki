@@ -1,10 +1,10 @@
 # BUG ZAPPER
 
-**Author:** [[Dr Dapper|Dr Dapper]]
+**Author:** <a href="Dr%20Dapper">Dr Dapper</a>
 
 **Last Updated:** April 25, 2017
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

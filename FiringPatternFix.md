@@ -1,10 +1,10 @@
 # FiringPatternFix
 
-**Author:** [[Nytimz|Nytimz]]
+**Author:** <a href="Nytimz">Nytimz</a>
 
 **Last Updated:** May 15, 2017
 
-**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]], [[General|BL2 Weapons Gear: General]]
+**In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

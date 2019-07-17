@@ -1,10 +1,10 @@
 # GlitchCode plus
 
-**Author:** [[Laxlife|Laxlife]]
+**Author:** <a href="Laxlife">Laxlife</a>
 
 **Last Updated:** July 17, 2019
 
-**In Categories:** [[SMGs|TPS Weapons Gear: SMGs]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

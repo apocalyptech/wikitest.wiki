@@ -1,10 +1,10 @@
 # Nuka-Nuke
 
-**Author:** [[Hemaxhu|Hemaxhu]]
+**Author:** <a href="Hemaxhu">Hemaxhu</a>
 
 **Last Updated:** October 04, 2017
 
-**In Categories:** [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
 ## Download Methods
 

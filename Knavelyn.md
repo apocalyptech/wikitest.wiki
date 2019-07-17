@@ -1,10 +1,10 @@
 # Knavelyn
 
-**Author:** [[GoldenGizzmo|GoldenGizzmo]]
+**Author:** <a href="GoldenGizzmo">GoldenGizzmo</a>
 
 **Last Updated:** June 11, 2019
 
-**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Luneshine on Uniques
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 27, 2018
 
-**In Categories:** [[General|TPS Weapons Gear: General]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20General">General</a>
 
 ## Download Methods
 

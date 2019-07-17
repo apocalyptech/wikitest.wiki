@@ -1,10 +1,10 @@
 # Maliwan Barrels Are Special
 
-**Author:** [[Xarathos517|Xarathos517]]
+**Author:** <a href="Xarathos517">Xarathos517</a>
 
 **Last Updated:** May 09, 2018
 
-**In Categories:** [[Brand Overhauls|BL2 Weapons Gear: Brand Overhauls]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
 ## Download Methods
 

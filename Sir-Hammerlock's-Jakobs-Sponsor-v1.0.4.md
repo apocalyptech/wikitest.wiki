@@ -1,10 +1,10 @@
 # Sir Hammerlock's Jakobs Sponsor v1.0.4
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** January 22, 2019
 
-**In Categories:** [[Quest Rewards|BL2 Farming and Looting: Quest Rewards]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Quest%20Rewards">Quest Rewards</a>
 
 ## Download Methods
 

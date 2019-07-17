@@ -1,10 +1,10 @@
 # Skin
 
-**Author:** [[VoidRose|VoidRose]]
+**Author:** <a href="VoidRose">VoidRose</a>
 
 **Last Updated:** June 03, 2017
 
-**In Categories:** [[Character Visuals|BL2 Audio and Visual: Character Visuals]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Character%20Visuals">Character Visuals</a>
 
 ## Download Methods
 

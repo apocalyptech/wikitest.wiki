@@ -1,10 +1,10 @@
 # Respawnable Excalibastard
 
-**Author:** [[Freya|Freya]]
+**Author:** <a href="Freya">Freya</a>
 
 **Last Updated:** September 29, 2018
 
-**In Categories:** [[Other Loot Sources|TPS Farming and Looting: Other Loot Sources]], [[General QoL|TPS Quality of Life: General QoL]]
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Other%20Loot%20Sources">Other Loot Sources</a>, <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

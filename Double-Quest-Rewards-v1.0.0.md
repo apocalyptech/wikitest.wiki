@@ -1,10 +1,10 @@
 # Double Quest Rewards v1.0.0
 
-**Author:** [[Astor|Astor]]
+**Author:** <a href="Astor">Astor</a>
 
 **Last Updated:** November 26, 2018
 
-**In Categories:** [[Quest Rewards|TPS Farming and Looting: Quest Rewards]]
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Quest%20Rewards">Quest Rewards</a>
 
 ## Download Methods
 

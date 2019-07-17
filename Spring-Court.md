@@ -1,10 +1,10 @@
 # Spring Court
 
-**Author:** [[Rhysand|Rhysand]]
+**Author:** <a href="Rhysand">Rhysand</a>
 
 **Last Updated:** December 29, 2017
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

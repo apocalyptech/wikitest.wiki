@@ -1,10 +1,10 @@
 # AlwaysPrefix
 
-**Author:** [[Edvartsen|Edvartsen]]
+**Author:** <a href="Edvartsen">Edvartsen</a>
 
 **Last Updated:** April 08, 2018
 
-**In Categories:** [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Bad_&_Good_Touch_Rarity
 
-**Author:** [[Natsu235|Natsu235]]
+**Author:** <a href="Natsu235">Natsu235</a>
 
 **Last Updated:** June 03, 2019
 
-**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]], [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

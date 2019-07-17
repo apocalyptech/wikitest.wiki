@@ -1,10 +1,10 @@
 # bekah
 
-**Author:** [[Laxlife|Laxlife]]
+**Author:** <a href="Laxlife">Laxlife</a>
 
 **Last Updated:** October 29, 2017
 
-**In Categories:** [[Assault Rifles|TPS Weapons Gear: Assault Rifles]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
 ## Download Methods
 

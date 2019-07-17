@@ -1,10 +1,10 @@
 # Slag Damage to NE Damage
 
-**Author:** [[theNocturni|theNocturni]]
+**Author:** <a href="theNocturni">theNocturni</a>
 
 **Last Updated:** June 25, 2019
 
-**In Categories:** [[Elements and Damage Types|BL2 General Gameplay and Balance: Elements and Damage Types]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>
 
 ## Download Methods
 

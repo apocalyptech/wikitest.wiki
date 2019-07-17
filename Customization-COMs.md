@@ -1,10 +1,10 @@
 # Customization COMs
 
-**Author:** [[Kazy|Kazy]]
+**Author:** <a href="Kazy">Kazy</a>
 
 **Last Updated:** February 02, 2018
 
-**In Categories:** [[Resource Mods|BL2 Other: Resource Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Resource%20Mods">Resource Mods</a>
 
 ## Download Methods
 

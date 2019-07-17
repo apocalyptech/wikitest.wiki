@@ -1,10 +1,10 @@
 # Cheaper Gambling
 
-**Author:** [[AngrierPat|AngrierPat]]
+**Author:** <a href="AngrierPat">AngrierPat</a>
 
 **Last Updated:** July 16, 2017
 
-**In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]], [[Slot Machines|BL2 Farming and Looting: Slot Machines]]
+**In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="BL2%20Farming%20and%20Looting%3A%20Slot%20Machines">Slot Machines</a>
 
 ## Download Methods
 

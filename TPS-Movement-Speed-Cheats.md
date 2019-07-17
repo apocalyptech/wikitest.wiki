@@ -1,10 +1,10 @@
 # TPS Movement Speed Cheats
 
-**Author:** [[Apocalyptech|Apocalyptech]]
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
 **Last Updated:** July 28, 2018
 
-**In Categories:** [[Other Character Changes|TPS Characters and Skills: Other Character Changes]], [[Cheat Mods|TPS Other: Cheat Mods]]
+**In Categories:** <a href="TPS%20Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>, <a href="TPS%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
 ## Download Methods
 

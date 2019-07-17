@@ -1,10 +1,10 @@
 # I Never Square (Swear)
 
-**Author:** [[Facade|Facade]]
+**Author:** <a href="Facade">Facade</a>
 
 **Last Updated:** September 17, 2018
 
-**In Categories:** [[Text Changes|BL2 Audio and Visual: Text Changes]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
 
 ## Download Methods
 

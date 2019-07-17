@@ -1,10 +1,10 @@
 # Jagermeister
 
-**Author:** [[dagossj999|dagossj999]]
+**Author:** <a href="dagossj999">dagossj999</a>
 
 **Last Updated:** May 25, 2017
 
-**In Categories:** [[Joke Mods|BL2 Other: Joke Mods]]
+**In Categories:** <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 

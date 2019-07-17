@@ -1,10 +1,10 @@
 # Bonerfart Quest Fix
 
-**Author:** [[Ethel|Ethel]]
+**Author:** <a href="Ethel">Ethel</a>
 
 **Last Updated:** April 02, 2018
 
-**In Categories:** [[Bugfixes|BL2 Other: Bugfixes]]
+**In Categories:** <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>
 
 ## Download Methods
 

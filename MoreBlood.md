@@ -1,10 +1,10 @@
 # MoreBlood
 
-**Author:** [[Juso|Juso]]
+**Author:** <a href="Juso">Juso</a>
 
 **Last Updated:** July 25, 2018
 
-**In Categories:** [[Enemy Visuals|BL2 Audio and Visual: Enemy Visuals]]
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Enemy%20Visuals">Enemy Visuals</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # BBBBAutoPickUp
 
-**Author:** [[KuroPanther_M|KuroPanther_M]]
+**Author:** <a href="KuroPanther_M">KuroPanther_M</a>
 
 **Last Updated:** April 27, 2017
 
-**In Categories:** [[Shields|BL2 Weapons Gear: Shields]], [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

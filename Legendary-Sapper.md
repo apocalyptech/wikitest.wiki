@@ -1,10 +1,10 @@
 # Legendary Sapper
 
-**Author:** [[Kieitrio|Kieitrio]]
+**Author:** <a href="Kieitrio">Kieitrio</a>
 
 **Last Updated:** July 11, 2017
 
-**In Categories:** [[COMs|TPS Weapons Gear: COMs]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

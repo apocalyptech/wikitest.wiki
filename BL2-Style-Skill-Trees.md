@@ -1,10 +1,10 @@
 # BL2-Style Skill Trees
 
-**Author:** [[Koby|Koby]]
+**Author:** <a href="Koby">Koby</a>
 
 **Last Updated:** July 16, 2018
 
-**In Categories:** [[Skill System Changes|TPS Characters and Skills: Skill System Changes]]
+**In Categories:** <a href="TPS%20Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
 
 ## Download Methods
 

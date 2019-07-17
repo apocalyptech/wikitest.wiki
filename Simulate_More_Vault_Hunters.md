@@ -1,10 +1,10 @@
 # Simulate_More_Vault_Hunters
 
-**Author:** [[Naarin|Naarin]]
+**Author:** <a href="Naarin">Naarin</a>
 
 **Last Updated:** August 08, 2017
 
-**In Categories:** [[Other Gameplay Changes|BL2 General Gameplay and Balance: Other Gameplay Changes]], [[Scaling Changes|BL2 General Gameplay and Balance: Scaling Changes]]
+**In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
 ## Download Methods
 

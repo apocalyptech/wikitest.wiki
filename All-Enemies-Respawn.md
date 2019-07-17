@@ -1,10 +1,10 @@
 # All Enemies Respawn
 
-**Author:** [[Hal|Hal]]
+**Author:** <a href="Hal">Hal</a>
 
 **Last Updated:** June 12, 2019
 
-**In Categories:** [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
+**In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
 
 ## Download Methods
 

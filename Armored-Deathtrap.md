@@ -1,10 +1,10 @@
 # Armored Deathtrap
 
-**Author:** [[Kazy|Kazy]]
+**Author:** <a href="Kazy">Kazy</a>
 
 **Last Updated:** June 21, 2018
 
-**In Categories:** [[General QoL|BL2 Quality of Life: General QoL]]
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

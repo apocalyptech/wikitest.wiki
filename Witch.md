@@ -1,10 +1,10 @@
 # Witch
 
-**Author:** [[VariantLoki|VariantLoki]]
+**Author:** <a href="VariantLoki">VariantLoki</a>
 
 **Last Updated:** July 06, 2017
 
-**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
 ## Download Methods
 

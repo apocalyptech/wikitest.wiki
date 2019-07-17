@@ -1,10 +1,10 @@
 # Rocky Pebble
 
-**Author:** [[GoldenGizzmo|GoldenGizzmo]]
+**Author:** <a href="GoldenGizzmo">GoldenGizzmo</a>
 
 **Last Updated:** January 19, 2018
 
-**In Categories:** [[Grenade Mods|BL2 Weapons Gear: Grenade Mods]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
 
 ## Download Methods
 

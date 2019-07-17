@@ -1,10 +1,10 @@
 # Legendary Cat Overhaul
 
-**Author:** [[HolyHades|HolyHades]]
+**Author:** <a href="HolyHades">HolyHades</a>
 
 **Last Updated:** December 03, 2017
 
-**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
 ## Download Methods
 

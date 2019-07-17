@@ -1,10 +1,10 @@
 # SheePack
 
-**Author:** [[Kazy|Kazy]]
+**Author:** <a href="Kazy">Kazy</a>
 
 **Last Updated:** June 27, 2019
 
-**In Categories:** [[Packs|BL2 Weapons Gear: Packs]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
 ## Download Methods
 

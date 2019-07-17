@@ -1,10 +1,10 @@
 # Sal the Invincible
 
-**Author:** [[Akathris|Akathris]]
+**Author:** <a href="Akathris">Akathris</a>
 
 **Last Updated:** June 23, 2018
 
-**In Categories:** [[Salvador Changes|BL2 Characters and Skills: Salvador Changes]]
+**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Salvador%20Changes">Salvador Changes</a>
 
 ## Download Methods
 

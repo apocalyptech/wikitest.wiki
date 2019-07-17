@@ -1,10 +1,10 @@
 # The Fat Bitch
 
-**Author:** [[00Schmidt|00Schmidt]]
+**Author:** <a href="00Schmidt">00Schmidt</a>
 
 **Last Updated:** April 13, 2017
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
 ## Download Methods
 

@@ -1,10 +1,10 @@
 # Movement speed OZ kit
 
-**Author:** [[Jim Raven|Jim Raven]]
+**Author:** <a href="Jim%20Raven">Jim Raven</a>
 
 **Last Updated:** July 20, 2017
 
-**In Categories:** [[Oz Kits|TPS Weapons Gear: Oz Kits]]
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Oz%20Kits">Oz Kits</a>
 
 ## Download Methods
 

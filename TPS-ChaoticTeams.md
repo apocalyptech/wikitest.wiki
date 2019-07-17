@@ -1,10 +1,10 @@
 # TPS ChaoticTeams
 
-**Author:** [[LightChaosman|LightChaosman]]
+**Author:** <a href="LightChaosman">LightChaosman</a>
 
 **Last Updated:** November 05, 2017
 
-**In Categories:** [[Other Gameplay Changes|TPS General Gameplay and Balance: Other Gameplay Changes]]
+**In Categories:** <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 
 ## Download Methods
 
