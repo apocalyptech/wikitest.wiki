@@ -81,6 +81,14 @@
   - [[Other Character Changes|TPS Characters and Skills: Other Character Changes]]
 - Weapons/Gear
   - [[General|TPS Weapons Gear: General]]
+  - [[Brand Overhauls|TPS Weapons Gear: Brand Overhauls]]
+  - [[Packs|TPS Weapons Gear: Packs]]
+  - [[Assault Rifles|TPS Weapons Gear: Assault Rifles]]
+  - [[Pistols|TPS Weapons Gear: Pistols]]
+  - [[Rocket Launchers|TPS Weapons Gear: Rocket Launchers]]
+  - [[Shotguns|TPS Weapons Gear: Shotguns]]
+  - [[SMGs|TPS Weapons Gear: SMGs]]
+  - [[Sniper Rifles|TPS Weapons Gear: Sniper Rifles]]
 - Farming and Looting
   - [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
   - [[Chest and Container Changes|TPS Farming and Looting: Chest and Container Changes]]

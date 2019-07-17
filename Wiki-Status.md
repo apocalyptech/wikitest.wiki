@@ -4,11 +4,12 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 06:50 PM +0000 (UTC)**
+this site was: **July 17, 2019 07:00 PM +0000 (UTC)**
 
 # Errors
 
 
+- ERROR: Invalid modfile `Revolvers(JakobsBarrelVersion).txt` specified in `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/cabinet.info`
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular with UVHM+)` has the same name as an already-created mod
@@ -52,3 +53,47 @@ this site was: **July 17, 2019 06:50 PM +0000 (UTC)**
 - ERROR: `Borderlands 2 mods/Aaron0000/Pistols/DefilerV3.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Aaron0000/Pistols/NemesisV3.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Aaron0000/Pistols/T4sRv2.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Submachine Guns/Destroyer.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Submachine Guns/Melt.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Rocket Launchers/Quakerv3.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Manufacturer Changes/AtlasRebornV3.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Manufacturer Changes/S&SForeverV8.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Manufacturer Changes/S&SLite.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/AssaultShotguns.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/BetterSightsAndStocks.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/BurstFireRockets.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/DoubleAnarchyv4.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/HeavyShotgunsV2.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/JakobsElements.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/MashersV4.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/RegenSnipers.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/Revolvers.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/SlugShotgunAccessory.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/SpeedShotguns.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/TedioreREGENdaries.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/ToughARs.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/VerticalGripFix.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Pistols/Aries.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Pistols/Clipper.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Pistols/DefilerV3.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Pistols/Gunshow.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Pistols/HonestFibbers.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Pistols/InfinityBeyond.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Pistols/Reaper.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Pistols/Synergizer.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Pistols/Violator.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Gear Packs/Quadtastic.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Gear Packs/Spintastic.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Gear Packs/TheCampin'DutchpackV2.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Assault Rifles/BastardV3.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Assault Rifles/DarlinV2.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Assault Rifles/Draco.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Assault Rifles/Revolution.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Assault Rifles/SashaV3.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Backhand.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/ClassicSledgeV3.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/HammerV3.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Mam.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Merica.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Punterv3.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Signature.txt` has the same name as an already-created mod

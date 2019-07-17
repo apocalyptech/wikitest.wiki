@@ -1,0 +1,16 @@
+# Pre-Sequel: Weapons/Gear: Pistols
+
+[[← Go Back|Pre-Sequel]]
+
+
+- <a href="Aries">Aries</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Clipper">Clipper</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Defiler">Defiler</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Gunshow">Gunshow</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Honest Fibbers">Honest Fibbers</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Infinity Beyond">Infinity Beyond</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Mashers">Mashers</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Reaper">Reaper</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Revolvers">Revolvers</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Synergizer">Synergizer</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Violator">Violator</a>, by <a href="Aaron0000">Aaron0000</a>

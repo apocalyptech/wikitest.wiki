@@ -148,3 +148,59 @@
 - [[White Death|White Death]]
 - [[Whitefork|Whitefork]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to Aaron0000's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Aaron0000)
+
+
+- [['Merica|'Merica]]
+- [[Aries|Aries]]
+- [[Assault Shotguns|Assault Shotguns]]
+- [[Atlas Reborn|Atlas Reborn]]
+- [[Backhand|Backhand]]
+- [[Bastard|Bastard]]
+- [[Better Sights and Stocks|Better Sights and Stocks]]
+- [[Borderlands 2 Item Ports|Borderlands 2 Item Ports]]
+- [[Burst-Fire Rockets|Burst-Fire Rockets]]
+- [[Classic Sledge's Shotgun|Classic Sledge's Shotgun]]
+- [[Clipper|Clipper]]
+- [[Darlin'|Darlin']]
+- [[Defense-Boosting Assault Rifle Accessory|Defense-Boosting Assault Rifle Accessory]]
+- [[Defiler|Defiler]]
+- [[Destroyer|Destroyer]]
+- [[Double Anarchy|Double Anarchy]]
+- [[Draco|Draco]]
+- [[Gatling Stinkpot|Gatling Stinkpot]]
+- [[Gunshow|Gunshow]]
+- [[Hammer|Hammer]]
+- [[Hammer Buster Revised|Hammer Buster Revised]]
+- [[Heavy Shotguns|Heavy Shotguns]]
+- [[Honest Fibbers|Honest Fibbers]]
+- [[Infinity Beyond|Infinity Beyond]]
+- [[Jakobs Elements|Jakobs Elements]]
+- [[Mam|Mam]]
+- [[Mashers|Mashers]]
+- [[Melt|Melt]]
+- [[Pandemonium|Pandemonium]]
+- [[Punter|Punter]]
+- [[Quadtastic|Quadtastic]]
+- [[Quaker|Quaker]]
+- [[Reaper|Reaper]]
+- [[Regen Snipers|Regen Snipers]]
+- [[Revolution|Revolution]]
+- [[Revolvers|Revolvers]]
+- <a href="S&amp;S Forever">S&S Forever</a>
+- <a href="S&amp;S Lite">S&S Lite</a>
+- [[Sasha|Sasha]]
+- [[Signature|Signature]]
+- [[Slug Shotguns|Slug Shotguns]]
+- [[Speed-Boosting Shotgun Accessory|Speed-Boosting Shotgun Accessory]]
+- [[Spintastic|Spintastic]]
+- [[Synergizer|Synergizer]]
+- [[Tediore REGENdaries|Tediore REGENdaries]]
+- [[ThaCampin'Dutchpack|ThaCampin'Dutchpack]]
+- [[Vertical Grip Fix|Vertical Grip Fix]]
+- [[Violator|Violator]]
+
