@@ -53,6 +53,7 @@
 - <a href="PurpleComBuff">PurpleComBuff</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="Refactored Hoarder COM">Refactored Hoarder COM</a>, by <a href="MW2366">MW2366</a>
 - <a href="SalvadorChieftain">SalvadorChieftain</a>, by <a href="Zma">Zma</a>
+- <a href="Slayer">Slayer</a>, by <a href="Robeth">Robeth</a>
 - <a href="THE Skill">THE Skill</a>, by <a href="mopioid">mopioid</a>
 - <a href="Upgrade Legendary Ranger">Upgrade Legendary Ranger</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Upgrade Legendary Soldier">Upgrade Legendary Soldier</a>, by <a href="johnrr6">johnrr6</a>

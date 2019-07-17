@@ -15,6 +15,7 @@
 - <a href="birdFF">birdFF</a>, by <a href="Dave">Dave</a>
 - <a href="BlackDoveFF">BlackDoveFF</a>, by <a href="Dave">Dave</a>
 - <a href="Brasil">Brasil</a>, by <a href="Coleby">Coleby</a>
+- <a href="Court of Nightmares">Court of Nightmares</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Daemic (Corrosive)">Daemic (Corrosive)</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Daemic (Fire)">Daemic (Fire)</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Daemic (Shock)">Daemic (Shock)</a>, by <a href="Kieitrio">Kieitrio</a>
@@ -54,7 +55,10 @@
 - <a href="Ranger">Ranger</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Rekr">Rekr</a>, by <a href="Mintbloke">Mintbloke</a>
 - <a href="Revelation">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="REVELATION">REVELATION</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
+- <a href="REVELATIONNOP">REVELATIONNOP</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
 - <a href="SemiAutoDahlSnipers">SemiAutoDahlSnipers</a>, by <a href="Edvartsen">Edvartsen</a>
+- <a href="Sequoia">Sequoia</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Silent Morningstar Mod 1.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Sniper Acc 2 Gamble">Sniper Acc 2 Gamble</a>, by <a href="Ethel">Ethel</a>
 - <a href="Supremacy_purps">Supremacy_purps</a>, by <a href="Dave">Dave</a>

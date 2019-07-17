@@ -85,6 +85,7 @@
 - <a href="Unforgiven">Unforgiven</a>, by <a href="xilph3718">xilph3718</a>
 - <a href="Unforgiven Masher">Unforgiven Masher</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="UnlockTeapot">UnlockTeapot</a>, by <a href="Xarathos517">Xarathos517</a>
+- <a href="Vegeance">Vegeance</a>, by <a href="PulchraMors">PulchraMors</a>
 - <a href="Vengeance &amp; Mashers">Vengeance & Mashers</a>, by <a href="Kazy">Kazy</a>
 - <a href="Wasp">Wasp</a>, by <a href="Juso">Juso</a>
 - <a href="Why?">Why?</a>, by <a href="FromDarkHell">FromDarkHell</a>

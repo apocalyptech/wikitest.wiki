@@ -9,6 +9,7 @@
 - <a href="DeathTrap benefits from various skills">DeathTrap benefits from various skills</a>, by <a href="Coleby">Coleby</a>
 - <a href="Deathtrap in FFYL v1.0.0">Deathtrap in FFYL v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Default Deathtrap Appearance">Default Deathtrap Appearance</a>, by <a href="Coleby">Coleby</a>
+- <a href="DTAIFix">DTAIFix</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="Electrical Burn Buff">Electrical Burn Buff</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="GaigeReworkV1.1">GaigeReworkV1.1</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Interspersed Outburst Buff">Interspersed Outburst Buff</a>, by <a href="AngrierPat">AngrierPat</a>

@@ -16,6 +16,7 @@
 - <a href="Better Baby Maker">Better Baby Maker</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="BitchSlayer9000">BitchSlayer9000</a>, by <a href="Greem">Greem</a>
 - <a href="Bloodwing">Bloodwing</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Bluebird">Bluebird</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Bone Shredder - Very Rare Tediore SMG">Bone Shredder - Very Rare Tediore SMG</a>, by <a href="Kazy">Kazy</a>
 - <a href="Bone Shredder Buff">Bone Shredder Buff</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="BUG ZAPPER">BUG ZAPPER</a>, by <a href="Dr Dapper">Dr Dapper</a>
@@ -35,6 +36,7 @@
 - <a href="HandsomeSorcererFirePower">HandsomeSorcererFirePower</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="HandsomeSorcererPower">HandsomeSorcererPower</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Hellfire">Hellfire</a>, by <a href="Greem">Greem</a>
+- <a href="Hurricane Pass">Hurricane Pass</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Less Annoying Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Light of the Firehawk">Light of the Firehawk</a>, by <a href="Kazy">Kazy</a>
 - <a href="Lightning Bolt v1">Lightning Bolt v1</a>, by <a href="Blockier">Blockier</a>
@@ -42,6 +44,7 @@
 - <a href="Maya&#x27;sBFF">Maya'sBFF</a>, by <a href="Greem">Greem</a>
 - <a href="Moonsight">Moonsight</a>, by <a href="soze">soze</a>
 - <a href="Moxxie&#x27;s Crit">Moxxie's Crit</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Night Court">Night Court</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Nightshade">Nightshade</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Not as Bane-ful">Not as Bane-ful</a>, by <a href="Kazy">Kazy</a>
 - <a href="owl">owl</a>, by <a href="ozay3444">ozay3444</a>
@@ -62,10 +65,12 @@
 - <a href="SandHawkV1.1">SandHawkV1.1</a>, by <a href="Greem">Greem</a>
 - <a href="shark_NEW">shark_NEW</a>, by <a href="Dave">Dave</a>
 - <a href="ShockStorm">ShockStorm</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Siren&#x27;s flame">Siren's flame</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="slipless_crit">slipless_crit</a>, by <a href="Kazy">Kazy</a>
 - <a href="SMG Dahl Discord Solver - Bloody Edition v1.1.2">SMG Dahl Discord Solver - Bloody Edition v1.1.2</a>, by <a href="Astor">Astor</a>
 - <a href="SMG Dahl Discord Solver - Moxxi Edition v1.1.5">SMG Dahl Discord Solver - Moxxi Edition v1.1.5</a>, by <a href="Astor">Astor</a>
 - <a href="SMG Hyperion Splish Splash - Stendhal Edition v1.0.0">SMG Hyperion Splish Splash - Stendhal Edition v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Spring Court">Spring Court</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="TattlerSplatgun">TattlerSplatgun</a>, by <a href="Greem">Greem</a>
 - <a href="Tempest">Tempest</a>, by <a href="ItsCoolDood">ItsCoolDood</a>
 - <a href="The POISPOLSION!">The POISPOLSION!</a>, by <a href="ozay3444">ozay3444</a>

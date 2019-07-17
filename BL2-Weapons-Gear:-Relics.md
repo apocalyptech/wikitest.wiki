@@ -6,6 +6,7 @@
 - <a href="Backbone of the Seraphs">Backbone of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Badass Rounds   Deputy&#x27;s V.Grip ++ Badge">Badass Rounds / Deputy's V.Grip ++ Badge</a>, by <a href="Kazy">Kazy</a>
 - <a href="Better Aggression Relics">Better Aggression Relics</a>, by <a href="Kazy">Kazy</a>
+- <a href="BootsOfHaste">BootsOfHaste</a>, by <a href="Robeth">Robeth</a>
 - <a href="Breath_&amp;_Blood_of_Terra_Rarity">Breath_&_Blood_of_Terra_Rarity</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="ChaoticNeutralRelic">ChaoticNeutralRelic</a>, by <a href="Nytimz">Nytimz</a>
 - <a href="CommandoRELIC">CommandoRELIC</a>, by <a href="Nytimz">Nytimz</a>

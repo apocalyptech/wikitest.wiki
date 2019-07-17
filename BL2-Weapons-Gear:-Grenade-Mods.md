@@ -13,6 +13,7 @@
 - <a href="MagicMissilePlus">MagicMissilePlus</a>, by <a href="Darkdemon8910">Darkdemon8910</a>
 - <a href="Moxxi&#x27;s Load (Rolling Thunder Replacement)">Moxxi's Load (Rolling Thunder Replacement)</a>, by <a href="Freya">Freya</a>
 - <a href="Nasty Surprise">Nasty Surprise</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="patch">patch</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Rocky Pebble">Rocky Pebble</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="RubberizedRemover">RubberizedRemover</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="Sleech">Sleech</a>, by <a href="WarMocK">WarMocK</a>

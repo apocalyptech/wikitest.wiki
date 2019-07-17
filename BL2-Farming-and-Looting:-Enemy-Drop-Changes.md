@@ -8,6 +8,7 @@
 - <a href="Dont Shoot Him">Dont Shoot Him</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Enemy lootpool adjuster">Enemy lootpool adjuster</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Fire Bee With Them">Fire Bee With Them</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Infuriating Beatdown">Infuriating Beatdown</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Rott for Me">Rott for Me</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Seraphs Outside UVHM">Seraphs Outside UVHM</a>, by <a href="Ethel">Ethel</a>
 - <a href="TurgeOgre">TurgeOgre</a>, by <a href="MrSpeedRunner1">MrSpeedRunner1</a>

@@ -53,6 +53,7 @@
 - <a href="Machine">Machine</a>, by <a href="Juso">Juso</a>
 - <a href="Marco Polo">Marco Polo</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Memoriam">Memoriam</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Nightblood">Nightblood</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Not-Even-A-Quarter-Assed AjaxOgre">Not-Even-A-Quarter-Assed AjaxOgre</a>, by <a href="Kazy">Kazy</a>
 - <a href="OMGWTF">OMGWTF</a>, by <a href="Greem">Greem</a>
 - <a href="Painbringer[Seeker Replacement]">Painbringer[Seeker Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
@@ -65,6 +66,8 @@
 - <a href="Scorpio Buff">Scorpio Buff</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Seeker">Seeker</a>, by <a href="Greem">Greem</a>
 - <a href="Shikurian">Shikurian</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Sparrow">Sparrow</a>, by <a href="Rhysand">Rhysand</a>
+- <a href="Spinning Leaf">Spinning Leaf</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="The katana">The katana</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The Mega Shaek">The Mega Shaek</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheBlessing">TheBlessing</a>, by <a href="ozay3444">ozay3444</a>

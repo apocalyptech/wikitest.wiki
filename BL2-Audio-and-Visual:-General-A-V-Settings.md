@@ -10,6 +10,8 @@
 - <a href="Larger Midget Containers">Larger Midget Containers</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Less Dumb Visuals v3.1.0">Less Dumb Visuals v3.1.0</a>, by <a href="Freya">Freya</a>
 - <a href="no bore noise">no bore noise</a>, by <a href="Ethel">Ethel</a>
+- <a href="NoLines">NoLines</a>, by <a href="Robeth">Robeth</a>
+- <a href="PsychoPatch">PsychoPatch</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="ShockinglyClear">ShockinglyClear</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="silent amps">silent amps</a>, by <a href="Ethel">Ethel</a>
 - <a href="Viewmodel">Viewmodel</a>, by <a href="Juso">Juso</a>

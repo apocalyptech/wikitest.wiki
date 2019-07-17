@@ -18,6 +18,8 @@
 - <a href="BL1 Style Classic Jakob ShotgunsV1">BL1 Style Classic Jakob ShotgunsV1</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Blowjobs">Blowjobs</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Blunderbuss">Blunderbuss</a>, by <a href="Juso">Juso</a>
+- <a href="BNK3R">BNK3R</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
+- <a href="BNK3RNOP">BNK3RNOP</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
 - <a href="Broomstick">Broomstick</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Bull">Bull</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Business Maker">Business Maker</a>, by <a href="Juso">Juso</a>
@@ -30,6 +32,7 @@
 - <a href="Defender">Defender</a>, by <a href="Kazy">Kazy</a>
 - <a href="Demon&#x27;s_Bow">Demon's_Bow</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Destruction">Destruction</a>, by <a href="Juso">Juso</a>
+- <a href="Evergreen">Evergreen</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Executioner">Executioner</a>, by <a href="Malafolf Mom">Malafolf Mom</a>
 - <a href="FAT STACKS">FAT STACKS</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Flakker">Flakker</a>, by <a href="Juso">Juso</a>
@@ -51,6 +54,7 @@
 - <a href="OokaTikiOokaTiki">OokaTikiOokaTiki</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Ororo (Commerce)">Ororo (Commerce)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="PartyLine V1">PartyLine V1</a>, by <a href="MegaCyber151">MegaCyber151</a>
+- <a href="patch">patch</a>, by <a href="R34KT0R">R34KT0R</a>
 - <a href="Penance (Teeth of Terra Replacer)">Penance (Teeth of Terra Replacer)</a>, by <a href="Freya">Freya</a>
 - <a href="Pile O&#x27; F*ck">Pile O' F*ck</a>, by <a href="Kazy">Kazy</a>
 - <a href="Plague">Plague</a>, by <a href="Kazy">Kazy</a>
@@ -66,6 +70,7 @@
 - <a href="Striker 2.0">Striker 2.0</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="SwarmV2">SwarmV2</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="SwitchIt">SwitchIt</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="Swordsplosion">Swordsplosion</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="SwordsplosionV2">SwordsplosionV2</a>, by <a href="Greem">Greem</a>
 - <a href="The [Name]">The [Name]</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The Fat Bitch">The Fat Bitch</a>, by <a href="00Schmidt">00Schmidt</a>

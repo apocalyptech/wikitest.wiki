@@ -4,11 +4,13 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 04:40 PM +0000 (UTC)**
+this site was: **July 17, 2019 05:14 PM +0000 (UTC)**
 
 # Errors
 
 
+- WARNING: Invalid category "gear-av" in `Borderlands 2 mods/Rhysand/cabinet.info`
+- ERROR: No categories found for CourtofDreams.txt in `Borderlands 2 mods/Rhysand/cabinet.info`
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular with UVHM+)` has the same name as an already-created mod
@@ -23,3 +25,7 @@ this site was: **July 17, 2019 04:40 PM +0000 (UTC)**
 - ERROR: `Borderlands 2 mods/Kazy/Mods/Gear/Weapons/Executioner.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Kazy/Mods/Gear/Weapons/Orion.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/OurLordAndSaviorGabeNewell/MoreVehicles.blcm` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/PsychoPatate/Skins - Weapons/Seeker/Seeker.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/PsychoPatate/Skins - Weapons/Storm/Storm.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/PsychoPatate/Skins - Weapons/Unforgiven/Unforgiven.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/PsychoPatate/Actual Rolling Thunder/ActualRollingThunder.txt` has the same name as an already-created mod

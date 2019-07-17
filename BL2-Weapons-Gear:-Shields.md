@@ -5,6 +5,7 @@
 
 - <a href="Aid Station">Aid Station</a>, by <a href="Kazy">Kazy</a>
 - <a href="all shield parts">all shield parts</a>, by <a href="Ethel">Ethel</a>
+- <a href="AmpRoid">AmpRoid</a>, by <a href="Robeth">Robeth</a>
 - <a href="Antagonist_Slag_Icon">Antagonist_Slag_Icon</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="BBBBAutoPickUp">BBBBAutoPickUp</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="Better Bee">Better Bee</a>, by <a href="Ostrix">Ostrix</a>
@@ -21,6 +22,7 @@
 - <a href="Gundropper">Gundropper</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="JavaPowerhouse">JavaPowerhouse</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="ModPack">ModPack</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Moxxi Shield">Moxxi Shield</a>, by <a href="Robeth">Robeth</a>
 - <a href="OPSham">OPSham</a>, by <a href="Greem">Greem</a>
 - <a href="Pocket Money">Pocket Money</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Shield Behavior Overhaul V1.3a by Orudeon">Shield Behavior Overhaul V1.3a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>

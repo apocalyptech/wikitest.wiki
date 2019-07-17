@@ -16,3 +16,4 @@
 - <a href="STV no self hit">STV no self hit</a>, by <a href="Ethel">Ethel</a>
 - <a href="StVBlindness">StVBlindness</a>, by <a href="soze">soze</a>
 - <a href="ToggleKrieg">ToggleKrieg</a>, by <a href="soze">soze</a>
+- <a href="Useful Blood Trance">Useful Blood Trance</a>, by <a href="Robeth">Robeth</a>

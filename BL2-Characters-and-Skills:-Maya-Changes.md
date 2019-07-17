@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- <a href="Biorespawn&#x27;s Maya Rework">Biorespawn's Maya Rework</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="Blight Phoenix">Blight Phoenix</a>, by <a href="expletivedeleted">expletivedeleted</a>
 - <a href="Chain Reaction Mod 1.0">Chain Reaction Mod 1.0</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Cloud Kill Dynamic Nerf">Cloud Kill Dynamic Nerf</a>, by <a href="55tumbl">55tumbl</a>

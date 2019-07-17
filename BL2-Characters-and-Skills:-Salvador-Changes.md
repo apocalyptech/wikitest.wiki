@@ -11,6 +11,7 @@
 - <a href="Gunzerker - offhand amp fix">Gunzerker - offhand amp fix</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="GUNZERKING FOREVERRR AND EVERRR!!">GUNZERKING FOREVERRR AND EVERRR!!</a>, by <a href="Akathris">Akathris</a>
 - <a href="Nozerker">Nozerker</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="RealOverkill">RealOverkill</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="Sal Less Annoying Screaming">Sal Less Annoying Screaming</a>, by <a href="soze">soze</a>
 - <a href="Sal the Invincible">Sal the Invincible</a>, by <a href="Akathris">Akathris</a>
 - <a href="Sal&#x27;s a Rightie">Sal's a Rightie</a>, by <a href="Kazy">Kazy</a>
