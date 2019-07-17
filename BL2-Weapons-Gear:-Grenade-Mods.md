@@ -11,6 +11,7 @@
 - <a href="Blessing or Burden">Blessing or Burden</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Dyn O&#x27; mite">Dyn O' mite</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Grenade Unlocker">Grenade Unlocker</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="HoppinBeety">HoppinBeety</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Lure">Lure</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="MagicMissilePlus">MagicMissilePlus</a>, by <a href="Darkdemon8910">Darkdemon8910</a>
 - <a href="Moxxi&#x27;s Load (Rolling Thunder Replacement)">Moxxi's Load (Rolling Thunder Replacement)</a>, by <a href="Freya">Freya</a>

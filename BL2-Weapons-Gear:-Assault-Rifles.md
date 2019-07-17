@@ -60,6 +60,7 @@
 - <a href="Machine">Machine</a>, by <a href="Juso">Juso</a>
 - <a href="Marco Polo">Marco Polo</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Memoriam">Memoriam</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="MontanaV2">MontanaV2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Nightblood">Nightblood</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Not-Even-A-Quarter-Assed AjaxOgre">Not-Even-A-Quarter-Assed AjaxOgre</a>, by <a href="Kazy">Kazy</a>
 - <a href="OMGWTF">OMGWTF</a>, by <a href="Greem">Greem</a>
@@ -67,6 +68,7 @@
 - <a href="Paparazzi">Paparazzi</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Powerhous[Seraphim Replacement]">Powerhous[Seraphim Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Private[Veruc Replacement]">Private[Veruc Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="Quicksilver v1">Quicksilver v1</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="Rapier With Life Steal">Rapier With Life Steal</a>, by <a href="goldensun87">goldensun87</a>
 - <a href="Roku">Roku</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
 - <a href="Sabre Rifle">Sabre Rifle</a>, by <a href="Kazy">Kazy</a>
@@ -76,6 +78,7 @@
 - <a href="Sparrow">Sparrow</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Spinning Leaf">Spinning Leaf</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="The 00TheMessiah00">The 00TheMessiah00</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="The assault rifle that used to have someone&#x27;s name on it">The assault rifle that used to have someone's name on it</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The DOCTOR LEAD">The DOCTOR LEAD</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The katana">The katana</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The Mega Shaek">The Mega Shaek</a>, by <a href="ozay3444">ozay3444</a>
@@ -86,5 +89,6 @@
 - <a href="TheMostOPModInExistence...">TheMostOPModInExistence...</a>, by <a href="Greem">Greem</a>
 - <a href="Unstoppable Force">Unstoppable Force</a>, by <a href="Juso">Juso</a>
 - <a href="Vladof_Bloodletter">Vladof_Bloodletter</a>, by <a href="Battle-Bee">Battle-Bee</a>
+- <a href="WhiskeyFoxtrotV2">WhiskeyFoxtrotV2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Wolf">Wolf</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Xiphos">Xiphos</a>, by <a href="Greem">Greem</a>

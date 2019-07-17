@@ -64,6 +64,7 @@
 - <a href="THE Skill">THE Skill</a>, by <a href="mopioid">mopioid</a>
 - <a href="Upgrade Legendary Ranger">Upgrade Legendary Ranger</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Upgrade Legendary Soldier">Upgrade Legendary Soldier</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="vk_coms">vk_coms</a>, by <a href="ViolentKnight">ViolentKnight</a>
 - <a href="wraith">wraith</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Zer0-Slayer">Zer0-Slayer</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="ZeroDeadeye">ZeroDeadeye</a>, by <a href="Zma">Zma</a>

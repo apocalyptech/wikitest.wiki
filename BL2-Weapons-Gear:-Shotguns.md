@@ -16,6 +16,7 @@
 - <a href="benwaV2">benwaV2</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Better Splatguns V1.4c by Orudeon">Better Splatguns V1.4c by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="BFB">BFB</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
+- <a href="BFC">BFC</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Bianca">Bianca</a>, by <a href="Kazy">Kazy</a>
 - <a href="BL1 Style Classic Jakob ShotgunsV1">BL1 Style Classic Jakob ShotgunsV1</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Blowjobs">Blowjobs</a>, by <a href="NIKITAzed">NIKITAzed</a>
@@ -30,18 +31,22 @@
 - <a href="Capacitor">Capacitor</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Cleaver">Cleaver</a>, by <a href="Greem">Greem</a>
 - <a href="CLFAC">CLFAC</a>, by <a href="Yaksher">Yaksher</a>
+- <a href="Coconuts">Coconuts</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Compensator">Compensator</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="Crux">Crux</a>, by <a href="Kazy">Kazy</a>
 - <a href="Defender">Defender</a>, by <a href="Kazy">Kazy</a>
 - <a href="Defender">Defender</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Demon&#x27;s_Bow">Demon's_Bow</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Destruction">Destruction</a>, by <a href="Juso">Juso</a>
+- <a href="ErnestV2">ErnestV2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Evergreen">Evergreen</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Executioner">Executioner</a>, by <a href="Malafolf Mom">Malafolf Mom</a>
 - <a href="FAT STACKS">FAT STACKS</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Felicity&#x27;s Shotgun">Felicity's Shotgun</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Flakker">Flakker</a>, by <a href="Juso">Juso</a>
 - <a href="FyreFeind">FyreFeind</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="GhaltV2">GhaltV2</a>, by <a href="Ugyuu">Ugyuu</a>
+- <a href="God of Thunder v4">God of Thunder v4</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="Grenade Launcher &amp; Kerblaster">Grenade Launcher & Kerblaster</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="GrenadeLuncher">GrenadeLuncher</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Gun?">Gun?</a>, by <a href="FromDarkHell">FromDarkHell</a>
@@ -81,10 +86,12 @@
 - <a href="Swordsplosion">Swordsplosion</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="SwordsplosionV2">SwordsplosionV2</a>, by <a href="Greem">Greem</a>
 - <a href="T2000-Concept">T2000-Concept</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="Tediore Carnage">Tediore Carnage</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="The [Name]">The [Name]</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The Barrier Defender MKII">The Barrier Defender MKII</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The Fat Bitch">The Fat Bitch</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="The Steel Meridian&#x27;s Hekk-of-a Bundle">The Steel Meridian's Hekk-of-a Bundle</a>, by <a href="Kazy">Kazy</a>
+- <a href="The Trumphiator Mortar MKIII">The Trumphiator Mortar MKIII</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="TheChayad">TheChayad</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheShootingStar">TheShootingStar</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TigrisPrime">TigrisPrime</a>, by <a href="CzRSpecV">CzRSpecV</a>

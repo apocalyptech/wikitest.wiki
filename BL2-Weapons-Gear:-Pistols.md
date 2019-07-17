@@ -23,6 +23,7 @@
 - <a href="DOOM">DOOM</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Dove">Dove</a>, by <a href="Kazy">Kazy</a>
 - <a href="Dracula">Dracula</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Duke3DDevastatorV3">Duke3DDevastatorV3</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="ElementalHornets">ElementalHornets</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="eTech Infinity">eTech Infinity</a>, by <a href="Kazy">Kazy</a>
 - <a href="Fastball Launcher">Fastball Launcher</a>, by <a href="HolyHades">HolyHades</a>
@@ -69,6 +70,7 @@
 - <a href="Reaper(WIP)">Reaper(WIP)</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Rib Tycoon">Rib Tycoon</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Rose">Rose</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="RussianSpy v1">RussianSpy v1</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="Sal&#x27;s a Rightie">Sal's a Rightie</a>, by <a href="Kazy">Kazy</a>
 - <a href="Salt Cannon">Salt Cannon</a>, by <a href="vWolvenn">vWolvenn</a>
 - <a href="SaltLake">SaltLake</a>, by <a href="Xarathos517">Xarathos517</a>
@@ -94,6 +96,7 @@
 - <a href="UnlockTeapot">UnlockTeapot</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="Vegeance">Vegeance</a>, by <a href="PulchraMors">PulchraMors</a>
 - <a href="Vengeance &amp; Mashers">Vengeance & Mashers</a>, by <a href="Kazy">Kazy</a>
+- <a href="Vladimir Putin">Vladimir Putin</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Wasp">Wasp</a>, by <a href="Juso">Juso</a>
 - <a href="Why?">Why?</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="windstar">windstar</a>, by <a href="ozay3444">ozay3444</a>

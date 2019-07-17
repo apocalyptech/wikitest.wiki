@@ -15,12 +15,14 @@
 - <a href="Backdraft">Backdraft</a>, by <a href="Kazy">Kazy</a>
 - <a href="Bad_&amp;_Good_Touch_Rarity">Bad_&_Good_Touch_Rarity</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Better Baby Maker">Better Baby Maker</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="Billionaire v2">Billionaire v2</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="BitchSlayer9000">BitchSlayer9000</a>, by <a href="Greem">Greem</a>
 - <a href="Bloodwing">Bloodwing</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Bluebird">Bluebird</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Bone Shredder - Very Rare Tediore SMG">Bone Shredder - Very Rare Tediore SMG</a>, by <a href="Kazy">Kazy</a>
 - <a href="Bone Shredder Buff">Bone Shredder Buff</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="BUG ZAPPER">BUG ZAPPER</a>, by <a href="Dr Dapper">Dr Dapper</a>
+- <a href="Caldarius">Caldarius</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="CH3M-X">CH3M-X</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Chancellor">Chancellor</a>, by <a href="Juso">Juso</a>
 - <a href="Cheater">Cheater</a>, by <a href="silverxpenguin">silverxpenguin</a>
@@ -41,6 +43,7 @@
 - <a href="HandsomeSorcererPower">HandsomeSorcererPower</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Hellfire">Hellfire</a>, by <a href="Greem">Greem</a>
 - <a href="Hurricane Pass">Hurricane Pass</a>, by <a href="Rhysand">Rhysand</a>
+- <a href="ISICv2">ISICv2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Less Annoying Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Light of the Firehawk">Light of the Firehawk</a>, by <a href="Kazy">Kazy</a>
 - <a href="Lightning Bolt v1">Lightning Bolt v1</a>, by <a href="Blockier">Blockier</a>
@@ -79,10 +82,12 @@
 - <a href="SMG Dahl Discord Solver - Moxxi Edition v1.1.5">SMG Dahl Discord Solver - Moxxi Edition v1.1.5</a>, by <a href="Astor">Astor</a>
 - <a href="SMG Hyperion Splish Splash - Stendhal Edition v1.0.0">SMG Hyperion Splish Splash - Stendhal Edition v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Solar Ray Dispenser (Eco-Friendly Weapon)">Solar Ray Dispenser (Eco-Friendly Weapon)</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="SpiderKid v1">SpiderKid v1</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="Spring Court">Spring Court</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="TattlerSplatgun">TattlerSplatgun</a>, by <a href="Greem">Greem</a>
 - <a href="Tempest">Tempest</a>, by <a href="ItsCoolDood">ItsCoolDood</a>
 - <a href="The POISPOLSION!">The POISPOLSION!</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="The Reloader">The Reloader</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The Shrader">The Shrader</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The STORMSPOLSION!">The STORMSPOLSION!</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The SUNSPOLSION!">The SUNSPOLSION!</a>, by <a href="ozay3444">ozay3444</a>
@@ -92,6 +97,7 @@
 - <a href="Tsunami">Tsunami</a>, by <a href="vWolvenn">vWolvenn</a>
 - <a href="Tsunami - Pearlescent SMG">Tsunami - Pearlescent SMG</a>, by <a href="Kazy">Kazy</a>
 - <a href="Twin Annarki - Red Text Material   Barrel">Twin Annarki - Red Text Material / Barrel</a>, by <a href="Kazy">Kazy</a>
+- <a href="Witch">Witch</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="YellowJacket Buff-Skin">YellowJacket Buff-Skin</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Yellowjacket2.0">Yellowjacket2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Zelophehad!">Zelophehad!</a>, by <a href="ozay3444">ozay3444</a>

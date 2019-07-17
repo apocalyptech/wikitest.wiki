@@ -16,6 +16,7 @@
 - <a href="Bearcat">Bearcat</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="bekahmidas">bekahmidas</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="BigBoomBlaster">BigBoomBlaster</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="BlackDeath">BlackDeath</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Blockade">Blockade</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Blue Bomber Bearcat Reskin by SentySent">Blue Bomber Bearcat Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="BonusPackage">BonusPackage</a>, by <a href="PsychoPatate">PsychoPatate</a>

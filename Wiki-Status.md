@@ -4,7 +4,7 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 05:50 PM +0000 (UTC)**
+this site was: **July 17, 2019 06:00 PM +0000 (UTC)**
 
 # Errors
 
@@ -13,13 +13,6 @@ this site was: **July 17, 2019 05:50 PM +0000 (UTC)**
 - WARNING: Invalid category "gear-av" in `Borderlands 2 mods/Rhysand/cabinet.info`
 - ERROR: No categories found for CourtofDreams.txt in `Borderlands 2 mods/Rhysand/cabinet.info`
 - ERROR: Unknown line "Neutron Star Launcher" inside `Borderlands 2 mods/Tsunami/cabinet.info`
-- ERROR: Unknown line "The assault rifle that used to have someone's name on it.txt" inside `Borderlands 2 mods/Tsunami/cabinet.info`
-- ERROR: Unknown line "The Reloader" inside `Borderlands 2 mods/Tsunami/cabinet.info`
-- ERROR: Unknown line "Trumphiator Mortar MKIII" inside `Borderlands 2 mods/Tsunami/cabinet.info`
-- ERROR: Unknown line "Vladimir Putin" inside `Borderlands 2 mods/Tsunami/cabinet.info`
-- ERROR: Unknown line "Waifu's Raifu" inside `Borderlands 2 mods/Tsunami/cabinet.info`
-- ERROR: Unknown line "Widowmaker" inside `Borderlands 2 mods/Tsunami/cabinet.info`
-- ERROR: Unknown line "XxRobbieQuikscoprxX" inside `Borderlands 2 mods/Tsunami/cabinet.info`
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular with UVHM+)` has the same name as an already-created mod

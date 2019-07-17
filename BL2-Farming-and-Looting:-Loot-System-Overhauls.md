@@ -16,10 +16,13 @@
 - <a href="FarmFest">FarmFest</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="Gemstone Loot Pools by Orudeon">Gemstone Loot Pools by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Gemstones Gone Wild">Gemstones Gone Wild</a>, by <a href="Ethel">Ethel</a>
+- <a href="Item Lvl Fix">Item Lvl Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
 - <a href="More Legendary Drops (x3)">More Legendary Drops (x3)</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="No Level Requirement Gear">No Level Requirement Gear</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="no more fucking skin drops">no more fucking skin drops</a>, by <a href="Ethel">Ethel</a>
 - <a href="RevertFarmFest">RevertFarmFest</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="SeperatePearlsAndECHOS">SeperatePearlsAndECHOS</a>, by <a href="Darkdemon8910">Darkdemon8910</a>
+- <a href="Shield Parts Spawn Fix">Shield Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
 - <a href="Slayer COMs Compatibility">Slayer COMs Compatibility</a>, by <a href="EchoingZen">EchoingZen</a>
 - <a href="UVHM2ComsWorldDrop">UVHM2ComsWorldDrop</a>, by <a href="Darkdemon8910">Darkdemon8910</a>
+- <a href="Weapon Parts Spawn Fix">Weapon Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>

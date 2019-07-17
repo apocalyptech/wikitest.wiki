@@ -1,0 +1,40 @@
+# ThornV2
+
+**Author:** [[Ugyuu|Ugyuu]]
+
+**Last Updated:** May 31, 2019
+
+**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Ugyuu/Battleborn%20Gear/ThornV2.blcm">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Ugyuu/Battleborn%20Gear/ThornV2.blcm">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Ugyuu/Battleborn%20Gear/README.md)
+
+## Description (from inside mod)
+
+    Kreshek
+    Thorn's devastating Ekkuni longbow can be augmented to increase damage, range, and accuracy. Ready and hold an arrow to charge it.

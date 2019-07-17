@@ -30,6 +30,7 @@
 - <a href="OPSham">OPSham</a>, by <a href="Greem">Greem</a>
 - <a href="Pocket Money">Pocket Money</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Shield Behavior Overhaul V1.3a by Orudeon">Shield Behavior Overhaul V1.3a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Shield Parts Spawn Fix">Shield Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
 - <a href="Shield Stat Tweaks V1.1 by Orudeon">Shield Stat Tweaks V1.1 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="ShockFOTFH">ShockFOTFH</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="ShockThumper">ShockThumper</a>, by <a href="SirUmnei">SirUmnei</a>

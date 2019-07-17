@@ -12,6 +12,7 @@
 - <a href="Hyperion Shotgun Overhaul (Vladof Style) V1">Hyperion Shotgun Overhaul (Vladof Style) V1</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Jakobs Brand Tweaks V1.4 by Orudeon">Jakobs Brand Tweaks V1.4 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Jakobs Clockwork Rifles">Jakobs Clockwork Rifles</a>, by <a href="Coleby">Coleby</a>
+- <a href="Lemniscate">Lemniscate</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Lightly Mashing">Lightly Mashing</a>, by <a href="Kazy">Kazy</a>
 - <a href="Maliwan Barrels Are Special">Maliwan Barrels Are Special</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="Maliwan Brand Tweaks V1.2a by Orudeon">Maliwan Brand Tweaks V1.2a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>

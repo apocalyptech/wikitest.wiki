@@ -11,6 +11,7 @@
 - <a href="Ancient (Pitchfork Replacer)">Ancient (Pitchfork Replacer)</a>, by <a href="Freya">Freya</a>
 - <a href="Assassin_Railgun">Assassin_Railgun</a>, by <a href="smithxn">smithxn</a>
 - <a href="Atlas 20mm (Call of duty Advanced Warfare Weapon)">Atlas 20mm (Call of duty Advanced Warfare Weapon)</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="BeatrixV4">BeatrixV4</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="bessie">bessie</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Bessie">Bessie</a>, by <a href="Kazy">Kazy</a>
 - <a href="birdCF">birdCF</a>, by <a href="Dave">Dave</a>
@@ -31,16 +32,20 @@
 - <a href="Executioner">Executioner</a>, by <a href="Kazy">Kazy</a>
 - <a href="FalconFF">FalconFF</a>, by <a href="Dave">Dave</a>
 - <a href="FriendlyAoN">FriendlyAoN</a>, by <a href="Dave">Dave</a>
+- <a href="God of Mischief v3">God of Mischief v3</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="GyroJetCobra">GyroJetCobra</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="HexTheDeathLord">HexTheDeathLord</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="HighRisk-HighReward">HighRisk-HighReward</a>, by <a href="Greem">Greem</a>
 - <a href="Hunter">Hunter</a>, by <a href="Juso">Juso</a>
+- <a href="HyperCollider">HyperCollider</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Hyperion_Carnifex">Hyperion_Carnifex</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="LimitBreak">LimitBreak</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="LONGCLAW">LONGCLAW</a>, by <a href="TheOneArmedBandit">TheOneArmedBandit</a>
 - <a href="LyudaBuff">LyudaBuff</a>, by <a href="Greem">Greem</a>
 - <a href="lyudarename">lyudarename</a>, by <a href="Greem">Greem</a>
 - <a href="MaliwanGodSnipers">MaliwanGodSnipers</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Marksmen v2">Marksmen v2</a>, by <a href="VariantLoki">VariantLoki</a>
+- <a href="Marquis">Marquis</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Master">Master</a>, by <a href="Zma">Zma</a>
 - <a href="MLG NOSCOPR">MLG NOSCOPR</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Obsidiano">Obsidiano</a>, by <a href="koreakid02">koreakid02</a>
@@ -76,8 +81,12 @@
 - <a href="The lightning">The lightning</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The lightning (None crushing)">The lightning (None crushing)</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The Longshot">The Longshot</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="The Waifu&#x27;s Raifu">The Waifu's Raifu</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="The XxRobbieQuikscoprxX">The XxRobbieQuikscoprxX</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="TheDragonBreath">TheDragonBreath</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheTalco">TheTalco</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="ThornV2">ThornV2</a>, by <a href="Ugyuu">Ugyuu</a>
+- <a href="TobyV2">TobyV2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Trojan">Trojan</a>, by <a href="soze">soze</a>
 - <a href="Vacation">Vacation</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="VectisPrime">VectisPrime</a>, by <a href="CzRSpecV">CzRSpecV</a>
@@ -89,4 +98,5 @@
 - <a href="Volcano">Volcano</a>, by <a href="Greem">Greem</a>
 - <a href="Whale  Killer">Whale  Killer</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="WhiteFeather">WhiteFeather</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="Widowmaker">Widowmaker</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Zoom">Zoom</a>, by <a href="WarMocK">WarMocK</a>

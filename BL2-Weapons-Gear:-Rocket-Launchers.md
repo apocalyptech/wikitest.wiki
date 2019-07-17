@@ -16,6 +16,7 @@
 - <a href="ErrorCode">ErrorCode</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Gjallarhorn">Gjallarhorn</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Homing Missile Pod Zoomy">Homing Missile Pod Zoomy</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="IncredibleHulk v2">IncredibleHulk v2</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="KaBAM![Ahab Replacement]">KaBAM![Ahab Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="kaneda">kaneda</a>, by <a href="Dave">Dave</a>
 - <a href="Keraphobia">Keraphobia</a>, by <a href="Kazy">Kazy</a>
