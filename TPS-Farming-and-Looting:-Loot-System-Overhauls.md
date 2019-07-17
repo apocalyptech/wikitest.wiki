@@ -3,6 +3,7 @@
 [[← Go Back|Pre-Sequel]]
 
 
+- <a href="ItemDropRates">ItemDropRates</a>, by <a href="azakhi">azakhi</a>
 - <a href="Pandemonium">Pandemonium</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="TPS Better Loot Mod">TPS Better Loot Mod</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TPS Cold Dead Hands">TPS Cold Dead Hands</a>, by <a href="Apocalyptech">Apocalyptech</a>

@@ -77,6 +77,8 @@
 **Pre-Sequel Mods**
 - General Gameplay and Balance
   - [[Scaling Changes|TPS General Gameplay and Balance: Scaling Changes]]
+  - [[Quest Changes|TPS General Gameplay and Balance: Quest Changes]]
+  - [[Currencies|TPS General Gameplay and Balance: Currencies]]
 - Characters and Skills
   - [[Aurelia Changes|TPS Characters and Skills: Aurelia Changes]]
   - [[Jack Changes|TPS Characters and Skills: Jack Changes]]
@@ -98,7 +100,9 @@
 - Farming and Looting
   - [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
   - [[Chest and Container Changes|TPS Farming and Looting: Chest and Container Changes]]
+  - [[Vending Machines|TPS Farming and Looting: Vending Machines]]
   - [[Slot Machines|TPS Farming and Looting: Slot Machines]]
+  - [[Quest Rewards|TPS Farming and Looting: Quest Rewards]]
   - [[Other Loot Sources|TPS Farming and Looting: Other Loot Sources]]
 - Enemies
   - [[Enemy Spawns|TPS Enemies: Enemy Spawns]]
@@ -107,6 +111,8 @@
   - [[Vehicles|TPS Maps and Public Transport: Vehicles]]
   - [[Fast Travel|TPS Maps and Public Transport: Fast Travel]]
   - [[Map Alterations|TPS Maps and Public Transport: Map Alterations]]
+- Audio and Visual
+  - [[Weapon and Gear Visuals|TPS Audio and Visual: Weapon and Gear Visuals]]
 - Quality of Life
   - [[General QoL|TPS Quality of Life: General QoL]]
   - [[UI QoL Changes|TPS Quality of Life: UI QoL Changes]]

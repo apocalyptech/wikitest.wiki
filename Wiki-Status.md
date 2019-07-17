@@ -4,7 +4,7 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 07:10 PM +0000 (UTC)**
+this site was: **July 17, 2019 07:20 PM +0000 (UTC)**
 
 # Errors
 
@@ -102,3 +102,4 @@ this site was: **July 17, 2019 07:10 PM +0000 (UTC)**
 - ERROR: `Pre Sequel Mods/apple1417/GrenadeStatusChanceDisplayer.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/apple1417/HigherLevelScalingRemover.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/apple1417/ItemLevelUncapper.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Astor/Quality of Life/Shorter Fast Travel Waiting Time/Shorter Fast Travel Waiting Time v1.0.0.blcm` has the same name as an already-created mod
