@@ -7,7 +7,9 @@
 - <a href="Acid_Rainv2">Acid_Rainv2</a>, by <a href="smithxn">smithxn</a>
 - <a href="AtomicMortar">AtomicMortar</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="BadassasaurusRex">BadassasaurusRex</a>, by <a href="Greem">Greem</a>
+- <a href="Berrigan">Berrigan</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL10">BL10</a>, by <a href="Malafolf Mom">Malafolf Mom</a>
+- <a href="Burst-Fire Rockets">Burst-Fire Rockets</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="chopperhopper">chopperhopper</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Commando2">Commando2</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Conflagration">Conflagration</a>, by <a href="Dashiku">Dashiku</a>
@@ -19,6 +21,7 @@
 - <a href="IncredibleHulk v2">IncredibleHulk v2</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="KaBAM![Ahab Replacement]">KaBAM![Ahab Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="kaneda">kaneda</a>, by <a href="Dave">Dave</a>
+- <a href="Kaneda&#x27;s Laser">Kaneda's Laser</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Keraphobia">Keraphobia</a>, by <a href="Kazy">Kazy</a>
 - <a href="Koffee">Koffee</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="KrustyKraw">KrustyKraw</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
@@ -30,6 +33,7 @@
 - <a href="Nidhogg">Nidhogg</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="NUK3R">NUK3R</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
 - <a href="Nuka-Nuke">Nuka-Nuke</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="Quaker">Quaker</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="RedoneVladofRL">RedoneVladofRL</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="RoasterJumper">RoasterJumper</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Rocket Barrel &quot;Rework&quot;">Rocket Barrel "Rework"</a>, by <a href="Kazy">Kazy</a>

@@ -1,0 +1,38 @@
+# Moonface
+
+**Author:** [[Aaron0000|Aaron0000]]
+
+**Last Updated:** July 10, 2018
+
+**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Shotguns/Moonface.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Shotguns/Moonface.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    By Aaron0000
+    Turns the Tidal Wave into the Moonface from Pre-Sequel. Also turns the Striker into the Flayer, since otherwise the Community Patch's Flayer would be replaced with the Moonface.
+    Features;
+    Projectiles fire in a smiley face pattern, with low velocity and a lazy sine oscillation trajectory through the air.
+    Pellets deal non-elemental damage, with 50% explosive splash on impact.
+    General stat buffs from the Pre-Sequel version.

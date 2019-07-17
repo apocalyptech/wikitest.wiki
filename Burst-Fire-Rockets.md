@@ -1,0 +1,36 @@
+# Burst-Fire Rockets
+
+**Author:** [[Aaron0000|Aaron0000]]
+
+**Last Updated:** July 10, 2018
+
+**In Categories:** [[General|BL2 Weapons Gear: General]], [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/BurstFireRockets.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/BurstFireRockets.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    By Aaron0000
+    Replaces the accuracy accessory of Rocket Launchers. Changes it to give rocket launchers a 3-round burst fire at the cost of reduced damage and accuracy.
+    Comes with custom prefixes: Maliwan = Resurging, Tediore = Repeating, Torgue = Triple Entendre, Bandit = bang bang, Vladof = Troynoy.
+    Atlas Reborn also has an optional prefix located at the bottom. Activate this file after Atlas Reborn to enable the prefix properly.

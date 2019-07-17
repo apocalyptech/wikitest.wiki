@@ -5,6 +5,7 @@
 
 - <a href="A good mod">A good mod</a>, by <a href="expletivedeleted">expletivedeleted</a>
 - <a href="ARPG Style Loot Beams">ARPG Style Loot Beams</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="BL1-Style Rarity">BL1-Style Rarity</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Customizable Player Audio Muter">Customizable Player Audio Muter</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="ICanSeeAgain">ICanSeeAgain</a>, by <a href="TheRealElysium">TheRealElysium</a>
 - <a href="Inertia Weapon Sway">Inertia/Weapon Sway</a>, by <a href="Juso">Juso</a>

@@ -1,0 +1,42 @@
+# Mam
+
+**Author:** [[Aaron0000|Aaron0000]]
+
+**Last Updated:** June 10, 2019
+
+**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Shotguns/Mam.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Shotguns/Mam.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    By Aaron0000
+    Turns the Jolly Roger into a "Moxxi" Bandit Shotgun.
+    Features;
+    Increased accuracy.
+    Increased projectile count.
+    Increased pagazine size.
+    2% life steal.
+    +50% Critical hit damage.
+    Unique spread pattern.
+    Only spawns in elements (but should not delete non-elemental versions).

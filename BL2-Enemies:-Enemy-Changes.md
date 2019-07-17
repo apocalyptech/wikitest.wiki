@@ -19,6 +19,7 @@
 - <a href="Hotfixes">Hotfixes</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Kill3R J3NKN5 MK">Kill3R J3NKN5 MK</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="L00T L0AD3R">L00T L0AD3R</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="NoMoreEnemyBulletReflection">NoMoreEnemyBulletReflection</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="removes badassasaurus rexs bullet reflection">removes badassasaurus rexs bullet reflection</a>, by <a href="Ethel">Ethel</a>
 - <a href="Saturn Crit spots">Saturn Crit spots</a>, by <a href="Ethel">Ethel</a>
 - <a href="Skeletons Suck Less">Skeletons Suck Less</a>, by <a href="Orudeon">Orudeon</a>

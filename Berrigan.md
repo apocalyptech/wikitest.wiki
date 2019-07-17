@@ -1,0 +1,41 @@
+# Berrigan
+
+**Author:** [[Aaron0000|Aaron0000]]
+
+**Last Updated:** July 10, 2018
+
+**In Categories:** [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Rocket%20Launchers/Berriganv2.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Rocket%20Launchers/Berriganv2.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    By Aaron0000
+    Features;
+    Turns the Mongol into the Berrigan from Pre-Sequel, with some balance changes.
+    Changes;
+    Increased damage to be slightly less than the Badaboom.
+    Increased fire rate (compensated by burst fire-delay, before you freak out by the weapon card.)
+    Consumes two ammo for every three shots.
+    NOTE;
+    If you want to use this weapon instead of the "Hydra" in Atlas Reborn, activate this file after Atlas Reborn.

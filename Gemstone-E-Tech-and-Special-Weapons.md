@@ -1,0 +1,37 @@
+# Gemstone E-Tech and Special Weapons
+
+**Author:** [[Aaron0000|Aaron0000]]
+
+**Last Updated:** July 10, 2019
+
+**In Categories:** [[General|BL2 Weapons Gear: General]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/GemstoneEtechsAndSpecialWeapons.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/GemstoneEtechsAndSpecialWeapons.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    By Aaron0000
+    Enables Gemstone variants of E-Techs to spawn, as well as Gemstone versions of Unique/Legendary/Seraph items (at increasingly lower rates) that appear in the base game or Tiny Tina DLC (no other DLC, for legal reasons and such).
+    Options to toggle what and what does not spawn are available, such as preventing E-Techs but allowing Special weapons, or preventing special weapons that are normally elementally locked like the Thunderball Fists from spawning as Gemstones (on by Default). You can further toggle each of those by manufacturer/gem (Quartz, Emerald, etc.)
+    There is an added Seraph Gemstone rarity that occupies the same rarity that a few other items in the game use, namely a few non-mission-item ECHOs, Geary's Gear, and the fish in the Valentine DLC. The ECHOs and Gear will end up having the Seraph Gemstone rarity if you have the rarity on, unable to find a workaround. You can toggle it off in Rarity Levels Colors.
+    If you run a mod that alters rarities, you may want to disable the changes to rarity level colors and the rarity of gemstone guns if you see results that don't seem right. Disable them in the Unofficial Community Patch as well, if you need to.

@@ -21,23 +21,32 @@
 - <a href="Bluebird">Bluebird</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Bone Shredder - Very Rare Tediore SMG">Bone Shredder - Very Rare Tediore SMG</a>, by <a href="Kazy">Kazy</a>
 - <a href="Bone Shredder Buff">Bone Shredder Buff</a>, by <a href="Edvartsen">Edvartsen</a>
+- <a href="BrightSpadroon">BrightSpadroon</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BUG ZAPPER">BUG ZAPPER</a>, by <a href="Dr Dapper">Dr Dapper</a>
 - <a href="Caldarius">Caldarius</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="CH3M-X">CH3M-X</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Chancellor">Chancellor</a>, by <a href="Juso">Juso</a>
+- <a href="Cheat Code">Cheat Code</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Cheater">Cheater</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Chroma">Chroma</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Dark Phoenix (Sandhawk)">Dark Phoenix (Sandhawk)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Demon">Demon</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Destroyer">Destroyer</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Double Anarchy">Double Anarchy</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Dull Squadspoon">Dull Squadspoon</a>, by <a href="Ethel">Ethel</a>
 - <a href="Echelon">Echelon</a>, by <a href="Kazy">Kazy</a>
 - <a href="ElectroGun">ElectroGun</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="Electrum">Electrum</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Elemental Heartbreakers">Elemental Heartbreakers</a>, by <a href="BatManisgood">BatManisgood</a>
 - <a href="ElementalLascaux">ElementalLascaux</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Elysium">Elysium</a>, by <a href="CMD_Obvious">CMD_Obvious</a>
+- <a href="Entendre">Entendre</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="evilbane">evilbane</a>, by <a href="saverius">saverius</a>
+- <a href="Fast Talker">Fast Talker</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Fireballer MKII">Fireballer MKII</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="FlameThrower">FlameThrower</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Florentine 2.0">Florentine 2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Frostfire">Frostfire</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hades">Hades</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="HandsomeSorcererFirePower">HandsomeSorcererFirePower</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="HandsomeSorcererPower">HandsomeSorcererPower</a>, by <a href="ozay3444">ozay3444</a>
@@ -49,6 +58,7 @@
 - <a href="Lightning Bolt v1">Lightning Bolt v1</a>, by <a href="Blockier">Blockier</a>
 - <a href="Maelstrom">Maelstrom</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Maya&#x27;sBFF">Maya'sBFF</a>, by <a href="Greem">Greem</a>
+- <a href="Melt">Melt</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Moonsight">Moonsight</a>, by <a href="soze">soze</a>
 - <a href="Moxxie&#x27;s Crit">Moxxie's Crit</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Moxxstrasza">Moxxstrasza</a>, by <a href="SmotPokin42000">SmotPokin42000</a>
@@ -92,6 +102,7 @@
 - <a href="The STORMSPOLSION!">The STORMSPOLSION!</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The SUNSPOLSION!">The SUNSPOLSION!</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheFairyBluster">TheFairyBluster</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Thunderfire">Thunderfire</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="TinglingSensation">TinglingSensation</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Transfusion">Transfusion</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Tsunami">Tsunami</a>, by <a href="vWolvenn">vWolvenn</a>

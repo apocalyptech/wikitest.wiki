@@ -5,6 +5,7 @@
 
 - <a href="aasFT">aasFT</a>, by <a href="soze">soze</a>
 - <a href="BL1V1">BL1V1</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="BL2 Hybrids">BL2 Hybrids</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL2VaultHunterGunPack">BL2VaultHunterGunPack</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Commander Lilith DLC Gear Tweaks">Commander Lilith DLC Gear Tweaks</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Dashiku&#x27;s Arsenal">Dashiku's Arsenal</a>, by <a href="Dashiku">Dashiku</a>

@@ -11,6 +11,7 @@
 - <a href="BBBBAutoPickUp">BBBBAutoPickUp</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="Better Bee">Better Bee</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Better Boom Blaster">Better Boom Blaster</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="BetterBlackHoleAndImpaler">BetterBlackHoleAndImpaler</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Boss Rush">Boss Rush</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="CandyBag">CandyBag</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Continuous amp drain">Continuous amp drain</a>, by <a href="LightChaosman">LightChaosman</a>
@@ -24,12 +25,15 @@
 - <a href="Ghostrider">Ghostrider</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Gundropper">Gundropper</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Gundropper">Gundropper</a>, by <a href="MagicGonads">MagicGonads</a>
+- <a href="Jakobs Order">Jakobs Order</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="JavaPowerhouse">JavaPowerhouse</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="ModPack">ModPack</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Moxxi Shield">Moxxi Shield</a>, by <a href="Robeth">Robeth</a>
 - <a href="OPSham">OPSham</a>, by <a href="Greem">Greem</a>
+- <a href="Osmosis">Osmosis</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Pocket Money">Pocket Money</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Shield Behavior Overhaul V1.3a by Orudeon">Shield Behavior Overhaul V1.3a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Shield of Ages">Shield of Ages</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Shield Parts Spawn Fix">Shield Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
 - <a href="Shield Stat Tweaks V1.1 by Orudeon">Shield Stat Tweaks V1.1 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="ShockFOTFH">ShockFOTFH</a>, by <a href="SirUmnei">SirUmnei</a>

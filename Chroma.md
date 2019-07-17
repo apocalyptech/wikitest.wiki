@@ -1,0 +1,41 @@
+# Chroma
+
+**Author:** [[Aaron0000|Aaron0000]]
+
+**Last Updated:** June 10, 2019
+
+**In Categories:** [[SMGs|BL2 Weapons Gear: SMGs]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/Chroma.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/Chroma.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    By Aaron0000
+    Turns the Sand Hawk into an all-elemental SMG.
+    Features;
+    Fires five spinning, oscillating projectiles (one for each element).
+    Always spawns in non-elemental (won't delete elemental versions, but you're better off without the elemental damage penalty).
+    Non-existent recoil. Consumes 3 ammo per shot.
+    Note;
+    This weapon obviously changes the Sand Hawk's firing mode, but it also changes all four child projectiles as well. So be wary of mods that rely on the Sand hawk's firing mode while using this mod.
+    There is an option to change the rarity of the Chroma to the Rainbow rarity added with the HD update. It's disabled by default.

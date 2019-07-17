@@ -31,6 +31,7 @@
 - <a href="Darlin&#x27;">Darlin'</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Darwin">Darwin</a>, by <a href="Coleby">Coleby</a>
 - <a href="DecimatorV4">DecimatorV4</a>, by <a href="Greem">Greem</a>
+- <a href="Defense-Boosting Assault Rifle Accessory">Defense-Boosting Assault Rifle Accessory</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Destroifier">Destroifier</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 - <a href="Disclaimer">Disclaimer</a>, by <a href="Greem">Greem</a>
 - <a href="Doctor">Doctor</a>, by <a href="Zma">Zma</a>

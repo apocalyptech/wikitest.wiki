@@ -12,6 +12,7 @@
 - <a href="Assassin_Railgun">Assassin_Railgun</a>, by <a href="smithxn">smithxn</a>
 - <a href="Atlas 20mm (Call of duty Advanced Warfare Weapon)">Atlas 20mm (Call of duty Advanced Warfare Weapon)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="BeatrixV4">BeatrixV4</a>, by <a href="Ugyuu">Ugyuu</a>
+- <a href="Bedrum">Bedrum</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="bessie">bessie</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Bessie">Bessie</a>, by <a href="Kazy">Kazy</a>
 - <a href="birdCF">birdCF</a>, by <a href="Dave">Dave</a>
@@ -41,6 +42,8 @@
 - <a href="Hyperion_Carnifex">Hyperion_Carnifex</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="LimitBreak">LimitBreak</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="LONGCLAW">LONGCLAW</a>, by <a href="TheOneArmedBandit">TheOneArmedBandit</a>
+- <a href="Longest Yard">Longest Yard</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Longnail">Longnail</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="LyudaBuff">LyudaBuff</a>, by <a href="Greem">Greem</a>
 - <a href="lyudarename">lyudarename</a>, by <a href="Greem">Greem</a>
 - <a href="MaliwanGodSnipers">MaliwanGodSnipers</a>, by <a href="Dashiku">Dashiku</a>
@@ -49,6 +52,7 @@
 - <a href="Master">Master</a>, by <a href="Zma">Zma</a>
 - <a href="MLG NOSCOPR">MLG NOSCOPR</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Obsidiano">Obsidiano</a>, by <a href="koreakid02">koreakid02</a>
+- <a href="Omni-Cannon">Omni-Cannon</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>
 - <a href="Orion">Orion</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="Orion">Orion</a>, by <a href="Kazy">Kazy</a>
@@ -57,12 +61,14 @@
 - <a href="Perforator">Perforator</a>, by <a href="Dalekin31">Dalekin31</a>
 - <a href="PGM_Ultima_Ratio_Hecate_II">PGM_Ultima_Ratio_Hecate_II</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Pimpernel Customization Mod 2.1">Pimpernel Customization Mod 2.1</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="Plunkett">Plunkett</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Pompeius">Pompeius</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Post Scriptum">Post Scriptum</a>, by <a href="soze">soze</a>
 - <a href="PrismDancer">PrismDancer</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Railgun">Railgun</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Railgunfix">Railgunfix</a>, by <a href="IK4MS">IK4MS</a>
 - <a href="Ranger">Ranger</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Regen Snipers">Regen Snipers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Rekr">Rekr</a>, by <a href="Mintbloke">Mintbloke</a>
 - <a href="Revelation">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="REVELATION">REVELATION</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
@@ -87,6 +93,7 @@
 - <a href="TheTalco">TheTalco</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="ThornV2">ThornV2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="TobyV2">TobyV2</a>, by <a href="Ugyuu">Ugyuu</a>
+- <a href="Toothprick">Toothprick</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Trojan">Trojan</a>, by <a href="soze">soze</a>
 - <a href="Vacation">Vacation</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="VectisPrime">VectisPrime</a>, by <a href="CzRSpecV">CzRSpecV</a>

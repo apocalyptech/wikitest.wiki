@@ -1,0 +1,35 @@
+# Health-Leech Moxxi's Endowment
+
+**Author:** [[Aaron0000|Aaron0000]]
+
+**Last Updated:** July 10, 2018
+
+**In Categories:** [[Relics|BL2 Weapons Gear: Relics]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Relics/HealthyEndowment.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Relics/HealthyEndowment.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    By Aaron0000
+    Features;
+    Changes Moxxi's Endowment so that it now grants health leech and a small amount of passive health regen when equipped. Health Leech goes from .125% at level 1 to 1% at 80. Health regen goes from .1% at level 1 to .5% at level 80.

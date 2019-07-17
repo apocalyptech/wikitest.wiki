@@ -7,28 +7,47 @@
 - <a href="(WIP) Unique Parts">(WIP) Unique Parts</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Ammo Friendl-E-Techs">Ammo Friendl-E-Techs</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Ammo Regen Accessories">Ammo Regen Accessories</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Assault Shotguns">Assault Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Bayonet Enhancements V1.6 by Orudeon">Bayonet Enhancements V1.6 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Better Sights and Stocks">Better Sights and Stocks</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="BL2 Hybrids">BL2 Hybrids</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Burst-Fire Rockets">Burst-Fire Rockets</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Defense-Boosting Assault Rifle Accessory">Defense-Boosting Assault Rifle Accessory</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Double Anarchy">Double Anarchy</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="E-tech AR Buff">E-tech AR Buff</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Equal Sniper Zoom">Equal Sniper Zoom</a>, by <a href="TheTundraTerror">TheTundraTerror</a>
 - <a href="Fight_for_Sanctuary_Weapons">Fight_for_Sanctuary_Weapons</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="FiringPatternFix">FiringPatternFix</a>, by <a href="Nytimz">Nytimz</a>
 - <a href="Gear Overhaul 1.36">Gear Overhaul 1.36</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Gemstone E-Tech and Special Weapons">Gemstone E-Tech and Special Weapons</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="GunUnlocker">GunUnlocker</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Harold-Devastator and Lyuda-Patriot Swapper">Harold-Devastator and Lyuda-Patriot Swapper</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Heavy Shotguns">Heavy Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Lawed&amp;OrderedUp">Lawed&OrderedUp</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Mashers">Mashers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="MissingSights">MissingSights</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="More Ammo">More Ammo</a>, by <a href="Coleby">Coleby</a>
 - <a href="No More Moxxi Lifesteal v1.0">No More Moxxi Lifesteal v1.0</a>, by <a href="Akathris">Akathris</a>
 - <a href="Non-Elemental Buff">Non-Elemental Buff</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="PartsFix">PartsFix</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="patch">patch</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Pistol Double Accessory Tweaks">Pistol Double Accessory Tweaks</a>, by <a href="SentySent">SentySent</a>
+- <a href="Plasma Pistols">Plasma Pistols</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Prefix Rework V2.1a by AngrierPat">Prefix Rework V2.1a by AngrierPat</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Prefix Rework V2.1a by AngrierPat">Prefix Rework V2.1a by AngrierPat</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="RarityChanges">RarityChanges</a>, by <a href="Greem">Greem</a>
+- <a href="Regen Snipers">Regen Snipers</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Revolvers">Revolvers</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Revolvers (Jakobs Barrel Version)">Revolvers (Jakobs Barrel Version)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Rocket Barrel &quot;Rework&quot;">Rocket Barrel "Rework"</a>, by <a href="Kazy">Kazy</a>
 - <a href="Scopeless Snipers">Scopeless Snipers</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="SeraphimEdit">SeraphimEdit</a>, by <a href="Greem">Greem</a>
 - <a href="Shield Parts Spawn Fix">Shield Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
 - <a href="Slag on Maliwan Only V1.0 by Zububu">Slag on Maliwan Only V1.0 by Zububu</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Slug Shotguns">Slug Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Speed-Boosting Shotgun Accessory">Speed-Boosting Shotgun Accessory</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Speedy Bayonets">Speedy Bayonets</a>, by <a href="SentySent">SentySent</a>
+- <a href="Splitters">Splitters</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Vertical Grip Fix">Vertical Grip Fix</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Weapon Parts Spawn Fix">Weapon Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
 - <a href="Zoomed Out Sights">Zoomed Out Sights</a>, by <a href="TheDerpOfGames">TheDerpOfGames</a>

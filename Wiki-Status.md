@@ -4,17 +4,11 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 06:40 PM +0000 (UTC)**
+this site was: **July 17, 2019 06:50 PM +0000 (UTC)**
 
 # Errors
 
 
-- ERROR: Unknown line "CustomizableBoostedCharacters.txt" inside `Borderlands 2 mods/Aaron0000/Miscellaneous/cabinet.info`
-- ERROR: Unknown line "FiringMode-Free-er-Upper.txt" inside `Borderlands 2 mods/Aaron0000/Miscellaneous/cabinet.info`
-- ERROR: Unknown line "NoGravityRagdolls.txt" inside `Borderlands 2 mods/Aaron0000/Miscellaneous/cabinet.info`
-- ERROR: Unknown line "NoMoreEnemyBulletReflection.txt" inside `Borderlands 2 mods/Aaron0000/Miscellaneous/cabinet.info`
-- ERROR: Unknown line "RejectedUCPBuffs.txt" inside `Borderlands 2 mods/Aaron0000/Miscellaneous/cabinet.info`
-- ERROR: Unknown line "SmallerLighterFasterNoMagazinePenalty.txt" inside `Borderlands 2 mods/Aaron0000/Miscellaneous/cabinet.info`
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular with UVHM+)` has the same name as an already-created mod
@@ -53,3 +47,8 @@ this site was: **July 17, 2019 06:40 PM +0000 (UTC)**
 - ERROR: `Borderlands 2 mods/Natsu235/Skins/Weapons/Storm.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Tsunami/Defender.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Aaron0000/Assault Rifles/Revolution.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/Aaron0000/Miscellaneous/RejectedUCPBuffs.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/Aaron0000/Pistols/Anaconda.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/Aaron0000/Pistols/DefilerV3.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/Aaron0000/Pistols/NemesisV3.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/Aaron0000/Pistols/T4sRv2.txt` has the same name as an already-created mod

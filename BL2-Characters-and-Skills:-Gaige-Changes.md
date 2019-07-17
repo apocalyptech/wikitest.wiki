@@ -24,6 +24,7 @@
 - <a href="Shock Storm Change">Shock Storm Change</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Slag Make it Sparkle">Slag Make it Sparkle</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Smaller Lighter Faster Buff">Smaller Lighter Faster Buff</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Smaller, Lighter, Faster No Magazine Penalty">Smaller, Lighter, Faster No Magazine Penalty</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="ToggleGaige">ToggleGaige</a>, by <a href="soze">soze</a>
 - <a href="TPS Gaige">TPS Gaige</a>, by <a href="Kazy">Kazy</a>
 - <a href="Unstoppable Force Deathtrap Movement Speed Bonus">Unstoppable Force Deathtrap Movement Speed Bonus</a>, by <a href="SentySent">SentySent</a>

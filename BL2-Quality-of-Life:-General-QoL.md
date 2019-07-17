@@ -15,6 +15,7 @@
 - <a href="Compact Sanctuary">Compact Sanctuary</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Configurable Catch-A-Ride">Configurable Catch-A-Ride</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Configurable Vehicles">Configurable Vehicles</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Customizable Boosted Characters">Customizable Boosted Characters</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Customizable Player Audio Muter">Customizable Player Audio Muter</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="DexiEridiumFix">DexiEridiumFix</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Dialog Remover">Dialog Remover</a>, by <a href="FromDarkHell">FromDarkHell</a>
@@ -46,6 +47,7 @@
 - <a href="No Respec Cost">No Respec Cost</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="No Self Damage">No Self Damage</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="NoDamageNumbers">NoDamageNumbers</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="NoMoreEnemyBulletReflection">NoMoreEnemyBulletReflection</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Not as Bane-ful">Not as Bane-ful</a>, by <a href="Kazy">Kazy</a>
 - <a href="Quicker Shop Resets">Quicker Shop Resets</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Reborn - Gunless Unique Drop Sound Notifier">Reborn - Gunless Unique Drop Sound Notifier</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
