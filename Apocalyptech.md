@@ -25,6 +25,7 @@
 - [[More Loot Midget Containers|More Loot Midget Containers]]
 - [[More Muscles|More Muscles]]
 - [[No Crushers in Lair of Infinite Agony|No Crushers in Lair of Infinite Agony]]
+- [[Sorted Fast Travel|Sorted Fast Travel]]
 - [[Speedier Sandskiffs|Speedier Sandskiffs]]
 - [[Stalkers Use Shields|Stalkers Use Shields]]
 

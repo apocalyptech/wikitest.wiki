@@ -14,6 +14,8 @@
 - <a href="Gunzerker - offhand amp fix">Gunzerker - offhand amp fix</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Love_Thumper_&amp;_Deadly_Bloom_Skins">Love_Thumper_&_Deadly_Bloom_Skins</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="no more permaslag">no more permaslag</a>, by <a href="Ethel">Ethel</a>
+- <a href="patch">patch</a>, by <a href="55tumbl">55tumbl</a>
+- <a href="patch">patch</a>, by <a href="55tumbl">55tumbl</a>
 - <a href="Pete Loot Pool Fixer">Pete Loot Pool Fixer</a>, by <a href="Freya">Freya</a>
 - <a href="Physx Fix - Execute only in main menu">Physx Fix - Execute only in main menu</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Salvador_Lay_Waste_Skill_[EN]">Salvador_Lay_Waste_Skill_[EN]</a>, by <a href="Natsu235">Natsu235</a>

@@ -12,6 +12,7 @@
 - <a href="Hotfixes">Hotfixes</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="LegVendor">LegVendor</a>, by <a href="EmpireScum">EmpireScum</a>
 - <a href="MakeRefillVendorsGreatAgainCOMBOBREAKER">MakeRefillVendorsGreatAgainCOMBOBREAKER</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="MakeVendorsGreatAgain2017">MakeVendorsGreatAgain2017</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="Manufacturer Sorted Vending Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="OPWeaponVendors">OPWeaponVendors</a>, by <a href="Greem">Greem</a>
 - <a href="Quicker Shop Resets">Quicker Shop Resets</a>, by <a href="AngrierPat">AngrierPat</a>

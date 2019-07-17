@@ -15,6 +15,7 @@
 - <a href="Mike&#x27;s Weapon Mod">Mike's Weapon Mod</a>, by <a href="soze">soze</a>
 - <a href="Realistic weaponry(Weapon Series)">Realistic weaponry(Weapon Series)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="RiseOfTheSeraphs">RiseOfTheSeraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="SheePack">SheePack</a>, by <a href="Kazy">Kazy</a>
 - <a href="TPSGunsV2">TPSGunsV2</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="UtilityPack">UtilityPack</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
 - <a href="VoidPhoenix">VoidPhoenix</a>, by <a href="VoidRose">VoidRose</a>

@@ -55,6 +55,7 @@
 - <a href="ShockinglyClear">ShockinglyClear</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Shorter Fast Travel Waiting Time v1.0.0">Shorter Fast Travel Waiting Time v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="slipless_crit">slipless_crit</a>, by <a href="Kazy">Kazy</a>
+- <a href="Sorted Fast Travel">Sorted Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Swordsplosion Fix">Swordsplosion Fix</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Throw Grenades in FFYL">Throw Grenades in FFYL</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Viewmodel">Viewmodel</a>, by <a href="Juso">Juso</a>

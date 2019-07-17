@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- <a href="Aid Station">Aid Station</a>, by <a href="Kazy">Kazy</a>
 - <a href="all shield parts">all shield parts</a>, by <a href="Ethel">Ethel</a>
 - <a href="AmpRoid">AmpRoid</a>, by <a href="Robeth">Robeth</a>
 - <a href="Antagonist_Slag_Icon">Antagonist_Slag_Icon</a>, by <a href="Natsu235">Natsu235</a>
@@ -37,6 +38,9 @@
 - <a href="Slag flame of the firehawk">Slag flame of the firehawk</a>, by <a href="Shadowevil">Shadowevil</a>
 - <a href="Sponge">Sponge</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Steel Meridian">Steel Meridian</a>, by <a href="Kazy">Kazy</a>
+- <a href="Steel Meridian - Gear-Dependant Shield">Steel Meridian - Gear-Dependant Shield</a>, by <a href="Kazy">Kazy</a>
 - <a href="Super Moves™">Super Moves™</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="The Cocky Hare">The Cocky Hare</a>, by <a href="Kazy">Kazy</a>
+- <a href="White Wedding - Legendary Absorb Shield">White Wedding - Legendary Absorb Shield</a>, by <a href="Kazy">Kazy</a>
 - <a href="WTF 2 Supplydrop">WTF 2 Supplydrop</a>, by <a href="Ethel">Ethel</a>
 - <a href="Zero Capacity Manly Man Shield">Zero Capacity Manly Man Shield</a>, by <a href="Coleby">Coleby</a>

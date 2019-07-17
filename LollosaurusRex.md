@@ -9,6 +9,7 @@
 
 - [[Ammo Mod 1.1 BL2|Ammo Mod 1.1 BL2]]
 - [[Chain Reaction Mod 1.0|Chain Reaction Mod 1.0]]
+- [[Cleric Class Mod Buff 1.0|Cleric Class Mod Buff 1.0]]
 - [[Hot Mama Barrel Customization Mod 1.1|Hot Mama Barrel Customization Mod 1.1]]
 - [[Make Don't Copy That Floppy Repeatable|Make Don't Copy That Floppy Repeatable]]
 - [[Pimpernel Customization Mod 2.1|Pimpernel Customization Mod 2.1]]

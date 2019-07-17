@@ -15,6 +15,7 @@
 - [[Legendary_Anarchist|Legendary_Anarchist]]
 - [[LootMidgetFastFarm|LootMidgetFastFarm]]
 - [[MakeRefillVendorsGreatAgainCOMBOBREAKER|MakeRefillVendorsGreatAgainCOMBOBREAKER]]
+- [[MakeVendorsGreatAgain2017|MakeVendorsGreatAgain2017]]
 - [[Orion|Orion]]
 - [[PurpleComBuff|PurpleComBuff]]
 - [[RefillVendors|RefillVendors]]

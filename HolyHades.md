@@ -15,6 +15,7 @@
 - [[Fastball Launcher|Fastball Launcher]]
 - [[Interfacer Skin|Interfacer Skin]]
 - [[Legendary Cat Overhaul|Legendary Cat Overhaul]]
+- [[No Critical Ascenti0n Decay|No Critical Ascenti0n Decay]]
 - [[RARITYCHANGES|RARITYCHANGES]]
 - [[Transfusion|Transfusion]]
 

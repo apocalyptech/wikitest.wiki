@@ -12,6 +12,7 @@
 - <a href="Holy Fire">Holy Fire</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="I Never Square (Swear)">I Never Square (Swear)</a>, by <a href="Facade">Facade</a>
 - <a href="S&amp;S AllegianceCOMs Fix">S&S AllegianceCOMs Fix</a>, by <a href="Elfy">Elfy</a>
+- <a href="Sorted Fast Travel">Sorted Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Text Fixes">Text Fixes</a>, by <a href="apple1417">apple1417</a>
 - <a href="The Most Accurate Mod In Existence">The Most Accurate Mod In Existence</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="The Red Text Inconsistency Patch">The Red Text Inconsistency Patch</a>, by <a href="Kazy">Kazy</a>

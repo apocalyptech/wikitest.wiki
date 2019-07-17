@@ -15,6 +15,7 @@
 - <a href="[COM]Zer0LegendarySaboteur">[COM]Zer0LegendarySaboteur</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="[COM]Zer0LegendaryVirus">[COM]Zer0LegendaryVirus</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="AxtonSaboteur">AxtonSaboteur</a>, by <a href="Zma">Zma</a>
+- <a href="Cleric Class Mod Buff 1.0">Cleric Class Mod Buff 1.0</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="COMOverhaulPack">COMOverhaulPack</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Krieg Legendary Torch Com">Krieg Legendary Torch Com</a>, by <a href="Forkinator">Forkinator</a>
 - <a href="Legendary Banshee (Uses Kazy&#x27;s skin replacer!)">Legendary Banshee (Uses Kazy's skin replacer!)</a>, by <a href="Dr Dapper">Dr Dapper</a>
