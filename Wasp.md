@@ -1,8 +1,8 @@
 # Wasp
 
-**Author:** [[Juso|Juso]]
+**Author:** [[Zatara|Zatara]]
 
-**Last Updated:** July 25, 2018
+**Last Updated:** October 11, 2017
 
 **In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Juso/Weapon%20Replacements/Gub-Wasp.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Zatara/Wasp">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Juso/Weapon%20Replacements/Gub-Wasp.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Zatara/Wasp">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -30,5 +30,7 @@
 
 ## Description (from inside mod)
 
-    We already have a bee, a hive and a hornet so.....
-    Replaces the Gub
+    made by Zatara
+    Credits to aaron and IK4MS they helped me alot.
+    Description: Retextures the Hornet pistol and changed name into Wasp.
+    Features: Boosted damage a bit, made it pearlescent, cool retexture

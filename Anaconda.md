@@ -1,8 +1,8 @@
 # Anaconda
 
-**Author:** [[Kazy|Kazy]]
+**Author:** [[Aaron0000|Aaron0000]]
 
-**Last Updated:** June 25, 2019
+**Last Updated:** July 05, 2019
 
 **In Categories:** [[Pistols|BL2 Weapons Gear: Pistols]]
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Mods/Gear/Weapons/Ports/BL1/Anaconda2.0.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Pistols/Anaconda.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Kazy/Mods/Gear/Weapons/Ports/BL1/Anaconda2.0.txt">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Pistols/Anaconda.txt">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -30,10 +30,12 @@
 
 ## Description (from inside mod)
 
-    by Kazy
-    Recreates the Dahl Revolver the Anaconda from Borderlands.
-    Slow Fire Rate
-    High Damage
-    Good Accuracy
-    Increased ammo cost
-    Sanity Check is mean and doesn't like other Grips. Please exec this file prior to loading a character with an Anaconda.
+    By Aaron0000
+    Features:
+    Turns Gwen's Head into the Borderlands 1 Anaconda.
+    High damage and accuracy.
+    Low recoil, lower minimum and maximum spread.
+    +25% Pre-Add critical hit damage.
+    5-round burst-fire while zoomed in.
+    NOTES:
+    There's an alternate version that essentially is a Revolver (not the Jakobs Barrel version of the mod, that one already has an Anaconda in it) version of the Anaconda. Stats are quite a bit different compared to the normal version, use it at your leisure.

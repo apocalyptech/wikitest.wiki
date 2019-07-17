@@ -15,7 +15,6 @@
 - <a href="Better E-Tech Pistols">Better E-Tech Pistols</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Bombardment">Bombardment</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="brokeninfinityV3">brokeninfinityV3</a>, by <a href="Greem">Greem</a>
-- <a href="cabinet">cabinet</a>, by <a href="Zatara">Zatara</a>
 - <a href="ChimeraV2">ChimeraV2</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Clipper">Clipper</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="CrappyFarter">CrappyFarter</a>, by <a href="MagicGonads">MagicGonads</a>
@@ -121,6 +120,7 @@
 - <a href="Vengeance &amp; Mashers">Vengeance & Mashers</a>, by <a href="Kazy">Kazy</a>
 - <a href="Violator">Violator</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Vladimir Putin">Vladimir Putin</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="Wasp">Wasp</a>, by <a href="Zatara">Zatara</a>
 - <a href="Wasp">Wasp</a>, by <a href="Juso">Juso</a>
 - <a href="Why?">Why?</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="windstar">windstar</a>, by <a href="ozay3444">ozay3444</a>

@@ -1,17 +1,17 @@
 # patch
 
-**Author:** [[R34KT0R|R34KT0R]]
+**Author:** [[Aaron0000|Aaron0000]]
 
-**Last Updated:** March 21, 2019
+**Last Updated:** March 18, 2019
 
-**In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
+**In Categories:** [[General|BL2 Weapons Gear: General]]
 
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/R34KT0R/Weapons/Bulldog.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Miscellaneous/RejectedUCPBuffs.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/R34KT0R/Weapons/Bulldog.txt">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Miscellaneous/RejectedUCPBuffs.txt">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -30,8 +30,6 @@
 
 ## Description (from inside mod)
 
-    BULLDOGv1
-    By R34KT0R
-    replaces DOG with the BULLDOG
-    Drops From Rouf
-    https://i.imgur.com/t7ICePy.jpg
+    By Aaron0000
+    Features;
+    Small collection of buffs by me that didn't make it into the Unofficial Community Patch 4.1

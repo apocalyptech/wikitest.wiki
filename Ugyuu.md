@@ -26,3 +26,19 @@
 - [[TobyV2|TobyV2]]
 - [[WhiskeyFoxtrotV3|WhiskeyFoxtrotV3]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to Ugyuu's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Ugyuu)
+
+
+- [[Better Marek's Mouth|Better Marek's Mouth]]
+- [[ButcherV2|ButcherV2]]
+- [[COM_OverhaulV1|COM_OverhaulV1]]
+- [[EraserV2|EraserV2]]
+- [[HyperCv6|HyperCv6]]
+- [[PersesV5|PersesV5]]
+- [[Red_StarV1|Red_StarV1]]
+- [[TedioreCarnageV3|TedioreCarnageV3]]
+

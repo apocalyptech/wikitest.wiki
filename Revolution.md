@@ -1,17 +1,17 @@
 # Revolution
 
-**Author:** [[Sp4rkSt0rm|Sp4rkSt0rm]]
+**Author:** [[Aaron0000|Aaron0000]]
 
-**Last Updated:** July 30, 2018
+**Last Updated:** November 29, 2018
 
-**In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
+**In Categories:** [[Assault Rifles|BL2 Weapons Gear: Assault Rifles]]
 
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Sp4rkSt0rm/Revolution">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/Revolution.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Sp4rkSt0rm/Revolution">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/Revolution.txt">View on Github</a></b>
 <br/>
 <em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -30,5 +30,11 @@
 
 ## Description (from inside mod)
 
-    Gives a new skin, name, and redtext to the Patriot.
-    All credit for skin goes to Aaron0000
+    By Aaron0000
+    Turns the Shredifier into a recreation of the Borderlands 1 "Revolution".
+    Features;
+    Incredible fire rate, but it takes a while for the barrels to reach full speed. Also stays spun up longer than a typical Spinigun.
+    Massive magazine size.
+    Modest assault rifle ammo regeneration.
+    Slightly increased base damage.
+    Slightly decreased base accuracy, worse recoil, slower reloading, wider maximum crosshair size (moreso while zoomed in).

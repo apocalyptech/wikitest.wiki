@@ -39,3 +39,17 @@
 - [[Uber Terramorphous|Uber Terramorphous]]
 - [[Uncapped Pause / Main Menu Settings|Uncapped Pause   Main Menu Settings]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to OurLordAndSaviorGabeNewell's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/OurLordAndSaviorGabeNewell)
+
+
+- [[No Level Requirement Gear - TPS|No Level Requirement Gear - TPS]]
+- [[Respawning Enemies And Allies|Respawning Enemies And Allies]]
+- <a href="TPS - Bank &amp; Backpack Space Activator (Part 1)">TPS - Bank & Backpack Space Activator (Part 1)</a>
+- <a href="TPS - Bank &amp; Backpack Space Customizer (Part 2)">TPS - Bank & Backpack Space Customizer (Part 2)</a>
+- [[TPS - Respawning Loot|TPS - Respawning Loot]]
+- [[TPS - Uncapped Pause / Main Menu Settings|TPS - Uncapped Pause   Main Menu Settings]]
+

@@ -4,7 +4,7 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 08:10 PM +0000 (UTC)**
+this site was: **July 17, 2019 08:20 PM +0000 (UTC)**
 
 # Errors
 
@@ -13,10 +13,14 @@ this site was: **July 17, 2019 08:10 PM +0000 (UTC)**
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular with UVHM+)` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/Aaron0000/Pistols/NemesisV3.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/R34KT0R/Weapons/Bulldog.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/PsychoPatate/Skins - Weapons/Unforgiven/Unforgiven.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/PsychoPatate/Actual Rolling Thunder/ActualRollingThunder.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/LightChaosman/Game overhauls/ChaoticTeams v2.0.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Greem/OP Shit/Seeker.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/Sp4rkSt0rm/Revolution` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/ozay3444/T4s-R` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/SirUmnei/Sponge.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/vWolvenn/Tsunami` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/55tumbl/Other Stuff/fixUCPerrors.blcm` has the same name as an already-created mod
@@ -41,18 +45,22 @@ this site was: **July 17, 2019 08:10 PM +0000 (UTC)**
 - ERROR: `Borderlands 2 mods/Yaksher/Stretched Hexagon Harold` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/AngrierPat/Quality of life changes/No Self Damage` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Orudeon/Prefix Rework V2.1a by AngrierPat.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/Juso/Weapon Replacements/Gub-Wasp.blcm` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/Juso/Weapon Replacements/Infection-Defiler.blcm` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Juso/Weapon Replacements/Striker-Blunderbuss.blcm` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/Kazy/Mods/Gear/Weapons/Ports/BL1/Anaconda2.0.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Kazy/Mods/Gear/Weapons/Ports/BL1/Executioner.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Kazy/Mods/Gear/Weapons/Ports/BL1/Orion.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/OurLordAndSaviorGabeNewell/MoreVehicles.blcm` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Natsu235/Skins/Weapons/Storm.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Tsunami/Defender.txt` has the same name as an already-created mod
-- ERROR: `Borderlands 2 mods/Aaron0000/Assault Rifles/Revolution.txt` has the same name as an already-created mod
-- ERROR: `Borderlands 2 mods/Aaron0000/Miscellaneous/RejectedUCPBuffs.txt` has the same name as an already-created mod
-- ERROR: `Borderlands 2 mods/Aaron0000/Pistols/Anaconda.txt` has the same name as an already-created mod
-- ERROR: `Borderlands 2 mods/Aaron0000/Pistols/DefilerV3.txt` has the same name as an already-created mod
-- ERROR: `Borderlands 2 mods/Aaron0000/Pistols/NemesisV3.txt` has the same name as an already-created mod
-- ERROR: `Borderlands 2 mods/Aaron0000/Pistols/T4sRv2.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Jim Raven/BL1 Orion WIP` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Jim Raven/EXP+` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Jim Raven/PurpleCoMBuff.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/FromDarkHell/Quality of Life/HUDShifter.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/FromDarkHell/Quality of Life/TravelPortalDisabler.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/FromDarkHell/Car Changes/CarAnywhere.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/FromDarkHell/Misc/HUDHider.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Aaron0000/Submachine Guns/Destroyer.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Aaron0000/Submachine Guns/Melt.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Aaron0000/Rocket Launchers/Quakerv3.txt` has the same name as an already-created mod
@@ -97,32 +105,27 @@ this site was: **July 17, 2019 08:10 PM +0000 (UTC)**
 - ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Merica.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Punterv3.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Signature.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/VexilleSerra/Item lvl Fix.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/NIKITAzed/Sledgehammer.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/NIKITAzed/WhiteFeather` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/berylmantra/Frostfire` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Astor/Quality of Life/Shorter Fast Travel Waiting Time/Shorter Fast Travel Waiting Time v1.0.0.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Laxlife/Punter.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/AngrierPat/Quality of life changes/No Respec Cost.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Coleby/Bigger Ammo SDUs` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Coleby/Lubricated Spinigun Barrels.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/apple1417/Experimental.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/apple1417/GrenadeStatusChanceDisplayer.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/apple1417/HigherLevelScalingRemover.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/apple1417/ItemLevelUncapper.blcm` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/Astor/Quality of Life/Shorter Fast Travel Waiting Time/Shorter Fast Travel Waiting Time v1.0.0.blcm` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/FromDarkHell/Quality of Life/HUDShifter.txt` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/FromDarkHell/Quality of Life/TravelPortalDisabler.txt` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/FromDarkHell/Car Changes/CarAnywhere.txt` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/FromDarkHell/Misc/HUDHider.txt` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/berylmantra/Frostfire` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/Coleby/Bigger Ammo SDUs` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/Coleby/Lubricated Spinigun Barrels.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Rhysand/BL2Mod Ports/Sparrow.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Community Patch/Community Patch 2.2/Patch` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/Jim Raven/BL1 Orion WIP` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/Jim Raven/EXP+` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/Jim Raven/PurpleCoMBuff.blcm` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/iNSANE990/Weapon View Offset Code.blcm` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/itsmedoggo/BL1 Scaling TPS.txt` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/NIKITAzed/Sledgehammer.txt` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/NIKITAzed/WhiteFeather` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/LollosaurusRex/Increased Duchess Stacks/cabinet.info` has the same name as an already-created mod
-- ERROR: `Pre Sequel Mods/Laxlife/Punter.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/OurLordAndSaviorGabeNewell/TPSRespawningEnemiesAndAllies.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Natsu235/BL2 Stuff/Shields/Blockade.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Natsu235/BL2 Stuff/Shields/Evolution.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Natsu235/BL2 Stuff/Grenades/Fastball.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Natsu235/Misc/Colored_Fibber_Barrels.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Natsu235/Misc/Disable_Boundary_Turrets.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Natsu235/Misc/Keyboard_Commands.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/iNSANE990/Weapon View Offset Code.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/itsmedoggo/BL1 Scaling TPS.txt` has the same name as an already-created mod

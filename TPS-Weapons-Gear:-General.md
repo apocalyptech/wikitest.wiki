@@ -19,4 +19,5 @@
 - <a href="Revolvers">Revolvers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Slug Shotguns">Slug Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Speed-Boosting Shotgun Accessory">Speed-Boosting Shotgun Accessory</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="TedioreCarnageV3">TedioreCarnageV3</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Vertical Grip Fix">Vertical Grip Fix</a>, by <a href="Aaron0000">Aaron0000</a>

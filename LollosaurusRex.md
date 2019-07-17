@@ -24,5 +24,5 @@
 
 
 - [[Ammo Mod 1.1 TPS|Ammo Mod 1.1 TPS]]
-- [[cabinet|cabinet]]
+- [[Increased Duchess Stacks|Increased Duchess Stacks]]
 
