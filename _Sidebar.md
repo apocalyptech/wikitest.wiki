@@ -6,8 +6,9 @@
 - [[Wiki Status]]
 
 **Borderlands 2 Mods**
+
+<ul>
 <li><a href="BL2 Major Overhauls and Mod Packs">Major Overhauls and Mod Packs</a></li>
-</ul>
 <li>General Gameplay and Balance</li>
 <ul>
   <li><a href="BL2 General Gameplay and Balance: Game Mode Balance">Game Mode Balance</a></li>
@@ -90,12 +91,14 @@
   <li><a href="BL2 Other: Joke Mods">Joke Mods</a></li>
   <li><a href="BL2 Other: Resource Mods">Resource Mods</a></li>
 </ul>
+</ul>
 
 
 
 **Pre-Sequel Mods**
+
+<ul>
 <li><a href="TPS Major Overhauls and Mod Packs">Major Overhauls and Mod Packs</a></li>
-</ul>
 <li>General Gameplay and Balance</li>
 <ul>
   <li><a href="TPS General Gameplay and Balance: Game Mode Balance">Game Mode Balance</a></li>
@@ -172,6 +175,7 @@
   <li><a href="TPS Other: Translations">Translations</a></li>
   <li><a href="TPS Other: Joke Mods">Joke Mods</a></li>
   <li><a href="TPS Other: Resource Mods">Resource Mods</a></li>
+</ul>
 </ul>
 
 
