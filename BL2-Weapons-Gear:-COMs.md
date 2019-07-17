@@ -15,6 +15,7 @@
 - <a href="[COM]Zer0LegendarySaboteur">[COM]Zer0LegendarySaboteur</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="[COM]Zer0LegendaryVirus">[COM]Zer0LegendaryVirus</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="AxtonSaboteur">AxtonSaboteur</a>, by <a href="Zma">Zma</a>
+- <a href="COMOverhaulPack">COMOverhaulPack</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Krieg Legendary Torch Com">Krieg Legendary Torch Com</a>, by <a href="Forkinator">Forkinator</a>
 - <a href="Legendary Banshee (Uses Kazy&#x27;s skin replacer!)">Legendary Banshee (Uses Kazy's skin replacer!)</a>, by <a href="Dr Dapper">Dr Dapper</a>
 - <a href="Legendary Cat Overhaul">Legendary Cat Overhaul</a>, by <a href="HolyHades">HolyHades</a>
@@ -41,12 +42,14 @@
 - <a href="LegendaryGunslinger">LegendaryGunslinger</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="LegendaryJavelineer">LegendaryJavelineer</a>, by <a href="Lftstrafe">Lftstrafe</a>
 - <a href="LegendaryMaya">LegendaryMaya</a>, by <a href="Greem">Greem</a>
+- <a href="LegendaryMerc">LegendaryMerc</a>, by <a href="SytheDarkess">SytheDarkess</a>
 - <a href="LegendaryMonk">LegendaryMonk</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="LegendaryNinja">LegendaryNinja</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="LegendaryProfessional">LegendaryProfessional</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="LegendaryQuickscoper">LegendaryQuickscoper</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="LegendaryRaider">LegendaryRaider</a>, by <a href="Greem">Greem</a>
 - <a href="LegendaryRifleman">LegendaryRifleman</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendarySpecOps">LegendarySpecOps</a>, by <a href="SytheDarkess">SytheDarkess</a>
 - <a href="LegendaryStrike">LegendaryStrike</a>, by <a href="Lftstrafe">Lftstrafe</a>
 - <a href="LegendarySupport_1">LegendarySupport_1</a>, by <a href="Luther78">Luther78</a>
 - <a href="LegendarySupport_2">LegendarySupport_2</a>, by <a href="Luther78">Luther78</a>
@@ -56,6 +59,7 @@
 - <a href="PurpleComBuff">PurpleComBuff</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="Refactored Hoarder COM">Refactored Hoarder COM</a>, by <a href="MW2366">MW2366</a>
 - <a href="SalvadorChieftain">SalvadorChieftain</a>, by <a href="Zma">Zma</a>
+- <a href="shock_trooper">shock_trooper</a>, by <a href="Tazercow">Tazercow</a>
 - <a href="Slayer">Slayer</a>, by <a href="Robeth">Robeth</a>
 - <a href="THE Skill">THE Skill</a>, by <a href="mopioid">mopioid</a>
 - <a href="Upgrade Legendary Ranger">Upgrade Legendary Ranger</a>, by <a href="johnrr6">johnrr6</a>

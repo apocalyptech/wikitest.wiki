@@ -4,6 +4,7 @@
 
 
 - <a href="Anarchy Rework">Anarchy Rework</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Badass Rank Buff for Sabre Turret and Deathtrap">Badass Rank Buff for Sabre Turret and Deathtrap</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="Cooking Up Trouble Change">Cooking Up Trouble Change</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Death From Above Buff">Death From Above Buff</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="DeathTrap benefits from various skills">DeathTrap benefits from various skills</a>, by <a href="Coleby">Coleby</a>

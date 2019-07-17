@@ -8,6 +8,7 @@
 - <a href="Amaterasu">Amaterasu</a>, by <a href="Yhorm">Yhorm</a>
 - <a href="Aster">Aster</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Averse Collaboration - Elemental Hyperion Shotgun">Averse Collaboration - Elemental Hyperion Shotgun</a>, by <a href="Kazy">Kazy</a>
+- <a href="BaronofHell">BaronofHell</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="Beckett">Beckett</a>, by <a href="Lftstrafe">Lftstrafe</a>
 - <a href="Beckett&#x27;s&#x27; Flame Cannon">Beckett's' Flame Cannon</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="beeholder">beeholder</a>, by <a href="Mohl97">Mohl97</a>
@@ -17,6 +18,7 @@
 - <a href="Bianca">Bianca</a>, by <a href="Kazy">Kazy</a>
 - <a href="BL1 Style Classic Jakob ShotgunsV1">BL1 Style Classic Jakob ShotgunsV1</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Blowjobs">Blowjobs</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="Blunderbuss">Blunderbuss</a>, by <a href="SmotPokin42000">SmotPokin42000</a>
 - <a href="Blunderbuss">Blunderbuss</a>, by <a href="Juso">Juso</a>
 - <a href="BNK3R">BNK3R</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
 - <a href="BNK3RNOP">BNK3RNOP</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
@@ -49,6 +51,7 @@
 - <a href="Landscaper">Landscaper</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Landscaper No Self-Damage v1.0.0">Landscaper No Self-Damage v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Marxist - Unique Double-Tap Shotgun">Marxist - Unique Double-Tap Shotgun</a>, by <a href="Kazy">Kazy</a>
+- <a href="Nemesis">Nemesis</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="Newfoundlands">Newfoundlands</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Night Striker">Night Striker</a>, by <a href="DarkFirePVP">DarkFirePVP</a>
 - <a href="OokaTikiOokaTiki">OokaTikiOokaTiki</a>, by <a href="ozay3444">ozay3444</a>

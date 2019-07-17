@@ -9,4 +9,13 @@
 
 - [[AttributePresentationSlots.txt|AttributePresentationSlots.txt]]
 - [[Bone|Bone]]
+- [[COMOverhaulPack|COMOverhaulPack]]
+- [[CorrosiveFOTFH|CorrosiveFOTFH]]
+- [[CorrosiveThumper|CorrosiveThumper]]
+- [[FireThumper|FireThumper]]
+- [[Might|Might]]
+- [[ShockFOTFH|ShockFOTFH]]
+- [[ShockThumper|ShockThumper]]
+- [[Sponge|Sponge]]
+- [[The Replenisher|The Replenisher]]
 

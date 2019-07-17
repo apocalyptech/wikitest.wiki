@@ -57,10 +57,12 @@
 - <a href="Revelation">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="REVELATION">REVELATION</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
 - <a href="REVELATIONNOP">REVELATIONNOP</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
+- <a href="Revolution">Revolution</a>, by <a href="Sp4rkSt0rm">Sp4rkSt0rm</a>
 - <a href="SemiAutoDahlSnipers">SemiAutoDahlSnipers</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Sequoia">Sequoia</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Silent Morningstar Mod 1.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Sniper Acc 2 Gamble">Sniper Acc 2 Gamble</a>, by <a href="Ethel">Ethel</a>
+- <a href="SublightMK2">SublightMK2</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="Supremacy_purps">Supremacy_purps</a>, by <a href="Dave">Dave</a>
 - <a href="SupremacyFF">SupremacyFF</a>, by <a href="Dave">Dave</a>
 - <a href="Swagneto">Swagneto</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>

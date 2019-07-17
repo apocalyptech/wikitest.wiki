@@ -4,9 +4,12 @@
 
 
 - <a href="#Bast mod ever!!!!!!!">#Bast mod ever!!!!!!!</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="10xLevelChals">10xLevelChals</a>, by <a href="Teratorn43906">Teratorn43906</a>
+- <a href="5xLevelChals">5xLevelChals</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="actual duels">actual duels</a>, by <a href="Ethel">Ethel</a>
 - <a href="Better FFYL">Better FFYL</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Candylands">Candylands</a>, by <a href="mopioid">mopioid</a>
+- <a href="Challenge Revamp">Challenge Revamp</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="ChaoticTeams">ChaoticTeams</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="ChaoticTeams">ChaoticTeams</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Combat Plus">Combat Plus</a>, by <a href="Hemaxhu">Hemaxhu</a>

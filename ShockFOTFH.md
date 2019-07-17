@@ -1,0 +1,39 @@
+# ShockFOTFH
+
+**Author:** [[SirUmnei|SirUmnei]]
+
+**Last Updated:** June 25, 2017
+
+**In Categories:** [[Shields|BL2 Weapons Gear: Shields]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/SirUmnei/ShockFOTFH.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/SirUmnei/ShockFOTFH.txt">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    Shock Flame of the Firehawk
+    
+    Replaces the Novas for Shock Novas!
+    
+    Orignally made by ShadowEvil1995/6
+    Tweaked by SirUmnei
+    Enjoy!

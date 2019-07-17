@@ -13,9 +13,11 @@
 - <a href="CommandoRELIC">CommandoRELIC</a>, by <a href="Nytimz">Nytimz</a>
 - <a href="Heart of the Ancients">Heart of the Ancients</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="HeartOfTheTardisRelic">HeartOfTheTardisRelic</a>, by <a href="Zma">Zma</a>
+- <a href="Might">Might</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Monster of the Seraphs">Monster of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Profanity of the Seraphs">Profanity of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Relic Overhaul V1.1b by Orudeon">Relic Overhaul V1.1b by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="StoneMask">StoneMask</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="The Replenisher">The Replenisher</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="TheTaestingRelic">TheTaestingRelic</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="VaultHunter">VaultHunter</a>, by <a href="Shadowevil">Shadowevil</a>

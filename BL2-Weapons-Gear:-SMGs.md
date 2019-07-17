@@ -44,6 +44,7 @@
 - <a href="Maya&#x27;sBFF">Maya'sBFF</a>, by <a href="Greem">Greem</a>
 - <a href="Moonsight">Moonsight</a>, by <a href="soze">soze</a>
 - <a href="Moxxie&#x27;s Crit">Moxxie's Crit</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Moxxstrasza">Moxxstrasza</a>, by <a href="SmotPokin42000">SmotPokin42000</a>
 - <a href="Night Court">Night Court</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Nightshade">Nightshade</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Not as Bane-ful">Not as Bane-ful</a>, by <a href="Kazy">Kazy</a>
@@ -64,6 +65,7 @@
 - <a href="Ruin">Ruin</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="SandHawkV1.1">SandHawkV1.1</a>, by <a href="Greem">Greem</a>
 - <a href="shark_NEW">shark_NEW</a>, by <a href="Dave">Dave</a>
+- <a href="SHL-328_Banshee">SHL-328_Banshee</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="ShockStorm">ShockStorm</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Siren&#x27;s flame">Siren's flame</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="slipless_crit">slipless_crit</a>, by <a href="Kazy">Kazy</a>
