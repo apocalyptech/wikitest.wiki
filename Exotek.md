@@ -18,3 +18,13 @@
 - [[SKINSHIELD_-BOOSTER|SKINSHIELD_-BOOSTER]]
 - [[SKINSHIELD_-TURTLE_(JUGGERNAUT)|SKINSHIELD_-TURTLE_(JUGGERNAUT)]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to Exotek's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Exotek)
+
+
+- [[GLITCH_MAGGIE|GLITCH_MAGGIE]]
+- [[MAINFRAME|MAINFRAME]]
+

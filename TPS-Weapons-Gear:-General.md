@@ -11,6 +11,7 @@
 - <a href="Heavy Shotguns">Heavy Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Luneshine on Uniques">Luneshine on Uniques</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Mashers">Mashers</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="More Ammo">More Ammo</a>, by <a href="Coleby">Coleby</a>
 - <a href="Regen Snipers">Regen Snipers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Revolvers">Revolvers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Slug Shotguns">Slug Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>

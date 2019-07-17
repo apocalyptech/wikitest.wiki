@@ -3,11 +3,14 @@
 [[← Go Back|Home]]
 
 Categories:
+- [[Major Overhauls and Mod Packs|TPS Major Overhauls and Mod Packs]]
 - General Gameplay and Balance
   - [[Scaling Changes|TPS General Gameplay and Balance: Scaling Changes]]
   - [[Quest Changes|TPS General Gameplay and Balance: Quest Changes]]
   - [[Currencies|TPS General Gameplay and Balance: Currencies]]
+  - [[Other Gameplay Changes|TPS General Gameplay and Balance: Other Gameplay Changes]]
 - Characters and Skills
+  - [[Skill System Changes|TPS Characters and Skills: Skill System Changes]]
   - [[Aurelia Changes|TPS Characters and Skills: Aurelia Changes]]
   - [[Jack Changes|TPS Characters and Skills: Jack Changes]]
   - [[Nisha Changes|TPS Characters and Skills: Nisha Changes]]
@@ -24,6 +27,7 @@ Categories:
   - [[SMGs|TPS Weapons Gear: SMGs]]
   - [[Sniper Rifles|TPS Weapons Gear: Sniper Rifles]]
   - [[Grenade Mods|TPS Weapons Gear: Grenade Mods]]
+  - [[COMs|TPS Weapons Gear: COMs]]
   - [[Shields|TPS Weapons Gear: Shields]]
 - Farming and Looting
   - [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
@@ -44,8 +48,10 @@ Categories:
 - Quality of Life
   - [[General QoL|TPS Quality of Life: General QoL]]
   - [[UI QoL Changes|TPS Quality of Life: UI QoL Changes]]
+  - [[Inventory/Bank Changes|TPS Quality of Life: Inventory Bank Changes]]
 - Other
   - [[Bugfixes|TPS Other: Bugfixes]]
   - [[Cheat Mods|TPS Other: Cheat Mods]]
   - [[Translations|TPS Other: Translations]]
+  - [[Joke Mods|TPS Other: Joke Mods]]
   - [[Resource Mods|TPS Other: Resource Mods]]

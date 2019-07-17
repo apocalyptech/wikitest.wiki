@@ -26,3 +26,14 @@
 - [[Skill System Tweaks|Skill System Tweaks]]
 - [[Zero Capacity Manly Man Shield|Zero Capacity Manly Man Shield]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to Coleby's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Coleby)
+
+
+- [[Lubricated Spinigun Barrels|Lubricated Spinigun Barrels]]
+- [[More Ammo|More Ammo]]
+- [[Skill System Tweaks For TPS|Skill System Tweaks For TPS]]
+

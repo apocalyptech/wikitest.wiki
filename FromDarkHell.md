@@ -48,3 +48,25 @@
 - [[Upside Down Skills|Upside Down Skills]]
 - [[Why?|Why?]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to FromDarkHell's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/FromDarkHell)
+
+
+- [[4x Enemy Spawns|4x Enemy Spawns]]
+- [[Borderlands HUD Remover|Borderlands HUD Remover]]
+- [[Borderlands HUD Shifter|Borderlands HUD Shifter]]
+- [[CarAnywhere|CarAnywhere]]
+- [[Community Day Enemies|Community Day Enemies]]
+- [[ECHO Sorter|ECHO Sorter]]
+- [[Fast Travel Portal Disabler|Fast Travel Portal Disabler]]
+- [[Mario Mode: Part 2 - The Pre-Sequel|Mario Mode: Part 2 - The Pre-Sequel]]
+- [[Moonrunes|Moonrunes]]
+- [[NoSpawnLimit|NoSpawnLimit]]
+- [[TPS - Upside Down Skill Trees|TPS - Upside Down Skill Trees]]
+- [[TPS Cutscene Disabler|TPS Cutscene Disabler]]
+- [[TPS MidgetLands - Thanks to Hemaxhu for writing the base code|TPS MidgetLands - Thanks to Hemaxhu for writing the base code]]
+- [[Unique Blues Fixer|Unique Blues Fixer]]
+

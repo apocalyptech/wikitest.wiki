@@ -6,6 +6,7 @@
 - <a href="Aries">Aries</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Clipper">Clipper</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Defiler">Defiler</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="GLITCH_MAGGIE">GLITCH_MAGGIE</a>, by <a href="Exotek">Exotek</a>
 - <a href="Gunshow">Gunshow</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Honest Fibbers">Honest Fibbers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Infinity Beyond">Infinity Beyond</a>, by <a href="Aaron0000">Aaron0000</a>

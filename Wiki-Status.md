@@ -4,11 +4,17 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 07:20 PM +0000 (UTC)**
+this site was: **July 17, 2019 07:30 PM +0000 (UTC)**
 
 # Errors
 
 
+- WARNING: Invalid category "cabinet.info" in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
+- ERROR: No categories found for the mod in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
+- WARNING: Invalid category "hyperiongripfixer.txt" in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
+- ERROR: No categories found for the mod in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
+- WARNING: Invalid category "randomizer.txt" in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
+- ERROR: No categories found for the mod in `Pre Sequel Mods/FromDarkHell/Weapon Changes/cabinet.info`
 - ERROR: Invalid modfile `Revolvers(JakobsBarrelVersion).txt` specified in `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/cabinet.info`
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
@@ -103,3 +109,11 @@ this site was: **July 17, 2019 07:20 PM +0000 (UTC)**
 - ERROR: `Pre Sequel Mods/apple1417/HigherLevelScalingRemover.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/apple1417/ItemLevelUncapper.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Astor/Quality of Life/Shorter Fast Travel Waiting Time/Shorter Fast Travel Waiting Time v1.0.0.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/FromDarkHell/Quality of Life/HUDShifter.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/FromDarkHell/Quality of Life/TravelPortalDisabler.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/FromDarkHell/Car Changes/CarAnywhere.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/FromDarkHell/Misc/HUDHider.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/berylmantra/Frostfire` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Coleby/Bigger Ammo SDUs` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Coleby/Lubricated Spinigun Barrels.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Community Patch/Community Patch 2.2/Patch` has the same name as an already-created mod

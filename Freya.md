@@ -20,3 +20,13 @@
 - [[Remove Health Regeneration in UVHM|Remove Health Regeneration in UVHM]]
 - [[Zer0 Rework|Zer0 Rework]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to Freya's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Freya)
+
+
+- [[Better Handling Moon Buggy|Better Handling Moon Buggy]]
+- [[Respawnable Excalibastard|Respawnable Excalibastard]]
+

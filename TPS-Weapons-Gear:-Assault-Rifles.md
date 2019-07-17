@@ -9,5 +9,6 @@
 - <a href="Draco">Draco</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Gatling Stinkpot">Gatling Stinkpot</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hammer Buster Revised">Hammer Buster Revised</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Lubricated Spinigun Barrels">Lubricated Spinigun Barrels</a>, by <a href="Coleby">Coleby</a>
 - <a href="Revolution">Revolution</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Sasha">Sasha</a>, by <a href="Aaron0000">Aaron0000</a>
