@@ -1,8 +1,8 @@
-# /GlitchCode plus
+# GlitchCode plus
 
 **Author:** [[Laxlife|Laxlife]]
 
-**Last Updated:** October 30, 2017
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[SMGs|TPS Weapons Gear: SMGs]]
 

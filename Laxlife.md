@@ -21,9 +21,9 @@
 [(Go directly to Laxlife's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Laxlife)
 
 
-- [[/GlitchCode plus| GlitchCode plus]]
 - [[bekah|bekah]]
 - [[BuggyReplace|BuggyReplace]]
+- [[GlitchCode plus|GlitchCode plus]]
 - [[Lyuda|Lyuda]]
 - [[oneclickrefill|oneclickrefill]]
 - [[Punter|Punter]]
