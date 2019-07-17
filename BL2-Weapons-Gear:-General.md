@@ -28,3 +28,4 @@
 - <a href="SeraphimEdit">SeraphimEdit</a>, by <a href="Greem">Greem</a>
 - <a href="Slag on Maliwan Only V1.0 by Zububu">Slag on Maliwan Only V1.0 by Zububu</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Speedy Bayonets">Speedy Bayonets</a>, by <a href="SentySent">SentySent</a>
+- <a href="Zoomed Out Sights">Zoomed Out Sights</a>, by <a href="TheDerpOfGames">TheDerpOfGames</a>

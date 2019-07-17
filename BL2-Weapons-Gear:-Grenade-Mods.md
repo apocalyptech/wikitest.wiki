@@ -5,6 +5,8 @@
 
 - <a href="Anemia">Anemia</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Bandit_Nasty_Surprise">Bandit_Nasty_Surprise</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Better Grenades">Better Grenades</a>, by <a href="theNocturni">theNocturni</a>
+- <a href="Better Grenades">Better Grenades</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Better Magic Missile">Better Magic Missile</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Blessing or Burden">Blessing or Burden</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Dyn O&#x27; mite">Dyn O' mite</a>, by <a href="WarMocK">WarMocK</a>

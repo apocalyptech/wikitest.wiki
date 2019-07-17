@@ -16,6 +16,7 @@
 - <a href="Cupid Mode">Cupid Mode</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Duel">Duel</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Enemy_Randomizer">Enemy_Randomizer</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="FFYLaim">FFYLaim</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Juggernaut">Juggernaut</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Mario Mode">Mario Mode</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Melee_Enhancement">Melee_Enhancement</a>, by <a href="Naarin">Naarin</a>

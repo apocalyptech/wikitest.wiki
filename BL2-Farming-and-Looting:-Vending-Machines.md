@@ -9,6 +9,7 @@
 - <a href="Cobra in Torgue Machine">Cobra in Torgue Machine</a>, by <a href="Alex">Alex</a>
 - <a href="EZAmmoVendors">EZAmmoVendors</a>, by <a href="Ethel">Ethel</a>
 - <a href="Firing Range Vendors">Firing Range Vendors</a>, by <a href="Ethel">Ethel</a>
+- <a href="Hotfixes">Hotfixes</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="LegVendor">LegVendor</a>, by <a href="EmpireScum">EmpireScum</a>
 - <a href="MakeRefillVendorsGreatAgainCOMBOBREAKER">MakeRefillVendorsGreatAgainCOMBOBREAKER</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="Manufacturer Sorted Vending Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

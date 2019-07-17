@@ -13,6 +13,7 @@
 - <a href="CommandoRELIC">CommandoRELIC</a>, by <a href="Nytimz">Nytimz</a>
 - <a href="Heart of the Ancients">Heart of the Ancients</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="HeartOfTheTardisRelic">HeartOfTheTardisRelic</a>, by <a href="Zma">Zma</a>
+- <a href="Improve Regen relic">Improve Regen relic</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Might">Might</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Monster of the Seraphs">Monster of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Profanity of the Seraphs">Profanity of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>

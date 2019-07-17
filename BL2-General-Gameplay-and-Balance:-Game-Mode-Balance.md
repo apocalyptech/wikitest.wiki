@@ -8,3 +8,5 @@
 - <a href="UVHM Rebalance">UVHM Rebalance</a>, by <a href="Nifsara">Nifsara</a>
 - <a href="UVHM Rebalance">UVHM Rebalance</a>, by <a href="Nifsara">Nifsara</a>
 - <a href="UVHM Rebalance">UVHM Rebalance</a>, by <a href="Nifsara">Nifsara</a>
+- <a href="UVHM+">UVHM+</a>, by <a href="theNocturni">theNocturni</a>
+- <a href="UVHM+">UVHM+</a>, by <a href="theNocturni">theNocturni</a>

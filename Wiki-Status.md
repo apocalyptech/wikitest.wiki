@@ -4,17 +4,13 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 05:30 PM +0000 (UTC)**
+this site was: **July 17, 2019 05:40 PM +0000 (UTC)**
 
 # Errors
 
 
 - WARNING: Invalid category "gear-av" in `Borderlands 2 mods/Rhysand/cabinet.info`
 - ERROR: No categories found for CourtofDreams.txt in `Borderlands 2 mods/Rhysand/cabinet.info`
-- WARNING: Invalid category "cabinet.info" in `Borderlands 2 mods/TheDerpOfGames/cabinet.info`
-- ERROR: No categories found for the mod in `Borderlands 2 mods/TheDerpOfGames/cabinet.info`
-- WARNING: Invalid category "zoomedoutsights.txt" in `Borderlands 2 mods/TheDerpOfGames/cabinet.info`
-- ERROR: No categories found for the mod in `Borderlands 2 mods/TheDerpOfGames/cabinet.info`
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular with UVHM+)` has the same name as an already-created mod
@@ -35,3 +31,16 @@ this site was: **July 17, 2019 05:30 PM +0000 (UTC)**
 - ERROR: `Borderlands 2 mods/PsychoPatate/Actual Rolling Thunder/ActualRollingThunder.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/SirUmnei/Sponge.txt` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/SmotPokin42000/Blunderbuss.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/GrenadeResistance/Constructor(hotfix) v3.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/GrenadeResistance/Jack(hotfix) v3.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/GrenadeResistance/Raidboss(hotfix) v3.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/GrenadeResistance/Saturn(hotfix) v3.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/Phaselock/Phaselock(hotfix) v2.1.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/Gears/BetterGrenadeTweaks.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/UVHM+/EnemyEnhancer/Enemy Enhancer Extreme v3.2.1.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/UVHM+/EnemyEnhancer/Enemy Enhancer v3.2.1.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/UVHM+/Vendor+/Vendor+ v2.2.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/UVHM+/uvhm+ base/UVHM+ v2.7.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/UVHM+/Badassify/Badassify Extreme v2.1.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/Krieg/Skin/DarkLeaksOuttaMe.txt` has the same name as an already-created mod
+- ERROR: `Borderlands 2 mods/theNocturni/Krieg/Skin/PickTheScav.txt` has the same name as an already-created mod

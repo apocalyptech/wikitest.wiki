@@ -22,6 +22,7 @@
 - <a href="M00NSH0T">M00NSH0T</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="M00NSH0T(NoneCrushing)">M00NSH0T(NoneCrushing)</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Maliwan Photon Cannon">Maliwan Photon Cannon</a>, by <a href="Kazy">Kazy</a>
+- <a href="Nidhogg">Nidhogg</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="NUK3R">NUK3R</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
 - <a href="Nuka-Nuke">Nuka-Nuke</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="RedoneVladofRL">RedoneVladofRL</a>, by <a href="CzRSpecV">CzRSpecV</a>

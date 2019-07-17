@@ -33,6 +33,7 @@
 - <a href="Keyboard_Commands">Keyboard_Commands</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Less Annoying Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Less Death Cost">Less Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="LessBlindingFotFH">LessBlindingFotFH</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Loot Despawner">Loot Despawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Manufacturer Sorted Vending Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="More Vehicles">More Vehicles</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

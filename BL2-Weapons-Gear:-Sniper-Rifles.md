@@ -34,6 +34,7 @@
 - <a href="HighRisk-HighReward">HighRisk-HighReward</a>, by <a href="Greem">Greem</a>
 - <a href="Hunter">Hunter</a>, by <a href="Juso">Juso</a>
 - <a href="Hyperion_Carnifex">Hyperion_Carnifex</a>, by <a href="Battle-Bee">Battle-Bee</a>
+- <a href="LONGCLAW">LONGCLAW</a>, by <a href="TheOneArmedBandit">TheOneArmedBandit</a>
 - <a href="LyudaBuff">LyudaBuff</a>, by <a href="Greem">Greem</a>
 - <a href="lyudarename">lyudarename</a>, by <a href="Greem">Greem</a>
 - <a href="MaliwanGodSnipers">MaliwanGodSnipers</a>, by <a href="Dashiku">Dashiku</a>

@@ -37,6 +37,8 @@
 - <a href="Hail_Arcless">Hail_Arcless</a>, by <a href="goldensun87">goldensun87</a>
 - <a href="HeavyChaingun">HeavyChaingun</a>, by <a href="metalfokker">metalfokker</a>
 - <a href="HeavyChaingunV4">HeavyChaingunV4</a>, by <a href="metalfokker">metalfokker</a>
+- <a href="Heimdall">Heimdall</a>, by <a href="theNocturni">theNocturni</a>
+- <a href="Heimdall v3.1">Heimdall v3.1</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="HWACHA">HWACHA</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="if Axton was a gun">if Axton was a gun</a>, by <a href="Greem">Greem</a>
 - <a href="Instant Spiniguns">Instant Spiniguns</a>, by <a href="Ostrix">Ostrix</a>

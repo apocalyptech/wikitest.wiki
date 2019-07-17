@@ -7,6 +7,7 @@
 - <a href="all shield parts">all shield parts</a>, by <a href="Ethel">Ethel</a>
 - <a href="AmpRoid">AmpRoid</a>, by <a href="Robeth">Robeth</a>
 - <a href="Antagonist_Slag_Icon">Antagonist_Slag_Icon</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Auto-booster v2">Auto-booster v2</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="BBBBAutoPickUp">BBBBAutoPickUp</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="Better Bee">Better Bee</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Better Boom Blaster">Better Boom Blaster</a>, by <a href="Ostrix">Ostrix</a>

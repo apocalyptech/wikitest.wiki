@@ -5,6 +5,8 @@
 
 - <a href="cleanscreens">cleanscreens</a>, by <a href="soze">soze</a>
 - <a href="ComeAtMeBro +">ComeAtMeBro +</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="ComeAtMeBro(Extreme)(hotfix)">ComeAtMeBro(Extreme)(hotfix)</a>, by <a href="theNocturni">theNocturni</a>
+- <a href="ComeAtMeBro(hotfix)">ComeAtMeBro(hotfix)</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Filled to the Brim">Filled to the Brim</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="FistFulOfHurt +">FistFulOfHurt +</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Gunless Gunzerk">Gunless Gunzerk</a>, by <a href="FromDarkHell">FromDarkHell</a>
