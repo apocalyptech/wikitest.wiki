@@ -14,4 +14,5 @@
 - [[Make Don't Copy That Floppy Repeatable|Make Don't Copy That Floppy Repeatable]]
 - [[Pimpernel Customization Mod 2.1|Pimpernel Customization Mod 2.1]]
 - [[Silent Morningstar Mod 1.3|Silent Morningstar Mod 1.3]]
+- [[Swap Speed Accelerate 1.0|Swap Speed Accelerate 1.0]]
 

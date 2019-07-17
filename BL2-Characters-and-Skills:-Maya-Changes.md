@@ -15,4 +15,5 @@
 - <a href="Phaselock Tweaks">Phaselock Tweaks</a>, by <a href="55tumbl">55tumbl</a>
 - <a href="RefundSubSequence">RefundSubSequence</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Scorn_Unleashed">Scorn_Unleashed</a>, by <a href="Laxlife">Laxlife</a>
+- <a href="Swap Speed Accelerate 1.0">Swap Speed Accelerate 1.0</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="ToggleMaya">ToggleMaya</a>, by <a href="soze">soze</a>

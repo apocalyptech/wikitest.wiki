@@ -2,7 +2,7 @@
 
 **Author:** [[Tsunami|Tsunami]]
 
-**Last Updated:** June 25, 2017
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Shotguns|BL2 Weapons Gear: Shotguns]]
 

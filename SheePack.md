@@ -2,7 +2,7 @@
 
 **Author:** [[Kazy|Kazy]]
 
-**Last Updated:** July 17, 2019
+**Last Updated:** June 27, 2019
 
 **In Categories:** [[Packs|BL2 Weapons Gear: Packs]]
 

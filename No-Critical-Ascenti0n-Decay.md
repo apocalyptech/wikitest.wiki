@@ -2,7 +2,7 @@
 
 **Author:** [[HolyHades|HolyHades]]
 
-**Last Updated:** July 17, 2019
+**Last Updated:** July 06, 2019
 
 **In Categories:** [[Zer0 Changes|BL2 Characters and Skills: Zer0 Changes]]
 

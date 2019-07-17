@@ -2,7 +2,7 @@
 
 **Author:** [[LollosaurusRex|LollosaurusRex]]
 
-**Last Updated:** July 17, 2019
+**Last Updated:** July 14, 2019
 
 **In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
 

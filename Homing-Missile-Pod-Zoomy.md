@@ -2,7 +2,7 @@
 
 **Author:** [[Tsunami|Tsunami]]
 
-**Last Updated:** July 20, 2017
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Rocket Launchers|BL2 Weapons Gear: Rocket Launchers]]
 

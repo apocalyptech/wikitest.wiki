@@ -2,7 +2,7 @@
 
 **Author:** [[Tsunami|Tsunami]]
 
-**Last Updated:** May 26, 2017
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Packs|BL2 Weapons Gear: Packs]]
 

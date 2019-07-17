@@ -32,6 +32,7 @@
 - [[Nidhogg|Nidhogg]]
 - [[patch|patch]]
 - [[RavingRant(hotfix)|RavingRant(hotfix)]]
+- [[Slag Damage to NE Damage|Slag Damage to NE Damage]]
 - [[SlagDoTKrieg|SlagDoTKrieg]]
 - [[Splash v2.1|Splash v2.1]]
 - [[Stacks(hotfix)|Stacks(hotfix)]]

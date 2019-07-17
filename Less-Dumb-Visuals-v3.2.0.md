@@ -2,7 +2,7 @@
 
 **Author:** [[Freya|Freya]]
 
-**Last Updated:** July 17, 2019
+**Last Updated:** July 03, 2019
 
 **In Categories:** [[General A/V Settings|BL2 Audio and Visual: General A V Settings]], [[Particles|BL2 Audio and Visual: Particles]]
 

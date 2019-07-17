@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** July 17, 2019
+**Last Updated:** July 15, 2019
 
 **In Categories:** [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
 

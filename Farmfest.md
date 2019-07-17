@@ -2,7 +2,7 @@
 
 **Author:** [[Jim Raven|Jim Raven]]
 
-**Last Updated:** July 17, 2019
+**Last Updated:** June 27, 2019
 
 **In Categories:** [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]], [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
 

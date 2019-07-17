@@ -2,7 +2,7 @@
 
 **Author:** [[Tsunami|Tsunami]]
 
-**Last Updated:** May 24, 2017
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
 

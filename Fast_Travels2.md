@@ -2,7 +2,7 @@
 
 **Author:** [[splitzle|splitzle]]
 
-**Last Updated:** July 17, 2019
+**Last Updated:** June 24, 2019
 
 **In Categories:** [[Fast Travel|BL2 Maps and Public Transport: Fast Travel]]
 

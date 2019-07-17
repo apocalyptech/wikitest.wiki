@@ -2,7 +2,7 @@
 
 **Author:** [[Kazy|Kazy]]
 
-**Last Updated:** July 17, 2019
+**Last Updated:** June 25, 2019
 
 **In Categories:** [[Sniper Rifles|BL2 Weapons Gear: Sniper Rifles]]
 

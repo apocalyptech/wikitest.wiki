@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- <a href="15 min">15 min</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
 - <a href="B0re Shield Bypass">B0re Shield Bypass</a>, by <a href="Coleby">Coleby</a>
 - <a href="DeathBlossom +">DeathBlossom +</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Longer Decepti0n Duration">Longer Decepti0n Duration</a>, by <a href="Coleby">Coleby</a>

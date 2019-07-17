@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** July 17, 2019
+**Last Updated:** July 16, 2019
 
 **In Categories:** [[Enemy Changes|BL2 Enemies: Enemy Changes]]
 

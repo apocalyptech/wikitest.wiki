@@ -4,13 +4,11 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 06:20 PM +0000 (UTC)**
+this site was: **July 17, 2019 06:28 PM +0000 (UTC)**
 
 # Errors
 
 
-- ERROR: Invalid modfile `WhiskeyFoxtrotV2.blcm` specified in `Borderlands 2 mods/Ugyuu/Battleborn Gear/cabinet.info`
-- ERROR: Invalid modfile `Fast Travel-Bank-Stash-QuickChangeFromAnywhere.blcm` specified in `Borderlands 2 mods/OurLordAndSaviorGabeNewell/cabinet.info`
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular with UVHM+)` has the same name as an already-created mod

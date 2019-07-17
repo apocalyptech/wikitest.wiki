@@ -24,4 +24,5 @@
 - [[Tediore Carnage|Tediore Carnage]]
 - [[ThornV2|ThornV2]]
 - [[TobyV2|TobyV2]]
+- [[WhiskeyFoxtrotV3|WhiskeyFoxtrotV3]]
 

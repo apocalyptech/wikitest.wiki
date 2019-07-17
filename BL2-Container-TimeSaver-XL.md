@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** July 17, 2019
+**Last Updated:** July 09, 2019
 
 **In Categories:** [[General QoL|BL2 Quality of Life: General QoL]]
 

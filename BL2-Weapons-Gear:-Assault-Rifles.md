@@ -89,5 +89,6 @@
 - <a href="TheMostOPModInExistence...">TheMostOPModInExistence...</a>, by <a href="Greem">Greem</a>
 - <a href="Unstoppable Force">Unstoppable Force</a>, by <a href="Juso">Juso</a>
 - <a href="Vladof_Bloodletter">Vladof_Bloodletter</a>, by <a href="Battle-Bee">Battle-Bee</a>
+- <a href="WhiskeyFoxtrotV3">WhiskeyFoxtrotV3</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Wolf">Wolf</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Xiphos">Xiphos</a>, by <a href="Greem">Greem</a>
