@@ -7,12 +7,12 @@
 [(Go directly to Laxlife's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Laxlife)
 
 
-- [[bekahmidas|bekahmidas]]
-- [[benwaV2|benwaV2]]
-- [[chopperhopper|chopperhopper]]
-- [[FAT STACKS|FAT STACKS]]
-- [[Scorn_Unleashed|Scorn_Unleashed]]
-- [[whiteCall|whiteCall]]
+- <a href="bekahmidas">bekahmidas</a>
+- <a href="benwaV2">benwaV2</a>
+- <a href="chopperhopper">chopperhopper</a>
+- <a href="FAT%20STACKS">FAT STACKS</a>
+- <a href="Scorn_Unleashed">Scorn_Unleashed</a>
+- <a href="whiteCall">whiteCall</a>
 
 
 
@@ -21,13 +21,13 @@
 [(Go directly to Laxlife's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Laxlife)
 
 
-- [[bekah|bekah]]
-- [[BuggyReplace|BuggyReplace]]
-- [[GlitchCode plus|GlitchCode plus]]
-- [[Lyuda|Lyuda]]
-- [[oneclickrefill|oneclickrefill]]
-- [[Punter|Punter]]
-- [[SingingBird|SingingBird]]
-- [[Twiser|Twiser]]
-- [[Whale Killer|Whale Killer]]
+- <a href="bekah">bekah</a>
+- <a href="BuggyReplace">BuggyReplace</a>
+- <a href="GlitchCode%20plus">GlitchCode plus</a>
+- <a href="Lyuda">Lyuda</a>
+- <a href="oneclickrefill">oneclickrefill</a>
+- <a href="Punter">Punter</a>
+- <a href="SingingBird">SingingBird</a>
+- <a href="Twiser">Twiser</a>
+- <a href="Whale%20Killer">Whale Killer</a>
 

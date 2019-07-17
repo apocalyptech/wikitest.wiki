@@ -7,9 +7,9 @@
 [(Go directly to VexilleSerra's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/VexilleSerra)
 
 
-- [[Item Lvl Fix|Item Lvl Fix]]
-- [[Shield Parts Spawn Fix|Shield Parts Spawn Fix]]
-- [[Weapon Parts Spawn Fix|Weapon Parts Spawn Fix]]
+- <a href="Item%20Lvl%20Fix">Item Lvl Fix</a>
+- <a href="Shield%20Parts%20Spawn%20Fix">Shield Parts Spawn Fix</a>
+- <a href="Weapon%20Parts%20Spawn%20Fix">Weapon Parts Spawn Fix</a>
 
 
 
@@ -18,5 +18,5 @@
 [(Go directly to VexilleSerra's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/VexilleSerra)
 
 
-- [[Item Lvl Fix|Item Lvl Fix]]
+- <a href="Item%20Lvl%20Fix">Item Lvl Fix</a>
 

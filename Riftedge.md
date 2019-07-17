@@ -7,9 +7,9 @@
 [(Go directly to Riftedge's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Riftedge)
 
 
-- [[Biorespawn's Maya Rework|Biorespawn's Maya Rework]]
-- [[DTAIFix|DTAIFix]]
-- [[Hotfixes|Hotfixes]]
-- [[RealOverkill|RealOverkill]]
-- [[Siren's flame|Siren's flame]]
+- <a href="Biorespawn%27s%20Maya%20Rework">Biorespawn&#x27;s Maya Rework</a>
+- <a href="DTAIFix">DTAIFix</a>
+- <a href="Hotfixes">Hotfixes</a>
+- <a href="RealOverkill">RealOverkill</a>
+- <a href="Siren%27s%20flame">Siren&#x27;s flame</a>
 

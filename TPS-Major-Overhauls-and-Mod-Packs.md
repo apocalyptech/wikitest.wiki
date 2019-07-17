@@ -1,6 +1,6 @@
 # Pre-Sequel: Major Overhauls and Mod Packs
 
-[[← Go Back|Pre-Sequel]]
+<a href="Pre-Sequel">← Go Back</a>
 
 
-- <a href="patch">patch</a>, by <a href="Community Patch">Community Patch</a>
+- <a href="patch">patch</a>, by <a href="Community%20Patch">Community Patch</a>

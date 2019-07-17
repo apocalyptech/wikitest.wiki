@@ -7,5 +7,5 @@
 [(Go directly to Hydrattler's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Hydrattler)
 
 
-- [[SecondWindStuff|SecondWindStuff]]
+- <a href="SecondWindStuff">SecondWindStuff</a>
 

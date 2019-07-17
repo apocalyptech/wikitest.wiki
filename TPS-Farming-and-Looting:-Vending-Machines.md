@@ -1,6 +1,6 @@
 # Pre-Sequel: Farming and Looting: Vending Machines
 
-[[← Go Back|Pre-Sequel]]
+<a href="Pre-Sequel">← Go Back</a>
 
 
 - <a href="ItemOfTheDayRates">ItemOfTheDayRates</a>, by <a href="azakhi">azakhi</a>

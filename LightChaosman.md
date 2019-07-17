@@ -7,20 +7,20 @@
 [(Go directly to LightChaosman's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/LightChaosman)
 
 
-- [[ChaoticTeams|ChaoticTeams]]
-- [[Continuous amp drain|Continuous amp drain]]
-- [[Cupid Mode|Cupid Mode]]
-- [[EasierEarlyGameExperience|EasierEarlyGameExperience]]
-- [[Enemy lootpool adjuster|Enemy lootpool adjuster]]
-- [[Enemy name fixer|Enemy name fixer]]
-- [[Enemy_Randomizer|Enemy_Randomizer]]
-- [[Gunzerker - offhand amp fix|Gunzerker - offhand amp fix]]
-- [[No Spawn Limit|No Spawn Limit]]
-- [[NoDamageNumbers|NoDamageNumbers]]
-- [[Nozerker|Nozerker]]
-- [[RefundSubSequence|RefundSubSequence]]
-- [[VarkidOverhaul|VarkidOverhaul]]
-- [[Whale  Killer|Whale  Killer]]
+- <a href="ChaoticTeams">ChaoticTeams</a>
+- <a href="Continuous%20amp%20drain">Continuous amp drain</a>
+- <a href="Cupid%20Mode">Cupid Mode</a>
+- <a href="EasierEarlyGameExperience">EasierEarlyGameExperience</a>
+- <a href="Enemy%20lootpool%20adjuster">Enemy lootpool adjuster</a>
+- <a href="Enemy%20name%20fixer">Enemy name fixer</a>
+- <a href="Enemy_Randomizer">Enemy_Randomizer</a>
+- <a href="Gunzerker%20-%20offhand%20amp%20fix">Gunzerker - offhand amp fix</a>
+- <a href="No%20Spawn%20Limit">No Spawn Limit</a>
+- <a href="NoDamageNumbers">NoDamageNumbers</a>
+- <a href="Nozerker">Nozerker</a>
+- <a href="RefundSubSequence">RefundSubSequence</a>
+- <a href="VarkidOverhaul">VarkidOverhaul</a>
+- <a href="Whale%20%20Killer">Whale  Killer</a>
 
 
 
@@ -29,5 +29,5 @@
 [(Go directly to LightChaosman's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/LightChaosman)
 
 
-- [[TPS ChaoticTeams|TPS ChaoticTeams]]
+- <a href="TPS%20ChaoticTeams">TPS ChaoticTeams</a>
 

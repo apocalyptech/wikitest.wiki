@@ -7,146 +7,146 @@
 [(Go directly to Aaron0000's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Aaron0000)
 
 
-- [['Merica|'Merica]]
-- [[88 Fragnum|88 Fragnum]]
-- [[Aaron's Alliegance COMS - ProjectS|Aaron's Alliegance COMS - ProjectS]]
-- [[Agility Relics|Agility Relics]]
-- [[Allegiance Class Mods|Allegiance Class Mods]]
-- [[Anaconda|Anaconda]]
-- [[Aries|Aries]]
-- [[Assault Shotguns|Assault Shotguns]]
-- [[Atlas Reborn|Atlas Reborn]]
-- [[AutoPickerUpper|AutoPickerUpper]]
-- [[Backhand|Backhand]]
-- [[Bastard|Bastard]]
-- [[Bedrum|Bedrum]]
-- [[Bee-Themed Bee|Bee-Themed Bee]]
-- [[Berrigan|Berrigan]]
-- [[Better Bones|Better Bones]]
-- [[Better Sights and Stocks|Better Sights and Stocks]]
-- [[BetterBlackHoleAndImpaler|BetterBlackHoleAndImpaler]]
-- [[BetterMysteriousAmulet|BetterMysteriousAmulet]]
-- [[Big Standard Gear Reskin Pack|Big Standard Gear Reskin Pack]]
-- [[BL1 Colors|BL1 Colors]]
-- [[BL1-Style Rarity|BL1-Style Rarity]]
-- [[BL2 Hybrids|BL2 Hybrids]]
-- [[Boomacorn|Boomacorn]]
-- [[BrightSpadroon|BrightSpadroon]]
-- [[Bullpup|Bullpup]]
-- [[Burst-Fire Rockets|Burst-Fire Rockets]]
-- [[CandySaver|CandySaver]]
-- [[Cat o' Nine Tails|Cat o' Nine Tails]]
-- [[Cheat Code|Cheat Code]]
-- [[Chopper-style CHOPPER|Chopper-style CHOPPER]]
-- [[Chroma|Chroma]]
-- [[Class Mods Redux|Class Mods Redux]]
-- [[Classic Sledge's Shotgun|Classic Sledge's Shotgun]]
-- [[Clipper|Clipper]]
-- [[Cobra Plus|Cobra Plus]]
-- [[Commander Lilith DLC Gear Tweaks|Commander Lilith DLC Gear Tweaks]]
-- [[Company Man|Company Man]]
-- [[Cryo Element|Cryo Element]]
-- [[Customizable Boosted Characters|Customizable Boosted Characters]]
-- [[Cyber Eagle|Cyber Eagle]]
-- [[Darlin'|Darlin']]
-- [[Defense-Boosting Assault Rifle Accessory|Defense-Boosting Assault Rifle Accessory]]
-- [[Defiler|Defiler]]
-- [[Deliverence Alternative|Deliverence Alternative]]
-- [[Destroyer|Destroyer]]
-- [[Discipline|Discipline]]
-- [[Double Anarchy|Double Anarchy]]
-- [[Draco|Draco]]
-- [[Electrum|Electrum]]
-- [[Entendre|Entendre]]
-- [[Fast Talker|Fast Talker]]
-- [[Firehawk|Firehawk]]
-- [[FiringMode-Free-er-Upper|FiringMode-Free-er-Upper]]
-- [[Friendly Fire|Friendly Fire]]
-- [[Frostfire|Frostfire]]
-- [[Fusillade|Fusillade]]
-- [[Gearbox Guns Plus|Gearbox Guns Plus]]
-- [[Gemstone E-Tech and Special Weapons|Gemstone E-Tech and Special Weapons]]
-- [[Gemstone Skin Fixes|Gemstone Skin Fixes]]
-- [[Gemstones Redux|Gemstones Redux]]
-- [[GoldALLTHETHINGS|GoldALLTHETHINGS]]
-- [[Goldfinger|Goldfinger]]
-- [[Gunshow|Gunshow]]
-- [[Hammer|Hammer]]
-- [[Hammerlock Seraph Weapon Skins DLC1-Style|Hammerlock Seraph Weapon Skins DLC1-Style]]
-- [[Hard Reboot|Hard Reboot]]
-- [[Health-Leech Moxxi's Endowment|Health-Leech Moxxi's Endowment]]
-- [[Heavy Shotguns|Heavy Shotguns]]
-- [[Honest Fibbers|Honest Fibbers]]
-- [[Infinity Beyond|Infinity Beyond]]
-- [[Jakobs and Torgue E-Tech Weapons|Jakobs and Torgue E-Tech Weapons]]
-- [[Jakobs Elements|Jakobs Elements]]
-- [[Jakobs Order|Jakobs Order]]
-- [[Kaneda's Laser|Kaneda's Laser]]
-- [[Laser Disker|Laser Disker]]
-- <a href="Lawed&amp;OrderedUp">Lawed&OrderedUp</a>
-- [[Little Evie Alternative|Little Evie Alternative]]
-- [[Longest Yard|Longest Yard]]
-- [[Longnail|Longnail]]
-- [[Luck Cannon|Luck Cannon]]
-- [[Madhous! Remastered|Madhous! Remastered]]
-- [[Mam|Mam]]
-- [[Mashers|Mashers]]
-- [[Medical Mystery Blaster Fix|Medical Mystery Blaster Fix]]
-- [[Melt|Melt]]
-- [[Moonface|Moonface]]
-- [[More COM Skill Scaling|More COM Skill Scaling]]
-- [[Nemesis|Nemesis]]
-- [[NoGravityRagdolls|NoGravityRagdolls]]
-- [[NoMoreEnemyBulletReflection|NoMoreEnemyBulletReflection]]
-- [[Norfleet Plus|Norfleet Plus]]
-- [[Ol' Painful|Ol' Painful]]
-- [[Old Hyperion|Old Hyperion]]
-- [[Omni-Cannon|Omni-Cannon]]
-- [[Orphan Blinger|Orphan Blinger]]
-- [[Osmosis|Osmosis]]
-- [[OverpowerLevelBonuses|OverpowerLevelBonuses]]
-- [[patch|patch]]
-- [[PIMPernel|PIMPernel]]
-- [[Plasma Pistols|Plasma Pistols]]
-- [[Plunkett|Plunkett]]
-- [[Punter|Punter]]
-- [[Quadtastic|Quadtastic]]
-- [[Quaker|Quaker]]
-- [[RarityMatchingItemGlowsV3|RarityMatchingItemGlowsV3]]
-- [[Reaper|Reaper]]
-- [[Regen Snipers|Regen Snipers]]
-- [[Revolution|Revolution]]
-- [[Revolvers|Revolvers]]
-- [[Revolvers (Jakobs Barrel Version)|Revolvers (Jakobs Barrel Version)]]
-- <a href="S&amp;S Forever">S&S Forever</a>
-- <a href="S&amp;S Lite">S&S Lite</a>
-- [[Sasha|Sasha]]
-- [[Shield of Ages|Shield of Ages]]
-- [[Signature|Signature]]
-- [[Silver Fist|Silver Fist]]
-- [[Slayer COMs|Slayer COMs]]
-- [[Slowhand|Slowhand]]
-- [[Slug Shotguns|Slug Shotguns]]
-- [[Smaller, Lighter, Faster No Magazine Penalty|Smaller, Lighter, Faster No Magazine Penalty]]
-- [[Smasher|Smasher]]
-- [[Speed-Boosting Shotgun Accessory|Speed-Boosting Shotgun Accessory]]
-- [[Spintastic|Spintastic]]
-- [[Splitters|Splitters]]
-- [[Synergizer|Synergizer]]
-- [[T4s-R|T4s-R]]
-- [[Teapot Remastered|Teapot Remastered]]
-- [[Techtastic|Techtastic]]
-- [[Tediore REGENdaries|Tediore REGENdaries]]
-- [[ThaCampin'Dutchpack|ThaCampin'Dutchpack]]
-- [[Thunderfire|Thunderfire]]
-- [[Tomcat|Tomcat]]
-- [[Toothprick|Toothprick]]
-- [[UVHM-RB|UVHM-RB]]
-- [[Vertical Grip Fix|Vertical Grip Fix]]
-- [[Veruc Alternative|Veruc Alternative]]
-- [[Violator|Violator]]
-- [[White Death|White Death]]
-- [[Whitefork|Whitefork]]
+- <a href="%27Merica">&#x27;Merica</a>
+- <a href="88%20Fragnum">88 Fragnum</a>
+- <a href="Aaron%27s%20Alliegance%20COMS%20-%20ProjectS">Aaron&#x27;s Alliegance COMS - ProjectS</a>
+- <a href="Agility%20Relics">Agility Relics</a>
+- <a href="Allegiance%20Class%20Mods">Allegiance Class Mods</a>
+- <a href="Anaconda">Anaconda</a>
+- <a href="Aries">Aries</a>
+- <a href="Assault%20Shotguns">Assault Shotguns</a>
+- <a href="Atlas%20Reborn">Atlas Reborn</a>
+- <a href="AutoPickerUpper">AutoPickerUpper</a>
+- <a href="Backhand">Backhand</a>
+- <a href="Bastard">Bastard</a>
+- <a href="Bedrum">Bedrum</a>
+- <a href="Bee-Themed%20Bee">Bee-Themed Bee</a>
+- <a href="Berrigan">Berrigan</a>
+- <a href="Better%20Bones">Better Bones</a>
+- <a href="Better%20Sights%20and%20Stocks">Better Sights and Stocks</a>
+- <a href="BetterBlackHoleAndImpaler">BetterBlackHoleAndImpaler</a>
+- <a href="BetterMysteriousAmulet">BetterMysteriousAmulet</a>
+- <a href="Big%20Standard%20Gear%20Reskin%20Pack">Big Standard Gear Reskin Pack</a>
+- <a href="BL1%20Colors">BL1 Colors</a>
+- <a href="BL1-Style%20Rarity">BL1-Style Rarity</a>
+- <a href="BL2%20Hybrids">BL2 Hybrids</a>
+- <a href="Boomacorn">Boomacorn</a>
+- <a href="BrightSpadroon">BrightSpadroon</a>
+- <a href="Bullpup">Bullpup</a>
+- <a href="Burst-Fire%20Rockets">Burst-Fire Rockets</a>
+- <a href="CandySaver">CandySaver</a>
+- <a href="Cat%20o%27%20Nine%20Tails">Cat o&#x27; Nine Tails</a>
+- <a href="Cheat%20Code">Cheat Code</a>
+- <a href="Chopper-style%20CHOPPER">Chopper-style CHOPPER</a>
+- <a href="Chroma">Chroma</a>
+- <a href="Class%20Mods%20Redux">Class Mods Redux</a>
+- <a href="Classic%20Sledge%27s%20Shotgun">Classic Sledge&#x27;s Shotgun</a>
+- <a href="Clipper">Clipper</a>
+- <a href="Cobra%20Plus">Cobra Plus</a>
+- <a href="Commander%20Lilith%20DLC%20Gear%20Tweaks">Commander Lilith DLC Gear Tweaks</a>
+- <a href="Company%20Man">Company Man</a>
+- <a href="Cryo%20Element">Cryo Element</a>
+- <a href="Customizable%20Boosted%20Characters">Customizable Boosted Characters</a>
+- <a href="Cyber%20Eagle">Cyber Eagle</a>
+- <a href="Darlin%27">Darlin&#x27;</a>
+- <a href="Defense-Boosting%20Assault%20Rifle%20Accessory">Defense-Boosting Assault Rifle Accessory</a>
+- <a href="Defiler">Defiler</a>
+- <a href="Deliverence%20Alternative">Deliverence Alternative</a>
+- <a href="Destroyer">Destroyer</a>
+- <a href="Discipline">Discipline</a>
+- <a href="Double%20Anarchy">Double Anarchy</a>
+- <a href="Draco">Draco</a>
+- <a href="Electrum">Electrum</a>
+- <a href="Entendre">Entendre</a>
+- <a href="Fast%20Talker">Fast Talker</a>
+- <a href="Firehawk">Firehawk</a>
+- <a href="FiringMode-Free-er-Upper">FiringMode-Free-er-Upper</a>
+- <a href="Friendly%20Fire">Friendly Fire</a>
+- <a href="Frostfire">Frostfire</a>
+- <a href="Fusillade">Fusillade</a>
+- <a href="Gearbox%20Guns%20Plus">Gearbox Guns Plus</a>
+- <a href="Gemstone%20E-Tech%20and%20Special%20Weapons">Gemstone E-Tech and Special Weapons</a>
+- <a href="Gemstone%20Skin%20Fixes">Gemstone Skin Fixes</a>
+- <a href="Gemstones%20Redux">Gemstones Redux</a>
+- <a href="GoldALLTHETHINGS">GoldALLTHETHINGS</a>
+- <a href="Goldfinger">Goldfinger</a>
+- <a href="Gunshow">Gunshow</a>
+- <a href="Hammer">Hammer</a>
+- <a href="Hammerlock%20Seraph%20Weapon%20Skins%20DLC1-Style">Hammerlock Seraph Weapon Skins DLC1-Style</a>
+- <a href="Hard%20Reboot">Hard Reboot</a>
+- <a href="Health-Leech%20Moxxi%27s%20Endowment">Health-Leech Moxxi&#x27;s Endowment</a>
+- <a href="Heavy%20Shotguns">Heavy Shotguns</a>
+- <a href="Honest%20Fibbers">Honest Fibbers</a>
+- <a href="Infinity%20Beyond">Infinity Beyond</a>
+- <a href="Jakobs%20and%20Torgue%20E-Tech%20Weapons">Jakobs and Torgue E-Tech Weapons</a>
+- <a href="Jakobs%20Elements">Jakobs Elements</a>
+- <a href="Jakobs%20Order">Jakobs Order</a>
+- <a href="Kaneda%27s%20Laser">Kaneda&#x27;s Laser</a>
+- <a href="Laser%20Disker">Laser Disker</a>
+- <a href="Lawed%26OrderedUp">Lawed&amp;OrderedUp</a>
+- <a href="Little%20Evie%20Alternative">Little Evie Alternative</a>
+- <a href="Longest%20Yard">Longest Yard</a>
+- <a href="Longnail">Longnail</a>
+- <a href="Luck%20Cannon">Luck Cannon</a>
+- <a href="Madhous%21%20Remastered">Madhous! Remastered</a>
+- <a href="Mam">Mam</a>
+- <a href="Mashers">Mashers</a>
+- <a href="Medical%20Mystery%20Blaster%20Fix">Medical Mystery Blaster Fix</a>
+- <a href="Melt">Melt</a>
+- <a href="Moonface">Moonface</a>
+- <a href="More%20COM%20Skill%20Scaling">More COM Skill Scaling</a>
+- <a href="Nemesis">Nemesis</a>
+- <a href="NoGravityRagdolls">NoGravityRagdolls</a>
+- <a href="NoMoreEnemyBulletReflection">NoMoreEnemyBulletReflection</a>
+- <a href="Norfleet%20Plus">Norfleet Plus</a>
+- <a href="Ol%27%20Painful">Ol&#x27; Painful</a>
+- <a href="Old%20Hyperion">Old Hyperion</a>
+- <a href="Omni-Cannon">Omni-Cannon</a>
+- <a href="Orphan%20Blinger">Orphan Blinger</a>
+- <a href="Osmosis">Osmosis</a>
+- <a href="OverpowerLevelBonuses">OverpowerLevelBonuses</a>
+- <a href="patch">patch</a>
+- <a href="PIMPernel">PIMPernel</a>
+- <a href="Plasma%20Pistols">Plasma Pistols</a>
+- <a href="Plunkett">Plunkett</a>
+- <a href="Punter">Punter</a>
+- <a href="Quadtastic">Quadtastic</a>
+- <a href="Quaker">Quaker</a>
+- <a href="RarityMatchingItemGlowsV3">RarityMatchingItemGlowsV3</a>
+- <a href="Reaper">Reaper</a>
+- <a href="Regen%20Snipers">Regen Snipers</a>
+- <a href="Revolution">Revolution</a>
+- <a href="Revolvers">Revolvers</a>
+- <a href="Revolvers%20%28Jakobs%20Barrel%20Version%29">Revolvers (Jakobs Barrel Version)</a>
+- <a href="S%26S%20Forever">S&amp;S Forever</a>
+- <a href="S%26S%20Lite">S&amp;S Lite</a>
+- <a href="Sasha">Sasha</a>
+- <a href="Shield%20of%20Ages">Shield of Ages</a>
+- <a href="Signature">Signature</a>
+- <a href="Silver%20Fist">Silver Fist</a>
+- <a href="Slayer%20COMs">Slayer COMs</a>
+- <a href="Slowhand">Slowhand</a>
+- <a href="Slug%20Shotguns">Slug Shotguns</a>
+- <a href="Smaller%2C%20Lighter%2C%20Faster%20No%20Magazine%20Penalty">Smaller, Lighter, Faster No Magazine Penalty</a>
+- <a href="Smasher">Smasher</a>
+- <a href="Speed-Boosting%20Shotgun%20Accessory">Speed-Boosting Shotgun Accessory</a>
+- <a href="Spintastic">Spintastic</a>
+- <a href="Splitters">Splitters</a>
+- <a href="Synergizer">Synergizer</a>
+- <a href="T4s-R">T4s-R</a>
+- <a href="Teapot%20Remastered">Teapot Remastered</a>
+- <a href="Techtastic">Techtastic</a>
+- <a href="Tediore%20REGENdaries">Tediore REGENdaries</a>
+- <a href="ThaCampin%27Dutchpack">ThaCampin&#x27;Dutchpack</a>
+- <a href="Thunderfire">Thunderfire</a>
+- <a href="Tomcat">Tomcat</a>
+- <a href="Toothprick">Toothprick</a>
+- <a href="UVHM-RB">UVHM-RB</a>
+- <a href="Vertical%20Grip%20Fix">Vertical Grip Fix</a>
+- <a href="Veruc%20Alternative">Veruc Alternative</a>
+- <a href="Violator">Violator</a>
+- <a href="White%20Death">White Death</a>
+- <a href="Whitefork">Whitefork</a>
 
 
 
@@ -155,52 +155,52 @@
 [(Go directly to Aaron0000's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Aaron0000)
 
 
-- [['Merica|'Merica]]
-- [[Aries|Aries]]
-- [[Assault Shotguns|Assault Shotguns]]
-- [[Atlas Reborn|Atlas Reborn]]
-- [[Backhand|Backhand]]
-- [[Bastard|Bastard]]
-- [[Better Sights and Stocks|Better Sights and Stocks]]
-- [[Borderlands 2 Item Ports|Borderlands 2 Item Ports]]
-- [[Burst-Fire Rockets|Burst-Fire Rockets]]
-- [[Classic Sledge's Shotgun|Classic Sledge's Shotgun]]
-- [[Clipper|Clipper]]
-- [[Darlin'|Darlin']]
-- [[Defense-Boosting Assault Rifle Accessory|Defense-Boosting Assault Rifle Accessory]]
-- [[Defiler|Defiler]]
-- [[Destroyer|Destroyer]]
-- [[Double Anarchy|Double Anarchy]]
-- [[Draco|Draco]]
-- [[Gatling Stinkpot|Gatling Stinkpot]]
-- [[Gunshow|Gunshow]]
-- [[Hammer|Hammer]]
-- [[Hammer Buster Revised|Hammer Buster Revised]]
-- [[Heavy Shotguns|Heavy Shotguns]]
-- [[Honest Fibbers|Honest Fibbers]]
-- [[Infinity Beyond|Infinity Beyond]]
-- [[Jakobs Elements|Jakobs Elements]]
-- [[Mam|Mam]]
-- [[Mashers|Mashers]]
-- [[Melt|Melt]]
-- [[Pandemonium|Pandemonium]]
-- [[Punter|Punter]]
-- [[Quadtastic|Quadtastic]]
-- [[Quaker|Quaker]]
-- [[Reaper|Reaper]]
-- [[Regen Snipers|Regen Snipers]]
-- [[Revolution|Revolution]]
-- [[Revolvers|Revolvers]]
-- <a href="S&amp;S Forever">S&S Forever</a>
-- <a href="S&amp;S Lite">S&S Lite</a>
-- [[Sasha|Sasha]]
-- [[Signature|Signature]]
-- [[Slug Shotguns|Slug Shotguns]]
-- [[Speed-Boosting Shotgun Accessory|Speed-Boosting Shotgun Accessory]]
-- [[Spintastic|Spintastic]]
-- [[Synergizer|Synergizer]]
-- [[Tediore REGENdaries|Tediore REGENdaries]]
-- [[ThaCampin'Dutchpack|ThaCampin'Dutchpack]]
-- [[Vertical Grip Fix|Vertical Grip Fix]]
-- [[Violator|Violator]]
+- <a href="%27Merica">&#x27;Merica</a>
+- <a href="Aries">Aries</a>
+- <a href="Assault%20Shotguns">Assault Shotguns</a>
+- <a href="Atlas%20Reborn">Atlas Reborn</a>
+- <a href="Backhand">Backhand</a>
+- <a href="Bastard">Bastard</a>
+- <a href="Better%20Sights%20and%20Stocks">Better Sights and Stocks</a>
+- <a href="Borderlands%202%20Item%20Ports">Borderlands 2 Item Ports</a>
+- <a href="Burst-Fire%20Rockets">Burst-Fire Rockets</a>
+- <a href="Classic%20Sledge%27s%20Shotgun">Classic Sledge&#x27;s Shotgun</a>
+- <a href="Clipper">Clipper</a>
+- <a href="Darlin%27">Darlin&#x27;</a>
+- <a href="Defense-Boosting%20Assault%20Rifle%20Accessory">Defense-Boosting Assault Rifle Accessory</a>
+- <a href="Defiler">Defiler</a>
+- <a href="Destroyer">Destroyer</a>
+- <a href="Double%20Anarchy">Double Anarchy</a>
+- <a href="Draco">Draco</a>
+- <a href="Gatling%20Stinkpot">Gatling Stinkpot</a>
+- <a href="Gunshow">Gunshow</a>
+- <a href="Hammer">Hammer</a>
+- <a href="Hammer%20Buster%20Revised">Hammer Buster Revised</a>
+- <a href="Heavy%20Shotguns">Heavy Shotguns</a>
+- <a href="Honest%20Fibbers">Honest Fibbers</a>
+- <a href="Infinity%20Beyond">Infinity Beyond</a>
+- <a href="Jakobs%20Elements">Jakobs Elements</a>
+- <a href="Mam">Mam</a>
+- <a href="Mashers">Mashers</a>
+- <a href="Melt">Melt</a>
+- <a href="Pandemonium">Pandemonium</a>
+- <a href="Punter">Punter</a>
+- <a href="Quadtastic">Quadtastic</a>
+- <a href="Quaker">Quaker</a>
+- <a href="Reaper">Reaper</a>
+- <a href="Regen%20Snipers">Regen Snipers</a>
+- <a href="Revolution">Revolution</a>
+- <a href="Revolvers">Revolvers</a>
+- <a href="S%26S%20Forever">S&amp;S Forever</a>
+- <a href="S%26S%20Lite">S&amp;S Lite</a>
+- <a href="Sasha">Sasha</a>
+- <a href="Signature">Signature</a>
+- <a href="Slug%20Shotguns">Slug Shotguns</a>
+- <a href="Speed-Boosting%20Shotgun%20Accessory">Speed-Boosting Shotgun Accessory</a>
+- <a href="Spintastic">Spintastic</a>
+- <a href="Synergizer">Synergizer</a>
+- <a href="Tediore%20REGENdaries">Tediore REGENdaries</a>
+- <a href="ThaCampin%27Dutchpack">ThaCampin&#x27;Dutchpack</a>
+- <a href="Vertical%20Grip%20Fix">Vertical Grip Fix</a>
+- <a href="Violator">Violator</a>
 

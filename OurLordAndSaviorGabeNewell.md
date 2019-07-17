@@ -7,37 +7,37 @@
 [(Go directly to OurLordAndSaviorGabeNewell's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/OurLordAndSaviorGabeNewell)
 
 
-- [[Arena Overhauls|Arena Overhauls]]
-- [[ARPG Style Loot Beams|ARPG Style Loot Beams]]
-- [[Auto Trash / Favorite Items|Auto Trash   Favorite Items]]
-- <a href="Bank &amp; Backpack Space Activator (Part 1)">Bank & Backpack Space Activator (Part 1)</a>
-- <a href="Bank &amp; Backpack Space Customizer (Part 2)">Bank & Backpack Space Customizer (Part 2)</a>
-- [[Better Progression In Digistruct Peak|Better Progression In Digistruct Peak]]
-- [[BL1 Chest Farm Recreation|BL1 Chest Farm Recreation]]
-- [[Blocking Door Removal|Blocking Door Removal]]
-- [[Compact Sanctuary|Compact Sanctuary]]
-- [[Custom Fast Travel Farms|Custom Fast Travel Farms]]
-- [[Customizable Player Audio Muter|Customizable Player Audio Muter]]
-- [[Fast Travel - Bank - Stash - Quick Change From Anywhere|Fast Travel - Bank - Stash - Quick Change From Anywhere]]
-- [[God-Liath to Absolute Unit|God-Liath to Absolute Unit]]
-- [[Gunless Unique Drop Sound Notifier|Gunless Unique Drop Sound Notifier]]
-- [[Head And Skin Usability Unlocker|Head And Skin Usability Unlocker]]
-- [[Jack U|Jack U]]
-- [[Larger Midget Containers|Larger Midget Containers]]
-- [[Loot Despawner|Loot Despawner]]
-- [[Loot Radar|Loot Radar]]
-- [[Manufacturer Sorted Vending Machines|Manufacturer Sorted Vending Machines]]
-- [[More Vehicles|More Vehicles]]
-- [[No Level Requirement Gear|No Level Requirement Gear]]
-- [[No Mimics|No Mimics]]
-- [[Player HUD Element Remover|Player HUD Element Remover]]
-- [[Reborn - Gunless Unique Drop Sound Notifier|Reborn - Gunless Unique Drop Sound Notifier]]
-- [[Respawning Enemies And Allies|Respawning Enemies And Allies]]
-- [[Respawning Loot|Respawning Loot]]
-- [[Teleport|Teleport]]
-- [[Torgue Modified New U And Fast Travel Stations|Torgue Modified New U And Fast Travel Stations]]
-- [[Uber Terramorphous|Uber Terramorphous]]
-- [[Uncapped Pause / Main Menu Settings|Uncapped Pause   Main Menu Settings]]
+- <a href="Arena%20Overhauls">Arena Overhauls</a>
+- <a href="ARPG%20Style%20Loot%20Beams">ARPG Style Loot Beams</a>
+- <a href="Auto%20Trash%20%20%20Favorite%20Items">Auto Trash / Favorite Items</a>
+- <a href="Bank%20%26%20Backpack%20Space%20Activator%20%28Part%201%29">Bank &amp; Backpack Space Activator (Part 1)</a>
+- <a href="Bank%20%26%20Backpack%20Space%20Customizer%20%28Part%202%29">Bank &amp; Backpack Space Customizer (Part 2)</a>
+- <a href="Better%20Progression%20In%20Digistruct%20Peak">Better Progression In Digistruct Peak</a>
+- <a href="BL1%20Chest%20Farm%20Recreation">BL1 Chest Farm Recreation</a>
+- <a href="Blocking%20Door%20Removal">Blocking Door Removal</a>
+- <a href="Compact%20Sanctuary">Compact Sanctuary</a>
+- <a href="Custom%20Fast%20Travel%20Farms">Custom Fast Travel Farms</a>
+- <a href="Customizable%20Player%20Audio%20Muter">Customizable Player Audio Muter</a>
+- <a href="Fast%20Travel%20-%20Bank%20-%20Stash%20-%20Quick%20Change%20From%20Anywhere">Fast Travel - Bank - Stash - Quick Change From Anywhere</a>
+- <a href="God-Liath%20to%20Absolute%20Unit">God-Liath to Absolute Unit</a>
+- <a href="Gunless%20Unique%20Drop%20Sound%20Notifier">Gunless Unique Drop Sound Notifier</a>
+- <a href="Head%20And%20Skin%20Usability%20Unlocker">Head And Skin Usability Unlocker</a>
+- <a href="Jack%20U">Jack U</a>
+- <a href="Larger%20Midget%20Containers">Larger Midget Containers</a>
+- <a href="Loot%20Despawner">Loot Despawner</a>
+- <a href="Loot%20Radar">Loot Radar</a>
+- <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>
+- <a href="More%20Vehicles">More Vehicles</a>
+- <a href="No%20Level%20Requirement%20Gear">No Level Requirement Gear</a>
+- <a href="No%20Mimics">No Mimics</a>
+- <a href="Player%20HUD%20Element%20Remover">Player HUD Element Remover</a>
+- <a href="Reborn%20-%20Gunless%20Unique%20Drop%20Sound%20Notifier">Reborn - Gunless Unique Drop Sound Notifier</a>
+- <a href="Respawning%20Enemies%20And%20Allies">Respawning Enemies And Allies</a>
+- <a href="Respawning%20Loot">Respawning Loot</a>
+- <a href="Teleport">Teleport</a>
+- <a href="Torgue%20Modified%20New%20U%20And%20Fast%20Travel%20Stations">Torgue Modified New U And Fast Travel Stations</a>
+- <a href="Uber%20Terramorphous">Uber Terramorphous</a>
+- <a href="Uncapped%20Pause%20%20%20Main%20Menu%20Settings">Uncapped Pause / Main Menu Settings</a>
 
 
 
@@ -46,10 +46,10 @@
 [(Go directly to OurLordAndSaviorGabeNewell's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/OurLordAndSaviorGabeNewell)
 
 
-- [[No Level Requirement Gear - TPS|No Level Requirement Gear - TPS]]
-- [[Respawning Enemies And Allies|Respawning Enemies And Allies]]
-- <a href="TPS - Bank &amp; Backpack Space Activator (Part 1)">TPS - Bank & Backpack Space Activator (Part 1)</a>
-- <a href="TPS - Bank &amp; Backpack Space Customizer (Part 2)">TPS - Bank & Backpack Space Customizer (Part 2)</a>
-- [[TPS - Respawning Loot|TPS - Respawning Loot]]
-- [[TPS - Uncapped Pause / Main Menu Settings|TPS - Uncapped Pause   Main Menu Settings]]
+- <a href="No%20Level%20Requirement%20Gear%20-%20TPS">No Level Requirement Gear - TPS</a>
+- <a href="Respawning%20Enemies%20And%20Allies">Respawning Enemies And Allies</a>
+- <a href="TPS%20-%20Bank%20%26%20Backpack%20Space%20Activator%20%28Part%201%29">TPS - Bank &amp; Backpack Space Activator (Part 1)</a>
+- <a href="TPS%20-%20Bank%20%26%20Backpack%20Space%20Customizer%20%28Part%202%29">TPS - Bank &amp; Backpack Space Customizer (Part 2)</a>
+- <a href="TPS%20-%20Respawning%20Loot">TPS - Respawning Loot</a>
+- <a href="TPS%20-%20Uncapped%20Pause%20%20%20Main%20Menu%20Settings">TPS - Uncapped Pause / Main Menu Settings</a>
 

@@ -7,10 +7,10 @@
 [(Go directly to Robeth's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Robeth)
 
 
-- [[AmpRoid|AmpRoid]]
-- [[BootsOfHaste|BootsOfHaste]]
-- [[Moxxi Shield|Moxxi Shield]]
-- [[NoLines|NoLines]]
-- [[Slayer|Slayer]]
-- [[Useful Blood Trance|Useful Blood Trance]]
+- <a href="AmpRoid">AmpRoid</a>
+- <a href="BootsOfHaste">BootsOfHaste</a>
+- <a href="Moxxi%20Shield">Moxxi Shield</a>
+- <a href="NoLines">NoLines</a>
+- <a href="Slayer">Slayer</a>
+- <a href="Useful%20Blood%20Trance">Useful Blood Trance</a>
 

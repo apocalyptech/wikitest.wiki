@@ -7,7 +7,7 @@
 [(Go directly to azakhi's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/azakhi)
 
 
-- [[ItemDropRates|ItemDropRates]]
-- [[ItemOfTheDayRates|ItemOfTheDayRates]]
-- [[MoonStoneDropRates|MoonStoneDropRates]]
+- <a href="ItemDropRates">ItemDropRates</a>
+- <a href="ItemOfTheDayRates">ItemOfTheDayRates</a>
+- <a href="MoonStoneDropRates">MoonStoneDropRates</a>
 

@@ -7,7 +7,7 @@
 [(Go directly to vWolvenn's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/vWolvenn)
 
 
-- [[Salt Cannon|Salt Cannon]]
-- [[The Diesel|The Diesel]]
-- [[Tsunami|Tsunami]]
+- <a href="Salt%20Cannon">Salt Cannon</a>
+- <a href="The%20Diesel">The Diesel</a>
+- <a href="Tsunami">Tsunami</a>
 

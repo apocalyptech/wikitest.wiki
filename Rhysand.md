@@ -7,19 +7,19 @@
 [(Go directly to Rhysand's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Rhysand)
 
 
-- [[Bluebird|Bluebird]]
-- [[Court of Dreams|Court of Dreams]]
-- [[Court of Nightmares|Court of Nightmares]]
-- [[Evergreen|Evergreen]]
-- [[Hurricane Pass|Hurricane Pass]]
-- [[Night Court|Night Court]]
-- [[Nightblood|Nightblood]]
-- [[No Self Harm Kunai|No Self Harm Kunai]]
-- [[Sequoia|Sequoia]]
-- [[Sparrow|Sparrow]]
-- [[Spinning Leaf|Spinning Leaf]]
-- [[Spring Court|Spring Court]]
-- [[Swordsplosion|Swordsplosion]]
+- <a href="Bluebird">Bluebird</a>
+- <a href="Court%20of%20Dreams">Court of Dreams</a>
+- <a href="Court%20of%20Nightmares">Court of Nightmares</a>
+- <a href="Evergreen">Evergreen</a>
+- <a href="Hurricane%20Pass">Hurricane Pass</a>
+- <a href="Night%20Court">Night Court</a>
+- <a href="Nightblood">Nightblood</a>
+- <a href="No%20Self%20Harm%20Kunai">No Self Harm Kunai</a>
+- <a href="Sequoia">Sequoia</a>
+- <a href="Sparrow">Sparrow</a>
+- <a href="Spinning%20Leaf">Spinning Leaf</a>
+- <a href="Spring%20Court">Spring Court</a>
+- <a href="Swordsplosion">Swordsplosion</a>
 
 
 
@@ -28,13 +28,13 @@
 [(Go directly to Rhysand's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Rhysand)
 
 
-- [[Celestial Aristocrat|Celestial Aristocrat]]
-- [[Celestial Blademaster|Celestial Blademaster]]
-- [[Celestial Brotrap|Celestial Brotrap]]
-- [[Celestial Huntress|Celestial Huntress]]
-- [[Celestial Ice Goddess|Celestial Ice Goddess]]
-- [[Celestial Roboninja|Celestial Roboninja]]
-- [[Celestial S4P-TP|Celestial S4P-TP]]
-- [[Celestial Subroutine|Celestial Subroutine]]
-- [[Sparrow|Sparrow]]
+- <a href="Celestial%20Aristocrat">Celestial Aristocrat</a>
+- <a href="Celestial%20Blademaster">Celestial Blademaster</a>
+- <a href="Celestial%20Brotrap">Celestial Brotrap</a>
+- <a href="Celestial%20Huntress">Celestial Huntress</a>
+- <a href="Celestial%20Ice%20Goddess">Celestial Ice Goddess</a>
+- <a href="Celestial%20Roboninja">Celestial Roboninja</a>
+- <a href="Celestial%20S4P-TP">Celestial S4P-TP</a>
+- <a href="Celestial%20Subroutine">Celestial Subroutine</a>
+- <a href="Sparrow">Sparrow</a>
 

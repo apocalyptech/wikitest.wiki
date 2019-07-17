@@ -7,14 +7,14 @@
 [(Go directly to 00Schmidt's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/00Schmidt)
 
 
-- [[GatlingHBV2|GatlingHBV2]]
-- [[gemsglow|gemsglow]]
-- [[gemsnoglow|gemsnoglow]]
-- [[HAL|HAL]]
-- [[Legendary Trickster Com|Legendary Trickster Com]]
-- [[Norfleet Retex|Norfleet Retex]]
-- [[rocketjump|rocketjump]]
-- [[The Fat Bitch|The Fat Bitch]]
+- <a href="GatlingHBV2">GatlingHBV2</a>
+- <a href="gemsglow">gemsglow</a>
+- <a href="gemsnoglow">gemsnoglow</a>
+- <a href="HAL">HAL</a>
+- <a href="Legendary%20Trickster%20Com">Legendary Trickster Com</a>
+- <a href="Norfleet%20Retex">Norfleet Retex</a>
+- <a href="rocketjump">rocketjump</a>
+- <a href="The%20Fat%20Bitch">The Fat Bitch</a>
 
 
 
@@ -23,5 +23,5 @@
 [(Go directly to 00Schmidt's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/00Schmidt)
 
 
-- [[The PenetratorV2|The PenetratorV2]]
+- <a href="The%20PenetratorV2">The PenetratorV2</a>
 

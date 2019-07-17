@@ -1,29 +1,29 @@
 # Borderlands 2: Weapons/Gear: Pistols
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands%202">← Go Back</a>
 
 
-- <a href="88 Fragnum">88 Fragnum</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="88%20Fragnum">88 Fragnum</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="88_Fragnum">88_Fragnum</a>, by <a href="Natsu235">Natsu235</a>
-- <a href="Adds Grenade Damage to Lil Evie">Adds Grenade Damage to Lil Evie</a>, by <a href="johnrr6">johnrr6</a>
-- <a href="Adrenaline Rush">Adrenaline Rush</a>, by <a href="Dr Dapper">Dr Dapper</a>
+- <a href="Adds%20Grenade%20Damage%20to%20Lil%20Evie">Adds Grenade Damage to Lil Evie</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Adrenaline%20Rush">Adrenaline Rush</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
 - <a href="Anaconda">Anaconda</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Anaconda">Anaconda</a>, by <a href="Kazy">Kazy</a>
-- <a href="Another Spiker Mod V1.0c by Orudeon">Another Spiker Mod V1.0c by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Another%20Spiker%20Mod%20V1.0c%20by%20Orudeon">Another Spiker Mod V1.0c by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Aries">Aries</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Aurel">Aurel</a>, by <a href="HolyHades">HolyHades</a>
-- <a href="Better E-Tech Pistols">Better E-Tech Pistols</a>, by <a href="Battle-Bee">Battle-Bee</a>
+- <a href="Better%20E-Tech%20Pistols">Better E-Tech Pistols</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Bombardment">Bombardment</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="brokeninfinityV3">brokeninfinityV3</a>, by <a href="Greem">Greem</a>
 - <a href="ChimeraV2">ChimeraV2</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Clipper">Clipper</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="CrappyFarter">CrappyFarter</a>, by <a href="MagicGonads">MagicGonads</a>
-- <a href="Cyber Eagle">Cyber Eagle</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Cyber%20Eagle">Cyber Eagle</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="dahlmBUFF">dahlmBUFF</a>, by <a href="koreakid02">koreakid02</a>
 - <a href="DashikusRepeater">DashikusRepeater</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Defiler">Defiler</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Defiler">Defiler</a>, by <a href="Juso">Juso</a>
-- <a href="Devastator Fix">Devastator Fix</a>, by <a href="Kazy">Kazy</a>
+- <a href="Devastator%20Fix">Devastator Fix</a>, by <a href="Kazy">Kazy</a>
 - <a href="DevastatorRedone">DevastatorRedone</a>, by <a href="Greem">Greem</a>
 - <a href="Discipline">Discipline</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="DOOM">DOOM</a>, by <a href="ozay3444">ozay3444</a>
@@ -31,8 +31,8 @@
 - <a href="Dracula">Dracula</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Duke3DDevastatorV3">Duke3DDevastatorV3</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="ElementalHornets">ElementalHornets</a>, by <a href="Xarathos517">Xarathos517</a>
-- <a href="eTech Infinity">eTech Infinity</a>, by <a href="Kazy">Kazy</a>
-- <a href="Fastball Launcher">Fastball Launcher</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="eTech%20Infinity">eTech Infinity</a>, by <a href="Kazy">Kazy</a>
+- <a href="Fastball%20Launcher">Fastball Launcher</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Firehawk">Firehawk</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Fortis">Fortis</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Fuhrerous">Fuhrerous</a>, by <a href="Tsunami">Tsunami</a>
@@ -44,87 +44,87 @@
 - <a href="HandCannon">HandCannon</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Handcannon">Handcannon</a>, by <a href="Kazy">Kazy</a>
 - <a href="Handkanone">Handkanone</a>, by <a href="Tsunami">Tsunami</a>
-- <a href="Hard Reboot">Hard Reboot</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Hecc - Gear-Dependant Shotgun">Hecc - Gear-Dependant Shotgun</a>, by <a href="Kazy">Kazy</a>
+- <a href="Hard%20Reboot">Hard Reboot</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Hecc%20-%20Gear-Dependant%20Shotgun">Hecc - Gear-Dependant Shotgun</a>, by <a href="Kazy">Kazy</a>
 - <a href="HexagonHarold">HexagonHarold</a>, by <a href="Yaksher">Yaksher</a>
 - <a href="HexagonHarold">HexagonHarold</a>, by <a href="Yaksher">Yaksher</a>
-- <a href="Honest Fibbers">Honest Fibbers</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Hyperion Surprise">Hyperion Surprise</a>, by <a href="kunelsanders">kunelsanders</a>
-- <a href="Infinity Beyond">Infinity Beyond</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Honest%20Fibbers">Honest Fibbers</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Hyperion%20Surprise">Hyperion Surprise</a>, by <a href="kunelsanders">kunelsanders</a>
+- <a href="Infinity%20Beyond">Infinity Beyond</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Infinity2">Infinity2</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Irradiator">Irradiator</a>, by <a href="ItsCoolDood">ItsCoolDood</a>
 - <a href="Jurisdiction">Jurisdiction</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="Killer Bee">Killer Bee</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Killer%20Bee">Killer Bee</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Knife">Knife</a>, by <a href="ozay3444">ozay3444</a>
-- <a href="Knoxx&#x27;s Gold">Knoxx's Gold</a>, by <a href="Kazy">Kazy</a>
-- <a href="Laser Pistols V1.0a by Orudeon">Laser Pistols V1.0a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
-- <a href="lAy&#x27;Sr">lAy'Sr</a>, by <a href="Mintbloke">Mintbloke</a>
+- <a href="Knoxx%27s%20Gold">Knoxx&#x27;s Gold</a>, by <a href="Kazy">Kazy</a>
+- <a href="Laser%20Pistols%20V1.0a%20by%20Orudeon">Laser Pistols V1.0a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="lAy%27Sr">lAy&#x27;Sr</a>, by <a href="Mintbloke">Mintbloke</a>
 - <a href="LexPrime">LexPrime</a>, by <a href="CzRSpecV">CzRSpecV</a>
-- <a href="Lil Evie Buff">Lil Evie Buff</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Lil%20Evie%20Buff">Lil Evie Buff</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Locked">Locked</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="Luck Cannon">Luck Cannon</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Luck%20Cannon">Luck Cannon</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Luminesence">Luminesence</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Mashers">Mashers</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Medic [Infection replacement]">Medic [Infection replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
-- <a href="Mustang &amp; Sally V2">Mustang & Sally V2</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Medic%20%5BInfection%20replacement%5D">Medic [Infection replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="Mustang%20%26%20Sally%20V2">Mustang &amp; Sally V2</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Mystery">Mystery</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Nemesis">Nemesis</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="partyporter">partyporter</a>, by <a href="Ethel">Ethel</a>
-- <a href="PDW[Devastator Replacement]">PDW[Devastator Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
-- <a href="Peacekeeper">Peacekeeper</a>, by <a href="Dr Dapper">Dr Dapper</a>
-- <a href="Pepperbox Projectile Multiplier">Pepperbox Projectile Multiplier</a>, by <a href="Checometer">Checometer</a>
-- <a href="Pistol Double Accessory Tweaks">Pistol Double Accessory Tweaks</a>, by <a href="SentySent">SentySent</a>
+- <a href="PDW%5BDevastator%20Replacement%5D">PDW[Devastator Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="Peacekeeper">Peacekeeper</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
+- <a href="Pepperbox%20Projectile%20Multiplier">Pepperbox Projectile Multiplier</a>, by <a href="Checometer">Checometer</a>
+- <a href="Pistol%20Double%20Accessory%20Tweaks">Pistol Double Accessory Tweaks</a>, by <a href="SentySent">SentySent</a>
 - <a href="PistolsRedoneV1">PistolsRedoneV1</a>, by <a href="FabledSaiko">FabledSaiko</a>
-- <a href="Plasma Pistols">Plasma Pistols</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Plasma%20Pistols">Plasma Pistols</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="PocketKnife">PocketKnife</a>, by <a href="Dave">Dave</a>
 - <a href="PocketVacuum">PocketVacuum</a>, by <a href="Dave">Dave</a>
 - <a href="Poison">Poison</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Powerhouse">Powerhouse</a>, by <a href="Juso">Juso</a>
 - <a href="Predator">Predator</a>, by <a href="Kazy">Kazy</a>
 - <a href="Probe">Probe</a>, by <a href="Natsu235">Natsu235</a>
-- <a href="Protagonist - Very Rare Hyperion Pistol">Protagonist - Very Rare Hyperion Pistol</a>, by <a href="Kazy">Kazy</a>
+- <a href="Protagonist%20-%20Very%20Rare%20Hyperion%20Pistol">Protagonist - Very Rare Hyperion Pistol</a>, by <a href="Kazy">Kazy</a>
 - <a href="Reaper">Reaper</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Reaper(WIP)">Reaper(WIP)</a>, by <a href="VoidRose">VoidRose</a>
+- <a href="Reaper%28WIP%29">Reaper(WIP)</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Revolvers">Revolvers</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Rib Tycoon">Rib Tycoon</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="Rib%20Tycoon">Rib Tycoon</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Rose">Rose</a>, by <a href="CzRSpecV">CzRSpecV</a>
-- <a href="RussianSpy v1">RussianSpy v1</a>, by <a href="VariantLoki">VariantLoki</a>
-- <a href="Sal&#x27;s a Rightie">Sal's a Rightie</a>, by <a href="Kazy">Kazy</a>
-- <a href="Salt Cannon">Salt Cannon</a>, by <a href="vWolvenn">vWolvenn</a>
+- <a href="RussianSpy%20v1">RussianSpy v1</a>, by <a href="VariantLoki">VariantLoki</a>
+- <a href="Sal%27s%20a%20Rightie">Sal&#x27;s a Rightie</a>, by <a href="Kazy">Kazy</a>
+- <a href="Salt%20Cannon">Salt Cannon</a>, by <a href="vWolvenn">vWolvenn</a>
 - <a href="SaltLake">SaltLake</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="Scorcher">Scorcher</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
-- <a href="Shooty Explodey">Shooty Explodey</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Shooty%20Explodey">Shooty Explodey</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Smasher">Smasher</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="SpaceCowboy">SpaceCowboy</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="Stinger Four-Walls Rebouncing v1.0.0">Stinger Four-Walls Rebouncing v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Stinger%20Four-Walls%20Rebouncing%20v1.0.0">Stinger Four-Walls Rebouncing v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Stungun">Stungun</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Superiority">Superiority</a>, by <a href="Juso">Juso</a>
 - <a href="Synergizer">Synergizer</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="T4s-R">T4s-R</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="T4s-R">T4s-R</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Tanto">Tanto</a>, by <a href="CzRSpecV">CzRSpecV</a>
-- <a href="Teapot Remastered">Teapot Remastered</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="The Fast Fast Traveler By ShadeFox-Sumo">The Fast Fast Traveler By ShadeFox-Sumo</a>, by <a href="ShadeFox-Sumo">ShadeFox-Sumo</a>
-- <a href="The Infinitisation++">The Infinitisation++</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="Teapot%20Remastered">Teapot Remastered</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="The%20Fast%20Fast%20Traveler%20By%20ShadeFox-Sumo">The Fast Fast Traveler By ShadeFox-Sumo</a>, by <a href="ShadeFox-Sumo">ShadeFox-Sumo</a>
+- <a href="The%20Infinitisation%2B%2B">The Infinitisation++</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="TheMagic">TheMagic</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheTerminator">TheTerminator</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Thor">Thor</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 - <a href="Thousand_Bees">Thousand_Bees</a>, by <a href="smithxn">smithxn</a>
-- <a href="Thunderball Fists Buff">Thunderball Fists Buff</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Thunderball%20Fists%20Buff">Thunderball Fists Buff</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Torgue_Pulverizer">Torgue_Pulverizer</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Troll">Troll</a>, by <a href="Kazy">Kazy</a>
 - <a href="Unforgiven">Unforgiven</a>, by <a href="xilph3718">xilph3718</a>
-- <a href="Unforgiven Masher">Unforgiven Masher</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Unforgiven%20Masher">Unforgiven Masher</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="UnlockTeapot">UnlockTeapot</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="Vegeance">Vegeance</a>, by <a href="PulchraMors">PulchraMors</a>
-- <a href="Vengeance &amp; Mashers">Vengeance & Mashers</a>, by <a href="Kazy">Kazy</a>
+- <a href="Vengeance%20%26%20Mashers">Vengeance &amp; Mashers</a>, by <a href="Kazy">Kazy</a>
 - <a href="Violator">Violator</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Vladimir Putin">Vladimir Putin</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="Vladimir%20Putin">Vladimir Putin</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Wasp">Wasp</a>, by <a href="Zatara">Zatara</a>
 - <a href="Wasp">Wasp</a>, by <a href="Juso">Juso</a>
-- <a href="Why?">Why?</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Why%3F">Why?</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="windstar">windstar</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="WingBoy">WingBoy</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
-- <a href="X-23 (Law)">X-23 (Law)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
-- <a href="Ye Oldy Getting Around Pistol">Ye Oldy Getting Around Pistol</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="X-23%20%28Law%29">X-23 (Law)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Ye%20Oldy%20Getting%20Around%20Pistol">Ye Oldy Getting Around Pistol</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="YippeeKiYay">YippeeKiYay</a>, by <a href="AngrierPat">AngrierPat</a>

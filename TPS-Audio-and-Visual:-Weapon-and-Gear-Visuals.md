@@ -1,6 +1,6 @@
 # Pre-Sequel: Audio and Visual: Weapon and Gear Visuals
 
-[[← Go Back|Pre-Sequel]]
+<a href="Pre-Sequel">← Go Back</a>
 
 
 - <a href="BL2_Chulainn">BL2_Chulainn</a>, by <a href="Natsu235">Natsu235</a>
@@ -22,11 +22,11 @@
 - <a href="OlRosie">OlRosie</a>, by <a href="Kazy">Kazy</a>
 - <a href="Pearlescent_Petunia">Pearlescent_Petunia</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Proletarian_Revolution">Proletarian_Revolution</a>, by <a href="Natsu235">Natsu235</a>
-- <a href="Proper Laser Grip">Proper Laser Grip</a>, by <a href="Koby">Koby</a>
+- <a href="Proper%20Laser%20Grip">Proper Laser Grip</a>, by <a href="Koby">Koby</a>
 - <a href="Seraph_Marigold">Seraph_Marigold</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="SingularitySupernova">SingularitySupernova</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="SunshineSupernova">SunshineSupernova</a>, by <a href="NIKITAzed">NIKITAzed</a>
-- <a href="TPS - Moxxi Signature Classic Collection v1.0.0">TPS - Moxxi Signature Classic Collection v1.0.0</a>, by <a href="Astor">Astor</a>
-- <a href="TPS - Moxxi Signature Elegance Collection v1.0.0">TPS - Moxxi Signature Elegance Collection v1.0.0</a>, by <a href="Astor">Astor</a>
-- <a href="TPS - Moxxi Signature Pinky Collection v1.0.0">TPS - Moxxi Signature Pinky Collection v1.0.0</a>, by <a href="Astor">Astor</a>
-- <a href="TPS Rarity Color Fix">TPS Rarity Color Fix</a>, by <a href="Koby">Koby</a>
+- <a href="TPS%20-%20Moxxi%20Signature%20Classic%20Collection%20v1.0.0">TPS - Moxxi Signature Classic Collection v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="TPS%20-%20Moxxi%20Signature%20Elegance%20Collection%20v1.0.0">TPS - Moxxi Signature Elegance Collection v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="TPS%20-%20Moxxi%20Signature%20Pinky%20Collection%20v1.0.0">TPS - Moxxi Signature Pinky Collection v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="TPS%20Rarity%20Color%20Fix">TPS Rarity Color Fix</a>, by <a href="Koby">Koby</a>

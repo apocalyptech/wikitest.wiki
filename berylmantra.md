@@ -7,7 +7,7 @@
 [(Go directly to berylmantra's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/berylmantra)
 
 
-- [[ChemicalTrooper|ChemicalTrooper]]
-- [[Frostfire|Frostfire]]
-- [[TeamNisha|TeamNisha]]
+- <a href="ChemicalTrooper">ChemicalTrooper</a>
+- <a href="Frostfire">Frostfire</a>
+- <a href="TeamNisha">TeamNisha</a>
 

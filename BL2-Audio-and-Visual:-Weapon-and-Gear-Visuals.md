@@ -1,6 +1,6 @@
 # Borderlands 2: Audio and Visual: Weapon and Gear Visuals
 
-[[← Go Back|Borderlands 2]]
+<a href="Borderlands%202">← Go Back</a>
 
 
 - <a href="1340Shield">1340Shield</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -12,40 +12,40 @@
 - <a href="Antagonist">Antagonist</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Avenger">Avenger</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Baiterlands">Baiterlands</a>, by <a href="Facade">Facade</a>
-- <a href="Bandit Skins V1">Bandit Skins V1</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Bandit%20Skins%20V1">Bandit Skins V1</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Bearcat">Bearcat</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Bee-Themed Bee">Bee-Themed Bee</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Bee-Themed%20Bee">Bee-Themed Bee</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="bekahmidas">bekahmidas</a>, by <a href="Laxlife">Laxlife</a>
-- <a href="Big Standard Gear Reskin Pack">Big Standard Gear Reskin Pack</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Big%20Standard%20Gear%20Reskin%20Pack">Big Standard Gear Reskin Pack</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BigBoomBlaster">BigBoomBlaster</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="BL1 Colors">BL1 Colors</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="BL1%20Colors">BL1 Colors</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BlackDeath">BlackDeath</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Blockade">Blockade</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Blue Bomber Bearcat Reskin by SentySent">Blue Bomber Bearcat Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
+- <a href="Blue%20Bomber%20Bearcat%20Reskin%20by%20SentySent">Blue Bomber Bearcat Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="BonusPackage">BonusPackage</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="BouncingBonny">BouncingBonny</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="BreathOfTerra">BreathOfTerra</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Carnage Tunguska Reskin by SentySent">Carnage Tunguska Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
+- <a href="Carnage%20Tunguska%20Reskin%20by%20SentySent">Carnage Tunguska Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="ChainLightning">ChainLightning</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Chopper">Chopper</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Chopper-style CHOPPER">Chopper-style CHOPPER</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Chopper-style%20CHOPPER">Chopper-style CHOPPER</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="CleanButcher">CleanButcher</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="CleanInterfacer">CleanInterfacer</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="CleanLadyFist">CleanLadyFist</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Cobra Plus">Cobra Plus</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Cobra%20Plus">Cobra Plus</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Colored_Fibber_Barrels">Colored_Fibber_Barrels</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="ColorfulButcher">ColorfulButcher</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="ColorfulInterfacer">ColorfulInterfacer</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Correct E-Tech Launcher Material.">Correct E-Tech Launcher Material.</a>, by <a href="Shadowevil">Shadowevil</a>
-- <a href="Court of Dreams">Court of Dreams</a>, by <a href="Rhysand">Rhysand</a>
+- <a href="Correct%20E-Tech%20Launcher%20Material.">Correct E-Tech Launcher Material.</a>, by <a href="Shadowevil">Shadowevil</a>
+- <a href="Court%20of%20Dreams">Court of Dreams</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="CrackedSash">CrackedSash</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Crossfire">Crossfire</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Dahl Skins V3">Dahl Skins V3</a>, by <a href="AngrierPat">AngrierPat</a>
-- <a href="DAVE&#x27;S SKIN PACK i01">DAVE'S SKIN PACK i01</a>, by <a href="Dave">Dave</a>
-- <a href="DeBanditized Bitch Reskin by SentySent">DeBanditized Bitch Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
-- <a href="Deliverence Alternative">Deliverence Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Dahl%20Skins%20V3">Dahl Skins V3</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="DAVE%27S%20SKIN%20PACK%20i01">DAVE&#x27;S SKIN PACK i01</a>, by <a href="Dave">Dave</a>
+- <a href="DeBanditized%20Bitch%20Reskin%20by%20SentySent">DeBanditized Bitch Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
+- <a href="Deliverence%20Alternative">Deliverence Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Devastator">Devastator</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Elemental Resistance Shield Glows">Elemental Resistance Shield Glows</a>, by <a href="Kazy">Kazy</a>
+- <a href="Elemental%20Resistance%20Shield%20Glows">Elemental Resistance Shield Glows</a>, by <a href="Kazy">Kazy</a>
 - <a href="Evolution">Evolution</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Fastball">Fastball</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Fireball">Fireball</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -57,77 +57,77 @@
 - <a href="GalvanizingGemstones-v1-2-1">GalvanizingGemstones-v1-2-1</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="gemsglow">gemsglow</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="gemsnoglow">gemsnoglow</a>, by <a href="00Schmidt">00Schmidt</a>
-- <a href="Gemstone Skin Fixes">Gemstone Skin Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Gemstones Redux">Gemstones Redux</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Godfinger Jakobs Barrel">Godfinger Jakobs Barrel</a>, by <a href="Ethel">Ethel</a>
+- <a href="Gemstone%20Skin%20Fixes">Gemstone Skin Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Gemstones%20Redux">Gemstones Redux</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Godfinger%20Jakobs%20Barrel">Godfinger Jakobs Barrel</a>, by <a href="Ethel">Ethel</a>
 - <a href="GoldALLTHETHINGS">GoldALLTHETHINGS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Goldfinger">Goldfinger</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Grenades Skin Pack">Grenades Skin Pack</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Grog Nozzle">Grog Nozzle</a>, by <a href="Kieitrio">Kieitrio</a>
-- <a href="Hammerlock Seraph Weapon Skins DLC1-Style">Hammerlock Seraph Weapon Skins DLC1-Style</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Grenades%20Skin%20Pack">Grenades Skin Pack</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Grog%20Nozzle">Grog Nozzle</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Hammerlock%20Seraph%20Weapon%20Skins%20DLC1-Style">Hammerlock Seraph Weapon Skins DLC1-Style</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hoplite">Hoplite</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Hot Mama Barrel Customization Mod 1.1">Hot Mama Barrel Customization Mod 1.1</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="Hot%20Mama%20Barrel%20Customization%20Mod%201.1">Hot Mama Barrel Customization Mod 1.1</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Impaler">Impaler</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Interfacer Skin">Interfacer Skin</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Interfacer%20Skin">Interfacer Skin</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="JakobsSkinOverhaul">JakobsSkinOverhaul</a>, by <a href="IK4MS">IK4MS</a>
-- <a href="Juicy Fruit Interfacer Reskins by SentySent">Juicy Fruit Interfacer Reskins by SentySent</a>, by <a href="SentySent">SentySent</a>
+- <a href="Juicy%20Fruit%20Interfacer%20Reskins%20by%20SentySent">Juicy Fruit Interfacer Reskins by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="KissOfDeath">KissOfDeath</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Leech">Leech</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Legendary COM Make-Over Pack">Legendary COM Make-Over Pack</a>, by <a href="Kazy">Kazy</a>
-- <a href="Legendary Shield Skins">Legendary Shield Skins</a>, by <a href="Kazy">Kazy</a>
+- <a href="Legendary%20COM%20Make-Over%20Pack">Legendary COM Make-Over Pack</a>, by <a href="Kazy">Kazy</a>
+- <a href="Legendary%20Shield%20Skins">Legendary Shield Skins</a>, by <a href="Kazy">Kazy</a>
 - <a href="LightningBolt">LightningBolt</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Little Evie Alternative">Little Evie Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Love_Thumper_&amp;_Deadly_Bloom_Skins">Love_Thumper_&_Deadly_Bloom_Skins</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Little%20Evie%20Alternative">Little Evie Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Love_Thumper_%26_Deadly_Bloom_Skins">Love_Thumper_&amp;_Deadly_Bloom_Skins</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="LoveThumper">LoveThumper</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="MagicMissilex2">MagicMissilex2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="MagicMissilex4">MagicMissilex4</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="ManlyMan">ManlyMan</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Matching Barrels">Matching Barrels</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Matching%20Barrels">Matching Barrels</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="MeteorShower">MeteorShower</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="MidnightStar">MidnightStar</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="morningstar">morningstar</a>, by <a href="WarMocK">WarMocK</a>
-- <a href="Moxxi Signature Classic Skin Pack v1.0.0">Moxxi Signature Classic Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
-- <a href="Moxxi Signature Elegance Skin Pack v1.0.0">Moxxi Signature Elegance Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
-- <a href="Moxxi Signature Pinky Skin Pack v1.0.0">Moxxi Signature Pinky Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
-- <a href="Multi-toned Garnet Weapon Skins">Multi-toned Garnet Weapon Skins</a>, by <a href="SentySent">SentySent</a>
+- <a href="Moxxi%20Signature%20Classic%20Skin%20Pack%20v1.0.0">Moxxi Signature Classic Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Moxxi%20Signature%20Elegance%20Skin%20Pack%20v1.0.0">Moxxi Signature Elegance Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Moxxi%20Signature%20Pinky%20Skin%20Pack%20v1.0.0">Moxxi Signature Pinky Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Multi-toned%20Garnet%20Weapon%20Skins">Multi-toned Garnet Weapon Skins</a>, by <a href="SentySent">SentySent</a>
 - <a href="NastySurprise">NastySurprise</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="No Fidget spinners">No Fidget spinners</a>, by <a href="Ethel">Ethel</a>
-- <a href="No Misleading Orange Glow">No Misleading Orange Glow</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="No Muzzleflashes">No Muzzleflashes</a>, by <a href="Freya">Freya</a>
-- <a href="Norfleet Plus">Norfleet Plus</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Norfleet Retex">Norfleet Retex</a>, by <a href="00Schmidt">00Schmidt</a>
+- <a href="No%20Fidget%20spinners">No Fidget spinners</a>, by <a href="Ethel">Ethel</a>
+- <a href="No%20Misleading%20Orange%20Glow">No Misleading Orange Glow</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="No%20Muzzleflashes">No Muzzleflashes</a>, by <a href="Freya">Freya</a>
+- <a href="Norfleet%20Plus">Norfleet Plus</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Norfleet%20Retex">Norfleet Retex</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Omen">Omen</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="ONegative">ONegative</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Order">Order</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Orphan Blinger">Orphan Blinger</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Orphan%20Blinger">Orphan Blinger</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Pandemic">Pandemic</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Patriot">Patriot</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Patriotic Patriot">Patriotic Patriot</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="Patriotic%20Patriot">Patriotic Patriot</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="PimpedPimp">PimpedPimp</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="PIMPernel">PIMPernel</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Pimpernel reskin">Pimpernel reskin</a>, by <a href="VoidRose">VoidRose</a>
+- <a href="Pimpernel%20reskin">Pimpernel reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="PotOGold">PotOGold</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Pristine Butcher Reskin by SentySent">Pristine Butcher Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
-- <a href="Project: RE-Pearl">Project: RE-Pearl</a>, by <a href="Kazy">Kazy</a>
-- <a href="Proper Weapon Bodies">Proper Weapon Bodies</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Pristine%20Butcher%20Reskin%20by%20SentySent">Pristine Butcher Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
+- <a href="Project%3A%20RE-Pearl">Project: RE-Pearl</a>, by <a href="Kazy">Kazy</a>
+- <a href="Proper%20Weapon%20Bodies">Proper Weapon Bodies</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="PsychoPatch">PsychoPatch</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="PunChee">PunChee</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Quasar">Quasar</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Rarity Frick">Rarity Frick</a>, by <a href="Facade">Facade</a>
-- <a href="Rarity Level Color">Rarity Level Color</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
+- <a href="Rarity%20Frick">Rarity Frick</a>, by <a href="Facade">Facade</a>
+- <a href="Rarity%20Level%20Color">Rarity Level Color</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
 - <a href="RARITYCHANGES">RARITYCHANGES</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="RarityMatchingItemGlowsV3">RarityMatchingItemGlowsV3</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Really bright gold ish skins that burns your eyes">Really bright gold ish skins that burns your eyes</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="Really%20bright%20gold%20ish%20skins%20that%20burns%20your%20eyes">Really bright gold ish skins that burns your eyes</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="RollingThunder">RollingThunder</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Sand Hawk">Sand Hawk</a>, by <a href="Greem">Greem</a>
-- <a href="Sandhawk Reskin">Sandhawk Reskin</a>, by <a href="VoidRose">VoidRose</a>
+- <a href="Sand%20Hawk">Sand Hawk</a>, by <a href="Greem">Greem</a>
+- <a href="Sandhawk%20Reskin">Sandhawk Reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Sawbar">Sawbar</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Seeker">Seeker</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Shields Skin Pack">Shields Skin Pack</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Shields%20Skin%20Pack">Shields Skin Pack</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Shotgun1340">Shotgun1340</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Silent Morningstar Mod 1.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
-- <a href="Silver Fist">Silver Fist</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Skinless Weapons Pack">Skinless Weapons Pack</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Silent%20Morningstar%20Mod%201.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="Silver%20Fist">Silver Fist</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Skinless%20Weapons%20Pack">Skinless Weapons Pack</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="SkyRocket">SkyRocket</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Sponge">Sponge</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Stalker">Stalker</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -148,12 +148,12 @@
 - <a href="TPS_Torrent">TPS_Torrent</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="TPS_Wet_Week">TPS_Wet_Week</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Transformer">Transformer</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Twister Reskin">Twister Reskin</a>, by <a href="VoidRose">VoidRose</a>
+- <a href="Twister%20Reskin">Twister Reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="UHD_SR_Glowing_Textures">UHD_SR_Glowing_Textures</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Unforgiven">Unforgiven</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Veruc Alternative">Veruc Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Veruc%20Alternative">Veruc Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="VolcanoReskin">VolcanoReskin</a>, by <a href="IK4MS">IK4MS</a>
-- <a href="Wanderlust Storm Reskin by SentySent">Wanderlust Storm Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
-- <a href="White Death">White Death</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Wanderlust%20Storm%20Reskin%20by%20SentySent">Wanderlust Storm Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
+- <a href="White%20Death">White Death</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="whiteCall">whiteCall</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Whitefork">Whitefork</a>, by <a href="Aaron0000">Aaron0000</a>

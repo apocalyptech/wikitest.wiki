@@ -3,63 +3,63 @@
 [[← Go Back|Home]]
 
 Categories:
-- <a href="TPS Major Overhauls and Mod Packs">Major Overhauls and Mod Packs</a>
+- <a href="TPS%20Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 - General Gameplay and Balance
-  - <a href="TPS General Gameplay and Balance: Game Mode Balance">Game Mode Balance</a>
-  - <a href="TPS General Gameplay and Balance: Scaling Changes">Scaling Changes</a>
-  - <a href="TPS General Gameplay and Balance: Elements and Damage Types">Elements and Damage Types</a>
-  - <a href="TPS General Gameplay and Balance: Quest Changes">Quest Changes</a>
-  - <a href="TPS General Gameplay and Balance: Currencies">Currencies</a>
-  - <a href="TPS General Gameplay and Balance: Other Gameplay Changes">Other Gameplay Changes</a>
+  - <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
+  - <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
+  - <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>
+  - <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
+  - <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Currencies">Currencies</a>
+  - <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 - Characters and Skills
-  - <a href="TPS Characters and Skills: Skill System Changes">Skill System Changes</a>
-  - <a href="TPS Characters and Skills: Aurelia Changes">Aurelia Changes</a>
-  - <a href="TPS Characters and Skills: Jack Changes">Jack Changes</a>
-  - <a href="TPS Characters and Skills: Nisha Changes">Nisha Changes</a>
-  - <a href="TPS Characters and Skills: Wilhelm Changes">Wilhelm Changes</a>
-  - <a href="TPS Characters and Skills: Other Character Changes">Other Character Changes</a>
+  - <a href="TPS%20Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
+  - <a href="TPS%20Characters%20and%20Skills%3A%20Aurelia%20Changes">Aurelia Changes</a>
+  - <a href="TPS%20Characters%20and%20Skills%3A%20Jack%20Changes">Jack Changes</a>
+  - <a href="TPS%20Characters%20and%20Skills%3A%20Nisha%20Changes">Nisha Changes</a>
+  - <a href="TPS%20Characters%20and%20Skills%3A%20Wilhelm%20Changes">Wilhelm Changes</a>
+  - <a href="TPS%20Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>
 - Weapons/Gear
-  - <a href="TPS Weapons Gear: General">General</a>
-  - <a href="TPS Weapons Gear: Brand Overhauls">Brand Overhauls</a>
-  - <a href="TPS Weapons Gear: Packs">Packs</a>
-  - <a href="TPS Weapons Gear: Assault Rifles">Assault Rifles</a>
-  - <a href="TPS Weapons Gear: Lasers">Lasers</a>
-  - <a href="TPS Weapons Gear: Pistols">Pistols</a>
-  - <a href="TPS Weapons Gear: Rocket Launchers">Rocket Launchers</a>
-  - <a href="TPS Weapons Gear: Shotguns">Shotguns</a>
-  - <a href="TPS Weapons Gear: SMGs">SMGs</a>
-  - <a href="TPS Weapons Gear: Sniper Rifles">Sniper Rifles</a>
-  - <a href="TPS Weapons Gear: Grenade Mods">Grenade Mods</a>
-  - <a href="TPS Weapons Gear: COMs">COMs</a>
-  - <a href="TPS Weapons Gear: Shields">Shields</a>
-  - <a href="TPS Weapons Gear: Oz Kits">Oz Kits</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20General">General</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Packs">Packs</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Lasers">Lasers</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Pistols">Pistols</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20SMGs">SMGs</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20COMs">COMs</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Shields">Shields</a>
+  - <a href="TPS%20Weapons%20Gear%3A%20Oz%20Kits">Oz Kits</a>
 - Farming and Looting
-  - <a href="TPS Farming and Looting: Loot System Overhauls">Loot System Overhauls</a>
-  - <a href="TPS Farming and Looting: Enemy Drop Changes">Enemy Drop Changes</a>
-  - <a href="TPS Farming and Looting: Chest and Container Changes">Chest and Container Changes</a>
-  - <a href="TPS Farming and Looting: Vending Machines">Vending Machines</a>
-  - <a href="TPS Farming and Looting: Slot Machines">Slot Machines</a>
-  - <a href="TPS Farming and Looting: Quest Rewards">Quest Rewards</a>
-  - <a href="TPS Farming and Looting: Other Loot Sources">Other Loot Sources</a>
+  - <a href="TPS%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
+  - <a href="TPS%20Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
+  - <a href="TPS%20Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
+  - <a href="TPS%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
+  - <a href="TPS%20Farming%20and%20Looting%3A%20Slot%20Machines">Slot Machines</a>
+  - <a href="TPS%20Farming%20and%20Looting%3A%20Quest%20Rewards">Quest Rewards</a>
+  - <a href="TPS%20Farming%20and%20Looting%3A%20Other%20Loot%20Sources">Other Loot Sources</a>
 - Enemies
-  - <a href="TPS Enemies: Enemy Spawns">Enemy Spawns</a>
-  - <a href="TPS Enemies: Enemy Changes">Enemy Changes</a>
+  - <a href="TPS%20Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
+  - <a href="TPS%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
 - Maps and Public Transport
-  - <a href="TPS Maps and Public Transport: Vehicles">Vehicles</a>
-  - <a href="TPS Maps and Public Transport: Fast Travel">Fast Travel</a>
-  - <a href="TPS Maps and Public Transport: Map Alterations">Map Alterations</a>
+  - <a href="TPS%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
+  - <a href="TPS%20Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>
+  - <a href="TPS%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 - Audio and Visual
-  - <a href="TPS Audio and Visual: General A V Settings">General A/V Settings</a>
-  - <a href="TPS Audio and Visual: UI Changes">UI Changes</a>
-  - <a href="TPS Audio and Visual: Weapon and Gear Visuals">Weapon and Gear Visuals</a>
-  - <a href="TPS Audio and Visual: Audio Changes">Audio Changes</a>
+  - <a href="TPS%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>
+  - <a href="TPS%20Audio%20and%20Visual%3A%20UI%20Changes">UI Changes</a>
+  - <a href="TPS%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
+  - <a href="TPS%20Audio%20and%20Visual%3A%20Audio%20Changes">Audio Changes</a>
 - Quality of Life
-  - <a href="TPS Quality of Life: General QoL">General QoL</a>
-  - <a href="TPS Quality of Life: UI QoL Changes">UI QoL Changes</a>
-  - <a href="TPS Quality of Life: Inventory Bank Changes">Inventory/Bank Changes</a>
+  - <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
+  - <a href="TPS%20Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
+  - <a href="TPS%20Quality%20of%20Life%3A%20Inventory%20Bank%20Changes">Inventory/Bank Changes</a>
 - Other
-  - <a href="TPS Other: Bugfixes">Bugfixes</a>
-  - <a href="TPS Other: Cheat Mods">Cheat Mods</a>
-  - <a href="TPS Other: Translations">Translations</a>
-  - <a href="TPS Other: Joke Mods">Joke Mods</a>
-  - <a href="TPS Other: Resource Mods">Resource Mods</a>
+  - <a href="TPS%20Other%3A%20Bugfixes">Bugfixes</a>
+  - <a href="TPS%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
+  - <a href="TPS%20Other%3A%20Translations">Translations</a>
+  - <a href="TPS%20Other%3A%20Joke%20Mods">Joke Mods</a>
+  - <a href="TPS%20Other%3A%20Resource%20Mods">Resource Mods</a>
