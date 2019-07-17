@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- <a href="Atlas Reborn">Atlas Reborn</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Bandit Brand Tweaks V1.21 by Orudeon">Bandit Brand Tweaks V1.21 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="BL1 Style Classic Jakob ShotgunsV1">BL1 Style Classic Jakob ShotgunsV1</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Dahl Brand Tweaks V1.2 by Orudeon">Dahl Brand Tweaks V1.2 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
@@ -18,9 +19,12 @@
 - <a href="Maliwan Brand Tweaks V1.2a by Orudeon">Maliwan Brand Tweaks V1.2a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Maliwan Photon Cannon">Maliwan Photon Cannon</a>, by <a href="Kazy">Kazy</a>
 - <a href="MaliwanGodSnipers">MaliwanGodSnipers</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Old Hyperion">Old Hyperion</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Pepperboxes">Pepperboxes</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="RedoneVladofRL">RedoneVladofRL</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Regenerative Tediores">Regenerative Tediores</a>, by <a href="Kazy">Kazy</a>
+- <a href="S&amp;S Forever">S&S Forever</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="S&amp;S Lite">S&S Lite</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="SemiAutoDahlSnipers">SemiAutoDahlSnipers</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Tediore Brand Overhaul V1.35a by Orudeon">Tediore Brand Overhaul V1.35a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Torgue Brand Tweaks V 1.1a by Orudeon">Torgue Brand Tweaks V 1.1a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>

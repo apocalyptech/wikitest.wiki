@@ -7,8 +7,10 @@
 - <a href="10xLevelChals">10xLevelChals</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="5xLevelChals">5xLevelChals</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="actual duels">actual duels</a>, by <a href="Ethel">Ethel</a>
+- <a href="AutoPickerUpper">AutoPickerUpper</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Better FFYL">Better FFYL</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Candylands">Candylands</a>, by <a href="mopioid">mopioid</a>
+- <a href="CandySaver">CandySaver</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Challenge Revamp">Challenge Revamp</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="ChaoticTeams">ChaoticTeams</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="ChaoticTeams">ChaoticTeams</a>, by <a href="LightChaosman">LightChaosman</a>

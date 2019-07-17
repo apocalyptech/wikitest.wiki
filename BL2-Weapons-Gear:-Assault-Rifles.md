@@ -10,6 +10,7 @@
 - <a href="Ajax Ogre">Ajax Ogre</a>, by <a href="Alex">Alex</a>
 - <a href="AK-47">AK-47</a>, by <a href="Coleby">Coleby</a>
 - <a href="Avelyn">Avelyn</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Bastard">Bastard</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Battlefront">Battlefront</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Black Widow">Black Widow</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Boom Puppy Buff">Boom Puppy Buff</a>, by <a href="johnrr6">johnrr6</a>
@@ -17,6 +18,7 @@
 - <a href="buffedscorpio">buffedscorpio</a>, by <a href="saverius">saverius</a>
 - <a href="BunnyRain">BunnyRain</a>, by <a href="HumbleWaterSalesman">HumbleWaterSalesman</a>
 - <a href="Buster Carbine">Buster Carbine</a>, by <a href="kunelsanders">kunelsanders</a>
+- <a href="Cat o&#x27; Nine Tails">Cat o' Nine Tails</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Chomp">Chomp</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Collaboration">Collaboration</a>, by <a href="Juso">Juso</a>
 - <a href="Commando, Scorpio replacement">Commando, Scorpio replacement</a>, by <a href="Laminatesnow">Laminatesnow</a>
@@ -26,15 +28,18 @@
 - <a href="DAHL-Earth Alliance">DAHL-Earth Alliance</a>, by <a href="Coleby">Coleby</a>
 - <a href="DAHLSilver">DAHLSilver</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Dalek">Dalek</a>, by <a href="Zma">Zma</a>
+- <a href="Darlin&#x27;">Darlin'</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Darwin">Darwin</a>, by <a href="Coleby">Coleby</a>
 - <a href="DecimatorV4">DecimatorV4</a>, by <a href="Greem">Greem</a>
 - <a href="Destroifier">Destroifier</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 - <a href="Disclaimer">Disclaimer</a>, by <a href="Greem">Greem</a>
 - <a href="Doctor">Doctor</a>, by <a href="Zma">Zma</a>
+- <a href="Draco">Draco</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="E.S.S.H.A.B.S.M">E.S.S.H.A.B.S.M</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="EvilSmasher2">EvilSmasher2</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Firecracker">Firecracker</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="flamethrower">flamethrower</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Fusillade">Fusillade</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="GatlingHBV2">GatlingHBV2</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Guerilla">Guerilla</a>, by <a href="soze">soze</a>
 - <a href="Hail (Kitty)">Hail (Kitty)</a>, by <a href="Akathris">Akathris</a>
@@ -58,11 +63,14 @@
 - <a href="Lubricated Spinigun Barrels">Lubricated Spinigun Barrels</a>, by <a href="Coleby">Coleby</a>
 - <a href="M392 DMR">M392 DMR</a>, by <a href="Akathris">Akathris</a>
 - <a href="Machine">Machine</a>, by <a href="Juso">Juso</a>
+- <a href="Madhous! Remastered">Madhous! Remastered</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Marco Polo">Marco Polo</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Medical Mystery Blaster Fix">Medical Mystery Blaster Fix</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Memoriam">Memoriam</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="MontanaV2">MontanaV2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Nightblood">Nightblood</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Not-Even-A-Quarter-Assed AjaxOgre">Not-Even-A-Quarter-Assed AjaxOgre</a>, by <a href="Kazy">Kazy</a>
+- <a href="Ol&#x27; Painful">Ol' Painful</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="OMGWTF">OMGWTF</a>, by <a href="Greem">Greem</a>
 - <a href="Painbringer[Seeker Replacement]">Painbringer[Seeker Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Paparazzi">Paparazzi</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
@@ -70,8 +78,10 @@
 - <a href="Private[Veruc Replacement]">Private[Veruc Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Quicksilver v1">Quicksilver v1</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="Rapier With Life Steal">Rapier With Life Steal</a>, by <a href="goldensun87">goldensun87</a>
+- <a href="Revolution">Revolution</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Roku">Roku</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
 - <a href="Sabre Rifle">Sabre Rifle</a>, by <a href="Kazy">Kazy</a>
+- <a href="Sasha">Sasha</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Scorpio Buff">Scorpio Buff</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Seeker">Seeker</a>, by <a href="Greem">Greem</a>
 - <a href="Shikurian">Shikurian</a>, by <a href="Dashiku">Dashiku</a>
@@ -87,6 +97,7 @@
 - <a href="TheButterflyEffect">TheButterflyEffect</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheForce">TheForce</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheMostOPModInExistence...">TheMostOPModInExistence...</a>, by <a href="Greem">Greem</a>
+- <a href="Tomcat">Tomcat</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Unstoppable Force">Unstoppable Force</a>, by <a href="Juso">Juso</a>
 - <a href="Vladof_Bloodletter">Vladof_Bloodletter</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="WhiskeyFoxtrotV3">WhiskeyFoxtrotV3</a>, by <a href="Ugyuu">Ugyuu</a>

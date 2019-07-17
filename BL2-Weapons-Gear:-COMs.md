@@ -14,7 +14,10 @@
 - <a href="[COM]Zer0LegendaryPhantom">[COM]Zer0LegendaryPhantom</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="[COM]Zer0LegendarySaboteur">[COM]Zer0LegendarySaboteur</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="[COM]Zer0LegendaryVirus">[COM]Zer0LegendaryVirus</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="Aaron&#x27;s Alliegance COMS - ProjectS">Aaron's Alliegance COMS - ProjectS</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Allegiance Class Mods">Allegiance Class Mods</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="AxtonSaboteur">AxtonSaboteur</a>, by <a href="Zma">Zma</a>
+- <a href="Class Mods Redux">Class Mods Redux</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Cleric Class Mod Buff 1.0">Cleric Class Mod Buff 1.0</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="COMOverhaulPack">COMOverhaulPack</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Krieg Legendary Torch Com">Krieg Legendary Torch Com</a>, by <a href="Forkinator">Forkinator</a>
@@ -57,11 +60,13 @@
 - <a href="LgdnryEngineer">LgdnryEngineer</a>, by <a href="Greem">Greem</a>
 - <a href="MayaPathfinder">MayaPathfinder</a>, by <a href="Zma">Zma</a>
 - <a href="Money Shot COM">Money Shot COM</a>, by <a href="Greem">Greem</a>
+- <a href="More COM Skill Scaling">More COM Skill Scaling</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="PurpleComBuff">PurpleComBuff</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="Refactored Hoarder COM">Refactored Hoarder COM</a>, by <a href="MW2366">MW2366</a>
 - <a href="SalvadorChieftain">SalvadorChieftain</a>, by <a href="Zma">Zma</a>
 - <a href="shock_trooper">shock_trooper</a>, by <a href="Tazercow">Tazercow</a>
 - <a href="Slayer">Slayer</a>, by <a href="Robeth">Robeth</a>
+- <a href="Slayer COMs">Slayer COMs</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="THE Skill">THE Skill</a>, by <a href="mopioid">mopioid</a>
 - <a href="Upgrade Legendary Ranger">Upgrade Legendary Ranger</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Upgrade Legendary Soldier">Upgrade Legendary Soldier</a>, by <a href="johnrr6">johnrr6</a>
