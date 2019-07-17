@@ -3,6 +3,7 @@
 [[← Go Back|Borderlands 2]]
 
 
+- <a href="(Sanity Check MKII (00TheMessiah00 remake)">(Sanity Check MKII (00TheMessiah00 remake)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="A113V2">A113V2</a>, by <a href="smithxn">smithxn</a>
 - <a href="Adds Grenade Damage to The Seeker">Adds Grenade Damage to The Seeker</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Ajax">Ajax</a>, by <a href="HumbleWaterSalesman">HumbleWaterSalesman</a>
@@ -23,11 +24,14 @@
 - <a href="Cyborg">Cyborg</a>, by <a href="Juso">Juso</a>
 - <a href="Cyclops (Stomper)">Cyclops (Stomper)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="DAHL-Earth Alliance">DAHL-Earth Alliance</a>, by <a href="Coleby">Coleby</a>
+- <a href="DAHLSilver">DAHLSilver</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Dalek">Dalek</a>, by <a href="Zma">Zma</a>
 - <a href="Darwin">Darwin</a>, by <a href="Coleby">Coleby</a>
 - <a href="DecimatorV4">DecimatorV4</a>, by <a href="Greem">Greem</a>
+- <a href="Destroifier">Destroifier</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 - <a href="Disclaimer">Disclaimer</a>, by <a href="Greem">Greem</a>
 - <a href="Doctor">Doctor</a>, by <a href="Zma">Zma</a>
+- <a href="E.S.S.H.A.B.S.M">E.S.S.H.A.B.S.M</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="EvilSmasher2">EvilSmasher2</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Firecracker">Firecracker</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="flamethrower">flamethrower</a>, by <a href="ozay3444">ozay3444</a>
@@ -45,6 +49,7 @@
 - <a href="Interchanger">Interchanger</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Iron Bear">Iron Bear</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Jakobs Clockwork Rifles">Jakobs Clockwork Rifles</a>, by <a href="Coleby">Coleby</a>
+- <a href="Killer Wasp">Killer Wasp</a>, by <a href="Tifa">Tifa</a>
 - <a href="Kitten">Kitten</a>, by <a href="Greem">Greem</a>
 - <a href="Kitten Buff">Kitten Buff</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Knavelyn">Knavelyn</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
@@ -70,8 +75,11 @@
 - <a href="Shikurian">Shikurian</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Sparrow">Sparrow</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Spinning Leaf">Spinning Leaf</a>, by <a href="Rhysand">Rhysand</a>
+- <a href="The 00TheMessiah00">The 00TheMessiah00</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="The DOCTOR LEAD">The DOCTOR LEAD</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The katana">The katana</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The Mega Shaek">The Mega Shaek</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="The Terminator">The Terminator</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="TheBlessing">TheBlessing</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheButterflyEffect">TheButterflyEffect</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheForce">TheForce</a>, by <a href="ozay3444">ozay3444</a>

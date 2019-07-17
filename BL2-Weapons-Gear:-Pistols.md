@@ -27,12 +27,14 @@
 - <a href="eTech Infinity">eTech Infinity</a>, by <a href="Kazy">Kazy</a>
 - <a href="Fastball Launcher">Fastball Launcher</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Fortis">Fortis</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Fuhrerous">Fuhrerous</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="G18">G18</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Gemini">Gemini</a>, by <a href="Kazy">Kazy</a>
 - <a href="Gizzmo">Gizzmo</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="GodlyStarter">GodlyStarter</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="HandCannon">HandCannon</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Handcannon">Handcannon</a>, by <a href="Kazy">Kazy</a>
+- <a href="Handkanone">Handkanone</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="HexagonHarold">HexagonHarold</a>, by <a href="Yaksher">Yaksher</a>
 - <a href="HexagonHarold">HexagonHarold</a>, by <a href="Yaksher">Yaksher</a>
 - <a href="Hyperion Surprise">Hyperion Surprise</a>, by <a href="kunelsanders">kunelsanders</a>
@@ -50,6 +52,7 @@
 - <a href="Luminesence">Luminesence</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Medic [Infection replacement]">Medic [Infection replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Mustang &amp; Sally V2">Mustang & Sally V2</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Mystery">Mystery</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="partyporter">partyporter</a>, by <a href="Ethel">Ethel</a>
 - <a href="PDW[Devastator Replacement]">PDW[Devastator Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Peacekeeper">Peacekeeper</a>, by <a href="Dr Dapper">Dr Dapper</a>
@@ -78,8 +81,10 @@
 - <a href="T4s-R">T4s-R</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Tanto">Tanto</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="The Fast Fast Traveler By ShadeFox-Sumo">The Fast Fast Traveler By ShadeFox-Sumo</a>, by <a href="ShadeFox-Sumo">ShadeFox-Sumo</a>
+- <a href="The Infinitisation++">The Infinitisation++</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="TheMagic">TheMagic</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheTerminator">TheTerminator</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Thor">Thor</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 - <a href="Thousand_Bees">Thousand_Bees</a>, by <a href="smithxn">smithxn</a>
 - <a href="Thunderball Fists Buff">Thunderball Fists Buff</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Torgue_Pulverizer">Torgue_Pulverizer</a>, by <a href="Battle-Bee">Battle-Bee</a>

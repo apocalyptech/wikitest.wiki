@@ -5,6 +5,7 @@
 
 - <a href="Acid_Rain">Acid_Rain</a>, by <a href="smithxn">smithxn</a>
 - <a href="Acid_Rainv2">Acid_Rainv2</a>, by <a href="smithxn">smithxn</a>
+- <a href="AtomicMortar">AtomicMortar</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="BadassasaurusRex">BadassasaurusRex</a>, by <a href="Greem">Greem</a>
 - <a href="BL10">BL10</a>, by <a href="Malafolf Mom">Malafolf Mom</a>
 - <a href="chopperhopper">chopperhopper</a>, by <a href="Laxlife">Laxlife</a>
@@ -14,14 +15,17 @@
 - <a href="D-BFG 15k">D-BFG 15k</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="ErrorCode">ErrorCode</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Gjallarhorn">Gjallarhorn</a>, by <a href="VoidRose">VoidRose</a>
+- <a href="Homing Missile Pod Zoomy">Homing Missile Pod Zoomy</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="KaBAM![Ahab Replacement]">KaBAM![Ahab Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="kaneda">kaneda</a>, by <a href="Dave">Dave</a>
 - <a href="Keraphobia">Keraphobia</a>, by <a href="Kazy">Kazy</a>
 - <a href="Koffee">Koffee</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="KrustyKraw">KrustyKraw</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="LongGun">LongGun</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="M00NSH0T">M00NSH0T</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="M00NSH0T(NoneCrushing)">M00NSH0T(NoneCrushing)</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Maliwan Photon Cannon">Maliwan Photon Cannon</a>, by <a href="Kazy">Kazy</a>
+- <a href="MortarMKII">MortarMKII</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Nidhogg">Nidhogg</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="NUK3R">NUK3R</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
 - <a href="Nuka-Nuke">Nuka-Nuke</a>, by <a href="Hemaxhu">Hemaxhu</a>
@@ -31,6 +35,7 @@
 - <a href="Rocket_BL1_Beta">Rocket_BL1_Beta</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="SuicideGun">SuicideGun</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
 - <a href="Teelfron">Teelfron</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="The Party Pooper">The Party Pooper</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="TheBoogyBlastAndTheZaeden Blaster">TheBoogyBlastAndTheZaeden Blaster</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheSpaceWeapon">TheSpaceWeapon</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Vladof_Warmonger">Vladof_Warmonger</a>, by <a href="Battle-Bee">Battle-Bee</a>

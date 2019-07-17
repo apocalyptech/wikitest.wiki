@@ -99,6 +99,7 @@
 - <a href="Rarity Frick">Rarity Frick</a>, by <a href="Facade">Facade</a>
 - <a href="Rarity Level Color">Rarity Level Color</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
 - <a href="RARITYCHANGES">RARITYCHANGES</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Really bright gold ish skins that burns your eyes">Really bright gold ish skins that burns your eyes</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="RollingThunder">RollingThunder</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Sand Hawk">Sand Hawk</a>, by <a href="Greem">Greem</a>
 - <a href="Sandhawk Reskin">Sandhawk Reskin</a>, by <a href="VoidRose">VoidRose</a>

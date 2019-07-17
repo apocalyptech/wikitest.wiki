@@ -6,6 +6,7 @@
 - <a href="Accreate Shotty Boolets">Accreate Shotty Boolets</a>, by <a href="Akathris">Akathris</a>
 - <a href="Adds Grenade Damage to Slow Hand">Adds Grenade Damage to Slow Hand</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Amaterasu">Amaterasu</a>, by <a href="Yhorm">Yhorm</a>
+- <a href="Arrowstorm Dispenser 1.7.10">Arrowstorm Dispenser 1.7.10</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Aster">Aster</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Averse Collaboration - Elemental Hyperion Shotgun">Averse Collaboration - Elemental Hyperion Shotgun</a>, by <a href="Kazy">Kazy</a>
 - <a href="BaronofHell">BaronofHell</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
@@ -32,11 +33,13 @@
 - <a href="Compensator">Compensator</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="Crux">Crux</a>, by <a href="Kazy">Kazy</a>
 - <a href="Defender">Defender</a>, by <a href="Kazy">Kazy</a>
+- <a href="Defender">Defender</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Demon&#x27;s_Bow">Demon's_Bow</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Destruction">Destruction</a>, by <a href="Juso">Juso</a>
 - <a href="Evergreen">Evergreen</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Executioner">Executioner</a>, by <a href="Malafolf Mom">Malafolf Mom</a>
 - <a href="FAT STACKS">FAT STACKS</a>, by <a href="Laxlife">Laxlife</a>
+- <a href="Felicity&#x27;s Shotgun">Felicity's Shotgun</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Flakker">Flakker</a>, by <a href="Juso">Juso</a>
 - <a href="FyreFeind">FyreFeind</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Grenade Launcher &amp; Kerblaster">Grenade Launcher & Kerblaster</a>, by <a href="Hemaxhu">Hemaxhu</a>
@@ -51,6 +54,7 @@
 - <a href="Landscaper">Landscaper</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Landscaper No Self-Damage v1.0.0">Landscaper No Self-Damage v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Marxist - Unique Double-Tap Shotgun">Marxist - Unique Double-Tap Shotgun</a>, by <a href="Kazy">Kazy</a>
+- <a href="MisterMcshotty">MisterMcshotty</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Nemesis">Nemesis</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="Newfoundlands">Newfoundlands</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Night Striker">Night Striker</a>, by <a href="DarkFirePVP">DarkFirePVP</a>
@@ -71,11 +75,14 @@
 - <a href="Sneezy Peezy">Sneezy Peezy</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Strax">Strax</a>, by <a href="Zma">Zma</a>
 - <a href="Striker 2.0">Striker 2.0</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Super Shotgun">Super Shotgun</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="SwarmV2">SwarmV2</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="SwitchIt">SwitchIt</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Swordsplosion">Swordsplosion</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="SwordsplosionV2">SwordsplosionV2</a>, by <a href="Greem">Greem</a>
+- <a href="T2000-Concept">T2000-Concept</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The [Name]">The [Name]</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="The Barrier Defender MKII">The Barrier Defender MKII</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The Fat Bitch">The Fat Bitch</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="The Steel Meridian&#x27;s Hekk-of-a Bundle">The Steel Meridian's Hekk-of-a Bundle</a>, by <a href="Kazy">Kazy</a>
 - <a href="TheChayad">TheChayad</a>, by <a href="ozay3444">ozay3444</a>

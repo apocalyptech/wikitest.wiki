@@ -6,6 +6,7 @@
 - <a href="A good mod">A good mod</a>, by <a href="expletivedeleted">expletivedeleted</a>
 - <a href="ARPG Style Loot Beams">ARPG Style Loot Beams</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Customizable Player Audio Muter">Customizable Player Audio Muter</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="ICanSeeAgain">ICanSeeAgain</a>, by <a href="TheRealElysium">TheRealElysium</a>
 - <a href="Inertia Weapon Sway">Inertia/Weapon Sway</a>, by <a href="Juso">Juso</a>
 - <a href="Larger Midget Containers">Larger Midget Containers</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Less Dumb Visuals v3.1.0">Less Dumb Visuals v3.1.0</a>, by <a href="Freya">Freya</a>

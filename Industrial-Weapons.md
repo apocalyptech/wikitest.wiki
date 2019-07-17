@@ -1,0 +1,42 @@
+# Industrial Weapons
+
+**Author:** [[Tsunami|Tsunami]]
+
+**Last Updated:** May 26, 2017
+
+**In Categories:** [[Packs|BL2 Weapons Gear: Packs]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Tsunami/Industrial%20Weapons">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Tsunami/Industrial%20Weapons">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Tsunami/%28%28%28README%29%29%29)
+
+## Description (from inside mod)
+
+    These weapons are from another game, ideas are not originally by me
+    There are a total of 23 weapons planned, i will attempt to make all of them
+    
+    AILE Industrialist

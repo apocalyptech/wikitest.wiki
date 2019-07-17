@@ -9,6 +9,7 @@
 - <a href="Ammo Regen Accessories">Ammo Regen Accessories</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Bayonet Enhancements V1.6 by Orudeon">Bayonet Enhancements V1.6 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="E-tech AR Buff">E-tech AR Buff</a>, by <a href="Edvartsen">Edvartsen</a>
+- <a href="Equal Sniper Zoom">Equal Sniper Zoom</a>, by <a href="TheTundraTerror">TheTundraTerror</a>
 - <a href="Fight_for_Sanctuary_Weapons">Fight_for_Sanctuary_Weapons</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="FiringPatternFix">FiringPatternFix</a>, by <a href="Nytimz">Nytimz</a>
 - <a href="Gear Overhaul 1.36">Gear Overhaul 1.36</a>, by <a href="Orudeon">Orudeon</a>

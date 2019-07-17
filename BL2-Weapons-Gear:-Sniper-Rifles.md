@@ -5,10 +5,12 @@
 
 - <a href="[WEAPON]Dahl PenetratorV2">[WEAPON]Dahl PenetratorV2</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="Adds Grenade Damage to Cobra">Adds Grenade Damage to Cobra</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Advancer">Advancer</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="allfremington_5-1-2mingamestage">allfremington_5-1-2mingamestage</a>, by <a href="Kazy">Kazy</a>
 - <a href="AllorNothing">AllorNothing</a>, by <a href="Dave">Dave</a>
 - <a href="Ancient (Pitchfork Replacer)">Ancient (Pitchfork Replacer)</a>, by <a href="Freya">Freya</a>
 - <a href="Assassin_Railgun">Assassin_Railgun</a>, by <a href="smithxn">smithxn</a>
+- <a href="Atlas 20mm (Call of duty Advanced Warfare Weapon)">Atlas 20mm (Call of duty Advanced Warfare Weapon)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="bessie">bessie</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Bessie">Bessie</a>, by <a href="Kazy">Kazy</a>
 - <a href="birdCF">birdCF</a>, by <a href="Dave">Dave</a>
@@ -34,11 +36,13 @@
 - <a href="HighRisk-HighReward">HighRisk-HighReward</a>, by <a href="Greem">Greem</a>
 - <a href="Hunter">Hunter</a>, by <a href="Juso">Juso</a>
 - <a href="Hyperion_Carnifex">Hyperion_Carnifex</a>, by <a href="Battle-Bee">Battle-Bee</a>
+- <a href="LimitBreak">LimitBreak</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="LONGCLAW">LONGCLAW</a>, by <a href="TheOneArmedBandit">TheOneArmedBandit</a>
 - <a href="LyudaBuff">LyudaBuff</a>, by <a href="Greem">Greem</a>
 - <a href="lyudarename">lyudarename</a>, by <a href="Greem">Greem</a>
 - <a href="MaliwanGodSnipers">MaliwanGodSnipers</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Master">Master</a>, by <a href="Zma">Zma</a>
+- <a href="MLG NOSCOPR">MLG NOSCOPR</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Obsidiano">Obsidiano</a>, by <a href="koreakid02">koreakid02</a>
 - <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>
 - <a href="Orion">Orion</a>, by <a href="Jim Raven">Jim Raven</a>
@@ -68,6 +72,7 @@
 - <a href="SupremacyFF">SupremacyFF</a>, by <a href="Dave">Dave</a>
 - <a href="Swagneto">Swagneto</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="The Diesel">The Diesel</a>, by <a href="vWolvenn">vWolvenn</a>
+- <a href="The Eridian Crossbow">The Eridian Crossbow</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The lightning">The lightning</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The lightning (None crushing)">The lightning (None crushing)</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The Longshot">The Longshot</a>, by <a href="Ostrix">Ostrix</a>

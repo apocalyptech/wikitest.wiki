@@ -29,6 +29,7 @@
 - <a href="Global Changes">Global Changes</a>, by <a href="Checometer">Checometer</a>
 - <a href="Gunless Unique Drop Sound Notifier">Gunless Unique Drop Sound Notifier</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Hide Undiscovered Missions">Hide Undiscovered Missions</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="ICanSeeAgain">ICanSeeAgain</a>, by <a href="TheRealElysium">TheRealElysium</a>
 - <a href="Inertia Weapon Sway">Inertia/Weapon Sway</a>, by <a href="Juso">Juso</a>
 - <a href="Keyboard_Commands">Keyboard_Commands</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Less Annoying Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>

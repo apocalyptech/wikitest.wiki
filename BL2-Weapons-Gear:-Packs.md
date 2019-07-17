@@ -8,9 +8,12 @@
 - <a href="BL2VaultHunterGunPack">BL2VaultHunterGunPack</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Dashiku&#x27;s Arsenal">Dashiku's Arsenal</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Grenade Launcher &amp; Kerblaster">Grenade Launcher & Kerblaster</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="Hardcore Weapons (Plan Scraped)">Hardcore Weapons (Plan Scraped)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Hawklauncher">Hawklauncher</a>, by <a href="Dave">Dave</a>
 - <a href="Hitman">Hitman</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Industrial Weapons">Industrial Weapons</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Mike&#x27;s Weapon Mod">Mike's Weapon Mod</a>, by <a href="soze">soze</a>
+- <a href="Realistic weaponry(Weapon Series)">Realistic weaponry(Weapon Series)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="RiseOfTheSeraphs">RiseOfTheSeraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="TPSGunsV2">TPSGunsV2</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="UtilityPack">UtilityPack</a>, by <a href="AxxroyTovu">AxxroyTovu</a>

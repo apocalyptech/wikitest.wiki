@@ -4,6 +4,7 @@
 
 
 - <a href="319">319</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="420 BLAZE!!!!!!">420 BLAZE!!!!!!</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="[WEAPON]Maliwan Tsunami">[WEAPON]Maliwan Tsunami</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="ActualizerV2">ActualizerV2</a>, by <a href="Greem">Greem</a>
 - <a href="Agony">Agony</a>, by <a href="silverxpenguin">silverxpenguin</a>
@@ -27,10 +28,13 @@
 - <a href="Demon">Demon</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Dull Squadspoon">Dull Squadspoon</a>, by <a href="Ethel">Ethel</a>
 - <a href="Echelon">Echelon</a>, by <a href="Kazy">Kazy</a>
+- <a href="ElectroGun">ElectroGun</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Elemental Heartbreakers">Elemental Heartbreakers</a>, by <a href="BatManisgood">BatManisgood</a>
 - <a href="ElementalLascaux">ElementalLascaux</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Elysium">Elysium</a>, by <a href="CMD_Obvious">CMD_Obvious</a>
 - <a href="evilbane">evilbane</a>, by <a href="saverius">saverius</a>
+- <a href="Fireballer MKII">Fireballer MKII</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="FlameThrower">FlameThrower</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Florentine 2.0">Florentine 2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Hades">Hades</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="HandsomeSorcererFirePower">HandsomeSorcererFirePower</a>, by <a href="ozay3444">ozay3444</a>
@@ -64,14 +68,17 @@
 - <a href="Rose">Rose</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Ruin">Ruin</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="SandHawkV1.1">SandHawkV1.1</a>, by <a href="Greem">Greem</a>
+- <a href="SandMaker">SandMaker</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 - <a href="shark_NEW">shark_NEW</a>, by <a href="Dave">Dave</a>
 - <a href="SHL-328_Banshee">SHL-328_Banshee</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="ShockStorm">ShockStorm</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Siren&#x27;s flame">Siren's flame</a>, by <a href="Riftedge">Riftedge</a>
+- <a href="Slagga 2">Slagga 2</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 - <a href="slipless_crit">slipless_crit</a>, by <a href="Kazy">Kazy</a>
 - <a href="SMG Dahl Discord Solver - Bloody Edition v1.1.2">SMG Dahl Discord Solver - Bloody Edition v1.1.2</a>, by <a href="Astor">Astor</a>
 - <a href="SMG Dahl Discord Solver - Moxxi Edition v1.1.5">SMG Dahl Discord Solver - Moxxi Edition v1.1.5</a>, by <a href="Astor">Astor</a>
 - <a href="SMG Hyperion Splish Splash - Stendhal Edition v1.0.0">SMG Hyperion Splish Splash - Stendhal Edition v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Solar Ray Dispenser (Eco-Friendly Weapon)">Solar Ray Dispenser (Eco-Friendly Weapon)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Spring Court">Spring Court</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="TattlerSplatgun">TattlerSplatgun</a>, by <a href="Greem">Greem</a>
 - <a href="Tempest">Tempest</a>, by <a href="ItsCoolDood">ItsCoolDood</a>
