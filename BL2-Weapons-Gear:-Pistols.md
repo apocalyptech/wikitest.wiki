@@ -54,6 +54,7 @@
 - <a href="PDW[Devastator Replacement]">PDW[Devastator Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Peacekeeper">Peacekeeper</a>, by <a href="Dr Dapper">Dr Dapper</a>
 - <a href="Pepperbox Projectile Multiplier">Pepperbox Projectile Multiplier</a>, by <a href="Checometer">Checometer</a>
+- <a href="Pistol Double Accessory Tweaks">Pistol Double Accessory Tweaks</a>, by <a href="SentySent">SentySent</a>
 - <a href="PistolsRedoneV1">PistolsRedoneV1</a>, by <a href="FabledSaiko">FabledSaiko</a>
 - <a href="PocketKnife">PocketKnife</a>, by <a href="Dave">Dave</a>
 - <a href="PocketVacuum">PocketVacuum</a>, by <a href="Dave">Dave</a>
@@ -76,6 +77,7 @@
 - <a href="Superiority">Superiority</a>, by <a href="Juso">Juso</a>
 - <a href="T4s-R">T4s-R</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Tanto">Tanto</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="The Fast Fast Traveler By ShadeFox-Sumo">The Fast Fast Traveler By ShadeFox-Sumo</a>, by <a href="ShadeFox-Sumo">ShadeFox-Sumo</a>
 - <a href="TheMagic">TheMagic</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheTerminator">TheTerminator</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Thousand_Bees">Thousand_Bees</a>, by <a href="smithxn">smithxn</a>

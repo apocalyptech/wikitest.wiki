@@ -1,0 +1,38 @@
+# Legendary Crunch Class Mod
+
+**Author:** [[Robo The Hobo|Robo The Hobo]]
+
+**Last Updated:** January 27, 2018
+
+**In Categories:** [[COMs|BL2 Weapons Gear: COMs]]
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Robo%20The%20Hobo/Legendary%20Crunch%20COM">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Robo%20The%20Hobo/Legendary%20Crunch%20COM">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    Made by Robo The Hobo
+    Replaces The Slayer of Terramorphous
+    Exploxsive Damage +63%
+    +5 Strip the Flesh, Taste of Blood, Blood Bath, Blood Trance, Fuel the Blood
+    
+    COM Name

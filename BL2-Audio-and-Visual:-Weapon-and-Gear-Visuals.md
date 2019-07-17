@@ -17,9 +17,11 @@
 - <a href="bekahmidas">bekahmidas</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="BigBoomBlaster">BigBoomBlaster</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Blockade">Blockade</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Blue Bomber Bearcat Reskin by SentySent">Blue Bomber Bearcat Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="BonusPackage">BonusPackage</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="BouncingBonny">BouncingBonny</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="BreathOfTerra">BreathOfTerra</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Carnage Tunguska Reskin by SentySent">Carnage Tunguska Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="ChainLightning">ChainLightning</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Chopper">Chopper</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="CleanButcher">CleanButcher</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -28,10 +30,12 @@
 - <a href="Colored_Fibber_Barrels">Colored_Fibber_Barrels</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="ColorfulButcher">ColorfulButcher</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="ColorfulInterfacer">ColorfulInterfacer</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Correct E-Tech Launcher Material.">Correct E-Tech Launcher Material.</a>, by <a href="Shadowevil">Shadowevil</a>
 - <a href="CrackedSash">CrackedSash</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Crossfire">Crossfire</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Dahl Skins V3">Dahl Skins V3</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="DAVE&#x27;S SKIN PACK i01">DAVE'S SKIN PACK i01</a>, by <a href="Dave">Dave</a>
+- <a href="DeBanditized Bitch Reskin by SentySent">DeBanditized Bitch Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="Devastator">Devastator</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Elemental Resistance Shield Glows">Elemental Resistance Shield Glows</a>, by <a href="Kazy">Kazy</a>
 - <a href="Evolution">Evolution</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -53,6 +57,7 @@
 - <a href="Impaler">Impaler</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Interfacer">Interfacer</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="JakobsSkinOverhaul">JakobsSkinOverhaul</a>, by <a href="IK4MS">IK4MS</a>
+- <a href="Juicy Fruit Interfacer Reskins by SentySent">Juicy Fruit Interfacer Reskins by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="KissOfDeath">KissOfDeath</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Leech">Leech</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Legendary COM Make-Over Pack">Legendary COM Make-Over Pack</a>, by <a href="Kazy">Kazy</a>
@@ -70,6 +75,7 @@
 - <a href="Moxxi Signature Classic Skin Pack v1.0.0">Moxxi Signature Classic Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Moxxi Signature Elegance Skin Pack v1.0.0">Moxxi Signature Elegance Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Moxxi Signature Pinky Skin Pack v1.0.0">Moxxi Signature Pinky Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Multi-toned Garnet Weapon Skins">Multi-toned Garnet Weapon Skins</a>, by <a href="SentySent">SentySent</a>
 - <a href="NastySurprise">NastySurprise</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="No Fidget spinners">No Fidget spinners</a>, by <a href="Ethel">Ethel</a>
 - <a href="No Misleading Orange Glow">No Misleading Orange Glow</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -84,6 +90,7 @@
 - <a href="PimpedPimp">PimpedPimp</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Pimpernel reskin">Pimpernel reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="PotOGold">PotOGold</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Pristine Butcher Reskin by SentySent">Pristine Butcher Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="Project: RE-Pearl">Project: RE-Pearl</a>, by <a href="Kazy">Kazy</a>
 - <a href="Proper Weapon Bodies">Proper Weapon Bodies</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="PsychoPatch">PsychoPatch</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -125,4 +132,5 @@
 - <a href="UHD_SR_Glowing_Textures">UHD_SR_Glowing_Textures</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Unforgiven">Unforgiven</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="VolcanoReskin">VolcanoReskin</a>, by <a href="IK4MS">IK4MS</a>
+- <a href="Wanderlust Storm Reskin by SentySent">Wanderlust Storm Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="whiteCall">whiteCall</a>, by <a href="Laxlife">Laxlife</a>

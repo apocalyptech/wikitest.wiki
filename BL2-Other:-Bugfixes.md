@@ -6,6 +6,7 @@
 - <a href="Bad_&amp;_Good_Touch_Rarity">Bad_&_Good_Touch_Rarity</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Bonerfart Quest Fix">Bonerfart Quest Fix</a>, by <a href="Ethel">Ethel</a>
 - <a href="Breath_&amp;_Blood_of_Terra_Rarity">Breath_&_Blood_of_Terra_Rarity</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Correct E-Tech Launcher Material.">Correct E-Tech Launcher Material.</a>, by <a href="Shadowevil">Shadowevil</a>
 - <a href="Crossfire_Fuse_Time">Crossfire_Fuse_Time</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Enemy lootpool adjuster">Enemy lootpool adjuster</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Fight_for_Sanctuary_Weapons">Fight_for_Sanctuary_Weapons</a>, by <a href="Natsu235">Natsu235</a>

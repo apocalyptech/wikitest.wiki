@@ -28,6 +28,7 @@
 - <a href="Shield Behavior Overhaul V1.3a by Orudeon">Shield Behavior Overhaul V1.3a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Shield Stat Tweaks V1.1 by Orudeon">Shield Stat Tweaks V1.1 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="shoot_me_">shoot_me_</a>, by <a href="Exotek">Exotek</a>
+- <a href="Slag flame of the firehawk">Slag flame of the firehawk</a>, by <a href="Shadowevil">Shadowevil</a>
 - <a href="Steel Meridian">Steel Meridian</a>, by <a href="Kazy">Kazy</a>
 - <a href="Super Moves™">Super Moves™</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="The Cocky Hare">The Cocky Hare</a>, by <a href="Kazy">Kazy</a>

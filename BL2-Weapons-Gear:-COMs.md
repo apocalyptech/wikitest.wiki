@@ -19,11 +19,14 @@
 - <a href="Legendary Banshee (Uses Kazy&#x27;s skin replacer!)">Legendary Banshee (Uses Kazy's skin replacer!)</a>, by <a href="Dr Dapper">Dr Dapper</a>
 - <a href="Legendary Cat Overhaul">Legendary Cat Overhaul</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Legendary Cataclyst">Legendary Cataclyst</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="Legendary Crunch Class Mod">Legendary Crunch Class Mod</a>, by <a href="Robo The Hobo">Robo The Hobo</a>
 - <a href="LEGENDARY CRUNCH COM">LEGENDARY CRUNCH COM</a>, by <a href="Dr Dapper">Dr Dapper</a>
 - <a href="Legendary Duelist beta">Legendary Duelist beta</a>, by <a href="ninjahawk0824">ninjahawk0824</a>
+- <a href="Legendary Flanker Class Mod">Legendary Flanker Class Mod</a>, by <a href="Robo The Hobo">Robo The Hobo</a>
 - <a href="Legendary Grenadier">Legendary Grenadier</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Legendary Gunner">Legendary Gunner</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="LEGENDARY PISTOLERO">LEGENDARY PISTOLERO</a>, by <a href="Mors">Mors</a>
+- <a href="Legendary Rocketeer">Legendary Rocketeer</a>, by <a href="Robo The Hobo">Robo The Hobo</a>
 - <a href="LEGENDARY TEMPTRESS">LEGENDARY TEMPTRESS</a>, by <a href="Mors">Mors</a>
 - <a href="Legendary Trickster Com">Legendary Trickster Com</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Legendary_Anarchist">Legendary_Anarchist</a>, by <a href="Jim Raven">Jim Raven</a>

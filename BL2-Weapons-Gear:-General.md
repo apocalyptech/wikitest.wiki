@@ -19,6 +19,7 @@
 - <a href="No More Moxxi Lifesteal v1.0">No More Moxxi Lifesteal v1.0</a>, by <a href="Akathris">Akathris</a>
 - <a href="Non-Elemental Buff">Non-Elemental Buff</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="PartsFix">PartsFix</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Pistol Double Accessory Tweaks">Pistol Double Accessory Tweaks</a>, by <a href="SentySent">SentySent</a>
 - <a href="Prefix Rework V2.1a by AngrierPat">Prefix Rework V2.1a by AngrierPat</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Prefix Rework V2.1a by AngrierPat">Prefix Rework V2.1a by AngrierPat</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="RarityChanges">RarityChanges</a>, by <a href="Greem">Greem</a>
@@ -26,3 +27,4 @@
 - <a href="Scopeless Snipers">Scopeless Snipers</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="SeraphimEdit">SeraphimEdit</a>, by <a href="Greem">Greem</a>
 - <a href="Slag on Maliwan Only V1.0 by Zububu">Slag on Maliwan Only V1.0 by Zububu</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Speedy Bayonets">Speedy Bayonets</a>, by <a href="SentySent">SentySent</a>

@@ -6,6 +6,7 @@
 - <a href="Backbone of the Seraphs">Backbone of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Badass Rounds   Deputy&#x27;s V.Grip ++ Badge">Badass Rounds / Deputy's V.Grip ++ Badge</a>, by <a href="Kazy">Kazy</a>
 - <a href="Better Aggression Relics">Better Aggression Relics</a>, by <a href="Kazy">Kazy</a>
+- <a href="Bone">Bone</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="BootsOfHaste">BootsOfHaste</a>, by <a href="Robeth">Robeth</a>
 - <a href="Breath_&amp;_Blood_of_Terra_Rarity">Breath_&_Blood_of_Terra_Rarity</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="ChaoticNeutralRelic">ChaoticNeutralRelic</a>, by <a href="Nytimz">Nytimz</a>
@@ -17,3 +18,4 @@
 - <a href="Relic Overhaul V1.1b by Orudeon">Relic Overhaul V1.1b by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="StoneMask">StoneMask</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="TheTaestingRelic">TheTaestingRelic</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="VaultHunter">VaultHunter</a>, by <a href="Shadowevil">Shadowevil</a>
