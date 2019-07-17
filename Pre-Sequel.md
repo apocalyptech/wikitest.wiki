@@ -3,63 +3,63 @@
 [[← Go Back|Home]]
 
 Categories:
-- [[Major Overhauls and Mod Packs|TPS Major Overhauls and Mod Packs]]
+- <a href="TPS Major Overhauls and Mod Packs">Major Overhauls and Mod Packs</a>
 - General Gameplay and Balance
-  - [[Game Mode Balance|TPS General Gameplay and Balance: Game Mode Balance]]
-  - [[Scaling Changes|TPS General Gameplay and Balance: Scaling Changes]]
-  - [[Elements and Damage Types|TPS General Gameplay and Balance: Elements and Damage Types]]
-  - [[Quest Changes|TPS General Gameplay and Balance: Quest Changes]]
-  - [[Currencies|TPS General Gameplay and Balance: Currencies]]
-  - [[Other Gameplay Changes|TPS General Gameplay and Balance: Other Gameplay Changes]]
+  - <a href="TPS General Gameplay and Balance: Game Mode Balance">Game Mode Balance</a>
+  - <a href="TPS General Gameplay and Balance: Scaling Changes">Scaling Changes</a>
+  - <a href="TPS General Gameplay and Balance: Elements and Damage Types">Elements and Damage Types</a>
+  - <a href="TPS General Gameplay and Balance: Quest Changes">Quest Changes</a>
+  - <a href="TPS General Gameplay and Balance: Currencies">Currencies</a>
+  - <a href="TPS General Gameplay and Balance: Other Gameplay Changes">Other Gameplay Changes</a>
 - Characters and Skills
-  - [[Skill System Changes|TPS Characters and Skills: Skill System Changes]]
-  - [[Aurelia Changes|TPS Characters and Skills: Aurelia Changes]]
-  - [[Jack Changes|TPS Characters and Skills: Jack Changes]]
-  - [[Nisha Changes|TPS Characters and Skills: Nisha Changes]]
-  - [[Wilhelm Changes|TPS Characters and Skills: Wilhelm Changes]]
-  - [[Other Character Changes|TPS Characters and Skills: Other Character Changes]]
+  - <a href="TPS Characters and Skills: Skill System Changes">Skill System Changes</a>
+  - <a href="TPS Characters and Skills: Aurelia Changes">Aurelia Changes</a>
+  - <a href="TPS Characters and Skills: Jack Changes">Jack Changes</a>
+  - <a href="TPS Characters and Skills: Nisha Changes">Nisha Changes</a>
+  - <a href="TPS Characters and Skills: Wilhelm Changes">Wilhelm Changes</a>
+  - <a href="TPS Characters and Skills: Other Character Changes">Other Character Changes</a>
 - Weapons/Gear
-  - [[General|TPS Weapons Gear: General]]
-  - [[Brand Overhauls|TPS Weapons Gear: Brand Overhauls]]
-  - [[Packs|TPS Weapons Gear: Packs]]
-  - [[Assault Rifles|TPS Weapons Gear: Assault Rifles]]
-  - [[Lasers|TPS Weapons Gear: Lasers]]
-  - [[Pistols|TPS Weapons Gear: Pistols]]
-  - [[Rocket Launchers|TPS Weapons Gear: Rocket Launchers]]
-  - [[Shotguns|TPS Weapons Gear: Shotguns]]
-  - [[SMGs|TPS Weapons Gear: SMGs]]
-  - [[Sniper Rifles|TPS Weapons Gear: Sniper Rifles]]
-  - [[Grenade Mods|TPS Weapons Gear: Grenade Mods]]
-  - [[COMs|TPS Weapons Gear: COMs]]
-  - [[Shields|TPS Weapons Gear: Shields]]
-  - [[Oz Kits|TPS Weapons Gear: Oz Kits]]
+  - <a href="TPS Weapons Gear: General">General</a>
+  - <a href="TPS Weapons Gear: Brand Overhauls">Brand Overhauls</a>
+  - <a href="TPS Weapons Gear: Packs">Packs</a>
+  - <a href="TPS Weapons Gear: Assault Rifles">Assault Rifles</a>
+  - <a href="TPS Weapons Gear: Lasers">Lasers</a>
+  - <a href="TPS Weapons Gear: Pistols">Pistols</a>
+  - <a href="TPS Weapons Gear: Rocket Launchers">Rocket Launchers</a>
+  - <a href="TPS Weapons Gear: Shotguns">Shotguns</a>
+  - <a href="TPS Weapons Gear: SMGs">SMGs</a>
+  - <a href="TPS Weapons Gear: Sniper Rifles">Sniper Rifles</a>
+  - <a href="TPS Weapons Gear: Grenade Mods">Grenade Mods</a>
+  - <a href="TPS Weapons Gear: COMs">COMs</a>
+  - <a href="TPS Weapons Gear: Shields">Shields</a>
+  - <a href="TPS Weapons Gear: Oz Kits">Oz Kits</a>
 - Farming and Looting
-  - [[Loot System Overhauls|TPS Farming and Looting: Loot System Overhauls]]
-  - [[Enemy Drop Changes|TPS Farming and Looting: Enemy Drop Changes]]
-  - [[Chest and Container Changes|TPS Farming and Looting: Chest and Container Changes]]
-  - [[Vending Machines|TPS Farming and Looting: Vending Machines]]
-  - [[Slot Machines|TPS Farming and Looting: Slot Machines]]
-  - [[Quest Rewards|TPS Farming and Looting: Quest Rewards]]
-  - [[Other Loot Sources|TPS Farming and Looting: Other Loot Sources]]
+  - <a href="TPS Farming and Looting: Loot System Overhauls">Loot System Overhauls</a>
+  - <a href="TPS Farming and Looting: Enemy Drop Changes">Enemy Drop Changes</a>
+  - <a href="TPS Farming and Looting: Chest and Container Changes">Chest and Container Changes</a>
+  - <a href="TPS Farming and Looting: Vending Machines">Vending Machines</a>
+  - <a href="TPS Farming and Looting: Slot Machines">Slot Machines</a>
+  - <a href="TPS Farming and Looting: Quest Rewards">Quest Rewards</a>
+  - <a href="TPS Farming and Looting: Other Loot Sources">Other Loot Sources</a>
 - Enemies
-  - [[Enemy Spawns|TPS Enemies: Enemy Spawns]]
-  - [[Enemy Changes|TPS Enemies: Enemy Changes]]
+  - <a href="TPS Enemies: Enemy Spawns">Enemy Spawns</a>
+  - <a href="TPS Enemies: Enemy Changes">Enemy Changes</a>
 - Maps and Public Transport
-  - [[Vehicles|TPS Maps and Public Transport: Vehicles]]
-  - [[Fast Travel|TPS Maps and Public Transport: Fast Travel]]
-  - [[Map Alterations|TPS Maps and Public Transport: Map Alterations]]
+  - <a href="TPS Maps and Public Transport: Vehicles">Vehicles</a>
+  - <a href="TPS Maps and Public Transport: Fast Travel">Fast Travel</a>
+  - <a href="TPS Maps and Public Transport: Map Alterations">Map Alterations</a>
 - Audio and Visual
-  - [[General A/V Settings|TPS Audio and Visual: General A V Settings]]
-  - [[UI Changes|TPS Audio and Visual: UI Changes]]
-  - [[Weapon and Gear Visuals|TPS Audio and Visual: Weapon and Gear Visuals]]
-  - [[Audio Changes|TPS Audio and Visual: Audio Changes]]
+  - <a href="TPS Audio and Visual: General A V Settings">General A/V Settings</a>
+  - <a href="TPS Audio and Visual: UI Changes">UI Changes</a>
+  - <a href="TPS Audio and Visual: Weapon and Gear Visuals">Weapon and Gear Visuals</a>
+  - <a href="TPS Audio and Visual: Audio Changes">Audio Changes</a>
 - Quality of Life
-  - [[General QoL|TPS Quality of Life: General QoL]]
-  - [[UI QoL Changes|TPS Quality of Life: UI QoL Changes]]
-  - [[Inventory/Bank Changes|TPS Quality of Life: Inventory Bank Changes]]
+  - <a href="TPS Quality of Life: General QoL">General QoL</a>
+  - <a href="TPS Quality of Life: UI QoL Changes">UI QoL Changes</a>
+  - <a href="TPS Quality of Life: Inventory Bank Changes">Inventory/Bank Changes</a>
 - Other
-  - [[Bugfixes|TPS Other: Bugfixes]]
-  - [[Cheat Mods|TPS Other: Cheat Mods]]
-  - [[Translations|TPS Other: Translations]]
-  - [[Joke Mods|TPS Other: Joke Mods]]
-  - [[Resource Mods|TPS Other: Resource Mods]]
+  - <a href="TPS Other: Bugfixes">Bugfixes</a>
+  - <a href="TPS Other: Cheat Mods">Cheat Mods</a>
+  - <a href="TPS Other: Translations">Translations</a>
+  - <a href="TPS Other: Joke Mods">Joke Mods</a>
+  - <a href="TPS Other: Resource Mods">Resource Mods</a>
