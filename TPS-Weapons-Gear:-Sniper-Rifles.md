@@ -3,4 +3,5 @@
 [[← Go Back|Pre-Sequel]]
 
 
+- <a href="Buff Vulcano Fix v1.0.0">Buff Vulcano Fix v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Regen Snipers">Regen Snipers</a>, by <a href="Aaron0000">Aaron0000</a>

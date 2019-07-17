@@ -47,3 +47,13 @@
 - [[TinglingSensation|TinglingSensation]]
 - [[YippeeKiYay|YippeeKiYay]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to AngrierPat's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/AngrierPat)
+
+
+- [[Free Insperation|Free Insperation]]
+- [[No Respec Cost|No Respec Cost]]
+

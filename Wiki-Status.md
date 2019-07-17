@@ -4,7 +4,7 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 07:00 PM +0000 (UTC)**
+this site was: **July 17, 2019 07:10 PM +0000 (UTC)**
 
 # Errors
 
@@ -97,3 +97,8 @@ this site was: **July 17, 2019 07:00 PM +0000 (UTC)**
 - ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Merica.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Punterv3.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/Aaron0000/Shotguns/Signature.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/AngrierPat/Quality of life changes/No Respec Cost.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/apple1417/Experimental.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/apple1417/GrenadeStatusChanceDisplayer.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/apple1417/HigherLevelScalingRemover.blcm` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/apple1417/ItemLevelUncapper.blcm` has the same name as an already-created mod

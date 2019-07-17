@@ -14,5 +14,6 @@
 - <a href="Signature">Signature</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Slug Shotguns">Slug Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Speed-Boosting Shotgun Accessory">Speed-Boosting Shotgun Accessory</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Striker Real Fandir Edition v1.0.0">Striker Real Fandir Edition v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="The PenetratorV2">The PenetratorV2</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Vertical Grip Fix">Vertical Grip Fix</a>, by <a href="Aaron0000">Aaron0000</a>

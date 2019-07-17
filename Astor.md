@@ -47,3 +47,25 @@
 - [[UVHM-RB v2.2 by Aaron0000 - French Add-On v1.0.0|UVHM-RB v2.2 by Aaron0000 - French Add-On v1.0.0]]
 - [[Violator by Aaron0000 - French Add-On v1.0.0|Violator by Aaron0000 - French Add-On v1.0.0]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to Astor's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Astor)
+
+
+- [[Aurelia - Cold as Ice in FFYL v1.0.0|Aurelia - Cold as Ice in FFYL v1.0.0]]
+- <a href="Black Hole &amp; SuperNova On Steroids v1.0.0">Black Hole & SuperNova On Steroids v1.0.0</a>
+- [[Booster Shields Auto Pick-Up v1.0.1|Booster Shields Auto Pick-Up v1.0.1]]
+- [[Buff Vulcano Fix v1.0.0|Buff Vulcano Fix v1.0.0]]
+- [[Deadly Bloom Legendary Fix v1.0.1|Deadly Bloom Legendary Fix v1.0.1]]
+- [[Jack - DigiJack in FFYL v1.0.0|Jack - DigiJack in FFYL v1.0.0]]
+- [[Kiss of Death Unbridled v1.0.0|Kiss of Death Unbridled v1.0.0]]
+- [[Nisha - Showdown in FFYL v1.0.0|Nisha - Showdown in FFYL v1.0.0]]
+- [[Striker Real Fandir Edition v1.0.0|Striker Real Fandir Edition v1.0.0]]
+- [[SuperNova Missing Material Fix v1.0.0|SuperNova Missing Material Fix v1.0.0]]
+- [[Throw Grenades in FFYL v1.0.0|Throw Grenades in FFYL v1.0.0]]
+- [[UCP 2.2 - French Add-On v1.0.1|UCP 2.2 - French Add-On v1.0.1]]
+- [[Whiskey Tango Foxtrot Twofold v1.0.0|Whiskey Tango Foxtrot Twofold v1.0.0]]
+- <a href="Wilhem - Wolf &amp; Saint in FFYL v1.0.0">Wilhem - Wolf & Saint in FFYL v1.0.0</a>
+

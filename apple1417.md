@@ -16,3 +16,16 @@
 - [[Text Fixes|Text Fixes]]
 - [[Text Formatting Demo|Text Formatting Demo]]
 
+
+
+## Pre-Sequel
+
+[(Go directly to apple1417's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/apple1417)
+
+
+- [[Fast Travel Helper|Fast Travel Helper]]
+- [[Grenade Status Chance Displayer|Grenade Status Chance Displayer]]
+- [[Higher Level Scaling Remover|Higher Level Scaling Remover]]
+- [[Item Level Uncapper|Item Level Uncapper]]
+- [[patch|patch]]
+
