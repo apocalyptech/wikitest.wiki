@@ -4,12 +4,11 @@
 
 The content of this wiki is auto-generated every ten minutes, from
 the contents of the main BLCM Github.  The last generation time for
-this site was: **July 17, 2019 09:04 PM +0000 (UTC)**
+this site was: **July 17, 2019 09:16 PM +0000 (UTC)**
 
 # Errors
 
 
-- ERROR: Invalid modfile `Revolvers(JakobsBarrelVersion).txt` specified in `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/cabinet.info`
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Hard with UVHM+)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular)` has the same name as an already-created mod
 - ERROR: `Borderlands 2 mods/Nifsara/UVHM Rebalance/UVHM Rebalance (Regular with UVHM+)` has the same name as an already-created mod
@@ -129,3 +128,4 @@ this site was: **July 17, 2019 09:04 PM +0000 (UTC)**
 - ERROR: `Pre Sequel Mods/Natsu235/Misc/Keyboard_Commands.txt` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/iNSANE990/Weapon View Offset Code.blcm` has the same name as an already-created mod
 - ERROR: `Pre Sequel Mods/itsmedoggo/BL1 Scaling TPS.txt` has the same name as an already-created mod
+- ERROR: `Pre Sequel Mods/Aaron0000/Weapon-Item Parts and Accessories/Revolvers (JakobsBarrelVersion).txt` has the same name as an already-created mod

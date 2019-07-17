@@ -17,6 +17,7 @@
 - <a href="Razor%20Sharp%20%5BLuneshine%5D">Razor Sharp [Luneshine]</a>, by <a href="Kazy">Kazy</a>
 - <a href="Regen%20Snipers">Regen Snipers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Revolvers">Revolvers</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Revolvers">Revolvers</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Slug%20Shotguns">Slug Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Speed-Boosting%20Shotgun%20Accessory">Speed-Boosting Shotgun Accessory</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="TedioreCarnageV3">TedioreCarnageV3</a>, by <a href="Ugyuu">Ugyuu</a>
