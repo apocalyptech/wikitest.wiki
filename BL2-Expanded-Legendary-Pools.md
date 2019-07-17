@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** August 24, 2018
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
 
@@ -31,18 +31,18 @@
 ## README
 
 This mod adds all legendary items across DLCs into the global legendary loot
-pools, and by default adds all uniques, seraphs, and pearlescents into the
-legendary pools, too.  This applies to weapons, grenade mods, class mods,
-shields, and even relics.  The mod will also by default add in gemstone weapons
-into the E-Tech pool, and add the Dragon Keep "Alignment" Class Mods to the
-global class mod drops.  These additions, like most of the functionality in
-this mod, can be disabled/configured easily.
+pools, and by default adds all uniques, seraphs, pearlescents, and
+effervescents into the legendary pools, too.  This applies to weapons, grenade
+mods, class mods, shields, and even relics.  The mod will also by default add
+in gemstone weapons into the purple drop pool, and add the Dragon Keep "Alignment"
+Class Mods to the global class mod drops.  These additions, like most of the
+functionality in this mod, can be disabled/configured easily.
 
 To compensate for the increased number of items which are available in
-the legendary/E-tech pools, this mod also doubles the chances of those
+the legendary/purple pools, this mod also increases the chances of those
 drops, by default.  An optional configuration section can be used to revert
-those rates to the standard drop rates, or set them to drop three times as
-often, instead.
+those rates to the standard drop rates, or set them to drop even more
+frequently, instead.
 
 This mod was basically taken straight out of BL2 Better Loot, though there
 are a few functional differences.  This mod will **not** play nicely with
@@ -59,18 +59,28 @@ respective loot pools and allows for more configuration.
 
 ## Description (from inside mod)
 
-    BL2 Expanded Legendary Pools v1.0.0
+    BL2 Expanded Legendary Pools v1.1.0
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
     Various legendary-and-similar loot pool alterations.  First, gemstones can be added
-    to the E-Tech pool, and then a series of optional categories which can add uniques,
-    pearls, and seraphs into the main legendary pools.
+    to the purples pool, and then a series of optional categories which can add uniques,
+    pearls, seraphs, and effervescents into the main legendary pools.
     
     Don't use this with BL2 Better Loot or BL2 Cold Dead Hands!
 
 
 ## Changelog
+
+**v1.1.0**, July 15, 2019:
+* Moved Gemstone weapons from the E-Tech pools to the Purple pools
+* Medical Mystery will now always correctly reward an E-Tech
+* Fixed a few gemstone types which weren't actually dropping properly
+* Removed E-Tech pool buff, replaced with Purple pool buff
+* E-Tech Pistol drop rate is no longer affected by this mod
+
+**v1.0.2**, July 11, 2019:
+* Added in all DLC5 (Commander Lilith & the Fight for Sanctuary) items
 
 **v1.0.1**, August 24, 2018:
 * The Ogre is now properly considered a Legendary, not a Unique, and will

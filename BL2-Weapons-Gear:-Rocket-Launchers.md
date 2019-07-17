@@ -32,10 +32,10 @@
 - <a href="Nuka-Nuke">Nuka-Nuke</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="RedoneVladofRL">RedoneVladofRL</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="RoasterJumper">RoasterJumper</a>, by <a href="Edvartsen">Edvartsen</a>
-- <a href="Rocket Barrel &quot;Rework&quot;">Rocket Barrel "Rework"</a>, by <a href="Kazy">Kazy</a>
 - <a href="Rocket_BL1_Beta">Rocket_BL1_Beta</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="SuicideGun">SuicideGun</a>, by <a href="Reclaimer Shawn">Reclaimer Shawn</a>
 - <a href="Teelfron">Teelfron</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="The Neutron Star Launcher">The Neutron Star Launcher</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The Party Pooper">The Party Pooper</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="TheBoogyBlastAndTheZaeden Blaster">TheBoogyBlastAndTheZaeden Blaster</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheSpaceWeapon">TheSpaceWeapon</a>, by <a href="ozay3444">ozay3444</a>

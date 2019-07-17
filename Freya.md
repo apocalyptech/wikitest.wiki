@@ -12,7 +12,7 @@
 - [[DoT Presentation Renames|DoT Presentation Renames]]
 - [[Free Raid Boss Cost|Free Raid Boss Cost]]
 - [[Krieg Self-hit|Krieg Self-hit]]
-- [[Less Dumb Visuals v3.1.0|Less Dumb Visuals v3.1.0]]
+- [[Less Dumb Visuals v3.2.0|Less Dumb Visuals v3.2.0]]
 - [[Moxxi's Load (Rolling Thunder Replacement)|Moxxi's Load (Rolling Thunder Replacement)]]
 - [[No Muzzleflashes|No Muzzleflashes]]
 - [[Penance (Teeth of Terra Replacer)|Penance (Teeth of Terra Replacer)]]

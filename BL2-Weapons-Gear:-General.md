@@ -24,7 +24,6 @@
 - <a href="Prefix Rework V2.1a by AngrierPat">Prefix Rework V2.1a by AngrierPat</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Prefix Rework V2.1a by AngrierPat">Prefix Rework V2.1a by AngrierPat</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="RarityChanges">RarityChanges</a>, by <a href="Greem">Greem</a>
-- <a href="Rocket Barrel &quot;Rework&quot;">Rocket Barrel "Rework"</a>, by <a href="Kazy">Kazy</a>
 - <a href="Scopeless Snipers">Scopeless Snipers</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="SeraphimEdit">SeraphimEdit</a>, by <a href="Greem">Greem</a>
 - <a href="Shield Parts Spawn Fix">Shield Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>

@@ -22,7 +22,6 @@
 - <a href="DoT Presentation Renames">DoT Presentation Renames</a>, by <a href="Freya">Freya</a>
 - <a href="double auto pickup range">double auto pickup range</a>, by <a href="Ethel">Ethel</a>
 - <a href="Enemy name fixer">Enemy name fixer</a>, by <a href="LightChaosman">LightChaosman</a>
-- <a href="Fast Travel - Bank - Stash - Quick Change From Anywhere">Fast Travel - Bank - Stash - Quick Change From Anywhere</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Fast Travel Portal Disabler">Fast Travel Portal Disabler</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Fragile Minecraft Blocks">Fragile Minecraft Blocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free Raid Boss Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>
@@ -33,6 +32,7 @@
 - <a href="Inertia Weapon Sway">Inertia/Weapon Sway</a>, by <a href="Juso">Juso</a>
 - <a href="Keyboard_Commands">Keyboard_Commands</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Less Annoying Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Less Blinding Damage Popups">Less Blinding Damage Popups</a>, by <a href="TheRealElysium">TheRealElysium</a>
 - <a href="Less Death Cost">Less Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="LessBlindingFotFH">LessBlindingFotFH</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Loot Despawner">Loot Despawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

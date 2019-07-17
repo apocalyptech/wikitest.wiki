@@ -20,4 +20,3 @@
 - <a href="Seraphs Sell for Crystals V1.0 by Mike">Seraphs Sell for Crystals V1.0 by Mike</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Torgue Modified New U And Fast Travel Stations">Torgue Modified New U And Fast Travel Stations</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Unique Vendor">Unique Vendor</a>, by <a href="Ethel">Ethel</a>
-- <a href="VendorsMod">VendorsMod</a>, by <a href="Jim Raven">Jim Raven</a>

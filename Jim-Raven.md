@@ -10,7 +10,7 @@
 - [[BL1 Vendors|BL1 Vendors]]
 - [[EXP+|EXP+]]
 - [[Exp++|Exp++]]
-- [[FarmFest|FarmFest]]
+- [[Farmfest|Farmfest]]
 - [[GrogNozzleMissionReward|GrogNozzleMissionReward]]
 - [[Legendary_Anarchist|Legendary_Anarchist]]
 - [[LootMidgetFastFarm|LootMidgetFastFarm]]
@@ -18,8 +18,6 @@
 - [[Orion|Orion]]
 - [[PurpleComBuff|PurpleComBuff]]
 - [[RefillVendors|RefillVendors]]
-- [[RevertFarmFest|RevertFarmFest]]
 - [[RubberizedRemover|RubberizedRemover]]
 - [[Slag Hellfire Halitosis|Slag Hellfire Halitosis]]
-- [[VendorsMod|VendorsMod]]
 

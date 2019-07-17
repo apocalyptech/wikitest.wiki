@@ -13,7 +13,6 @@
 - <a href="Atlas 20mm (Call of duty Advanced Warfare Weapon)">Atlas 20mm (Call of duty Advanced Warfare Weapon)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="BeatrixV4">BeatrixV4</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="bessie">bessie</a>, by <a href="MegaCyber151">MegaCyber151</a>
-- <a href="Bessie">Bessie</a>, by <a href="Kazy">Kazy</a>
 - <a href="birdCF">birdCF</a>, by <a href="Dave">Dave</a>
 - <a href="birdFF">birdFF</a>, by <a href="Dave">Dave</a>
 - <a href="BlackDoveFF">BlackDoveFF</a>, by <a href="Dave">Dave</a>
@@ -29,7 +28,6 @@
 - <a href="DiseaseDarts">DiseaseDarts</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Dragunov">Dragunov</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Elegance">Elegance</a>, by <a href="VoidRose">VoidRose</a>
-- <a href="Executioner">Executioner</a>, by <a href="Kazy">Kazy</a>
 - <a href="FalconFF">FalconFF</a>, by <a href="Dave">Dave</a>
 - <a href="FriendlyAoN">FriendlyAoN</a>, by <a href="Dave">Dave</a>
 - <a href="God of Mischief v3">God of Mischief v3</a>, by <a href="VariantLoki">VariantLoki</a>
@@ -51,7 +49,6 @@
 - <a href="Obsidiano">Obsidiano</a>, by <a href="koreakid02">koreakid02</a>
 - <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>
 - <a href="Orion">Orion</a>, by <a href="Jim Raven">Jim Raven</a>
-- <a href="Orion">Orion</a>, by <a href="Kazy">Kazy</a>
 - <a href="patriotrakehell">patriotrakehell</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Penetrator[Patriot Repacement]">Penetrator[Patriot Repacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Perforator">Perforator</a>, by <a href="Dalekin31">Dalekin31</a>

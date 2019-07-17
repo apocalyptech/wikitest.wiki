@@ -2,7 +2,7 @@
 
 **Author:** [[Jim Raven|Jim Raven]]
 
-**Last Updated:** August 01, 2017
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Vending Machines|BL2 Farming and Looting: Vending Machines]]
 

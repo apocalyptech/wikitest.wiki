@@ -5,5 +5,5 @@
 
 - <a href="cleanscreens">cleanscreens</a>, by <a href="soze">soze</a>
 - <a href="ICanSeeAgain">ICanSeeAgain</a>, by <a href="TheRealElysium">TheRealElysium</a>
-- <a href="Less Dumb Visuals v3.1.0">Less Dumb Visuals v3.1.0</a>, by <a href="Freya">Freya</a>
+- <a href="Less Dumb Visuals v3.2.0">Less Dumb Visuals v3.2.0</a>, by <a href="Freya">Freya</a>
 - <a href="StVBlindness">StVBlindness</a>, by <a href="soze">soze</a>

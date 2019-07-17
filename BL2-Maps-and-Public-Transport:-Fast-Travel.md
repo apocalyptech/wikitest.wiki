@@ -8,7 +8,6 @@
 - <a href="Christmas Fast Travel Fix">Christmas Fast Travel Fix</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Custom Fast Travel Farms">Custom Fast Travel Farms</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="FarmHouse 2 NSA">FarmHouse 2 NSA</a>, by <a href="Ethel">Ethel</a>
-- <a href="Fast Travel - Bank - Stash - Quick Change From Anywhere">Fast Travel - Bank - Stash - Quick Change From Anywhere</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Fast_Travels (All One-Way)">Fast_Travels (All One-Way)</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Fast_Travels (Boss Farming)">Fast_Travels (Boss Farming)</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Fast_Travels2">Fast_Travels2</a>, by <a href="splitzle">splitzle</a>

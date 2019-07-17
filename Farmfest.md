@@ -1,8 +1,8 @@
-# FarmFest
+# Farmfest
 
 **Author:** [[Jim Raven|Jim Raven]]
 
-**Last Updated:** July 24, 2017
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]], [[Enemy Spawns|BL2 Enemies: Enemy Spawns]]
 
@@ -50,5 +50,3 @@ Vendors Will have legendaries "Almost" All the time
     DROP ON KILL
     Respawn of all enemies after 5 seconds.
     Vendors Will have legendaries "Almost" All the time
-    
-    Makes Drop Rate for most Legendaries and Blues To 1000% from the normal 10-33%

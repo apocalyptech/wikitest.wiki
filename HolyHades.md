@@ -13,7 +13,7 @@
 - [[Demon|Demon]]
 - [[Dragunov|Dragunov]]
 - [[Fastball Launcher|Fastball Launcher]]
-- [[Interfacer|Interfacer]]
+- [[Interfacer Skin|Interfacer Skin]]
 - [[Legendary Cat Overhaul|Legendary Cat Overhaul]]
 - [[RARITYCHANGES|RARITYCHANGES]]
 - [[Transfusion|Transfusion]]

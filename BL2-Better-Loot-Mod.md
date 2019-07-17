@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** June 11, 2019
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Cheat Mods|BL2 Other: Cheat Mods]], [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
 
@@ -74,7 +74,7 @@ do not use this with BL2 Reborn.
 
 ## Description (from inside mod)
 
-    BL2 Better Loot Mod v1.3.2
+    BL2 Better Loot Mod v1.3.4
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -83,7 +83,7 @@ do not use this with BL2 Reborn.
     a very increased chance of blues/purples/etech/legendary items across the
     board, slightly more Eridium, and far better badass and boss drops.  Also
     basically all game items will be available as regular world drops, including
-    legendaries, uniques, pearls, and seraph items.
+    legendaries, uniques, pearls, seraph, and effervescent items.
     
     The specifics of much of the mod, however, including drop quality, can be
     configured below.  Every section apart from "Base Mod Configuration" is
@@ -92,7 +92,29 @@ do not use this with BL2 Reborn.
 
 ## Changelog
 
-**v1.3.2**, November 6, 2018:
+**v1.3.4**, July 15, 2019:
+* Buffed Chubby/Tubby drops a bit more, will have a guaranteed drop from the
+"epic chest" pool.
+* Moved Gemstone weapons from the E-Tech pools to the Purple pools
+* Medical Mystery will now always correctly reward an E-Tech
+* Fixed a few gemstone types which weren't actually dropping properly
+
+**v1.3.3**, July 11, 2019 (commit `7b2a237de7fbcbaa7bd583d892529b85400954e5`):
+* Updated for full DLC5 (Commander Lilith & the Fight For Sanctuary)
+compatibility.
+* Slight reorganization of main `GunsAndGear` pool and Class Mod pool to
+provide better compatibility for hypothetical mods which touch those
+pools and want to be compatible with Better Loot and without.  Not that
+those exist...
+* Buffed Loot Midget drop pools.
+
+**v1.3.2-and-a-bit**, June 11, 2019 (commit `1f3559e5944d249b68ea18ba67fb1d20ee678189`):
+* FromDarkHell updated the BLCMods github to fix the majority of
+DLC5-related weapon part errors, which included this mod.  DLC guns
+post-Commander-Lilith-DLC were fixed as of this update, though the
+version number didn't actally get bumped.
+
+**v1.3.2**, November 6, 2018 (commit `2e729a97a0279f6815254242a65649f9a4438f0e`):
 * Fixed a small typo which would otherwise cause an error to be flagged in a
 forthcoming version of BLCMM.  (No actual functional changes, though.)
 

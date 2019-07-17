@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** July 22, 2018
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Enemy Changes|BL2 Enemies: Enemy Changes]]
 
@@ -45,7 +45,7 @@ drop their shields, whereas the Stalkers in this mod will not.
 
 ## Description (from inside mod)
 
-    Stalkers Use Shields v1.1.1
+    Stalkers Use Shields v1.1.2
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -56,6 +56,10 @@ drop their shields, whereas the Stalkers in this mod will not.
 
 
 ## Changelog
+
+**v1.1.2** - July 15, 2019
+* Added in DLC5 (Commander Lilith and the Fight for Sanctuary) shields, though
+they drop at a lower rate than other shields.
 
 **v1.1.1** - July 22, 2018
 * Included fix, thanks to 55tumbl, so that enemies using Roid/Maylay shields

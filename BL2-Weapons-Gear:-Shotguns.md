@@ -8,7 +8,6 @@
 - <a href="Amaterasu">Amaterasu</a>, by <a href="Yhorm">Yhorm</a>
 - <a href="Arrowstorm Dispenser 1.7.10">Arrowstorm Dispenser 1.7.10</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Aster">Aster</a>, by <a href="HolyHades">HolyHades</a>
-- <a href="Averse Collaboration - Elemental Hyperion Shotgun">Averse Collaboration - Elemental Hyperion Shotgun</a>, by <a href="Kazy">Kazy</a>
 - <a href="BaronofHell">BaronofHell</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="Beckett">Beckett</a>, by <a href="Lftstrafe">Lftstrafe</a>
 - <a href="Beckett&#x27;s&#x27; Flame Cannon">Beckett's' Flame Cannon</a>, by <a href="kunelsanders">kunelsanders</a>
@@ -17,7 +16,6 @@
 - <a href="Better Splatguns V1.4c by Orudeon">Better Splatguns V1.4c by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="BFB">BFB</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
 - <a href="BFC">BFC</a>, by <a href="Ugyuu">Ugyuu</a>
-- <a href="Bianca">Bianca</a>, by <a href="Kazy">Kazy</a>
 - <a href="BL1 Style Classic Jakob ShotgunsV1">BL1 Style Classic Jakob ShotgunsV1</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Blowjobs">Blowjobs</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Blunderbuss">Blunderbuss</a>, by <a href="SmotPokin42000">SmotPokin42000</a>
@@ -33,8 +31,6 @@
 - <a href="CLFAC">CLFAC</a>, by <a href="Yaksher">Yaksher</a>
 - <a href="Coconuts">Coconuts</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Compensator">Compensator</a>, by <a href="kunelsanders">kunelsanders</a>
-- <a href="Crux">Crux</a>, by <a href="Kazy">Kazy</a>
-- <a href="Defender">Defender</a>, by <a href="Kazy">Kazy</a>
 - <a href="Defender">Defender</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Demon&#x27;s_Bow">Demon's_Bow</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Destruction">Destruction</a>, by <a href="Juso">Juso</a>
@@ -58,7 +54,6 @@
 - <a href="Killbot">Killbot</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Landscaper">Landscaper</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Landscaper No Self-Damage v1.0.0">Landscaper No Self-Damage v1.0.0</a>, by <a href="Astor">Astor</a>
-- <a href="Marxist - Unique Double-Tap Shotgun">Marxist - Unique Double-Tap Shotgun</a>, by <a href="Kazy">Kazy</a>
 - <a href="MisterMcshotty">MisterMcshotty</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Nemesis">Nemesis</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="Newfoundlands">Newfoundlands</a>, by <a href="AngrierPat">AngrierPat</a>
@@ -69,7 +64,6 @@
 - <a href="patch">patch</a>, by <a href="R34KT0R">R34KT0R</a>
 - <a href="Penance (Teeth of Terra Replacer)">Penance (Teeth of Terra Replacer)</a>, by <a href="Freya">Freya</a>
 - <a href="Pile O&#x27; F*ck">Pile O' F*ck</a>, by <a href="Kazy">Kazy</a>
-- <a href="Plague">Plague</a>, by <a href="Kazy">Kazy</a>
 - <a href="Plasma_Cutter">Plasma_Cutter</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Plus">Plus</a>, by <a href="soze">soze</a>
 - <a href="Praetor">Praetor</a>, by <a href="WarMocK">WarMocK</a>

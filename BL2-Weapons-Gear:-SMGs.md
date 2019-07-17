@@ -19,7 +19,6 @@
 - <a href="BitchSlayer9000">BitchSlayer9000</a>, by <a href="Greem">Greem</a>
 - <a href="Bloodwing">Bloodwing</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Bluebird">Bluebird</a>, by <a href="Rhysand">Rhysand</a>
-- <a href="Bone Shredder - Very Rare Tediore SMG">Bone Shredder - Very Rare Tediore SMG</a>, by <a href="Kazy">Kazy</a>
 - <a href="Bone Shredder Buff">Bone Shredder Buff</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="BUG ZAPPER">BUG ZAPPER</a>, by <a href="Dr Dapper">Dr Dapper</a>
 - <a href="Caldarius">Caldarius</a>, by <a href="Ugyuu">Ugyuu</a>
@@ -95,8 +94,6 @@
 - <a href="TinglingSensation">TinglingSensation</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Transfusion">Transfusion</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Tsunami">Tsunami</a>, by <a href="vWolvenn">vWolvenn</a>
-- <a href="Tsunami - Pearlescent SMG">Tsunami - Pearlescent SMG</a>, by <a href="Kazy">Kazy</a>
-- <a href="Twin Annarki - Red Text Material   Barrel">Twin Annarki - Red Text Material / Barrel</a>, by <a href="Kazy">Kazy</a>
 - <a href="Witch">Witch</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="YellowJacket Buff-Skin">YellowJacket Buff-Skin</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Yellowjacket2.0">Yellowjacket2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>

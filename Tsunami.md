@@ -42,6 +42,7 @@
 - [[The DOCTOR LEAD|The DOCTOR LEAD]]
 - [[The Eridian Crossbow|The Eridian Crossbow]]
 - [[The Infinitisation++|The Infinitisation++]]
+- [[The Neutron Star Launcher|The Neutron Star Launcher]]
 - [[The Party Pooper|The Party Pooper]]
 - [[The Reloader|The Reloader]]
 - [[The Terminator|The Terminator]]

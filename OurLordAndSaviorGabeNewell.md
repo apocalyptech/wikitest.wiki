@@ -18,7 +18,6 @@
 - [[Compact Sanctuary|Compact Sanctuary]]
 - [[Custom Fast Travel Farms|Custom Fast Travel Farms]]
 - [[Customizable Player Audio Muter|Customizable Player Audio Muter]]
-- [[Fast Travel - Bank - Stash - Quick Change From Anywhere|Fast Travel - Bank - Stash - Quick Change From Anywhere]]
 - [[God-Liath to Absolute Unit|God-Liath to Absolute Unit]]
 - [[Gunless Unique Drop Sound Notifier|Gunless Unique Drop Sound Notifier]]
 - [[Head And Skin Usability Unlocker|Head And Skin Usability Unlocker]]

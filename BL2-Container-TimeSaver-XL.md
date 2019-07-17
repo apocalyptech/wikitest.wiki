@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** December 27, 2018
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[General QoL|BL2 Quality of Life: General QoL]]
 
@@ -53,7 +53,7 @@ still auto-open at a faster rate, though.
 
 ## Description (from inside mod)
 
-    BL2 Container TimeSaver XL v1.0.3
+    BL2 Container TimeSaver XL v1.0.4
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -61,6 +61,11 @@ still auto-open at a faster rate, though.
 
 
 ## Changelog
+
+**v1.0.4** - July 9, 2019
+* Added support for Commander Lilith & the Fight for Sanctuary containers.
+Thanks to Ezeith for doing some initial groundwork on this while I
+still hadn't had time to go through the DLC!
 
 **v1.0.3** - December 27, 2018
 * Fixed loot midget chests (including the most obviously-broken ones, the

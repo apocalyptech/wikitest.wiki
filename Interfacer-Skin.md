@@ -1,8 +1,8 @@
-# Interfacer
+# Interfacer Skin
 
 **Author:** [[HolyHades|HolyHades]]
 
-**Last Updated:** November 24, 2017
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Weapon and Gear Visuals|BL2 Audio and Visual: Weapon and Gear Visuals]]
 
@@ -30,12 +30,4 @@
 
 ## Description (from inside mod)
 
-    INTERFACER SKIN OVERHAUL
-    
-    by HolyHades
-    
-    Reskins the Interfacer and Buffs the Bullet Speed.
-    
-    CODE
-    
-    Bullet Speed Buff
+    Carbon Fiber/Grey Reskin of the Interfacer

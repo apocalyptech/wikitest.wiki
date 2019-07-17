@@ -1,8 +1,8 @@
-# Less Dumb Visuals v3.1.0
+# Less Dumb Visuals v3.2.0
 
 **Author:** [[Freya|Freya]]
 
-**Last Updated:** June 01, 2019
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[General A/V Settings|BL2 Audio and Visual: General A V Settings]], [[Particles|BL2 Audio and Visual: Particles]]
 

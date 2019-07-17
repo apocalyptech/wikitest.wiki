@@ -2,7 +2,7 @@
 
 **Author:** [[apple1417|apple1417]]
 
-**Last Updated:** June 10, 2019
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Fast Travel|BL2 Maps and Public Transport: Fast Travel]]
 
@@ -31,7 +31,6 @@
 ## README
 
 Super quick fix to let you fast travel to the two new one-way stations.
-I will try to expand this with a few related QoL fixes.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/apple1417/Readme.md)
 
@@ -39,4 +38,3 @@ I will try to expand this with a few related QoL fixes.
 
     By apple1417
     Super quick fix to let you fast travel to the two new one-way stations.
-    I will try to expand this with a few related QoL fixes.

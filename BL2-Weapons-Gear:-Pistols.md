@@ -6,7 +6,6 @@
 - <a href="88_Fragnum">88_Fragnum</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Adds Grenade Damage to Lil Evie">Adds Grenade Damage to Lil Evie</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Adrenaline Rush">Adrenaline Rush</a>, by <a href="Dr Dapper">Dr Dapper</a>
-- <a href="Anaconda">Anaconda</a>, by <a href="Kazy">Kazy</a>
 - <a href="Another Spiker Mod V1.0c by Orudeon">Another Spiker Mod V1.0c by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Aurel">Aurel</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Better E-Tech Pistols">Better E-Tech Pistols</a>, by <a href="Battle-Bee">Battle-Bee</a>
@@ -21,7 +20,6 @@
 - <a href="Devastator Fix">Devastator Fix</a>, by <a href="Kazy">Kazy</a>
 - <a href="DevastatorRedone">DevastatorRedone</a>, by <a href="Greem">Greem</a>
 - <a href="DOOM">DOOM</a>, by <a href="ozay3444">ozay3444</a>
-- <a href="Dove">Dove</a>, by <a href="Kazy">Kazy</a>
 - <a href="Dracula">Dracula</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Duke3DDevastatorV3">Duke3DDevastatorV3</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="ElementalHornets">ElementalHornets</a>, by <a href="Xarathos517">Xarathos517</a>
@@ -30,7 +28,6 @@
 - <a href="Fortis">Fortis</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Fuhrerous">Fuhrerous</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="G18">G18</a>, by <a href="silverxpenguin">silverxpenguin</a>
-- <a href="Gemini">Gemini</a>, by <a href="Kazy">Kazy</a>
 - <a href="Gizzmo">Gizzmo</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="GodlyStarter">GodlyStarter</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="HandCannon">HandCannon</a>, by <a href="NIKITAzed">NIKITAzed</a>
@@ -44,7 +41,6 @@
 - <a href="Jurisdiction">Jurisdiction</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Killer Bee">Killer Bee</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Knife">Knife</a>, by <a href="ozay3444">ozay3444</a>
-- <a href="Knoxx&#x27;s Gold">Knoxx's Gold</a>, by <a href="Kazy">Kazy</a>
 - <a href="Laser Pistols V1.0a by Orudeon">Laser Pistols V1.0a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="lAy&#x27;Sr">lAy'Sr</a>, by <a href="Mintbloke">Mintbloke</a>
 - <a href="LexPrime">LexPrime</a>, by <a href="CzRSpecV">CzRSpecV</a>
@@ -90,12 +86,10 @@
 - <a href="Thousand_Bees">Thousand_Bees</a>, by <a href="smithxn">smithxn</a>
 - <a href="Thunderball Fists Buff">Thunderball Fists Buff</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Torgue_Pulverizer">Torgue_Pulverizer</a>, by <a href="Battle-Bee">Battle-Bee</a>
-- <a href="Troll">Troll</a>, by <a href="Kazy">Kazy</a>
 - <a href="Unforgiven">Unforgiven</a>, by <a href="xilph3718">xilph3718</a>
 - <a href="Unforgiven Masher">Unforgiven Masher</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="UnlockTeapot">UnlockTeapot</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="Vegeance">Vegeance</a>, by <a href="PulchraMors">PulchraMors</a>
-- <a href="Vengeance &amp; Mashers">Vengeance & Mashers</a>, by <a href="Kazy">Kazy</a>
 - <a href="Vladimir Putin">Vladimir Putin</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Wasp">Wasp</a>, by <a href="Juso">Juso</a>
 - <a href="Why?">Why?</a>, by <a href="FromDarkHell">FromDarkHell</a>

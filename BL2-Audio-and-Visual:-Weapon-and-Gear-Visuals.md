@@ -32,6 +32,7 @@
 - <a href="ColorfulButcher">ColorfulButcher</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="ColorfulInterfacer">ColorfulInterfacer</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Correct E-Tech Launcher Material.">Correct E-Tech Launcher Material.</a>, by <a href="Shadowevil">Shadowevil</a>
+- <a href="Court of Dreams">Court of Dreams</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="CrackedSash">CrackedSash</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Crossfire">Crossfire</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Dahl Skins V3">Dahl Skins V3</a>, by <a href="AngrierPat">AngrierPat</a>
@@ -56,7 +57,7 @@
 - <a href="Hoplite">Hoplite</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Hot Mama Barrel Customization Mod 1.1">Hot Mama Barrel Customization Mod 1.1</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Impaler">Impaler</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Interfacer">Interfacer</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Interfacer Skin">Interfacer Skin</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="JakobsSkinOverhaul">JakobsSkinOverhaul</a>, by <a href="IK4MS">IK4MS</a>
 - <a href="Juicy Fruit Interfacer Reskins by SentySent">Juicy Fruit Interfacer Reskins by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="KissOfDeath">KissOfDeath</a>, by <a href="PsychoPatate">PsychoPatate</a>

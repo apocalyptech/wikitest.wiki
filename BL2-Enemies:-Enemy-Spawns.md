@@ -10,7 +10,7 @@
 - <a href="Changeable Peak">Changeable Peak</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Enemy   Object Derandomizer">Enemy / Object Derandomizer</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Enemy_Randomizer">Enemy_Randomizer</a>, by <a href="LightChaosman">LightChaosman</a>
-- <a href="FarmFest">FarmFest</a>, by <a href="Jim Raven">Jim Raven</a>
+- <a href="Farmfest">Farmfest</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="Guaranteed Omnd-Omnd-Ohk">Guaranteed Omnd-Omnd-Ohk</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Guaranteed Pimon">Guaranteed Pimon</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Guaranteed Varkid Evolution">Guaranteed Varkid Evolution</a>, by <a href="Apocalyptech">Apocalyptech</a>
@@ -25,5 +25,4 @@
 - <a href="More Rare Midgets">More Rare Midgets</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="No Haderax Despawn">No Haderax Despawn</a>, by <a href="apple1417">apple1417</a>
 - <a href="No Spawn Limit">No Spawn Limit</a>, by <a href="LightChaosman">LightChaosman</a>
-- <a href="RevertFarmFest">RevertFarmFest</a>, by <a href="Jim Raven">Jim Raven</a>
 - <a href="World Spawn Loot Midgets">World Spawn Loot Midgets</a>, by <a href="Hemaxhu">Hemaxhu</a>

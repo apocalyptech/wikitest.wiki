@@ -2,7 +2,7 @@
 
 **Author:** [[Apocalyptech|Apocalyptech]]
 
-**Last Updated:** June 11, 2019
+**Last Updated:** July 17, 2019
 
 **In Categories:** [[Enemy Changes|BL2 Enemies: Enemy Changes]], [[Loot System Overhauls|BL2 Farming and Looting: Loot System Overhauls]]
 
@@ -78,7 +78,7 @@ full details of how you've got it configured, and I can take a look.
 
 ## Description (from inside mod)
 
-    BL2 Cold Dead Hands v1.1.2
+    BL2 Cold Dead Hands v1.1.3
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -95,7 +95,27 @@ full details of how you've got it configured, and I can take a look.
 
 ## Changelog
 
-**v1.1.2** - July 27, 2018:
+**v1.1.3** - July 16, 2019:
+* Support for DLC5 (Commander Lilith and the Fight for Sanctuary)
+* Changed New Pandora Heavy units to use a mix of powerful shotguns instead
+of just the Dog, and changed them to use any variety of purple spike shields,
+other than just corrosive.
+* If using in conjunction with UCP, the extra drops given to Cassius (Hector's
+Paradise) and Lt. Angvar (Amigo Sincero) have been swapped, to keep Lt. Angvar's
+focus on pistols.
+* Altered how gemstone weapons are added - they no longer share a pool with E-Techs.
+* Medical Mystery should now always reward an e-tech, instead of sometimes rewarding
+a gemstone
+* Fixed gemstone drops so that all gemstone weapon types can drop (we'd been missing
+a few, previously, as it turns out)
+
+**v1.1.2-and-a-bit** - June 11, 2019 (commit `1f3559e5944d249b68ea18ba67fb1d20ee678189`):
+* FromDarkHell updated the BLCMods github to fix the majority of
+DLC5-related weapon part errors, which included this mod.  DLC guns
+post-Commander-Lilith-DLC were fixed as of this update, though the
+version number didn't actally get bumped.
+
+**v1.1.2** - July 27, 2018 (commit `7b6a65ac43fb61276062ec2d829c6fc163979ef7`):
 * Added more options for rocket launcher equip chances other than the binary
 choice from previous versions.
 

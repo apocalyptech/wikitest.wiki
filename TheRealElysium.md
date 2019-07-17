@@ -8,4 +8,5 @@
 
 
 - [[ICanSeeAgain|ICanSeeAgain]]
+- [[Less Blinding Damage Popups|Less Blinding Damage Popups]]
 
