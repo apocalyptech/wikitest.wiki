@@ -32,6 +32,5 @@
 
     By Ezeith
     The goal of this tool is mainly for player that doesnt know well the game.
-    Does not include new dlc gear, Shields and Grenades as its a tedious work to do
-    And i wanted to release this asap.
+    Does not include Grenades as its a tedious work to do
     Feedback appreciated.

@@ -56,6 +56,7 @@
 - <a href="Discipline">Discipline</a>
 - <a href="Double%20Anarchy%20-%20BL2">Double Anarchy - BL2</a>
 - <a href="Draco%20-%20BL2">Draco - BL2</a>
+- <a href="Earlier%20Missions">Earlier Missions</a>
 - <a href="Electrum">Electrum</a>
 - <a href="Entendre">Entendre</a>
 - <a href="Fast%20Talker">Fast Talker</a>
