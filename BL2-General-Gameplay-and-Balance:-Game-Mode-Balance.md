@@ -5,6 +5,7 @@
 
 - <a href="OverpowerLevelBonuses">OverpowerLevelBonuses</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Remove%20Health%20Regeneration%20in%20UVHM">Remove Health Regeneration in UVHM</a>, by <a href="Freya">Freya</a>
+- <a href="Slagfree%20Vanilla">Slagfree Vanilla</a>, by <a href="Ezeith">Ezeith</a>
 - <a href="UVHM%20Rebalance%20%28from%20UVHM%20Rebalance%20%28Hard%29%29">UVHM Rebalance (from UVHM Rebalance (Hard))</a>, by <a href="Nifsara">Nifsara</a>
 - <a href="UVHM%20Rebalance%20%28from%20UVHM%20Rebalance%20%28Hard%20with%20UVHM%2B%29%29">UVHM Rebalance (from UVHM Rebalance (Hard with UVHM+))</a>, by <a href="Nifsara">Nifsara</a>
 - <a href="UVHM%20Rebalance%20%28from%20UVHM%20Rebalance%20%28Regular%29%29">UVHM Rebalance (from UVHM Rebalance (Regular))</a>, by <a href="Nifsara">Nifsara</a>

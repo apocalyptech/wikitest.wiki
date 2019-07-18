@@ -8,3 +8,4 @@
 - <a href="Slag%20Damage%20to%20NE%20Damage">Slag Damage to NE Damage</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Slag%20Overhaul">Slag Overhaul</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Slag%2B">Slag+</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Slagfree%20Vanilla">Slagfree Vanilla</a>, by <a href="Ezeith">Ezeith</a>

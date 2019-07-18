@@ -9,6 +9,7 @@
 - <a href="Better%20Aggression%20Relics">Better Aggression Relics</a>, by <a href="Kazy">Kazy</a>
 - <a href="Better%20Bones">Better Bones</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BetterMysteriousAmulet">BetterMysteriousAmulet</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Blood%20of%20terramorphous%20rework">Blood of terramorphous rework</a>, by <a href="Ezeith">Ezeith</a>
 - <a href="Bone">Bone</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="BootsOfHaste">BootsOfHaste</a>, by <a href="Robeth">Robeth</a>
 - <a href="Breath_%26_Blood_of_Terra_Rarity">Breath_&amp;_Blood_of_Terra_Rarity</a>, by <a href="Natsu235">Natsu235</a>

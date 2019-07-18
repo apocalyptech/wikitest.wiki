@@ -10,6 +10,7 @@
 - <a href="BigLands">BigLands</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="bonerfarts">bonerfarts</a>, by <a href="Ethel">Ethel</a>
 - <a href="Booperlands">Booperlands</a>, by <a href="mopioid">mopioid</a>
+- <a href="Chubbies%20rename">Chubbies rename</a>, by <a href="Ezeith">Ezeith</a>
 - <a href="derptrap">derptrap</a>, by <a href="Ethel">Ethel</a>
 - <a href="GiantLands">GiantLands</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="INFINITY%20MASS%20DROP">INFINITY MASS DROP</a>, by <a href="Apocalyptech">Apocalyptech</a>
