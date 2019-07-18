@@ -5,6 +5,14 @@ in your mod to the Github.  Just include a file named `cabinet.info` alongside
 your mod(s) to specify the category you'd like to use for the mods.  The
 current valid categories are listed on the [[Mod Categories]] page.
 
+- [Assigning Categories](#assigning-categories)
+- [Assigning Multiple Categories](#assigning-multiple-categories)
+- [Update Frequency / Error Reporting](#update-frequency--error-reporting)
+- [Screenshots and Nexus Mods Links](#screenshots-and-nexus-mods-links)
+- [Comments](#comments)
+- [Mods Whose Filenames Start With A Hash Sign](#mods-whose-filenames-start-with-a-hash-sign-)
+- [Formatting your README for Maximum Results](#formatting-your-readme-for-maximum-results)
+
 ## Assigning Categories
 
 If you have only one mod per directory, the `cabinet.info` file can contain
@@ -92,7 +100,7 @@ anyway, prefix the hash with a backslash (`\`).  For instance:
 
 Though really, it's easier to just name your files sensibly, instead.
 
-## Formatting your README file for maximum results
+## Formatting your README for Maximum Results
 
 ModCabinet will automatically include information from your README files if
 it's able to understand how it's laid out.  You'll have best luck if you
