@@ -21,9 +21,9 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/No%20Crushers%20in%20Lair%20of%20Infinite%20Agony/No%20Crushers%20in%20Lair%20of%20Infinite%20Agony.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">View on Github</a></b>
 <br/>
-<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>

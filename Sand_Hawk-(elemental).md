@@ -21,9 +21,9 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Natsu235/BL2%20Stuff/Weapons/Sand_Hawk%20%28elemental%29.txt">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Natsu235/BL2%20Stuff/Weapons">View on Github</a></b>
 <br/>
-<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>

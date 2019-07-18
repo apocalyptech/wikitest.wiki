@@ -21,9 +21,9 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Astor/Gears%20Improvement/Items%20Improvement/Grenades%20%20Improvement/Kiss%20of%20Death%20Unbridled/Kiss%20of%20Death%20Unbridled%20v1.0.0.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Astor/Gears%20Improvement/Items%20Improvement/Grenades%20%20Improvement/Kiss%20of%20Death%20Unbridled">View on Github</a></b>
 <br/>
-<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>

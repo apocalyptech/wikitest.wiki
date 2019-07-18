@@ -21,9 +21,9 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger">View on Github</a></b>
 <br/>
-<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>

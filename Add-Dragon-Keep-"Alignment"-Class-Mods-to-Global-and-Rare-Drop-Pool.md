@@ -21,9 +21,9 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/pyromaniac420710/dragon%20keep%20mods%20to%20rare%20drop%20pool/Add%20Dragon%20Keep%20Class%20Mods%20to%20Rare%20Drop%20Pool.txt">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/pyromaniac420710/dragon%20keep%20mods%20to%20rare%20drop%20pool">View on Github</a></b>
 <br/>
-<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>

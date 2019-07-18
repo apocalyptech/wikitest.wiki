@@ -21,9 +21,9 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Astor/Gears%20Improvement/Items%20Improvement/Shields%20Improvement/Booster%20Shields%20Auto%20Pick-Up/Booster%20Shields%20Auto%20Pick-Up%20v1.0.1.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Astor/Gears%20Improvement/Items%20Improvement/Shields%20Improvement/Booster%20Shields%20Auto%20Pick-Up">View on Github</a></b>
 <br/>
-<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>

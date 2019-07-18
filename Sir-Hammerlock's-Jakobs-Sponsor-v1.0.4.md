@@ -21,9 +21,9 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Astor/Quests%20Improvement/Sir%20Hammerlock%20Jakobs%20Sponsor/Sir%20Hammerlock%27s%20Jakobs%20Sponsor%20v1.0.4.blcm">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Astor/Quests%20Improvement/Sir%20Hammerlock%20Jakobs%20Sponsor">View on Github</a></b>
 <br/>
-<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
 </tr>
 </table>
