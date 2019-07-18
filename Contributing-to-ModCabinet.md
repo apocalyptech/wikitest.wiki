@@ -107,7 +107,8 @@ if there's nothing right at the beginning).  That will be imported into
 the ModCabinet wiki.  If you have a section named `Changelog`, that will
 be imported into the ModCabinet page as well.  For an example of a
 ModCabinet page which has pulled in all these elements, see Apocalyptech's
-[[Speedier Sandskiffs]].
+[[Speedier Sandskiffs]], which was generated using
+[this README](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Apocalyptech/Speedier%20Sandskiffs/README.md).
 
 In a directory with multiple mods, ModCabinet needs to have a clearly-marked
 section of the README file which has the same name as the mod.  Sections
