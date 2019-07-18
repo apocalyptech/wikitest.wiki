@@ -116,7 +116,7 @@ in the modfile can be marked with any of the usual Markdown-style section
 headings such as hashes (`#`) or underlines (`---` or `===`), even if it's
 not Markdown.  You can also use Markdown-style list syntax, where the line
 containing the mod name is prefixed by a dash (`-`).  For instance, see [this README from
-Akathris](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Akathris/README.md),
+Akathris](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Akathris/README.md),
 which applies to mods such as [[No More Moxxi Lifesteal v1.0]].  Note that
 mods in directories which contain multiple mods won't be able to read in
 Changelogs, so those will never show up in ModCabinet pages.
