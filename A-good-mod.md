@@ -27,7 +27,3 @@
 </td>
 </tr>
 </table>
-
-## Description (from inside mod)
-
-    <You can see your character and move during cutscenes.>

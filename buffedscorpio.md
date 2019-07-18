@@ -31,5 +31,3 @@
 ## Description (from inside mod)
 
     It now has Increased damage and magazine size, 10% damage reduction and ammo regeneration.
-    
-    <Buff Scorpio>

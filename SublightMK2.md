@@ -44,5 +44,3 @@
     Barrel was replaced for the E-tech sniper barrel.
     My own custom rarity
     Hope you enjoy this.
-    
-    <Weapon Card>

@@ -35,5 +35,3 @@
     Hence i Up it here for Feedback.
     
     Gibbed code    BLOZ(igAAAABRTACDigM8BmM0OiGRQOKGZADJBhIEJP//AfC8IVlGoozk)
-    
-    <Min Min Lighter. Giving it the Wanderlust Treatment. Triple Projectiles . Better Firerate 50% dmg boost>

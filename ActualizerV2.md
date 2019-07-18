@@ -27,33 +27,3 @@
 </td>
 </tr>
 </table>
-
-## Description (from inside mod)
-
-    <Mod>
-    
-    <Desc>
-    ____ ____ ____ ____ _  _
-    | __ |__/ |___ |___ |\/|
-    |__] |  \ |___ |___ |  |
-    
-    My first mod compatible with LightChaosman's FilterTool!
-    
-    Changes:
-    More Damage.
-    Higher Firerate.
-    Faster Maximum accuracy and higher maximum accuracy.
-    Little faster reload.
-    Increased mag size.
-    New skin (Used on Soze's SMOrc mod, Heavily edited by me, w/ permission.)
-    Drops from Saturn. (May be WIP, we'll see. Either Seraph vendor or Saturn if you don't have enough crystals.)
-    Changed the Red text from "We need to talk about your DPS report." to "Your DPS report is fine enjoy lmao."
-    Different Barrel.
-    
-    REQUIRES PIRATE'S BOOTY DLC.
-    
-    </Desc>
-    
-    <Code>
-    
-    <Red Text>

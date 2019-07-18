@@ -34,5 +34,3 @@
     It uses the wanderlust bullets
     Very low fire rate when hip firing
     When zooming it has high fire rate, high damage, but it also drains your health
-    
-    <Evil Bane>

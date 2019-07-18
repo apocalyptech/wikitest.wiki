@@ -33,8 +33,3 @@
 A really simple Mod. it ups the exp you get when you are Below the enemy's you kill level making it so you can just rush Normal Mode and TVHM without having to worry about doing sides.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Jim%20Raven/Readme.md)
-
-## Description (from inside mod)
-
-    <Exp+>
-    Same as exp plus even higher values.

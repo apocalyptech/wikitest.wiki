@@ -37,22 +37,3 @@
 ## Description (from inside mod)
 
     Modified from Jim Raven's BL2 Mod
-    <oneclickrefill>
-    
-    <hotfix><key>"SparkLevelPatchEntry-oneclickrefill1"</key><value>",GD_Ammodrops.AmmoPickup_Amounts.AmmoAmountShop_Repeater:ConstantAttributeValueResolver_4,ConstantValue,,9999.000000 #Assault Rifle"</value><on>
-    
-    <hotfix><key>"SparkLevelPatchEntry-oneclickrefill2"</key><value>",GD_Ammodrops.AmmoPickup_Amounts.AmmoAmountShop_CombatRifle:ConstantAttributeValueResolver_0,ConstantValue,,9999.000000 #SMG"</value><on>
-    
-    <hotfix><key>"SparkLevelPatchEntry-oneclickrefill3"</key><value>",GD_Ammodrops.AmmoPickup_Amounts.AmmoAmountShop_SMG:ConstantAttributeValueResolver_3,ConstantValue,,9999.000000 #Sniper Rifle"</value><on>
-    
-    <hotfix><key>"SparkLevelPatchEntry-oneclickrefill4"</key><value>",GD_Ammodrops.AmmoPickup_Amounts.AmmoAmountShop_SniperRifle:ConstantAttributeValueResolver_6,ConstantValue,,9999.000000 #Shotgun"</value><on>
-    
-    <hotfix><key>"SparkLevelPatchEntry-oneclickrefill5"</key><value>",GD_Ammodrops.AmmoPickup_Amounts.AmmoAmountShop_Shotgun:ConstantAttributeValueResolver_5,ConstantValue,,9999.000000 #Rocket Launcher"</value><on>
-    
-    <hotfix><key>"SparkLevelPatchEntry-oneclickrefill6"</key><value>",GD_Ammodrops.AmmoPickup_Amounts.AmmoAmountShop_Launcher:ConstantAttributeValueResolver_2,ConstantValue,,9999.000000 #Grenades"</value><on>
-    
-    <hotfix><key>"SparkLevelPatchEntry-oneclickrefill7"</key><value>",GD_Ammodrops.AmmoPickup_Amounts.AmmoAmountShop_Grenades:ConstantAttributeValueResolver_1,ConstantValue,,9999.000000 #Lasers"</value><on>
-    
-    <hotfix><key>"SparkLevelPatchEntry-oneclickrefill8"</key><value>",GD_Ammodrops.AmmoPickup_Amounts.AmmoAmountShop_Laser:ConstantAttributeValueResolver_5,ConstantValue,,9999.000000"</value><on>
-    
-    </oneclickrefill>

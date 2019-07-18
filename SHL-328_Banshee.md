@@ -38,5 +38,3 @@
     High health regen per shot and high ammo regeneration.
     Changed the Hyperion barrel to a Maliwan barrel.
     I hope you enjoy using this.
-    
-    <Weapon Card>

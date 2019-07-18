@@ -37,5 +37,3 @@
     High health regen per shot and high ammo regeneration at the cost of more ammo consumption.
     Changed the alien barrel to a tourgue barrel.
     I hope you enjoy using this.
-    
-    <Weapon Card>

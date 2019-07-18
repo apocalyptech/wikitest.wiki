@@ -31,24 +31,3 @@
 ## Description (from inside mod)
 
     ....##.....######...#######..##....##.##.....##.##.....##.#### -=Splash!=-
-    
-    <Description>
-    
-    Replaces The Helfire SMG
-    Based Off the Tsunami Pearl From BL1
-    
-    Breaks Tidal Wave Shotgun & Infection Pistol
-    
-    Works Well With All Characters
-    
-    Warning!!!
-    Very Broken With Bee Sheild (Not Raidboss Broken But Most Normal Enemies)
-    Sanity Check Will Delete Any Existing Hellfires. Farm For One Or Use This Gibbed Code
-    >>>>>>BL2(hwAAAAAgwgBDKANBEAGFrmIxwYKLRQHLChYKGBRY/v/nYvnBIozl)<<<<<<
-    
-    Made By Wolvenn
-    
-    </Description>
-    
-    <Tsunami>
-    <WeaponCard>

@@ -27,7 +27,3 @@
 </td>
 </tr>
 </table>
-
-## Description (from inside mod)
-
-    <Level Challenges Reward x10>

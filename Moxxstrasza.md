@@ -96,7 +96,3 @@
     Credit to xmngr for e-tech flap effects from the Alpha Draconis(See Sound/Effects).
     
     Credit to Dave and his Pocket Vaccum, which provided insight into switching weapon projectiles.
-    
-    <Replace Good Touch with Moxxstrasza>
-    
-    Weapon Card Name and Text

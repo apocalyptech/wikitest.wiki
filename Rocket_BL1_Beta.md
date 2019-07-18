@@ -27,7 +27,3 @@
 </td>
 </tr>
 </table>
-
-## Description (from inside mod)
-
-    <BL1-Ify>

@@ -33,11 +33,3 @@
     Overpowered shit I decided to make... Also sorry for being gone.
     This replaces the Pyrophobia.
     It can come in either corrosive or shock, but not in slag or fire.
-    
-    <Weapon Card>
-    
-    Set GD_Weap_Launchers.Name.Title_Maliwan.Title_Legendary_Pyrophobia PartName D-BFG 15k
-    
-    Set GD_Weap_Launchers.Name.Title_Maliwan.Title_Legendary_Pyrophobia:AttributePresentationDefinition_8 NoConstraintText <font color="#ff0303"> I AM DESTRUCTION INCARNATE! <font color="#ffffff"><br>-<font color="#ffffff"> I've been playing too much modded doom.
-    
-    Set GD_Weap_Launchers.Barrel.L_Barrel_Maliwan_Pyrophobia rarity (BaseValueConstant=505.000000,BaseValueAttribute=InventoryAttributeDefinition=None,InitializationDefinition=None,BaseValueScaleConstant=None)

@@ -31,26 +31,3 @@
 ## Description (from inside mod)
 
     |_______||__| |__||_______|  |___|        |_______||__| |__||_|  |__||_|  |__||_______||_|  |__| (y0u m4D Br0?)
-    <Description>
-    
-    Salt Cannon
-    -y0u m4D br0?-
-    Legendary Jakobs PepperBox Pistol
-    
-    Replaces The Unforgiven
-    Same Drop As Unforgiven
-    Made For Sal/Axton
-    
-    Gibbed Codes
-    BL2(hwAAAAAOzAiHhwAABwGFRgCMheEAEALG/////xow/v9vACyCAQHw) -Two Fer-
-    BL2(hwAAAADrrwiHhwAABwGFRgCMheEAEALG/////x0w/v9vAASDAQHw) -Dastardly-
-    
-    Huge credit to Jim Raven for helping me in general!
-    
-    By Wolvenn
-    
-    </Description>
-    
-    <SaltCannon>
-    
-    <Card>

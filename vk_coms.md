@@ -33,13 +33,3 @@
 
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/ViolentKnight/Skill%20%26%20COM%20Tweaks/Readme.md)
-
-## Description (from inside mod)
-
-    <Skill & COM Tweaks by Violent Knight>
-    
-    v1.0	Documentation: https://docs.google.com/document/d/10BoWuxnBRRFQ5YmEXlCMr8N7e1I9DoiN16s5Qry_2ug/edit?usp=sharing
-    
-    <Preparations (don't uncheck this!!)>
-    
-    <Presentation List Overrides>

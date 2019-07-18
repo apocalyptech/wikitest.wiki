@@ -86,7 +86,3 @@
     CzRSpecV's Gun Creation Guide - Thank you for making this, I would've had a vastly harder time building this weapon or any of my others.
     
     Dave's Skin Modding Guide - A truly awesome guide for skins, I probably wouldn't have been able make anything close to this weapon's skin('s) without it.
-    
-    <Replace Striker with Blunderbuss>
-    
-    Weapon card Name and Text
