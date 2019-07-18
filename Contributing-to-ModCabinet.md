@@ -1,10 +1,9 @@
 [[← Go Back|Home]]
 
 Contributing to the ModCabinet wiki is quite easy if you've already checked
-in your mod to the Github.  Just include a file named `cabinet.info` alongside
-your mod(s) to specify the category you'd like to use for the mods.  The
-current valid categories are listed on the [[Mod Categories]] page.
+in your mod to the Github.  Here's how!
 
+- [Adding Your Mod to ModCabinet](#adding-your-mod-to-modcabinet)
 - [Assigning Categories](#assigning-categories)
 - [Assigning Multiple Categories](#assigning-multiple-categories)
 - [Update Frequency / Error Reporting](#update-frequency--error-reporting)
@@ -13,7 +12,22 @@ current valid categories are listed on the [[Mod Categories]] page.
 - [Mods Whose Filenames Start With A Hash Sign](#mods-whose-filenames-start-with-a-hash-sign-)
 - [Formatting your README for Maximum Results](#formatting-your-readme-for-maximum-results)
 
+## Adding Your Mod to ModCabinet
+
+In order to have your mods listed in the ModCabinet, they have to be uploaded
+to [the main BLCMods Github repostiory](https://github.com/BLCM/BLCMods).  There
+are instructions for doing so [at the BLCMods Wiki](https://github.com/BLCM/BLCMods/wiki/Contribution).
+
+Once you know how to do that, getting your mod in this wiki is easy: you just
+need to add another file alongside your mod, named `cabinet.info`.  At its
+simplest level, this file just has to contain the category you want to put
+your mod into.  Once that file's been uploaded to the BLCMods repo, the
+ModCabinet wiki should get updated within ten minutes to include your mod.
+
 ## Assigning Categories
+
+The current valid categories that you can use in your `cabinet.info` file
+are listed on the [[Mod Categories]] page.
 
 If you have only one mod per directory, the `cabinet.info` file can contain
 *just* the category name.  So to put your mod into the "gear-general" category,
