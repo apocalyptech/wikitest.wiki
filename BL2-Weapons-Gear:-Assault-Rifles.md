@@ -10,7 +10,7 @@
 - <a href="Ajax%20Ogre">Ajax Ogre</a>, by <a href="Alex">Alex</a>
 - <a href="AK-47">AK-47</a>, by <a href="Coleby">Coleby</a>
 - <a href="Avelyn">Avelyn</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="Bastard">Bastard</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Bastard%20-%20BL2">Bastard - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Battlefront">Battlefront</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Black%20Widow">Black Widow</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Boom%20Puppy%20Buff">Boom Puppy Buff</a>, by <a href="johnrr6">johnrr6</a>
@@ -28,14 +28,14 @@
 - <a href="DAHL-Earth%20Alliance">DAHL-Earth Alliance</a>, by <a href="Coleby">Coleby</a>
 - <a href="DAHLSilver">DAHLSilver</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Dalek">Dalek</a>, by <a href="Zma">Zma</a>
-- <a href="Darlin%27">Darlin&#x27;</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Darlin%27%20-%20BL2">Darlin&#x27; - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Darwin">Darwin</a>, by <a href="Coleby">Coleby</a>
 - <a href="DecimatorV4">DecimatorV4</a>, by <a href="Greem">Greem</a>
-- <a href="Defense-Boosting%20Assault%20Rifle%20Accessory">Defense-Boosting Assault Rifle Accessory</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Defense-Boosting%20Assault%20Rifle%20Accessory%20-%20BL2">Defense-Boosting Assault Rifle Accessory - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Destroifier">Destroifier</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 - <a href="Disclaimer">Disclaimer</a>, by <a href="Greem">Greem</a>
 - <a href="Doctor">Doctor</a>, by <a href="Zma">Zma</a>
-- <a href="Draco">Draco</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Draco%20-%20BL2">Draco - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="E.S.S.H.A.B.S.M">E.S.S.H.A.B.S.M</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="EvilSmasher2">EvilSmasher2</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Firecracker">Firecracker</a>, by <a href="Dashiku">Dashiku</a>
@@ -61,7 +61,7 @@
 - <a href="Knavelyn">Knavelyn</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="L.O.V">L.O.V</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Lover">Lover</a>, by <a href="Juso">Juso</a>
-- <a href="Lubricated%20Spinigun%20Barrels">Lubricated Spinigun Barrels</a>, by <a href="Coleby">Coleby</a>
+- <a href="Lubricated%20Spinigun%20Barrels%20-%20BL2">Lubricated Spinigun Barrels - BL2</a>, by <a href="Coleby">Coleby</a>
 - <a href="M392%20DMR">M392 DMR</a>, by <a href="Akathris">Akathris</a>
 - <a href="Machine">Machine</a>, by <a href="Juso">Juso</a>
 - <a href="Madhous%21%20Remastered">Madhous! Remastered</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -79,14 +79,14 @@
 - <a href="Private%5BVeruc%20Replacement%5D">Private[Veruc Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Quicksilver%20v1">Quicksilver v1</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="Rapier%20With%20Life%20Steal">Rapier With Life Steal</a>, by <a href="goldensun87">goldensun87</a>
-- <a href="Revolution">Revolution</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Revolution%20by%20Aaron0000%20-%20BL2">Revolution - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Roku">Roku</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
 - <a href="Sabre%20Rifle">Sabre Rifle</a>, by <a href="Kazy">Kazy</a>
-- <a href="Sasha">Sasha</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Sasha%20-%20BL2">Sasha - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Scorpio%20Buff">Scorpio Buff</a>, by <a href="johnrr6">johnrr6</a>
-- <a href="Seeker">Seeker</a>, by <a href="Greem">Greem</a>
+- <a href="Seeker%20by%20Greem">Seeker</a>, by <a href="Greem">Greem</a>
 - <a href="Shikurian">Shikurian</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="Sparrow">Sparrow</a>, by <a href="Rhysand">Rhysand</a>
+- <a href="Sparrow%20-%20BL2">Sparrow - BL2</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Spinning%20Leaf">Spinning Leaf</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="The%2000TheMessiah00">The 00TheMessiah00</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The%20assault%20rifle%20that%20used%20to%20have%20someone%27s%20name%20on%20it">The assault rifle that used to have someone&#x27;s name on it</a>, by <a href="Tsunami">Tsunami</a>

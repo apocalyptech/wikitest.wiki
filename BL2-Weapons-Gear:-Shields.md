@@ -21,10 +21,10 @@
 - <a href="Electro">Electro</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Feral%20Rage%20%28Order%29">Feral Rage (Order)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="FireThumper">FireThumper</a>, by <a href="SirUmnei">SirUmnei</a>
-- <a href="Ghostrider">Ghostrider</a>, by <a href="WarMocK">WarMocK</a>
-- <a href="Ghostrider">Ghostrider</a>, by <a href="WarMocK">WarMocK</a>
-- <a href="Gundropper">Gundropper</a>, by <a href="FromDarkHell">FromDarkHell</a>
-- <a href="Gundropper">Gundropper</a>, by <a href="MagicGonads">MagicGonads</a>
+- <a href="Ghostrider%20%28from%20Ghostrider.txt%29">Ghostrider (from Ghostrider.txt)</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="Ghostrider%20%28from%20GhostriderBLC.txt%29">Ghostrider (from GhostriderBLC.txt)</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="Gundropper%20by%20FromDarkHell">Gundropper</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Gundropper%20by%20MagicGonads">Gundropper</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Jakobs%20Order">Jakobs Order</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="JavaPowerhouse">JavaPowerhouse</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="ModPack">ModPack</a>, by <a href="AngrierPat">AngrierPat</a>
@@ -40,7 +40,7 @@
 - <a href="ShockThumper">ShockThumper</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="shoot_me_">shoot_me_</a>, by <a href="Exotek">Exotek</a>
 - <a href="Slag%20flame%20of%20the%20firehawk">Slag flame of the firehawk</a>, by <a href="Shadowevil">Shadowevil</a>
-- <a href="Sponge">Sponge</a>, by <a href="SirUmnei">SirUmnei</a>
+- <a href="Sponge%20by%20SirUmnei">Sponge</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Steel%20Meridian">Steel Meridian</a>, by <a href="Kazy">Kazy</a>
 - <a href="Steel%20Meridian%20-%20Gear-Dependant%20Shield">Steel Meridian - Gear-Dependant Shield</a>, by <a href="Kazy">Kazy</a>
 - <a href="Super%20Moves%E2%84%A2">Super Moves™</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>

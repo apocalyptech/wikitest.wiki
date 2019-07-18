@@ -10,7 +10,8 @@
 - <a href="Cloud%20Kill%20Dynamic%20Nerf">Cloud Kill Dynamic Nerf</a>
 - <a href="Elemental%20Banshee%20Maya">Elemental Banshee Maya</a>
 - <a href="NVHM%20TVHM%20Area%20Scaling">NVHM/TVHM Area Scaling</a>
-- <a href="patch">patch</a>
+- <a href="patch%20%28from%20fixUCPerrors.blcm%29%20by%2055tumbl%20-%20BL2">patch (from fixUCPerrors.blcm) - BL2</a>
+- <a href="patch%20%28from%20fixVoracHyperiusHealth.blcm%29%20by%2055tumbl%20-%20BL2">patch (from fixVoracHyperiusHealth.blcm) - BL2</a>
 - <a href="Phaselock%20Tweaks">Phaselock Tweaks</a>
 - <a href="Skill%20Scaling%20Patch">Skill Scaling Patch</a>
 

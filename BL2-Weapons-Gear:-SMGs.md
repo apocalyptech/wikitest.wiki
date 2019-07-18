@@ -31,8 +31,8 @@
 - <a href="Chroma">Chroma</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Dark%20Phoenix%20%28Sandhawk%29">Dark Phoenix (Sandhawk)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Demon">Demon</a>, by <a href="HolyHades">HolyHades</a>
-- <a href="Destroyer">Destroyer</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Double%20Anarchy">Double Anarchy</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Destroyer%20-%20BL2">Destroyer - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Double%20Anarchy%20-%20BL2">Double Anarchy - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Dull%20Squadspoon">Dull Squadspoon</a>, by <a href="Ethel">Ethel</a>
 - <a href="Echelon">Echelon</a>, by <a href="Kazy">Kazy</a>
 - <a href="ElectroGun">ElectroGun</a>, by <a href="Tsunami">Tsunami</a>
@@ -46,7 +46,7 @@
 - <a href="Fireballer%20MKII">Fireballer MKII</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="FlameThrower">FlameThrower</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Florentine%202.0">Florentine 2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
-- <a href="Frostfire">Frostfire</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Frostfire%20-%20BL2">Frostfire - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hades">Hades</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="HandsomeSorcererFirePower">HandsomeSorcererFirePower</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="HandsomeSorcererPower">HandsomeSorcererPower</a>, by <a href="ozay3444">ozay3444</a>
@@ -58,7 +58,7 @@
 - <a href="Lightning%20Bolt%20v1">Lightning Bolt v1</a>, by <a href="Blockier">Blockier</a>
 - <a href="Maelstrom">Maelstrom</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Maya%27sBFF">Maya&#x27;sBFF</a>, by <a href="Greem">Greem</a>
-- <a href="Melt">Melt</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Melt%20-%20BL2">Melt - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Moonsight">Moonsight</a>, by <a href="soze">soze</a>
 - <a href="Moxxie%27s%20Crit">Moxxie&#x27;s Crit</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Moxxstrasza">Moxxstrasza</a>, by <a href="SmotPokin42000">SmotPokin42000</a>
@@ -78,7 +78,7 @@
 - <a href="Rigel_NonblindVers">Rigel_NonblindVers</a>, by <a href="Yhorm">Yhorm</a>
 - <a href="RIVET%20TRACER">RIVET TRACER</a>, by <a href="ii_HosT-_CL_-">ii_HosT-_CL_-</a>
 - <a href="Roadrunner">Roadrunner</a>, by <a href="Juso">Juso</a>
-- <a href="Rose">Rose</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="Rose%20by%20Kieitrio">Rose</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Ruin">Ruin</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="SandHawkV1.1">SandHawkV1.1</a>, by <a href="Greem">Greem</a>
 - <a href="SandMaker">SandMaker</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>

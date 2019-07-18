@@ -16,7 +16,7 @@
 - <a href="Farmfest">Farmfest</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Gemstone%20Loot%20Pools%20by%20Orudeon">Gemstone Loot Pools by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Gemstones%20Gone%20Wild">Gemstones Gone Wild</a>, by <a href="Ethel">Ethel</a>
-- <a href="Item%20Lvl%20Fix">Item Lvl Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
+- <a href="Item%20Lvl%20Fix%20-%20BL2">Item Lvl Fix - BL2</a>, by <a href="VexilleSerra">VexilleSerra</a>
 - <a href="More%20Legendary%20Drops%20%28x3%29">More Legendary Drops (x3)</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="No%20Level%20Requirement%20Gear">No Level Requirement Gear</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="no%20more%20fucking%20skin%20drops">no more fucking skin drops</a>, by <a href="Ethel">Ethel</a>

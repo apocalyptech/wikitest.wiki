@@ -6,11 +6,11 @@
 - <a href="Bank%20%26%20Backpack%20Space%20Activator%20%28Part%201%29">Bank &amp; Backpack Space Activator (Part 1)</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Bank%20%26%20Backpack%20Space%20Customizer%20%28Part%202%29">Bank &amp; Backpack Space Customizer (Part 2)</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Bigger%20is%20not%20always%20better">Bigger is not always better</a>, by <a href="apple1417">apple1417</a>
-- <a href="Borderlands%20HUD%20Remover">Borderlands HUD Remover</a>, by <a href="FromDarkHell">FromDarkHell</a>
-- <a href="Borderlands%20HUD%20Shifter">Borderlands HUD Shifter</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Borderlands%20HUD%20Remover%20-%20BL2">Borderlands HUD Remover - BL2</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Borderlands%20HUD%20Shifter%20-%20BL2">Borderlands HUD Shifter - BL2</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="CatapultFirst">CatapultFirst</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="fuckreloadmessages">fuckreloadmessages</a>, by <a href="soze">soze</a>
-- <a href="Grenade%20Status%20Chance%20Displayer">Grenade Status Chance Displayer</a>, by <a href="apple1417">apple1417</a>
+- <a href="Grenade%20Status%20Chance%20Displayer%20-%20BL2">Grenade Status Chance Displayer - BL2</a>, by <a href="apple1417">apple1417</a>
 - <a href="HUD">HUD</a>, by <a href="Naarin">Naarin</a>
 - <a href="Item%20Part%20Notifier">Item Part Notifier</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Loot%20Radar">Loot Radar</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

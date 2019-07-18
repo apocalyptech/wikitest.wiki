@@ -7,7 +7,8 @@
 [(Go directly to LightChaosman's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/LightChaosman)
 
 
-- <a href="ChaoticTeams">ChaoticTeams</a>
+- <a href="ChaoticTeams%20%28from%20ChaoticTeams%20v2.0.txt%29">ChaoticTeams (from ChaoticTeams v2.0.txt)</a>
+- <a href="ChaoticTeams%20%28from%20ChaoticTeams.txt%29">ChaoticTeams (from ChaoticTeams.txt)</a>
 - <a href="Continuous%20amp%20drain">Continuous amp drain</a>
 - <a href="Cupid%20Mode">Cupid Mode</a>
 - <a href="EasierEarlyGameExperience">EasierEarlyGameExperience</a>

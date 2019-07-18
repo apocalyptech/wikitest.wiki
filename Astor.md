@@ -34,7 +34,7 @@
 - <a href="Revolvers%20by%20Aaron0000%20-%20French%20Add-On%20v1.0.1">Revolvers by Aaron0000 - French Add-On v1.0.1</a>
 - <a href="Shield%20Behavior%20Overhaul%20by%20Orudeon%20-%20French%20Add-On%20v1.0.1">Shield Behavior Overhaul by Orudeon - French Add-On v1.0.1</a>
 - <a href="Shield%20Stat%20Tweaks%20by%20Orudeon%20-%20French%20Add-On%20v1.0.1">Shield Stat Tweaks by Orudeon - French Add-On v1.0.1</a>
-- <a href="Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0">Shorter Fast Travel Waiting Time v1.0.0</a>
+- <a href="Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0%20-%20BL2">Shorter Fast Travel Waiting Time v1.0.0 - BL2</a>
 - <a href="Sir%20Hammerlock%27s%20Jakobs%20Sponsor%20v1.0.4">Sir Hammerlock&#x27;s Jakobs Sponsor v1.0.4</a>
 - <a href="Slag%20Overhaul%20by%20B33PB00PJOE%20-%20French%20Add-On%20v1.0.0">Slag Overhaul by B33PB00PJOE - French Add-On v1.0.0</a>
 - <a href="SMG%20Dahl%20Discord%20Solver%20-%20Bloody%20Edition%20v1.1.2">SMG Dahl Discord Solver - Bloody Edition v1.1.2</a>
@@ -67,7 +67,7 @@
 - <a href="Nisha%20-%20Showdown%20in%20FFYL%20v1.0.0">Nisha - Showdown in FFYL v1.0.0</a>
 - <a href="No%20More%20Fast%20Travel%20Animation%20v1.0.0">No More Fast Travel Animation v1.0.0</a>
 - <a href="No%20More%20Reload%20Messages%20v1.0.0">No More Reload Messages v1.0.0</a>
-- <a href="Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0">Shorter Fast Travel Waiting Time v1.0.0</a>
+- <a href="Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0%20-%20TPS">Shorter Fast Travel Waiting Time v1.0.0 - TPS</a>
 - <a href="Striker%20Real%20Fandir%20Edition%20v1.0.0">Striker Real Fandir Edition v1.0.0</a>
 - <a href="SuperNova%20Missing%20Material%20Fix%20v1.0.0">SuperNova Missing Material Fix v1.0.0</a>
 - <a href="Throw%20Grenades%20in%20FFYL%20v1.0.0">Throw Grenades in FFYL v1.0.0</a>

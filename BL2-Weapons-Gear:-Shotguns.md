@@ -3,15 +3,15 @@
 <a href="Borderlands%202">← Go Back</a>
 
 
-- <a href="%27Merica">&#x27;Merica</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="%27Merica%20-%20BL2">&#x27;Merica - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Accreate%20Shotty%20Boolets">Accreate Shotty Boolets</a>, by <a href="Akathris">Akathris</a>
 - <a href="Adds%20Grenade%20Damage%20to%20Slow%20Hand">Adds Grenade Damage to Slow Hand</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Amaterasu">Amaterasu</a>, by <a href="Yhorm">Yhorm</a>
 - <a href="Arrowstorm%20Dispenser%201.7.10">Arrowstorm Dispenser 1.7.10</a>, by <a href="Tsunami">Tsunami</a>
-- <a href="Assault%20Shotguns">Assault Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Assault%20Shotguns%20-%20BL2">Assault Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Aster">Aster</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Averse%20Collaboration%20-%20Elemental%20Hyperion%20Shotgun">Averse Collaboration - Elemental Hyperion Shotgun</a>, by <a href="Kazy">Kazy</a>
-- <a href="Backhand">Backhand</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Backhand%20-%20BL2">Backhand - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BaronofHell">BaronofHell</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="Beckett">Beckett</a>, by <a href="Lftstrafe">Lftstrafe</a>
 - <a href="Beckett%27s%27%20Flame%20Cannon">Beckett&#x27;s&#x27; Flame Cannon</a>, by <a href="kunelsanders">kunelsanders</a>
@@ -23,8 +23,8 @@
 - <a href="Bianca">Bianca</a>, by <a href="Kazy">Kazy</a>
 - <a href="BL1%20Style%20Classic%20Jakob%20ShotgunsV1">BL1 Style Classic Jakob ShotgunsV1</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Blowjobs">Blowjobs</a>, by <a href="NIKITAzed">NIKITAzed</a>
-- <a href="Blunderbuss">Blunderbuss</a>, by <a href="SmotPokin42000">SmotPokin42000</a>
-- <a href="Blunderbuss">Blunderbuss</a>, by <a href="Juso">Juso</a>
+- <a href="Blunderbuss%20by%20SmotPokin42000">Blunderbuss</a>, by <a href="SmotPokin42000">SmotPokin42000</a>
+- <a href="Blunderbuss%20by%20Juso">Blunderbuss</a>, by <a href="Juso">Juso</a>
 - <a href="BNK3R">BNK3R</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="BNK3RNOP">BNK3RNOP</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="Boomacorn">Boomacorn</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -34,20 +34,20 @@
 - <a href="Business%20Maker">Business Maker</a>, by <a href="Juso">Juso</a>
 - <a href="ButcherRocketJump">ButcherRocketJump</a>, by <a href="Greem">Greem</a>
 - <a href="Capacitor">Capacitor</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
-- <a href="Classic%20Sledge%27s%20Shotgun">Classic Sledge&#x27;s Shotgun</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Classic%20Sledge%27s%20Shotgun%20-%20BL2">Classic Sledge&#x27;s Shotgun - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Cleaver">Cleaver</a>, by <a href="Greem">Greem</a>
 - <a href="CLFAC">CLFAC</a>, by <a href="Yaksher">Yaksher</a>
 - <a href="Coconuts">Coconuts</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Company%20Man">Company Man</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Compensator">Compensator</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="Crux">Crux</a>, by <a href="Kazy">Kazy</a>
-- <a href="Defender">Defender</a>, by <a href="Kazy">Kazy</a>
-- <a href="Defender">Defender</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="Defender%20by%20Kazy">Defender</a>, by <a href="Kazy">Kazy</a>
+- <a href="Defender%20by%20Tsunami">Defender</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Demon%27s_Bow">Demon&#x27;s_Bow</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Destruction">Destruction</a>, by <a href="Juso">Juso</a>
 - <a href="ErnestV2">ErnestV2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Evergreen">Evergreen</a>, by <a href="Rhysand">Rhysand</a>
-- <a href="Executioner">Executioner</a>, by <a href="Malafolf%20Mom">Malafolf Mom</a>
+- <a href="Executioner%20by%20Malafolf%20Mom">Executioner</a>, by <a href="Malafolf%20Mom">Malafolf Mom</a>
 - <a href="FAT%20STACKS">FAT STACKS</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Felicity%27s%20Shotgun">Felicity&#x27;s Shotgun</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Flakker">Flakker</a>, by <a href="Juso">Juso</a>
@@ -59,43 +59,43 @@
 - <a href="GrenadeLuncher">GrenadeLuncher</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Gun%3F">Gun?</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="HAL">HAL</a>, by <a href="00Schmidt">00Schmidt</a>
-- <a href="Hammer">Hammer</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Hammer%20-%20BL2">Hammer - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="HeartStopper">HeartStopper</a>, by <a href="AngrierPat">AngrierPat</a>
-- <a href="Heavy%20Shotguns">Heavy Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Heavy%20Shotguns%20-%20BL2">Heavy Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hekk">Hekk</a>, by <a href="Kazy">Kazy</a>
-- <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1">Hyperion Shotgun Overhaul (Vladof Style) V1</a>, by <a href="NB55NB">NB55NB</a>
-- <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1">Hyperion Shotgun Overhaul (Vladof Style) V1</a>, by <a href="NB55NB">NB55NB</a>
+- <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1%20%28from%20Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%29">Hyperion Shotgun Overhaul (Vladof Style) V1 (from Hyperion Shotgun Overhaul (Vladof Style) V1.1)</a>, by <a href="NB55NB">NB55NB</a>
+- <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1%20%28from%20Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%20includes%20Uniques%29">Hyperion Shotgun Overhaul (Vladof Style) V1 (from Hyperion Shotgun Overhaul (Vladof Style) V1.1 includes Uniques)</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Killbot">Killbot</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Landscaper">Landscaper</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Landscaper%20No%20Self-Damage%20v1.0.0">Landscaper No Self-Damage v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Laser%20Disker">Laser Disker</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Mam">Mam</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Mam%20-%20BL2">Mam - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Marxist%20-%20Unique%20Double-Tap%20Shotgun">Marxist - Unique Double-Tap Shotgun</a>, by <a href="Kazy">Kazy</a>
 - <a href="MisterMcshotty">MisterMcshotty</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Moonface">Moonface</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Nemesis">Nemesis</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
+- <a href="Nemesis%20by%20Sku11k1d1998">Nemesis</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="Newfoundlands">Newfoundlands</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Night%20Striker">Night Striker</a>, by <a href="DarkFirePVP">DarkFirePVP</a>
 - <a href="OokaTikiOokaTiki">OokaTikiOokaTiki</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Ororo%20%28Commerce%29">Ororo (Commerce)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="PartyLine%20V1">PartyLine V1</a>, by <a href="MegaCyber151">MegaCyber151</a>
-- <a href="patch">patch</a>, by <a href="R34KT0R">R34KT0R</a>
+- <a href="patch%20by%20R34KT0R%20-%20BL2">patch - BL2</a>, by <a href="R34KT0R">R34KT0R</a>
 - <a href="Penance%20%28Teeth%20of%20Terra%20Replacer%29">Penance (Teeth of Terra Replacer)</a>, by <a href="Freya">Freya</a>
 - <a href="Pile%20O%27%20F%2Ack">Pile O&#x27; F*ck</a>, by <a href="Kazy">Kazy</a>
 - <a href="Plague">Plague</a>, by <a href="Kazy">Kazy</a>
 - <a href="Plasma_Cutter">Plasma_Cutter</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Plus">Plus</a>, by <a href="soze">soze</a>
 - <a href="Praetor">Praetor</a>, by <a href="WarMocK">WarMocK</a>
-- <a href="Punter">Punter</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Punter%20-%20BL2">Punter - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Rainfall">Rainfall</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Reaper%27sShotguns">Reaper&#x27;sShotguns</a>, by <a href="Blockier">Blockier</a>
 - <a href="rocketjump">rocketjump</a>, by <a href="00Schmidt">00Schmidt</a>
-- <a href="Signature">Signature</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Sledgehammer">Sledgehammer</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="Signature%20-%20BL2">Signature - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Sledgehammer%20-%20BL2">Sledgehammer - BL2</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Slowhand">Slowhand</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Slug%20Shotguns">Slug Shotguns</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Slug%20Shotguns%20-%20BL2">Slug Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Sneezy%20Peezy">Sneezy Peezy</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
-- <a href="Speed-Boosting%20Shotgun%20Accessory">Speed-Boosting Shotgun Accessory</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Speed-Boosting%20Shotgun%20Accessory%20-%20BL2">Speed-Boosting Shotgun Accessory - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Splitters">Splitters</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Strax">Strax</a>, by <a href="Zma">Zma</a>
 - <a href="Striker%202.0">Striker 2.0</a>, by <a href="silverxpenguin">silverxpenguin</a>
@@ -118,7 +118,7 @@
 - <a href="TwisterCorrosive">TwisterCorrosive</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="TwisterFire">TwisterFire</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="TwisterSlag">TwisterSlag</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
-- <a href="Vertical%20Grip%20Fix">Vertical Grip Fix</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Vertical%20Grip%20Fix%20-%20BL2">Vertical Grip Fix - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Viral_Marketer">Viral_Marketer</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Viral_Marketer%20%28all%20elements%29">Viral_Marketer (all elements)</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Weapon%20X%20%28Triqueta%29">Weapon X (Triqueta)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>

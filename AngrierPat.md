@@ -30,10 +30,10 @@
 - <a href="Myelin%20Change">Myelin Change</a>
 - <a href="Newfoundlands">Newfoundlands</a>
 - <a href="No%20Death%20Cost">No Death Cost</a>
-- <a href="No%20Respec%20Cost">No Respec Cost</a>
-- <a href="No%20Self%20Damage">No Self Damage</a>
+- <a href="No%20Respec%20Cost%20-%20BL2">No Respec Cost - BL2</a>
+- <a href="No%20Self%20Damage%20by%20AngrierPat">No Self Damage</a>
 - <a href="Potent%20as%20a%20Pony%20Change">Potent as a Pony Change</a>
-- <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat">Prefix Rework V2.1a by AngrierPat</a>
+- <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20AngrierPat">Prefix Rework V2.1a by AngrierPat</a>
 - <a href="Quicker%20Shop%20Resets">Quicker Shop Resets</a>
 - <a href="RationalSMASHer">RationalSMASHer</a>
 - <a href="Rott%20for%20Me">Rott for Me</a>
@@ -55,5 +55,5 @@
 
 
 - <a href="Free%20Insperation">Free Insperation</a>
-- <a href="No%20Respec%20Cost">No Respec Cost</a>
+- <a href="No%20Respec%20Cost%20-%20TPS">No Respec Cost - TPS</a>
 

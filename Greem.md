@@ -35,7 +35,7 @@
 - <a href="RarityChanges">RarityChanges</a>
 - <a href="Sand%20Hawk">Sand Hawk</a>
 - <a href="SandHawkV1.1">SandHawkV1.1</a>
-- <a href="Seeker">Seeker</a>
+- <a href="Seeker%20by%20Greem">Seeker</a>
 - <a href="SeraphimEdit">SeraphimEdit</a>
 - <a href="SwordsplosionV2">SwordsplosionV2</a>
 - <a href="TattlerSplatgun">TattlerSplatgun</a>

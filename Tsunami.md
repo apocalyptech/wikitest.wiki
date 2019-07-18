@@ -14,7 +14,7 @@
 - <a href="Atlas%2020mm%20%28Call%20of%20duty%20Advanced%20Warfare%20Weapon%29">Atlas 20mm (Call of duty Advanced Warfare Weapon)</a>
 - <a href="AtomicMortar">AtomicMortar</a>
 - <a href="DAHLSilver">DAHLSilver</a>
-- <a href="Defender">Defender</a>
+- <a href="Defender%20by%20Tsunami">Defender</a>
 - <a href="E.S.S.H.A.B.S.M">E.S.S.H.A.B.S.M</a>
 - <a href="ElectroGun">ElectroGun</a>
 - <a href="Felicity%27s%20Shotgun">Felicity&#x27;s Shotgun</a>

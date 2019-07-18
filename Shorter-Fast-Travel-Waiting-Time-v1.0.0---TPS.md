@@ -1,0 +1,41 @@
+# Shorter Fast Travel Waiting Time v1.0.0
+
+**Author:** <a href="Astor">Astor</a>
+
+**Last Updated:** December 18, 2018
+
+**In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Astor/Quality%20of%20Life/Shorter%20Fast%20Travel%20Waiting%20Time/Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0.blcm">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Astor/Quality%20of%20Life/Shorter%20Fast%20Travel%20Waiting%20Time/Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0.blcm">View on Github</a></b>
+<br/>
+<em>(after clicking, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
+
+This mod is for you as it reduces the useless (and annoying) Fast Travel waiting time in co-op from 5 seconds (default Vanilla Game Value) to 2 seconds (similar to the first Borderlands).
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Astor/Quality%20of%20Life/Shorter%20Fast%20Travel%20Waiting%20Time/ReadMe.md)
+
+## Description (from inside mod)
+
+    Mod author: Astor
+    Release Date: 30 November 2018
+    Version: 1.0.0 - See ReadMe for Changelog ;)

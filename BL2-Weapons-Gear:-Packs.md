@@ -16,13 +16,13 @@
 - <a href="Hitman">Hitman</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Industrial%20Weapons">Industrial Weapons</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Mike%27s%20Weapon%20Mod">Mike&#x27;s Weapon Mod</a>, by <a href="soze">soze</a>
-- <a href="Quadtastic">Quadtastic</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Quadtastic%20-%20BL2">Quadtastic - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Realistic%20weaponry%28Weapon%20Series%29">Realistic weaponry(Weapon Series)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="RiseOfTheSeraphs">RiseOfTheSeraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="SheePack">SheePack</a>, by <a href="Kazy">Kazy</a>
-- <a href="Spintastic">Spintastic</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Spintastic%20-%20BL2">Spintastic - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Techtastic">Techtastic</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="ThaCampin%27Dutchpack">ThaCampin&#x27;Dutchpack</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="ThaCampin%27Dutchpack%20-%20BL2">ThaCampin&#x27;Dutchpack - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="TPSGunsV2">TPSGunsV2</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="UtilityPack">UtilityPack</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
 - <a href="VoidPhoenix">VoidPhoenix</a>, by <a href="VoidRose">VoidRose</a>

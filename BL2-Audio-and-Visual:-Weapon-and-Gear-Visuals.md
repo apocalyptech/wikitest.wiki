@@ -20,7 +20,7 @@
 - <a href="BigBoomBlaster">BigBoomBlaster</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="BL1%20Colors">BL1 Colors</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BlackDeath">BlackDeath</a>, by <a href="Ugyuu">Ugyuu</a>
-- <a href="Blockade">Blockade</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Blockade%20-%20BL2">Blockade - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Blue%20Bomber%20Bearcat%20Reskin%20by%20SentySent">Blue Bomber Bearcat Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="BonusPackage">BonusPackage</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="BouncingBonny">BouncingBonny</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -33,7 +33,7 @@
 - <a href="CleanInterfacer">CleanInterfacer</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="CleanLadyFist">CleanLadyFist</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Cobra%20Plus">Cobra Plus</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Colored_Fibber_Barrels">Colored_Fibber_Barrels</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Colored_Fibber_Barrels%20-%20BL2">Colored_Fibber_Barrels - BL2</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="ColorfulButcher">ColorfulButcher</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="ColorfulInterfacer">ColorfulInterfacer</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Correct%20E-Tech%20Launcher%20Material.">Correct E-Tech Launcher Material.</a>, by <a href="Shadowevil">Shadowevil</a>
@@ -46,8 +46,8 @@
 - <a href="Deliverence%20Alternative">Deliverence Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Devastator">Devastator</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Elemental%20Resistance%20Shield%20Glows">Elemental Resistance Shield Glows</a>, by <a href="Kazy">Kazy</a>
-- <a href="Evolution">Evolution</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Fastball">Fastball</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Evolution%20-%20BL2">Evolution - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Fastball%20-%20BL2">Fastball - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Fireball">Fireball</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="FireBee">FireBee</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="FireStorm">FireStorm</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -122,18 +122,18 @@
 - <a href="Sand%20Hawk">Sand Hawk</a>, by <a href="Greem">Greem</a>
 - <a href="Sandhawk%20Reskin">Sandhawk Reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Sawbar">Sawbar</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Seeker">Seeker</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Seeker%20by%20PsychoPatate">Seeker</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Shields%20Skin%20Pack">Shields Skin Pack</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Shotgun1340">Shotgun1340</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Silent%20Morningstar%20Mod%201.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Silver%20Fist">Silver Fist</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Skinless%20Weapons%20Pack">Skinless Weapons Pack</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="SkyRocket">SkyRocket</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Sponge">Sponge</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Sponge%20by%20PsychoPatate">Sponge</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Stalker">Stalker</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Stinger">Stinger</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Storm">Storm</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Storm">Storm</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Storm%20by%20PsychoPatate">Storm</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Storm%20by%20Natsu235">Storm</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="StormFront">StormFront</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="TPS_Cheat_Code">TPS_Cheat_Code</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="TPS_Flayer">TPS_Flayer</a>, by <a href="Natsu235">Natsu235</a>
@@ -150,7 +150,7 @@
 - <a href="Transformer">Transformer</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Twister%20Reskin">Twister Reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="UHD_SR_Glowing_Textures">UHD_SR_Glowing_Textures</a>, by <a href="Natsu235">Natsu235</a>
-- <a href="Unforgiven">Unforgiven</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Unforgiven%20by%20PsychoPatate">Unforgiven</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Veruc%20Alternative">Veruc Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="VolcanoReskin">VolcanoReskin</a>, by <a href="IK4MS">IK4MS</a>
 - <a href="Wanderlust%20Storm%20Reskin%20by%20SentySent">Wanderlust Storm Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>

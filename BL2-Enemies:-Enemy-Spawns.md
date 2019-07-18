@@ -14,7 +14,7 @@
 - <a href="Guaranteed%20Omnd-Omnd-Ohk">Guaranteed Omnd-Omnd-Ohk</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Guaranteed%20Pimon">Guaranteed Pimon</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Guaranteed%20Varkid%20Evolution">Guaranteed Varkid Evolution</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="Hotfixes">Hotfixes</a>, by <a href="theNocturni">theNocturni</a>
+- <a href="Hotfixes%20%28from%20Badassify%20Extreme%20v2.1.txt%29%20by%20theNocturni">Hotfixes (from Badassify Extreme v2.1.txt)</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Infinite%20loop">Infinite loop</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Loot%20Midget%20World">Loot Midget World</a>, by <a href="mopioid">mopioid</a>
 - <a href="More%20Animals%20On%20Pandora">More Animals On Pandora</a>, by <a href="Hemaxhu">Hemaxhu</a>

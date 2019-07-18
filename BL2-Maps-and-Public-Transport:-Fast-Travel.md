@@ -14,4 +14,4 @@
 - <a href="Fast_Travels2">Fast_Travels2</a>, by <a href="splitzle">splitzle</a>
 - <a href="LootMidgetFastFarm">LootMidgetFastFarm</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Oasis%20Fast%20Travel%20Fix">Oasis Fast Travel Fix</a>, by <a href="FromDarkHell">FromDarkHell</a>
-- <a href="Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0">Shorter Fast Travel Waiting Time v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0%20-%20BL2">Shorter Fast Travel Waiting Time v1.0.0 - BL2</a>, by <a href="Astor">Astor</a>

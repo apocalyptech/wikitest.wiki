@@ -16,6 +16,6 @@
 - <a href="Might">Might</a>
 - <a href="ShockFOTFH">ShockFOTFH</a>
 - <a href="ShockThumper">ShockThumper</a>
-- <a href="Sponge">Sponge</a>
+- <a href="Sponge%20by%20SirUmnei">Sponge</a>
 - <a href="The%20Replenisher">The Replenisher</a>
 

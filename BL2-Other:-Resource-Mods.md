@@ -6,8 +6,8 @@
 - <a href="AttributePresentationSlots.txt">AttributePresentationSlots.txt</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Customization%20COMs">Customization COMs</a>, by <a href="Kazy">Kazy</a>
 - <a href="FiringMode-Free-er-Upper">FiringMode-Free-er-Upper</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Item%20Level%20Uncapper">Item Level Uncapper</a>, by <a href="apple1417">apple1417</a>
-- <a href="Keyboard_Commands">Keyboard_Commands</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Item%20Level%20Uncapper%20-%20BL2">Item Level Uncapper - BL2</a>, by <a href="apple1417">apple1417</a>
+- <a href="Keyboard_Commands%20-%20BL2">Keyboard_Commands - BL2</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="SKINSHIELD_-ABSORPTION">SKINSHIELD_-ABSORPTION</a>, by <a href="Exotek">Exotek</a>
 - <a href="SKINSHIELD_-ADAPTIVE_%28CHIMERA%29">SKINSHIELD_-ADAPTIVE_(CHIMERA)</a>, by <a href="Exotek">Exotek</a>
 - <a href="SKINSHIELD_-AMPLIFY_%28IMPACT%29">SKINSHIELD_-AMPLIFY_(IMPACT)</a>, by <a href="Exotek">Exotek</a>

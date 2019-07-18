@@ -30,7 +30,7 @@
 - <a href="DiseaseDarts">DiseaseDarts</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Dragunov">Dragunov</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Elegance">Elegance</a>, by <a href="VoidRose">VoidRose</a>
-- <a href="Executioner">Executioner</a>, by <a href="Kazy">Kazy</a>
+- <a href="Executioner%20by%20Kazy">Executioner</a>, by <a href="Kazy">Kazy</a>
 - <a href="FalconFF">FalconFF</a>, by <a href="Dave">Dave</a>
 - <a href="FriendlyAoN">FriendlyAoN</a>, by <a href="Dave">Dave</a>
 - <a href="God%20of%20Mischief%20v3">God of Mischief v3</a>, by <a href="VariantLoki">VariantLoki</a>
@@ -54,8 +54,8 @@
 - <a href="Obsidiano">Obsidiano</a>, by <a href="koreakid02">koreakid02</a>
 - <a href="Omni-Cannon">Omni-Cannon</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>
-- <a href="Orion">Orion</a>, by <a href="Jim%20Raven">Jim Raven</a>
-- <a href="Orion">Orion</a>, by <a href="Kazy">Kazy</a>
+- <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by <a href="Jim%20Raven">Jim Raven</a>
+- <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>, by <a href="Kazy">Kazy</a>
 - <a href="patriotrakehell">patriotrakehell</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Penetrator%5BPatriot%20Repacement%5D">Penetrator[Patriot Repacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Perforator">Perforator</a>, by <a href="Dalekin31">Dalekin31</a>
@@ -68,12 +68,12 @@
 - <a href="Railgun">Railgun</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Railgunfix">Railgunfix</a>, by <a href="IK4MS">IK4MS</a>
 - <a href="Ranger">Ranger</a>, by <a href="CzRSpecV">CzRSpecV</a>
-- <a href="Regen%20Snipers">Regen Snipers</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Regen%20Snipers%20-%20BL2">Regen Snipers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Rekr">Rekr</a>, by <a href="Mintbloke">Mintbloke</a>
 - <a href="Revelation">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="REVELATION">REVELATION</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="REVELATIONNOP">REVELATIONNOP</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
-- <a href="Revolution">Revolution</a>, by <a href="Sp4rkSt0rm">Sp4rkSt0rm</a>
+- <a href="Revolution%20by%20Sp4rkSt0rm%20-%20BL2">Revolution - BL2</a>, by <a href="Sp4rkSt0rm">Sp4rkSt0rm</a>
 - <a href="SemiAutoDahlSnipers">SemiAutoDahlSnipers</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Sequoia">Sequoia</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Silent%20Morningstar%20Mod%201.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
@@ -104,6 +104,6 @@
 - <a href="Voden%27s%20Shotbow">Voden&#x27;s Shotbow</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="Volcano">Volcano</a>, by <a href="Greem">Greem</a>
 - <a href="Whale%20%20Killer">Whale  Killer</a>, by <a href="LightChaosman">LightChaosman</a>
-- <a href="WhiteFeather">WhiteFeather</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="WhiteFeather%20-%20BL2">WhiteFeather - BL2</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Widowmaker">Widowmaker</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Zoom">Zoom</a>, by <a href="WarMocK">WarMocK</a>

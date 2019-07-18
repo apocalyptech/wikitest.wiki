@@ -19,8 +19,8 @@
 - <a href="Longer%20Decepti0n%20Duration">Longer Decepti0n Duration</a>
 - <a href="Longer%20Phaselock%20Duration">Longer Phaselock Duration</a>
 - <a href="Longer%20Sabre%20Turret%20Duration">Longer Sabre Turret Duration</a>
-- <a href="Lubricated%20Spinigun%20Barrels">Lubricated Spinigun Barrels</a>
-- <a href="More%20Ammo">More Ammo</a>
+- <a href="Lubricated%20Spinigun%20Barrels%20-%20BL2">Lubricated Spinigun Barrels - BL2</a>
+- <a href="More%20Ammo%20-%20BL2">More Ammo - BL2</a>
 - <a href="More%20Bloodlust%20Stacks">More Bloodlust Stacks</a>
 - <a href="Phaselock%20in%20FFYL">Phaselock in FFYL</a>
 - <a href="Skill%20System%20Tweaks">Skill System Tweaks</a>
@@ -33,7 +33,7 @@
 [(Go directly to Coleby's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Coleby)
 
 
-- <a href="Lubricated%20Spinigun%20Barrels">Lubricated Spinigun Barrels</a>
-- <a href="More%20Ammo">More Ammo</a>
+- <a href="Lubricated%20Spinigun%20Barrels%20-%20TPS">Lubricated Spinigun Barrels - TPS</a>
+- <a href="More%20Ammo%20-%20TPS">More Ammo - TPS</a>
 - <a href="Skill%20System%20Tweaks%20For%20TPS">Skill System Tweaks For TPS</a>
 

@@ -16,7 +16,7 @@
 - <a href="Nightblood">Nightblood</a>
 - <a href="No%20Self%20Harm%20Kunai">No Self Harm Kunai</a>
 - <a href="Sequoia">Sequoia</a>
-- <a href="Sparrow">Sparrow</a>
+- <a href="Sparrow%20-%20BL2">Sparrow - BL2</a>
 - <a href="Spinning%20Leaf">Spinning Leaf</a>
 - <a href="Spring%20Court">Spring Court</a>
 - <a href="Swordsplosion">Swordsplosion</a>
@@ -36,5 +36,5 @@
 - <a href="Celestial%20Roboninja">Celestial Roboninja</a>
 - <a href="Celestial%20S4P-TP">Celestial S4P-TP</a>
 - <a href="Celestial%20Subroutine">Celestial Subroutine</a>
-- <a href="Sparrow">Sparrow</a>
+- <a href="Sparrow%20-%20TPS">Sparrow - TPS</a>
 

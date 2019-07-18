@@ -5,7 +5,7 @@
 
 - <a href="Ammo%20Mod%201.1%20TPS">Ammo Mod 1.1 TPS</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Complete%20Loot%20Overhaul%202">Complete Loot Overhaul 2</a>, by <a href="Jim%20Raven">Jim Raven</a>
-- <a href="Item%20Lvl%20Fix">Item Lvl Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
+- <a href="Item%20Lvl%20Fix%20-%20TPS">Item Lvl Fix - TPS</a>, by <a href="VexilleSerra">VexilleSerra</a>
 - <a href="ItemDropRates">ItemDropRates</a>, by <a href="azakhi">azakhi</a>
 - <a href="No%20Level%20Requirement%20Gear%20-%20TPS">No Level Requirement Gear - TPS</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Pandemonium">Pandemonium</a>, by <a href="Aaron0000">Aaron0000</a>

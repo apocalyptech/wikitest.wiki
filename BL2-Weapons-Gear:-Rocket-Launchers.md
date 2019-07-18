@@ -9,7 +9,7 @@
 - <a href="BadassasaurusRex">BadassasaurusRex</a>, by <a href="Greem">Greem</a>
 - <a href="Berrigan">Berrigan</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL10">BL10</a>, by <a href="Malafolf%20Mom">Malafolf Mom</a>
-- <a href="Burst-Fire%20Rockets">Burst-Fire Rockets</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Burst-Fire%20Rockets%20-%20BL2">Burst-Fire Rockets - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="chopperhopper">chopperhopper</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Commando2">Commando2</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Conflagration">Conflagration</a>, by <a href="Dashiku">Dashiku</a>
@@ -33,7 +33,7 @@
 - <a href="Nidhogg">Nidhogg</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="NUK3R">NUK3R</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="Nuka-Nuke">Nuka-Nuke</a>, by <a href="Hemaxhu">Hemaxhu</a>
-- <a href="Quaker">Quaker</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Quaker%20-%20BL2">Quaker - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="RedoneVladofRL">RedoneVladofRL</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="RoasterJumper">RoasterJumper</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Rocket%20Barrel%20%22Rework%22">Rocket Barrel &quot;Rework&quot;</a>, by <a href="Kazy">Kazy</a>

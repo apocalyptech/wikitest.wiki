@@ -18,6 +18,6 @@
 - <a href="Legendary%20Maelstrom">Legendary Maelstrom</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Legendary%20Roboninja%20Class%20Mod">Legendary Roboninja Class Mod</a>, by <a href="Robo%20The%20Hobo">Robo The Hobo</a>
 - <a href="Legendary%20Sapper">Legendary Sapper</a>, by <a href="Kieitrio">Kieitrio</a>
-- <a href="PurpleComBuff">PurpleComBuff</a>, by <a href="Jim%20Raven">Jim Raven</a>
+- <a href="PurpleComBuff%20-%20TPS">PurpleComBuff - TPS</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="TeamNisha">TeamNisha</a>, by <a href="berylmantra">berylmantra</a>
 - <a href="Yakuzomoto">Yakuzomoto</a>, by <a href="Kieitrio">Kieitrio</a>

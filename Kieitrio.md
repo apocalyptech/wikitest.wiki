@@ -19,7 +19,7 @@
 - <a href="Mustang%20%26%20Sally%20V2">Mustang &amp; Sally V2</a>
 - <a href="Railgun">Railgun</a>
 - <a href="Revamped%20Hellfire">Revamped Hellfire</a>
-- <a href="Rose">Rose</a>
+- <a href="Rose%20by%20Kieitrio">Rose</a>
 - <a href="Swordsplosion%20Fix">Swordsplosion Fix</a>
 
 

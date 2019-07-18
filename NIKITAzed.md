@@ -12,8 +12,8 @@
 - <a href="HandCannon">HandCannon</a>
 - <a href="Infinity2">Infinity2</a>
 - <a href="LegendaryProfessional">LegendaryProfessional</a>
-- <a href="Sledgehammer">Sledgehammer</a>
-- <a href="WhiteFeather">WhiteFeather</a>
+- <a href="Sledgehammer%20-%20BL2">Sledgehammer - BL2</a>
+- <a href="WhiteFeather%20-%20BL2">WhiteFeather - BL2</a>
 
 
 
@@ -31,7 +31,7 @@
 - <a href="RocketJumper">RocketJumper</a>
 - <a href="RYNO">RYNO</a>
 - <a href="SingularitySupernova">SingularitySupernova</a>
-- <a href="Sledgehammer">Sledgehammer</a>
+- <a href="Sledgehammer%20-%20TPS">Sledgehammer - TPS</a>
 - <a href="SunshineSupernova">SunshineSupernova</a>
-- <a href="WhiteFeather">WhiteFeather</a>
+- <a href="WhiteFeather%20-%20TPS">WhiteFeather - TPS</a>
 

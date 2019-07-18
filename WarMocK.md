@@ -9,7 +9,8 @@
 
 - <a href="Black%20Widow">Black Widow</a>
 - <a href="Dyn%20O%27%20mite">Dyn O&#x27; mite</a>
-- <a href="Ghostrider">Ghostrider</a>
+- <a href="Ghostrider%20%28from%20Ghostrider.txt%29">Ghostrider (from Ghostrider.txt)</a>
+- <a href="Ghostrider%20%28from%20GhostriderBLC.txt%29">Ghostrider (from GhostriderBLC.txt)</a>
 - <a href="GyroJetCobra">GyroJetCobra</a>
 - <a href="Heart%20of%20the%20Ancients">Heart of the Ancients</a>
 - <a href="Landscaper">Landscaper</a>

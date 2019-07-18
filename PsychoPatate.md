@@ -15,7 +15,7 @@
 - <a href="Avenger">Avenger</a>
 - <a href="Bearcat">Bearcat</a>
 - <a href="BigBoomBlaster">BigBoomBlaster</a>
-- <a href="Blockade">Blockade</a>
+- <a href="Blockade%20-%20BL2">Blockade - BL2</a>
 - <a href="BonusPackage">BonusPackage</a>
 - <a href="BouncingBonny">BouncingBonny</a>
 - <a href="BreathOfTerra">BreathOfTerra</a>
@@ -29,8 +29,8 @@
 - <a href="CrackedSash">CrackedSash</a>
 - <a href="Crossfire">Crossfire</a>
 - <a href="Devastator">Devastator</a>
-- <a href="Evolution">Evolution</a>
-- <a href="Fastball">Fastball</a>
+- <a href="Evolution%20-%20BL2">Evolution - BL2</a>
+- <a href="Fastball%20-%20BL2">Fastball - BL2</a>
 - <a href="Fireball">Fireball</a>
 - <a href="FireBee">FireBee</a>
 - <a href="FireStorm">FireStorm</a>
@@ -56,7 +56,7 @@
 - <a href="ONegative">ONegative</a>
 - <a href="Order">Order</a>
 - <a href="Pandemic">Pandemic</a>
-- <a href="patch">patch</a>
+- <a href="patch%20by%20PsychoPatate%20-%20BL2">patch - BL2</a>
 - <a href="Patriot">Patriot</a>
 - <a href="PotOGold">PotOGold</a>
 - <a href="Proper%20Weapon%20Bodies">Proper Weapon Bodies</a>
@@ -65,16 +65,16 @@
 - <a href="Quasar">Quasar</a>
 - <a href="RollingThunder">RollingThunder</a>
 - <a href="Sawbar">Sawbar</a>
-- <a href="Seeker">Seeker</a>
+- <a href="Seeker%20by%20PsychoPatate">Seeker</a>
 - <a href="Shields%20Skin%20Pack">Shields Skin Pack</a>
 - <a href="Shotgun1340">Shotgun1340</a>
 - <a href="Skinless%20Weapons%20Pack">Skinless Weapons Pack</a>
 - <a href="SkyRocket">SkyRocket</a>
-- <a href="Sponge">Sponge</a>
+- <a href="Sponge%20by%20PsychoPatate">Sponge</a>
 - <a href="Stalker">Stalker</a>
 - <a href="Stinger">Stinger</a>
-- <a href="Storm">Storm</a>
+- <a href="Storm%20by%20PsychoPatate">Storm</a>
 - <a href="StormFront">StormFront</a>
 - <a href="Transformer">Transformer</a>
-- <a href="Unforgiven">Unforgiven</a>
+- <a href="Unforgiven%20by%20PsychoPatate">Unforgiven</a>
 

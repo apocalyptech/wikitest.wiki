@@ -8,5 +8,6 @@
 
 
 - <a href="CLFAC">CLFAC</a>
-- <a href="HexagonHarold">HexagonHarold</a>
+- <a href="HexagonHarold%20%28from%20HexagonHarold%29">HexagonHarold (from HexagonHarold)</a>
+- <a href="HexagonHarold%20%28from%20Stretched%20Hexagon%20Harold%29">HexagonHarold (from Stretched Hexagon Harold)</a>
 

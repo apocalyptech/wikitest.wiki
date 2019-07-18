@@ -61,7 +61,7 @@
 - <a href="MayaPathfinder">MayaPathfinder</a>, by <a href="Zma">Zma</a>
 - <a href="Money%20Shot%20COM">Money Shot COM</a>, by <a href="Greem">Greem</a>
 - <a href="More%20COM%20Skill%20Scaling">More COM Skill Scaling</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="PurpleComBuff">PurpleComBuff</a>, by <a href="Jim%20Raven">Jim Raven</a>
+- <a href="PurpleComBuff%20-%20BL2">PurpleComBuff - BL2</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Refactored%20Hoarder%20COM">Refactored Hoarder COM</a>, by <a href="MW2366">MW2366</a>
 - <a href="SalvadorChieftain">SalvadorChieftain</a>, by <a href="Zma">Zma</a>
 - <a href="shock_trooper">shock_trooper</a>, by <a href="Tazercow">Tazercow</a>

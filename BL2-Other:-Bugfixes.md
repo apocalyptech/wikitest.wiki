@@ -14,8 +14,8 @@
 - <a href="Gunzerker%20-%20offhand%20amp%20fix">Gunzerker - offhand amp fix</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Love_Thumper_%26_Deadly_Bloom_Skins">Love_Thumper_&amp;_Deadly_Bloom_Skins</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="no%20more%20permaslag">no more permaslag</a>, by <a href="Ethel">Ethel</a>
-- <a href="patch">patch</a>, by <a href="55tumbl">55tumbl</a>
-- <a href="patch">patch</a>, by <a href="55tumbl">55tumbl</a>
+- <a href="patch%20%28from%20fixUCPerrors.blcm%29%20by%2055tumbl%20-%20BL2">patch (from fixUCPerrors.blcm) - BL2</a>, by <a href="55tumbl">55tumbl</a>
+- <a href="patch%20%28from%20fixVoracHyperiusHealth.blcm%29%20by%2055tumbl%20-%20BL2">patch (from fixVoracHyperiusHealth.blcm) - BL2</a>, by <a href="55tumbl">55tumbl</a>
 - <a href="Pete%20Loot%20Pool%20Fixer">Pete Loot Pool Fixer</a>, by <a href="Freya">Freya</a>
 - <a href="Physx%20Fix%20-%20Execute%20only%20in%20main%20menu">Physx Fix - Execute only in main menu</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Salvador_Lay_Waste_Skill_%5BEN%5D">Salvador_Lay_Waste_Skill_[EN]</a>, by <a href="Natsu235">Natsu235</a>

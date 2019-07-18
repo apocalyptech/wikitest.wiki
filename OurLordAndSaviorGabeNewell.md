@@ -27,12 +27,12 @@
 - <a href="Loot%20Despawner">Loot Despawner</a>
 - <a href="Loot%20Radar">Loot Radar</a>
 - <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>
-- <a href="More%20Vehicles">More Vehicles</a>
+- <a href="More%20Vehicles%20by%20OurLordAndSaviorGabeNewell">More Vehicles</a>
 - <a href="No%20Level%20Requirement%20Gear">No Level Requirement Gear</a>
 - <a href="No%20Mimics">No Mimics</a>
 - <a href="Player%20HUD%20Element%20Remover">Player HUD Element Remover</a>
 - <a href="Reborn%20-%20Gunless%20Unique%20Drop%20Sound%20Notifier">Reborn - Gunless Unique Drop Sound Notifier</a>
-- <a href="Respawning%20Enemies%20And%20Allies">Respawning Enemies And Allies</a>
+- <a href="Respawning%20Enemies%20And%20Allies%20-%20BL2">Respawning Enemies And Allies - BL2</a>
 - <a href="Respawning%20Loot">Respawning Loot</a>
 - <a href="Teleport">Teleport</a>
 - <a href="Torgue%20Modified%20New%20U%20And%20Fast%20Travel%20Stations">Torgue Modified New U And Fast Travel Stations</a>
@@ -47,7 +47,7 @@
 
 
 - <a href="No%20Level%20Requirement%20Gear%20-%20TPS">No Level Requirement Gear - TPS</a>
-- <a href="Respawning%20Enemies%20And%20Allies">Respawning Enemies And Allies</a>
+- <a href="Respawning%20Enemies%20And%20Allies%20-%20TPS">Respawning Enemies And Allies - TPS</a>
 - <a href="TPS%20-%20Bank%20%26%20Backpack%20Space%20Activator%20%28Part%201%29">TPS - Bank &amp; Backpack Space Activator (Part 1)</a>
 - <a href="TPS%20-%20Bank%20%26%20Backpack%20Space%20Customizer%20%28Part%202%29">TPS - Bank &amp; Backpack Space Customizer (Part 2)</a>
 - <a href="TPS%20-%20Respawning%20Loot">TPS - Respawning Loot</a>

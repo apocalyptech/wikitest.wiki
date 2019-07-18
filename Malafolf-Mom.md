@@ -8,6 +8,6 @@
 
 
 - <a href="BL10">BL10</a>
-- <a href="Executioner">Executioner</a>
+- <a href="Executioner%20by%20Malafolf%20Mom">Executioner</a>
 - <a href="Viper">Viper</a>
 

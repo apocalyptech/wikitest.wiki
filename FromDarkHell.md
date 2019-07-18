@@ -11,10 +11,10 @@
 - <a href="BigLands">BigLands</a>
 - <a href="BL1Loot">BL1Loot</a>
 - <a href="BL1V1">BL1V1</a>
-- <a href="Borderlands%20HUD%20Remover">Borderlands HUD Remover</a>
-- <a href="Borderlands%20HUD%20Shifter">Borderlands HUD Shifter</a>
+- <a href="Borderlands%20HUD%20Remover%20-%20BL2">Borderlands HUD Remover - BL2</a>
+- <a href="Borderlands%20HUD%20Shifter%20-%20BL2">Borderlands HUD Shifter - BL2</a>
 - <a href="Brick">Brick</a>
-- <a href="CarAnywhere">CarAnywhere</a>
+- <a href="CarAnywhere%20-%20BL2">CarAnywhere - BL2</a>
 - <a href="CatapultFirst">CatapultFirst</a>
 - <a href="Changeable%20Peak">Changeable Peak</a>
 - <a href="Christmas%20Fast%20Travel%20Fix">Christmas Fast Travel Fix</a>
@@ -23,11 +23,11 @@
 - <a href="Dialog%20Remover">Dialog Remover</a>
 - <a href="Enemy%20%20%20Object%20Derandomizer">Enemy / Object Derandomizer</a>
 - <a href="EveryLoot">EveryLoot</a>
-- <a href="Fast%20Travel%20Portal%20Disabler">Fast Travel Portal Disabler</a>
+- <a href="Fast%20Travel%20Portal%20Disabler%20-%20BL2">Fast Travel Portal Disabler - BL2</a>
 - <a href="Grenade%20Unlocker">Grenade Unlocker</a>
 - <a href="Guaranteed%20Pimon">Guaranteed Pimon</a>
 - <a href="Gun%3F">Gun?</a>
-- <a href="Gundropper">Gundropper</a>
+- <a href="Gundropper%20by%20FromDarkHell">Gundropper</a>
 - <a href="Gunless%20Gunzerk">Gunless Gunzerk</a>
 - <a href="GunUnlocker">GunUnlocker</a>
 - <a href="Hitman">Hitman</a>
@@ -35,7 +35,7 @@
 - <a href="Kill-Skill%20Lands">Kill-Skill Lands</a>
 - <a href="Lure">Lure</a>
 - <a href="Mario%20Mode">Mario Mode</a>
-- <a href="More%20Vehicles">More Vehicles</a>
+- <a href="More%20Vehicles%20by%20FromDarkHell">More Vehicles</a>
 - <a href="Oasis%20Fast%20Travel%20Fix">Oasis Fast Travel Fix</a>
 - <a href="Quest%20Fixes">Quest Fixes</a>
 - <a href="RareMonsterFix">RareMonsterFix</a>
@@ -56,12 +56,12 @@
 
 
 - <a href="4x%20Enemy%20Spawns">4x Enemy Spawns</a>
-- <a href="Borderlands%20HUD%20Remover">Borderlands HUD Remover</a>
-- <a href="Borderlands%20HUD%20Shifter">Borderlands HUD Shifter</a>
-- <a href="CarAnywhere">CarAnywhere</a>
+- <a href="Borderlands%20HUD%20Remover%20-%20TPS">Borderlands HUD Remover - TPS</a>
+- <a href="Borderlands%20HUD%20Shifter%20-%20TPS">Borderlands HUD Shifter - TPS</a>
+- <a href="CarAnywhere%20-%20TPS">CarAnywhere - TPS</a>
 - <a href="Community%20Day%20Enemies">Community Day Enemies</a>
 - <a href="ECHO%20Sorter">ECHO Sorter</a>
-- <a href="Fast%20Travel%20Portal%20Disabler">Fast Travel Portal Disabler</a>
+- <a href="Fast%20Travel%20Portal%20Disabler%20-%20TPS">Fast Travel Portal Disabler - TPS</a>
 - <a href="Mario%20Mode%3A%20Part%202%20-%20The%20Pre-Sequel">Mario Mode: Part 2 - The Pre-Sequel</a>
 - <a href="Moonrunes">Moonrunes</a>
 - <a href="NoSpawnLimit">NoSpawnLimit</a>

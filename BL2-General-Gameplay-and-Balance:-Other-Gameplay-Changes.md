@@ -12,8 +12,8 @@
 - <a href="Candylands">Candylands</a>, by <a href="mopioid">mopioid</a>
 - <a href="CandySaver">CandySaver</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Challenge%20Revamp">Challenge Revamp</a>, by <a href="Teratorn43906">Teratorn43906</a>
-- <a href="ChaoticTeams">ChaoticTeams</a>, by <a href="LightChaosman">LightChaosman</a>
-- <a href="ChaoticTeams">ChaoticTeams</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="ChaoticTeams%20%28from%20ChaoticTeams.txt%29">ChaoticTeams (from ChaoticTeams.txt)</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="ChaoticTeams%20%28from%20ChaoticTeams%20v2.0.txt%29">ChaoticTeams (from ChaoticTeams v2.0.txt)</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Combat%20Plus">Combat Plus</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Cupid%20Mode">Cupid Mode</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Duel">Duel</a>, by <a href="MagicGonads">MagicGonads</a>

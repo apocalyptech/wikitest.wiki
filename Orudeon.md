@@ -21,7 +21,7 @@
 - <a href="Less%20Annoying%20Bane">Less Annoying Bane</a>
 - <a href="Maliwan%20Brand%20Tweaks%20V1.2a%20by%20Orudeon">Maliwan Brand Tweaks V1.2a by Orudeon</a>
 - <a href="Non-Elemental%20Buff">Non-Elemental Buff</a>
-- <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat">Prefix Rework V2.1a by AngrierPat</a>
+- <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20Orudeon">Prefix Rework V2.1a by AngrierPat</a>
 - <a href="Relic%20Overhaul%20V1.1b%20by%20Orudeon">Relic Overhaul V1.1b by Orudeon</a>
 - <a href="Seraphs%20Sell%20for%20Crystals%20V1.0%20by%20Mike">Seraphs Sell for Crystals V1.0 by Mike</a>
 - <a href="Shield%20Behavior%20Overhaul%20V1.3a%20by%20Orudeon">Shield Behavior Overhaul V1.3a by Orudeon</a>

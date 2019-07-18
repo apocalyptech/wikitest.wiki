@@ -9,7 +9,7 @@
 
 - <a href="Aid%20Station">Aid Station</a>
 - <a href="allfremington_5-1-2mingamestage">allfremington_5-1-2mingamestage</a>
-- <a href="Anaconda">Anaconda</a>
+- <a href="Anaconda%20by%20Kazy">Anaconda</a>
 - <a href="Armored%20Deathtrap">Armored Deathtrap</a>
 - <a href="Averse%20Collaboration%20-%20Elemental%20Hyperion%20Shotgun">Averse Collaboration - Elemental Hyperion Shotgun</a>
 - <a href="Backdraft">Backdraft</a>
@@ -21,13 +21,13 @@
 - <a href="Crux">Crux</a>
 - <a href="Customization%20COMs">Customization COMs</a>
 - <a href="Decepti0n">Decepti0n</a>
-- <a href="Defender">Defender</a>
+- <a href="Defender%20by%20Kazy">Defender</a>
 - <a href="Devastator%20Fix">Devastator Fix</a>
 - <a href="Dove">Dove</a>
 - <a href="Echelon">Echelon</a>
 - <a href="Elemental%20Resistance%20Shield%20Glows">Elemental Resistance Shield Glows</a>
 - <a href="eTech%20Infinity">eTech Infinity</a>
-- <a href="Executioner">Executioner</a>
+- <a href="Executioner%20by%20Kazy">Executioner</a>
 - <a href="Gemini">Gemini</a>
 - <a href="GloryHog">GloryHog</a>
 - <a href="Handcannon">Handcannon</a>
@@ -44,7 +44,7 @@
 - <a href="No%20Skill">No Skill</a>
 - <a href="Not%20as%20Bane-ful">Not as Bane-ful</a>
 - <a href="Not-Even-A-Quarter-Assed%20AjaxOgre">Not-Even-A-Quarter-Assed AjaxOgre</a>
-- <a href="Orion">Orion</a>
+- <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>
 - <a href="Phoenix">Phoenix</a>
 - <a href="Pile%20O%27%20F%2Ack">Pile O&#x27; F*ck</a>
 - <a href="Plague">Plague</a>
