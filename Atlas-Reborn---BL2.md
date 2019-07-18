@@ -61,4 +61,4 @@ Gemstone Weapon:
 
 ## Other URLs
 
-- <a href="http%3A%20%20imgur.com%20a%20G7AlR">More items</a>
+- <a href="http://imgur.com/a/G7AlR">More items</a>
