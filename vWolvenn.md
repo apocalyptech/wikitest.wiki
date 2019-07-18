@@ -9,5 +9,5 @@
 
 - <a href="Salt%20Cannon">Salt Cannon</a>
 - <a href="The%20Diesel">The Diesel</a>
-- <a href="Tsunami">Tsunami</a>
+- <a href="Tsunami%20by%20vWolvenn">Tsunami</a>
 
