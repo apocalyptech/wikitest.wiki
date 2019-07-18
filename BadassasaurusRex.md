@@ -30,8 +30,6 @@
 
 ## Description (from inside mod)
 
-    |__] |  \ |___ |___ |___ |  |
-    
     New Name.
     Ridiculous Mag Size.
     5x projectiles.

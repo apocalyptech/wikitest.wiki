@@ -30,7 +30,6 @@
 
 ## Description (from inside mod)
 
-    |__] |  \ |___ |___ |  |
     This mod is a heavily edited version of Mors' Legendary Temptress.
     The only similarities it shares, are the increased Gun Damage, Action Skill cooldown rate and Skills it puts extra points into.
     All the skills are increased by 15.

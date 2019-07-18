@@ -30,8 +30,6 @@
 
 ## Description (from inside mod)
 
-    |__] |  \ |___ |___ |___ |  |
-    
     This is a mod that literally is made just for fucking MURDERING things. It replaces the Scorpio, and let me tell you it WILL one-shot everything...
     Changes:
     MAX DAMAGE (by that I mean damage cap damage, so 1.07B)

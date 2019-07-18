@@ -36,6 +36,5 @@
 
 ## Description (from inside mod)
 
-    |__] |  \ |___ |___ |___ |  |
     This mod doubles the Hellfire's damage, gives it an E-tech barrel (WORKING FLAPS :D), and projectiles. Also lowers recoil (I think)
     Enjoy!

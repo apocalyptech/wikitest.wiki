@@ -30,6 +30,5 @@
 
 ## Description (from inside mod)
 
-    |__] |  \ |___ |___ |  |
     Makes the Sand Hawk legendary rarity, and gives it a HOT skin. That's all.
     Hope you guys enjoy :D

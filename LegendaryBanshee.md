@@ -30,7 +30,6 @@
 
 ## Description (from inside mod)
 
-    |__] |  \ |___ |___ |  |
     All the skills are increased by 45.
     Replaces Legendary Nurse.
     This also increased Chain Reaction so it's kinda like a Legendary Trickster :D

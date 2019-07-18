@@ -36,7 +36,6 @@
 
 ## Description (from inside mod)
 
-    |__] |  \ |___ |___ |  |
     This mod literally just makes some guns' rarities be more fitting. For example, a Harold is now Pearl.
     This does not make changes to pearls drop from loot midgets (Although they still might rarely)
     I hope you guys enjoy :D
