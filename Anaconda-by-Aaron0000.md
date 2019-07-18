@@ -39,3 +39,10 @@
     5-round burst-fire while zoomed in.
     NOTES:
     There's an alternate version that essentially is a Revolver (not the Jakobs Barrel version of the mod, that one already has an Anaconda in it) version of the Anaconda. Stats are quite a bit different compared to the normal version, use it at your leisure.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/TnJFmzP.jpg)](http://i.imgur.com/TnJFmzP.jpg)
+

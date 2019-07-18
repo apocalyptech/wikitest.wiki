@@ -28,6 +28,9 @@
 </tr>
 </table>
 
+[Download from Nexus](https://www.nexusmods.com/borderlands2/mods/200/) |
+----|
+
 ## Description (from inside mod)
 
     By Aaron0000
@@ -43,3 +46,10 @@
     Each class mod is reskinned. If you want to turn off the skins, uncheck the "Skin" folders.
     There's an option at the bottom to fix some of the Class Mods for BLassic, mostly dealing with fixing Hyperion to no longer boost Hyperion's inverted accuracy scheme that it normally has as well as Dahl burst-fire boosts (when most Dahl weapons in BLassic don't burst anymore.)
     Any Class Mod that has Inconcievable, Close Enough, or Nth Degree cannot be boosted past ++4 (or +3 for Nth). This is to prevent literally infinite ammo and such.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/MYrQDCf.jpg)](http://i.imgur.com/MYrQDCf.jpg)
+

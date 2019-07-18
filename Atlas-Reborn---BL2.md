@@ -33,3 +33,32 @@
     By Aaron0000
     Atlas Reborn
     Completely overhauls the Vladof manufacturer into Atlas from Borderlands 1.
+
+
+## Screenshots
+
+
+Common Weapon:
+[![Common Weapon](https://i.imgur.com/UxAJ9m5.jpg)](https://i.imgur.com/UxAJ9m5.jpg)
+
+
+Uncommon Weapon:
+[![Uncommon Weapon](https://i.imgur.com/gwRi4uK.jpg)](https://i.imgur.com/gwRi4uK.jpg)
+
+
+Rare Weapon:
+[![Rare Weapon](https://i.imgur.com/EzZ7H1b.jpg)](https://i.imgur.com/EzZ7H1b.jpg)
+
+
+Very Rare Weapon:
+[![Very Rare Weapon](https://i.imgur.com/yndfCCJ.jpg)](https://i.imgur.com/yndfCCJ.jpg)
+
+
+Gemstone Weapon:
+[![Gemstone Weapon](https://i.imgur.com/vmaaXtZ.jpg)](https://i.imgur.com/vmaaXtZ.jpg)
+
+
+
+## Other URLs
+
+- <a href="http%3A%20%20imgur.com%20a%20G7AlR">More items</a>

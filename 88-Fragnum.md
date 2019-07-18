@@ -33,3 +33,10 @@
     By Aaron0000
     Replaces the Unkempt Harold with the 88 Fragnum from Pre-Sequel.
     Note: If you are using this with the Masher mod active, there is a line that needs to be enabled to ensure better compatability. Details are in the Masher mod.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/dyBeKdv.jpg)](http://i.imgur.com/dyBeKdv.jpg)
+

@@ -37,3 +37,10 @@
     Produces transfusions on hitting an enemy.
     100% Splash Damage.
     Killing an enemy will increase shock abilities temporarily (8 seconds). Shock damage goes up a bit (25%), shock damage-over-time goes way up (400%), and shock chance goes through the roof (a lot).
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/KCd233K.jpg)](http://i.imgur.com/KCd233K.jpg)
+

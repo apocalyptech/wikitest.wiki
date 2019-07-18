@@ -47,3 +47,15 @@
     Jakobs - Trailgun
     Tediore - Assault Special
     Torgue - Smacker
+
+
+## Screenshots
+
+
+Assault:
+[![Assault](https://i.imgur.com/ejNFE17.jpg)](https://i.imgur.com/ejNFE17.jpg)
+
+
+Comparison:
+[![Comparison](https://i.imgur.com/zpnwXe3.jpg)](https://i.imgur.com/zpnwXe3.jpg)
+

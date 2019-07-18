@@ -34,3 +34,19 @@
     Replaces the largely uselss Tenacity relics with Agility relics; Relics that increase your movement speed and jump height.
     Also adjusts the Heart of the Seraph relics to boost speed and jump height as well.
     Lastly, there is an option to replace either the Otto Idol or Winter is Over with a relic that supercharges your jumps (Moon Shoes).
+
+
+## Screenshots
+
+
+Agility Relic:
+[![Agility Relic](http://i.imgur.com/rwPfqXC.jpg)](http://i.imgur.com/rwPfqXC.jpg)
+
+
+Heart of the Ancients:
+[![Heart of the Ancients](http://i.imgur.com/sslNayw.jpg)](http://i.imgur.com/sslNayw.jpg)
+
+
+Moon Shoes:
+[![Moon Shoes](http://i.imgur.com/plY1Anz.jpg)](http://i.imgur.com/plY1Anz.jpg)
+
