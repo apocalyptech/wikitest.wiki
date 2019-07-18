@@ -7,7 +7,7 @@
 [(Go directly to MegaCyber151's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/MegaCyber151)
 
 
-- <a href="bessie">bessie</a>
+- <a href="bessie%20by%20MegaCyber151">bessie</a>
 - <a href="Bull">Bull</a>
 - <a href="PartyLine%20V1">PartyLine V1</a>
 - <a href="patriotrakehell">patriotrakehell</a>

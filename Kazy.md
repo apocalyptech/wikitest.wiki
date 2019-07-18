@@ -14,7 +14,7 @@
 - <a href="Averse%20Collaboration%20-%20Elemental%20Hyperion%20Shotgun">Averse Collaboration - Elemental Hyperion Shotgun</a>
 - <a href="Backdraft">Backdraft</a>
 - <a href="Badass%20Rounds%20%20%20Deputy%27s%20V.Grip%20%2B%2B%20Badge">Badass Rounds / Deputy&#x27;s V.Grip ++ Badge</a>
-- <a href="Bessie">Bessie</a>
+- <a href="Bessie%20by%20Kazy">Bessie</a>
 - <a href="Better%20Aggression%20Relics">Better Aggression Relics</a>
 - <a href="Bianca">Bianca</a>
 - <a href="Bone%20Shredder%20-%20Very%20Rare%20Tediore%20SMG">Bone Shredder - Very Rare Tediore SMG</a>
@@ -30,7 +30,7 @@
 - <a href="Executioner%20by%20Kazy">Executioner</a>
 - <a href="Gemini">Gemini</a>
 - <a href="GloryHog">GloryHog</a>
-- <a href="Handcannon">Handcannon</a>
+- <a href="Handcannon%20by%20Kazy">Handcannon</a>
 - <a href="Hecc%20-%20Gear-Dependant%20Shotgun">Hecc - Gear-Dependant Shotgun</a>
 - <a href="Hekk">Hekk</a>
 - <a href="Keraphobia">Keraphobia</a>

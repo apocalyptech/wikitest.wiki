@@ -10,7 +10,7 @@
 - <a href="BNK3R">BNK3R</a>
 - <a href="BNK3RNOP">BNK3RNOP</a>
 - <a href="NUK3R">NUK3R</a>
-- <a href="REVELATION">REVELATION</a>
+- <a href="REVELATION%20by%20Reclaimer%20Shawn">REVELATION</a>
 - <a href="REVELATIONNOP">REVELATIONNOP</a>
 - <a href="SuicideGun">SuicideGun</a>
 

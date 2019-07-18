@@ -32,7 +32,7 @@
 - <a href="OMGWTF">OMGWTF</a>
 - <a href="OPSham">OPSham</a>
 - <a href="OPWeaponVendors">OPWeaponVendors</a>
-- <a href="RarityChanges">RarityChanges</a>
+- <a href="RarityChanges%20by%20Greem">RarityChanges</a>
 - <a href="Sand%20Hawk">Sand Hawk</a>
 - <a href="SandHawkV1.1">SandHawkV1.1</a>
 - <a href="Seeker%20by%20Greem">Seeker</a>

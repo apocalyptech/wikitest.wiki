@@ -41,8 +41,8 @@
 - <a href="Gizzmo">Gizzmo</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="GodlyStarter">GodlyStarter</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Gunshow%20-%20BL2">Gunshow - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="HandCannon">HandCannon</a>, by <a href="NIKITAzed">NIKITAzed</a>
-- <a href="Handcannon">Handcannon</a>, by <a href="Kazy">Kazy</a>
+- <a href="HandCannon%20by%20NIKITAzed">HandCannon</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="Handcannon%20by%20Kazy">Handcannon</a>, by <a href="Kazy">Kazy</a>
 - <a href="Handkanone">Handkanone</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Hard%20Reboot">Hard Reboot</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hecc%20-%20Gear-Dependant%20Shotgun">Hecc - Gear-Dependant Shotgun</a>, by <a href="Kazy">Kazy</a>

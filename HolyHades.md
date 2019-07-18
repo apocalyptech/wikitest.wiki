@@ -16,6 +16,6 @@
 - <a href="Interfacer%20Skin">Interfacer Skin</a>
 - <a href="Legendary%20Cat%20Overhaul">Legendary Cat Overhaul</a>
 - <a href="No%20Critical%20Ascenti0n%20Decay">No Critical Ascenti0n Decay</a>
-- <a href="RARITYCHANGES">RARITYCHANGES</a>
+- <a href="RARITYCHANGES%20by%20HolyHades">RARITYCHANGES</a>
 - <a href="Transfusion">Transfusion</a>
 

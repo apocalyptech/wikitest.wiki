@@ -35,7 +35,7 @@
 - <a href="Plasma%20Pistols">Plasma Pistols</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20AngrierPat">Prefix Rework V2.1a by AngrierPat</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20Orudeon">Prefix Rework V2.1a by AngrierPat</a>, by <a href="Orudeon">Orudeon</a>
-- <a href="RarityChanges">RarityChanges</a>, by <a href="Greem">Greem</a>
+- <a href="RarityChanges%20by%20Greem">RarityChanges</a>, by <a href="Greem">Greem</a>
 - <a href="Regen%20Snipers%20-%20BL2">Regen Snipers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Revolvers%20-%20BL2">Revolvers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Revolvers%20%28Jakobs%20Barrel%20Version%29">Revolvers (Jakobs Barrel Version)</a>, by <a href="Aaron0000">Aaron0000</a>

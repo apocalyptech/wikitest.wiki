@@ -39,7 +39,7 @@
 - <a href="E.S.S.H.A.B.S.M">E.S.S.H.A.B.S.M</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="EvilSmasher2">EvilSmasher2</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Firecracker">Firecracker</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="flamethrower">flamethrower</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="flamethrower%20by%20ozay3444">flamethrower</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Fusillade">Fusillade</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="GatlingHBV2">GatlingHBV2</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Guerilla">Guerilla</a>, by <a href="soze">soze</a>

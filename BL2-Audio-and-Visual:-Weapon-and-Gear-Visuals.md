@@ -115,7 +115,7 @@
 - <a href="Quasar">Quasar</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Rarity%20Frick">Rarity Frick</a>, by <a href="Facade">Facade</a>
 - <a href="Rarity%20Level%20Color">Rarity Level Color</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
-- <a href="RARITYCHANGES">RARITYCHANGES</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="RARITYCHANGES%20by%20HolyHades">RARITYCHANGES</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="RarityMatchingItemGlowsV3">RarityMatchingItemGlowsV3</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Really%20bright%20gold%20ish%20skins%20that%20burns%20your%20eyes">Really bright gold ish skins that burns your eyes</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="RollingThunder">RollingThunder</a>, by <a href="PsychoPatate">PsychoPatate</a>

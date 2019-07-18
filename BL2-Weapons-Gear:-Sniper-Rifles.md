@@ -13,8 +13,8 @@
 - <a href="Atlas%2020mm%20%28Call%20of%20duty%20Advanced%20Warfare%20Weapon%29">Atlas 20mm (Call of duty Advanced Warfare Weapon)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="BeatrixV4">BeatrixV4</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Bedrum">Bedrum</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="bessie">bessie</a>, by <a href="MegaCyber151">MegaCyber151</a>
-- <a href="Bessie">Bessie</a>, by <a href="Kazy">Kazy</a>
+- <a href="bessie%20by%20MegaCyber151">bessie</a>, by <a href="MegaCyber151">MegaCyber151</a>
+- <a href="Bessie%20by%20Kazy">Bessie</a>, by <a href="Kazy">Kazy</a>
 - <a href="birdCF">birdCF</a>, by <a href="Dave">Dave</a>
 - <a href="birdFF">birdFF</a>, by <a href="Dave">Dave</a>
 - <a href="BlackDoveFF">BlackDoveFF</a>, by <a href="Dave">Dave</a>
@@ -70,8 +70,8 @@
 - <a href="Ranger">Ranger</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Regen%20Snipers%20-%20BL2">Regen Snipers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Rekr">Rekr</a>, by <a href="Mintbloke">Mintbloke</a>
-- <a href="Revelation">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
-- <a href="REVELATION">REVELATION</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
+- <a href="Revelation%20by%20silverxpenguin">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="REVELATION%20by%20Reclaimer%20Shawn">REVELATION</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="REVELATIONNOP">REVELATIONNOP</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="Revolution%20by%20Sp4rkSt0rm%20-%20BL2">Revolution - BL2</a>, by <a href="Sp4rkSt0rm">Sp4rkSt0rm</a>
 - <a href="SemiAutoDahlSnipers">SemiAutoDahlSnipers</a>, by <a href="Edvartsen">Edvartsen</a>

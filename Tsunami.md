@@ -19,7 +19,7 @@
 - <a href="ElectroGun">ElectroGun</a>
 - <a href="Felicity%27s%20Shotgun">Felicity&#x27;s Shotgun</a>
 - <a href="Fireballer%20MKII">Fireballer MKII</a>
-- <a href="FlameThrower">FlameThrower</a>
+- <a href="FlameThrower%20by%20Tsunami">FlameThrower</a>
 - <a href="Fuhrerous">Fuhrerous</a>
 - <a href="Handkanone">Handkanone</a>
 - <a href="Hardcore%20Weapons%20%28Plan%20Scraped%29">Hardcore Weapons (Plan Scraped)</a>

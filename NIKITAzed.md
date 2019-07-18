@@ -9,7 +9,7 @@
 
 - <a href="Blowjobs">Blowjobs</a>
 - <a href="ElementalLascaux">ElementalLascaux</a>
-- <a href="HandCannon">HandCannon</a>
+- <a href="HandCannon%20by%20NIKITAzed">HandCannon</a>
 - <a href="Infinity2">Infinity2</a>
 - <a href="LegendaryProfessional">LegendaryProfessional</a>
 - <a href="Sledgehammer%20-%20BL2">Sledgehammer - BL2</a>
