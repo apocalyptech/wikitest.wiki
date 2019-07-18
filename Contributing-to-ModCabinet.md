@@ -92,6 +92,34 @@ anyway, prefix the hash with a backslash (`\`).  For instance:
 
 Though really, it's easier to just name your files sensibly, instead.
 
+## Formatting your README file for maximum results
+
+ModCabinet will automatically include information from your README files if
+it's able to understand how it's laid out.  You'll have best luck if you
+format your README files with [Markdown](https://guides.github.com/features/mastering-markdown/)
+(so name them `README.md`, for instance), but it will also understand
+plain-text README files.
+
+In a directory with only a single mod, make sure that the main part of
+your mod description is in a section with a heading of `Description`, or
+that it's at the top of the README file (or in the very first section,
+if there's nothing right at the beginning).  That will be imported into
+the ModCabinet wiki.  If you have a section named `Changelog`, that will
+be imported into the ModCabinet page as well.  For an example of a
+ModCabinet page which has pulled in all these elements, see Apocalyptech's
+[[Speedier Sandskiffs]].
+
+In a directory with multiple mods, ModCabinet needs to have a clearly-marked
+section of the README file which has the same name as the mod.  Sections
+in the modfile can be marked with any of the usual Markdown-style section
+headings, even if it's not Markdown.  You can also use Markdown-style
+list syntax, where the line containing the mod name is prefixed by a dash (`-`).
+For instance, see [this README from
+Akathris](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Akathris/README.md),
+which applies to mods such as [[No More Moxxi Lifesteal v1.0]].  Note that
+mods in directories which contain multiple mods won't be able to read in
+Changelogs, so those will never show up in ModCabinet pages.
+
 ## That's it!
 
 Just check in your `cabinet.info` file the exact same way you'd check in a mod
