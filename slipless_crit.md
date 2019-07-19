@@ -38,3 +38,10 @@
     ==================
     = Weapon Attributes
     ==================
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/WpBkyps.jpg)](http://i.imgur.com/WpBkyps.jpg)
+

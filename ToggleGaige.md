@@ -27,3 +27,9 @@
 </td>
 </tr>
 </table>
+
+## Screenshots
+
+
+[![screenshot](https://cdn.discordapp.com/attachments/294502426302742529/325006801428938762/Deathtrap.gif)](https://cdn.discordapp.com/attachments/294502426302742529/325006801428938762/Deathtrap.gif)
+

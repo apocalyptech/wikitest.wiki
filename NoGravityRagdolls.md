@@ -38,3 +38,10 @@
     SecondsBetweenRagdollRemovalAttempts=1.0		(How long in seconds goes between each attempt of the game to remove a ragdoll once the lifespan is up.)
     SecondsBeforePhysicsShutsDown=8.0			(How long in seconds ragdolls can flop around and not freeze in place.)
     Be sure to merge this with your main Patch file, since it uses hotfixes and such.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/WUIHpNq.jpg)](http://i.imgur.com/WUIHpNq.jpg)
+

@@ -4,7 +4,7 @@
 
 **Last Updated:** January 20, 2019
 
-**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Particles">Particles</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
 ## Download Methods
 

@@ -36,6 +36,7 @@
 - <a href="Less%20Annoying%20Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Less%20Blinding%20Damage%20Popups">Less Blinding Damage Popups</a>, by <a href="TheRealElysium">TheRealElysium</a>
 - <a href="Less%20Death%20Cost">Less Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Less%20Dumb%20Visuals%20v3.2.0">Less Dumb Visuals v3.2.0</a>, by <a href="Freya">Freya</a>
 - <a href="LessBlindingFotFH">LessBlindingFotFH</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Loot%20Despawner">Loot Despawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

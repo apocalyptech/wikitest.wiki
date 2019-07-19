@@ -9,6 +9,7 @@
 - <a href="Borderlands%20HUD%20Remover%20-%20BL2">Borderlands HUD Remover - BL2</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Borderlands%20HUD%20Shifter%20-%20BL2">Borderlands HUD Shifter - BL2</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="CatapultFirst">CatapultFirst</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="cleanscreens">cleanscreens</a>, by <a href="soze">soze</a>
 - <a href="Exodus%20Item%20Part%20Notifier%20v1.1.2">Exodus Item Part Notifier v1.1.2</a>, by <a href="Ezeith">Ezeith</a>
 - <a href="fuckreloadmessages">fuckreloadmessages</a>, by <a href="soze">soze</a>
 - <a href="Grenade%20Status%20Chance%20Displayer%20-%20BL2">Grenade Status Chance Displayer - BL2</a>, by <a href="apple1417">apple1417</a>

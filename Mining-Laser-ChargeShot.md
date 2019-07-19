@@ -33,3 +33,10 @@
     By Jim Raven
     Features: Overhauls Mining laser. When not aiming it is now faster and costs way less ammo than before
     When aimed it provides Bonuses to DMG/Critical And HUGE Penalties to FireRate and ShotCost
+
+
+## Screenshots
+
+
+[![screenshot](https://image.prntscr.com/image/UASUUHnZQsirQ_EdK9tpHw.png)](https://image.prntscr.com/image/UASUUHnZQsirQ_EdK9tpHw.png)
+

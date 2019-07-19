@@ -55,7 +55,6 @@
   - <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 - Audio and Visual
   - <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>
-  - <a href="BL2%20Audio%20and%20Visual%3A%20Particles">Particles</a>
   - <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
   - <a href="BL2%20Audio%20and%20Visual%3A%20Character%20Visuals">Character Visuals</a>
   - <a href="BL2%20Audio%20and%20Visual%3A%20Enemy%20Visuals">Enemy Visuals</a>

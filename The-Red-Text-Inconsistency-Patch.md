@@ -33,3 +33,11 @@
     by Kazy
     Fixes the inconsistency of certain Red Text Guns, Grenade Mods, and Shields.
     Some weapons had a dark red, or in one exceptional case (*coughNorfleetcough*), as Orange. This has been fixed.
+
+
+## Screenshots
+
+
+"De-Saturated" Red Text on Jolly Roger:
+[!["De-Saturated" Red Text on Jolly Roger](http://i.imgur.com/yP4XHE7.jpg)](http://i.imgur.com/yP4XHE7.jpg)
+

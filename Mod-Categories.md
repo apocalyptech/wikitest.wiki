@@ -60,7 +60,6 @@ files follows:
 | `fast-travel` | Maps and Public Transport: Fast Travel
 | `maps` | Maps and Public Transport: Map Alterations
 | `av` | Audio and Visual: General A/V Settings
-| `particles` | Audio and Visual: Particles
 | `ui` | Audio and Visual: UI Changes
 | `av-gear` | Audio and Visual: Weapon and Gear Visuals
 | `av-char` | Audio and Visual: Character Visuals

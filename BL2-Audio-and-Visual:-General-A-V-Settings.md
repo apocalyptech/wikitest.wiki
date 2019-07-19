@@ -19,4 +19,5 @@
 - <a href="ShockinglyClear">ShockinglyClear</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="silent%20amps">silent amps</a>, by <a href="Ethel">Ethel</a>
 - <a href="Splash%20v2.1">Splash v2.1</a>, by <a href="theNocturni">theNocturni</a>
+- <a href="StVBlindness">StVBlindness</a>, by <a href="soze">soze</a>
 - <a href="Viewmodel">Viewmodel</a>, by <a href="Juso">Juso</a>

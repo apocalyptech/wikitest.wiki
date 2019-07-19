@@ -4,7 +4,7 @@
 
 **Last Updated:** September 09, 2017
 
-**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Krieg%20Changes">Krieg Changes</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Particles">Particles</a>
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>, <a href="BL2%20Characters%20and%20Skills%3A%20Krieg%20Changes">Krieg Changes</a>
 
 ## Download Methods
 
