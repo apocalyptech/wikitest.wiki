@@ -37,3 +37,10 @@
     Replaces the 1340 Shield.
     Note;
     The 1340 Shield normally uses the rare Hyperion shield skin, thus the Shield of Ages skin will change the skin of rare Hyperion shields. There is an alternative skin that is similar to the Shield of Ages skin while not affecting normal rare Hyperion shields.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/qSANQYi.jpg)](http://i.imgur.com/qSANQYi.jpg)
+

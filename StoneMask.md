@@ -47,3 +47,10 @@ The Stone Mask can be seen [here](https://cdn.discordapp.com/attachments/2975671
     DPS stats significantly improved, at the cost of health
     Kill lesser beings to survive, or perish in the sun
     Thought up by AngrierPat, coded my SirUmnei
+
+
+## Screenshots
+
+
+[![screenshot](https://cdn.discordapp.com/attachments/297567136363315201/323314945787822080/unknown.png)](https://cdn.discordapp.com/attachments/297567136363315201/323314945787822080/unknown.png)
+

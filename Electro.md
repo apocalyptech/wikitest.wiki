@@ -45,3 +45,10 @@ The Electro can be seen [here](https://cdn.discordapp.com/attachments/2975671363
     Become a little more than immune to shock damage
     Goes well with the Tingling Sensation
     Created by AngrierPat
+
+
+## Screenshots
+
+
+[![screenshot](https://cdn.discordapp.com/attachments/297567136363315201/324454338565242881/unknown.png)](https://cdn.discordapp.com/attachments/297567136363315201/324454338565242881/unknown.png)
+

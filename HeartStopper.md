@@ -45,3 +45,15 @@ The Heart Stopper has 2 skins, [Light](https://images.discordapp.net/attachments
     Moxxi got the Newly Weds some of her own 'custom guns'
     The Couple can also drop other Moxxi Weapons (no grog)
     Created by AngrierPat
+
+
+## Screenshots
+
+
+Light Skin:
+[![Light Skin](https://images.discordapp.net/attachments/231501901194067969/323953462847209472/unknown.png)](https://images.discordapp.net/attachments/231501901194067969/323953462847209472/unknown.png)
+
+
+Dark Skin:
+[![Dark Skin](https://images.discordapp.net/attachments/231501901194067969/323953607613480963/unknown.png)](https://images.discordapp.net/attachments/231501901194067969/323953607613480963/unknown.png)
+

@@ -42,3 +42,27 @@
     NOTES;
     If using the Classic Sledge mod, there is a compatibility fix for it located at the bottom of the Classic Sledge file.
     There is an option to turn the Unofficial Community Patch's Flayer into a Quad-Barrel, as well as a version for use with the Moonface mod's Flayer. Both are located at the bottom.
+
+
+## Screenshots
+
+
+Sledge:
+[![Sledge](http://i.imgur.com/OfCEKl7.jpg)](http://i.imgur.com/OfCEKl7.jpg)
+
+
+Interfacer:
+[![Interfacer](http://i.imgur.com/sRpcT8k.jpg)](http://i.imgur.com/sRpcT8k.jpg)
+
+
+Orphan:
+[![Orphan](http://i.imgur.com/sLHJkhA.jpg)](http://i.imgur.com/sLHJkhA.jpg)
+
+
+Block:
+[![Block](http://i.imgur.com/muKIZmR.jpg)](http://i.imgur.com/muKIZmR.jpg)
+
+
+Land:
+[![Land](http://i.imgur.com/6edsBu7.jpg)](http://i.imgur.com/6edsBu7.jpg)
+

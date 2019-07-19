@@ -46,3 +46,10 @@
     Green Candy- Health Regen
     Yellow Candy- Movespeed and Reload Boost
     Created by AngrierPat, with help from the_Nocturni and MIKE
+
+
+## Screenshots
+
+
+[![screenshot](https://cdn.discordapp.com/attachments/288382606288879629/323296633783844865/unknown.png)](https://cdn.discordapp.com/attachments/288382606288879629/323296633783844865/unknown.png)
+

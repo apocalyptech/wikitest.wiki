@@ -43,3 +43,10 @@ The Yippee Ki Yay can be seen [here](https://cdn.discordapp.com/attachments/2975
     Low Base damage but high firerate and crit bonus
     Now drops from The Snowman, and the Loot Train
     Created by AngrierPat
+
+
+## Screenshots
+
+
+[![screenshot](https://cdn.discordapp.com/attachments/297567136363315201/323320759407869952/unknown.png)](https://cdn.discordapp.com/attachments/297567136363315201/323320759407869952/unknown.png)
+

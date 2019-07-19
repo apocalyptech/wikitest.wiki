@@ -38,3 +38,19 @@
     By Aaron0000
     Vladof barrels just seem to make everything better (unless you're the Buffalo), so I made a lot of guns have Vladof barrels.
     Enable the guns of your choice, as they're all off by default.
+
+
+## Screenshots
+
+
+Lady:
+[![Lady](https://i.imgur.com/ZsCcAFW.jpg)](https://i.imgur.com/ZsCcAFW.jpg)
+
+
+Skull:
+[![Skull](https://i.imgur.com/cY60tfb.jpg)](https://i.imgur.com/cY60tfb.jpg)
+
+
+Seraph:
+[![Seraph](https://i.imgur.com/Wwsfah3.jpg)](https://i.imgur.com/Wwsfah3.jpg)
+

@@ -48,3 +48,10 @@ The Tingling Sensation can be seen [here](https://cdn.discordapp.com/attachments
     Moxxi got the Newly Weds some of her own 'custom guns'
     The Couple can also drop other Moxxi Weapons (no grog)
     Created by AngrierPat
+
+
+## Screenshots
+
+
+[![screenshot](https://cdn.discordapp.com/attachments/297567136363315201/323320656160751616/unknown.png)](https://cdn.discordapp.com/attachments/297567136363315201/323320656160751616/unknown.png)
+

@@ -39,3 +39,19 @@
     Gearbox SMG behaves similarly to the Bitch (minus the bonus crit dmage).
     Gearbox Sniper Rifle has increased projectile speed.
     Basic Repeater has a burst-fire of five rounds.
+
+
+## Screenshots
+
+
+Rifle:
+[![Rifle](http://i.imgur.com/4igdjII.jpg)](http://i.imgur.com/4igdjII.jpg)
+
+
+SMG:
+[![SMG](http://i.imgur.com/pSMdLUb.jpg)](http://i.imgur.com/pSMdLUb.jpg)
+
+
+Sniper:
+[![Sniper](http://i.imgur.com/BMUII5d.jpg)](http://i.imgur.com/BMUII5d.jpg)
+

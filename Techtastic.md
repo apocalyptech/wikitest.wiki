@@ -34,3 +34,23 @@
     Features;
     Turns most unique/legendary/seraph/pearlescent SMGs/ARs/Sniper Rifles in the game and some Launchers into E-Tech versions (will only spawn in Elemental versions, but won't delete non-Elemental versions that already exist).
     Enable the guns of your choice, as they're all off by default. There is also a version for the Torrent in the Emperor section.
+
+
+## Screenshots
+
+
+Hawk:
+[![Hawk](https://imgur.com/AorUrD8.jpg)](https://imgur.com/AorUrD8.jpg)
+
+
+Shred:
+[![Shred](https://imgur.com/jzpIj9l.jpg)](https://imgur.com/jzpIj9l.jpg)
+
+
+Patriot:
+[![Patriot](https://imgur.com/8eTQXmt.jpg)](https://imgur.com/8eTQXmt.jpg)
+
+
+Mongol:
+[![Mongol](https://imgur.com/YQAaYCQ.jpg)](https://imgur.com/YQAaYCQ.jpg)
+

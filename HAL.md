@@ -28,6 +28,9 @@
 </tr>
 </table>
 
+[Download from Nexus](https://staticdelivery.nexusmods.com/mods/428/images/43-0-1497576354.jpg) |
+----|
+
 ## Description (from inside mod)
 
     Scrapped project, first mod

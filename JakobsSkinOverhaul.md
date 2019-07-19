@@ -34,3 +34,9 @@
     <By IK4MS>
     <Overhauls the entire Jakobs non-unique lineup of guns by giving them entirely new skins>
     <Most of the stuff present is heavily inspired or based on Aaron0000s BL1Colors and AtlasReborn mods, and release this with my full respect and thanks to him.>
+
+
+## Other URLs
+
+- <a href="http://imgur.com/a/SLbPr">Album</a>
+- <a href="https://camo.githubusercontent.com/1d6c494d624b47ba34fd1a6c0372fb216237c892/687474703a2f2f692e696d6775722e636f6d2f38633033396f7a2e6a7067">Screenshot</a>

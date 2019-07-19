@@ -43,3 +43,10 @@ The Newfoundlands can be seen [here](https://cdn.discordapp.com/attachments/2975
     Now drops from The Waddle Gobbler
     Created by AngrierPat
     Assistance from the_Nocturni
+
+
+## Screenshots
+
+
+[![screenshot](https://cdn.discordapp.com/attachments/297567136363315201/323315318111862795/unknown.png)](https://cdn.discordapp.com/attachments/297567136363315201/323315318111862795/unknown.png)
+

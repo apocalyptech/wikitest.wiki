@@ -38,3 +38,10 @@
     Existing Orders will remain Bandit.
     Can spawn with elemental capacitors, unlike the Rough Rider.
     The Order uses the rare Roid skin, so using this mod's skin will affect all Rare Roid shields, unless you use the alternative skin which only recolors the Order instead of changing the pattern on it.
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/iY4JO8J.jpg)](https://i.imgur.com/iY4JO8J.jpg)
+
