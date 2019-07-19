@@ -2,7 +2,7 @@
 
 **Author:** <a href="Ezeith">Ezeith</a>
 
-**Last Updated:** July 18, 2019
+**Last Updated:** July 17, 2019
 
 **In Categories:** <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 

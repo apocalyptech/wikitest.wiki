@@ -2,7 +2,7 @@
 
 **Author:** <a href="Greem">Greem</a>
 
-**Last Updated:** June 30, 2017
+**Last Updated:** July 17, 2019
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 

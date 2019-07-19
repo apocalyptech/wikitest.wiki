@@ -2,7 +2,7 @@
 
 **Author:** <a href="Ezeith">Ezeith</a>
 
-**Last Updated:** July 18, 2019
+**Last Updated:** July 17, 2019
 
 **In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
 

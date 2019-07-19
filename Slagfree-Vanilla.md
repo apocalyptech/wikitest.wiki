@@ -2,7 +2,7 @@
 
 **Author:** <a href="Ezeith">Ezeith</a>
 
-**Last Updated:** July 18, 2019
+**Last Updated:** July 17, 2019
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>, <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
 
