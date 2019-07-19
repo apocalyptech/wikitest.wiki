@@ -44,3 +44,19 @@
     NOTES:
     If using S&S Forever/S&S Lite, these is a fix for each of them at the bottom.
     If using Old Hyperion, these is a fix for it at the bottom.
+
+
+## Screenshots
+
+
+A Dahl SMG with a Double accessory:
+[![A Dahl SMG with a Double accessory](https://i.imgur.com/1tUpZZ2.jpg)](https://i.imgur.com/1tUpZZ2.jpg)
+
+
+A Hyperion SMG with an Anarchy barrel:
+[![A Hyperion SMG with an Anarchy barrel](https://i.imgur.com/V2UQJkB.jpg)](https://i.imgur.com/V2UQJkB.jpg)
+
+
+A complete Bandit Double Anarchy:
+[![A complete Bandit Double Anarchy](https://i.imgur.com/Gwa3aIe.jpg)](https://i.imgur.com/Gwa3aIe.jpg)
+

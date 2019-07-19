@@ -60,3 +60,10 @@
     Swordsplosion (Becomes an x3 projectile shotgun.)
     Orphan Maker (Adjusted in such a way that it functions the same as before. 2 without Vertical Grip, 4 with the Vertical Grip.)
     Flakker (Uses Unofficial Community Patch changes.)
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/YvvMN1B.jpg)](https://i.imgur.com/YvvMN1B.jpg)
+

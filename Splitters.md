@@ -37,3 +37,19 @@
     If using the Jakobs & Torgue E-techs mod, activate this file after it.
     S&S Forever/Lite and Old Hyperion fixes are at the bottom. Activate this file after S&S and/or Old Hyperion.
     Credits to Exotek for showing me how to change the crosshair back to default crosshairs.
+
+
+## Screenshots
+
+
+Hyperion Splitter:
+[![Hyperion Splitter](https://i.imgur.com/2qy1BFT.jpg)](https://i.imgur.com/2qy1BFT.jpg)
+
+
+Tediore Splitter:
+[![Tediore Splitter](https://i.imgur.com/1mjA5j8.jpg)](https://i.imgur.com/1mjA5j8.jpg)
+
+
+Bandit Splity Shoty:
+[![Bandit Splity Shoty](https://i.imgur.com/toJcV2b.jpg)](https://i.imgur.com/toJcV2b.jpg)
+

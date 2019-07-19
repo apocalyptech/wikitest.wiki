@@ -45,3 +45,10 @@
     Modest assault rifle ammo regeneration.
     Slightly increased base damage.
     Slightly decreased base accuracy, worse recoil, slower reloading, wider maximum crosshair size (moreso while zoomed in).
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/175Lpjl.jpg)](https://i.imgur.com/175Lpjl.jpg)
+

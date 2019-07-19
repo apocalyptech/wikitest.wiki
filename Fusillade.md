@@ -37,3 +37,10 @@
     Increased reload speed.
     Increased fire rate.
     Increased accuracy.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/LHnWKw6.jpg)](http://i.imgur.com/LHnWKw6.jpg)
+

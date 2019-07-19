@@ -40,3 +40,10 @@
     Comes with custom prefixes: Jakobs = Hearty, Dahl = Hardened, Torgue = Meaty, Bandit = tuf stuf, Vladof = Resilient.
     Atlas Reborn also has an optional prefix located at the bottom. Activate this file after Atlas Reborn to enable the prefix properly.
     Credit to "JOE!" for adding the little snippet in the cards saying it boosts defense.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/U3rGRsY.jpg)](http://i.imgur.com/U3rGRsY.jpg)
+

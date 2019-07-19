@@ -62,3 +62,35 @@
     There is an option to switch the complete stopping of movement with a heavily reduced movement speed instead.
     This file contains a hotfix to change the name of "Slagged" enemies to icy versions, as well as change the color of Scorn to white. Be sure to either merge this file with your main file containing hotfixes, or disable the hotfix (it is disabled by default).
     There are GFX and visuals that have yet to be adjusted, due to difficulties in actually doing so (if even possible). These will (hopefully) be resolved in a future update.
+
+
+## Screenshots
+
+
+Freeza:
+[![Freeza](https://i.imgur.com/g9BzydW.jpg)](https://i.imgur.com/g9BzydW.jpg)
+
+
+Grog:
+[![Grog](https://i.imgur.com/MC69itv.jpg)](https://i.imgur.com/MC69itv.jpg)
+
+
+Fridgia:
+[![Fridgia](https://i.imgur.com/z61MNBN.jpg)](https://i.imgur.com/z61MNBN.jpg)
+
+
+Snowball:
+[![Snowball](https://i.imgur.com/B7ubPgG.jpg)](https://i.imgur.com/B7ubPgG.jpg)
+
+
+Zim:
+[![Zim](https://i.imgur.com/3DAyq6A.jpg)](https://i.imgur.com/3DAyq6A.jpg)
+
+
+Frostfire:
+[![Frostfire](https://i.imgur.com/zYuhU6c.jpg)](https://i.imgur.com/zYuhU6c.jpg)
+
+
+Cryophobia:
+[![Cryophobia](https://i.imgur.com/7aFDCsG.jpg)](https://i.imgur.com/7aFDCsG.jpg)
+

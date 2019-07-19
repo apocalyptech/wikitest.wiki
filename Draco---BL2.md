@@ -42,3 +42,10 @@
     100% splash damage, massive splash radius.
     Increased elemental effect chance and damage.
     Poor accuracy.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/Y2jwZtU.jpg)](http://i.imgur.com/Y2jwZtU.jpg)
+

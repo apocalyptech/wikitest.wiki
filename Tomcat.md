@@ -43,3 +43,16 @@
     DoTs - Simply sets whether or not the explosions can produce Damage-over-time. It won't hurt you, but it can be annoying. Off by default.
     Explosion visibility - It isn't horribly obscurring, but it you'd rather have invisible explosions, there's an option for that. Visible explosions on by default.
     Damage type - Choose between whether the explosion in considered assault rifle damage or grenade damage. Assault Rifle damage means absorb shields can suck them up for more Assault Rifle rounds, while grenade gets boosts from certain skills. Assault Rifle damage type is on by default.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/sW1NyCM.jpg)](http://i.imgur.com/sW1NyCM.jpg)
+
+
+
+## Other URLs
+
+- <a href="https://imgur.com/PTpeGa4">GIF 1</a>
+- <a href="https://imgur.com/t7OyoEx">GIF 2</a>

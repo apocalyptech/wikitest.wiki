@@ -49,3 +49,10 @@
     NOTES;
     To make the skin work, the material of the master material for blue/rare Vladof weapons was used. There's a fix included in the skin, make sure to activate it.
     If using S&S Forever, there is a fix for it at the bottom of the file. Activate this fix after S&S Forever is activated.
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/puY9hUb.jpg)](https://i.imgur.com/puY9hUb.jpg)
+

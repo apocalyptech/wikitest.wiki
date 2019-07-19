@@ -50,3 +50,15 @@
     If using the Discipline, there is a revolver fix for it at the bottom.
     Credits;
     Koby, for letting me use his Revolver Law.
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/mZSbW8r.jpg)](https://i.imgur.com/mZSbW8r.jpg)
+
+
+
+## Other URLs
+
+- <a href="https://imgur.com/a/gP1p6">Gallery</a>

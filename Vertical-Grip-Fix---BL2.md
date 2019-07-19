@@ -46,3 +46,15 @@
     Orphan Maker (Adjusted in such a way that it functions the same as before. 2 without Vertical Grip, 4 with the Vertical Grip.)
     Landscaper (Uses part of the Unofficial Community Patch changes.)
     Flakker (Uses Unofficial Community Patch changes.)
+
+
+## Screenshots
+
+
+Non-Vertical:
+[![Non-Vertical](https://i.imgur.com/Q5Px3YQ.jpg)](https://i.imgur.com/Q5Px3YQ.jpg)
+
+
+Vertical:
+[![Vertical](https://i.imgur.com/UfbzPJW.jpg)](https://i.imgur.com/UfbzPJW.jpg)
+
