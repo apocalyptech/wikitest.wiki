@@ -39,3 +39,10 @@
     50% splash damage.
     Increased elemental effect chance.
     Faster reload speed.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/fP7olqe.jpg)](http://i.imgur.com/fP7olqe.jpg)
+

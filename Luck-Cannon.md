@@ -36,3 +36,10 @@
     Replaces the Rex.
     Note;
     If you are using the Revolver mod, there is an option to convert the Luck Cannon to a revolver in that mod.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/COmiTb6.jpg)](http://i.imgur.com/COmiTb6.jpg)
+

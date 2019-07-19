@@ -46,3 +46,10 @@
     Spawns in any element.
     Note;
     If you load a save file that has a non-fire Reaper/Logan's gun on it without having this mod active, the gun will disappear.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/glBAgUl.jpg)](http://i.imgur.com/glBAgUl.jpg)
+

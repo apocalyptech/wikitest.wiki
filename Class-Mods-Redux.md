@@ -28,6 +28,9 @@
 </tr>
 </table>
 
+[Download from Nexus](https://www.nexusmods.com/borderlands2/mods/199/) |
+----|
+
 ## Description (from inside mod)
 
     By Aaron0000
@@ -39,3 +42,16 @@
     Any mod that adds individual skins to the Tina class mods will override the skin changes of the Legendary specialization part. Either disable those skin changes to allow Legendary recoloring on Tina COMs, or don't.
     If using the BLassic mod (Borderlands Classic), load this mod after BLassic and activate the "BLassic fixes" at the bottom of the file.
     Credit and thanks to Sir Umnei for his UI stuff.
+
+
+## Screenshots
+
+
+Example:
+[![Example](http://i.imgur.com/2O2fBUc.jpg)](http://i.imgur.com/2O2fBUc.jpg)
+
+
+
+## Other URLs
+
+- <a href="http://imgur.com/a/gtdyz">Gallery</a>

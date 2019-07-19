@@ -35,3 +35,10 @@
     Features;
     Fires PURE FREEDOM.
     Increased general stats.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/1LtYwMt.jpg)](http://i.imgur.com/1LtYwMt.jpg)
+

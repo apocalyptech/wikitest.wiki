@@ -38,3 +38,15 @@
     Increased the magazine and fire rate by roughly 20%.
     Reduced the spread on the spread pattern by 50%.
     DVA Infinity Accessory behaves like normal Double accessory now.
+
+
+## Screenshots
+
+
+Infinity:
+[![Infinity](http://i.imgur.com/2Hzg9gI.jpg)](http://i.imgur.com/2Hzg9gI.jpg)
+
+
+Comparison:
+[![Comparison](http://i.imgur.com/PPUa5VK.jpg)](http://i.imgur.com/PPUa5VK.jpg)
+

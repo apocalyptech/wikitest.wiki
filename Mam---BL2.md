@@ -40,3 +40,10 @@
     +50% Critical hit damage.
     Unique spread pattern.
     Only spawns in elements (but should not delete non-elemental versions).
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/TthhB7D.jpg)](http://i.imgur.com/TthhB7D.jpg)
+

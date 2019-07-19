@@ -41,3 +41,10 @@
     100% splash damage instead of Pre-Sequel's 80%.
     Note;
     The Hard Reboot's Pre-Sequel skin refused to work properly, so I touched it up with something more fitting of a Shock pistol. It's also less likely to bring about a lawsuit from Torgue.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/nbdsmpx.jpg)](http://i.imgur.com/nbdsmpx.jpg)
+

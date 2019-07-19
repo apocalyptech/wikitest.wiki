@@ -46,3 +46,7 @@
 Electrum:
 [![Electrum](http://i.imgur.com/1aGdNJ1.jpg)](http://i.imgur.com/1aGdNJ1.jpg)
 
+
+Firing:
+[![Firing](http://i.imgur.com/hcezErt.jpg)](http://i.imgur.com/hcezErt.jpg)
+

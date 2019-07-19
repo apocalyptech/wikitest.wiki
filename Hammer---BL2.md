@@ -39,3 +39,10 @@
     Very high magazine size.
     Decreased reload speed.
     Fires a spread in the shape of a hammer.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/pkq2wl4.jpg)](http://i.imgur.com/pkq2wl4.jpg)
+

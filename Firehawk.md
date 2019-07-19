@@ -40,3 +40,10 @@
     +40% critical hit damage.
     Spawns only in fire, but will not delete other versions if this mod is active.
     Retains Little Evie cooldown effect (if using the Little Evie version.)
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/Rq5OEkK.jpg)](http://i.imgur.com/Rq5OEkK.jpg)
+

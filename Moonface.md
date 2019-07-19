@@ -36,3 +36,10 @@
     Projectiles fire in a smiley face pattern, with low velocity and a lazy sine oscillation trajectory through the air.
     Pellets deal non-elemental damage, with 50% explosive splash on impact.
     General stat buffs from the Pre-Sequel version.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/IiRln78.jpg)](http://i.imgur.com/IiRln78.jpg)
+

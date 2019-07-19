@@ -38,3 +38,15 @@
     Will absolutely delete any normal Dahl Starter pistols you may have lying around. Smashers will also be deleted if you try to run a save without this mod active.
     It uses the Master material for Jakobs Legendaries in order to give it a skin, so anything that uses it as a parent will be affected (only the Hammer Buster in normal cases, but that is fixed at the bottom of this file.)
     Gibbed Code for a Level 1 Smasher; BL2(hwAAAAD1fwCHxwJABhEIQMOIhdENIwHG/////x0w/v97wwCD8Q3j)
+
+
+## Screenshots
+
+
+Smasher:
+[![Smasher](https://i.imgur.com/NrlUj1b.jpg)](https://i.imgur.com/NrlUj1b.jpg)
+
+
+Drop:
+[![Drop](https://i.imgur.com/ZywBge0.jpg)](https://i.imgur.com/ZywBge0.jpg)
+

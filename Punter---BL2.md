@@ -39,3 +39,10 @@
     Decreased reload speed.
     Dramatically decreased fire rate.
     Replaces the Hydra.
+
+
+## Screenshots
+
+
+[![screenshot](https://imgur.com/UNrWPGM.jpg)](https://imgur.com/UNrWPGM.jpg)
+

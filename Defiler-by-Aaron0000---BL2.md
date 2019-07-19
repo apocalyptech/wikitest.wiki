@@ -45,3 +45,10 @@
     Very high elemental chance (although less than the Infection)
     NOTE;
     If you are using the Revolver mod, there is an option to convert the Defiler into a Revolver in that mod.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/LEDsWG8.jpg)](http://i.imgur.com/LEDsWG8.jpg)
+

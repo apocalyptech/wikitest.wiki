@@ -47,3 +47,15 @@
     If using S&S Forever, there is a compatibility version at the bottom.
     If using the Quadtastic mod, there is a compatibility fix for it located at the bottom.
     If using both S&S Forever and Quadtastic, there is a combined fix at the bottom.
+
+
+## Screenshots
+
+
+Classic Sledge's Shotgun:
+[![Classic Sledge's Shotgun](https://i.imgur.com/NHxBRj1.jpg)](https://i.imgur.com/NHxBRj1.jpg)
+
+
+Yellow Skin:
+[![Yellow Skin](https://i.imgur.com/K5hmFFb.jpg)](https://i.imgur.com/K5hmFFb.jpg)
+

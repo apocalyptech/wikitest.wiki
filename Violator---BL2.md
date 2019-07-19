@@ -36,3 +36,10 @@
     Fires a three round burst of three projectiles each (one ammo consumed per shot).
     Reduced damage per projectile.
     Substantially increased magazine size.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/0rOcjlf.jpg)](http://i.imgur.com/0rOcjlf.jpg)
+

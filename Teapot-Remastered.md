@@ -40,3 +40,10 @@
     Consumes two ammo per shot.
     Note;
     Loading a save file that has a non-corrosive Teapot on it without having this mod activated will most likely delete the Teapot.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/WVh1XGK.jpg)](http://i.imgur.com/WVh1XGK.jpg)
+

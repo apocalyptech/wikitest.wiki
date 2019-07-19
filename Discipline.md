@@ -37,3 +37,10 @@
     Retains Law special effects.
     Can spawn with accessories in slot 2.
     Boosted damage, good slag chance.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/mInFCtz.jpg)](http://i.imgur.com/mInFCtz.jpg)
+

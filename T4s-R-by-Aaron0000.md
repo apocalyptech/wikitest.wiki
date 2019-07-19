@@ -33,3 +33,10 @@
     By Aaron0000
     Features;
     Replaces the "Critical" barrel of the Fibber with the T4s-R from Pre-Sequel (and has it use the Hyperion barrel instead of the Bandit barrel).
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/eWPHxcW.jpg)](http://i.imgur.com/eWPHxcW.jpg)
+

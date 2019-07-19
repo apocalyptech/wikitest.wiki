@@ -41,3 +41,10 @@
     Ricochets twice.
     Note;
     If you load a save file that has a non-fire Synergizer/Logan's Gun on it without having this mod active, the gun will disappear.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/fpGIUsM.jpg)](http://i.imgur.com/fpGIUsM.jpg)
+

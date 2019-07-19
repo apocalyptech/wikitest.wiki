@@ -38,3 +38,10 @@
     Fires a swiftly-moving blob that explodes on contact with walls or enemies.
     Very high damage, low rate of fire.
     Does not have the bonus airborne damage of the Pre-Sequel version.
+
+
+## Screenshots
+
+
+[![screenshot](https://imgur.com/yvhaVwe.jpg)](https://imgur.com/yvhaVwe.jpg)
+

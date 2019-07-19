@@ -42,3 +42,10 @@
     Level 76 - +7/+6/+6 for Purple, +8/+7 for Blue, +7 for Green and Legendary, +6 for Terramorphous COMs.
     Level 88 - +8/+7/+7 for Purple, +9/+8 for Blue, +8 for Green and Legendary, +7 for Terramorphous COMs.
     Level 100 - +9/+8/+8 for Purple, +10/+9 for Blue, +9 for Green and Legendary, +8 for Terramorphous COMs.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/kjTh5jy.jpg)](http://i.imgur.com/kjTh5jy.jpg)
+

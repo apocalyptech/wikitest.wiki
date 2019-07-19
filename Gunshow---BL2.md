@@ -36,3 +36,10 @@
     Lots of firing modes in one gun.
     Note;
     Uses the Hammer Buster firing mode (Hammer Buster has been given a normal firing mode.)
+
+
+## Screenshots
+
+
+[![screenshot](https://imgur.com/zBpx4EK.jpg)](https://imgur.com/zBpx4EK.jpg)
+

@@ -43,3 +43,10 @@
     If you don't want to use the name/red text, disable them down below.
     Note;
     Uses the splash of the Twister to achieve the shock splash regardless of element. Any mod that modifies the splash of thw Twister will end up modifying this mod too.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/LP9h716.jpg)](http://i.imgur.com/LP9h716.jpg)
+

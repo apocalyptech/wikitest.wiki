@@ -41,3 +41,10 @@
     NOTE:
     If using S&S Forever, there is a compatibility fix at the bottom. Activate this file after S&S Forever.
     If using S&S Lite, simply activate this file (do not use the S&S Forever fix) after S&S Lite.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/TTGL1zZ.jpg)](http://i.imgur.com/TTGL1zZ.jpg)
+

@@ -38,3 +38,10 @@
     2% Life steal.
     Only spawns in elemental versions (but does not delete non-elemental versions).
     Unique spread pattern.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/HGkSj01.jpg)](http://i.imgur.com/HGkSj01.jpg)
+
