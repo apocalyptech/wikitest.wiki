@@ -40,3 +40,10 @@
     Massive magazine size.
     Slower reload speed.
     Considerable ammo regeneration.
+
+
+## Screenshots
+
+
+[![screenshot](https://imgur.com/erDBvhT.jpg)](https://imgur.com/erDBvhT.jpg)
+

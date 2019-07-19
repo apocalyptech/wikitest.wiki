@@ -43,3 +43,8 @@
     Vladof - Based on Soviet firearms.
     Anshin - Matches with color of rarity (excluding Very Rare), gains first aid signs at Very Rare.
     Pangolin - Wood/Iron, Steel, Carbon, Diamond.
+
+
+## Other URLs
+
+- <a href="https://imgur.com/a/toY5w3u">Gallery</a>

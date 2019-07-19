@@ -40,3 +40,10 @@
     Comes with an option for colors; Purple on the body of the gun, or the hot pink of the unicorn decal from Pre-Sequel.
     Note;
     To achieve the multi-element effect, the Boomacorn uses the splash damage of the Blockhead, Twister, Hornet, and Torgue Pistols. Any mods that affect those splashes in particular will affect this one.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/A0u2I1a.jpg)](http://i.imgur.com/A0u2I1a.jpg)
+

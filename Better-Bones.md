@@ -35,3 +35,15 @@
     Features;
     Shock Bones of the Ancients now boost Explosive damage as well.
     Corrosive Bones of the Ancients now boost Slag damage as well.
+
+
+## Screenshots
+
+
+Shock/Explosive Bone of the Ancients:
+[![Shock/Explosive Bone of the Ancients](https://i.imgur.com/AV9qWnn.jpg)](https://i.imgur.com/AV9qWnn.jpg)
+
+
+Corrosive/Slag Bone of the Ancients:
+[![Corrosive/Slag Bone of the Ancients](https://i.imgur.com/JVSgdWv.jpg)](https://i.imgur.com/JVSgdWv.jpg)
+

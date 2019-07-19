@@ -44,3 +44,19 @@
     Be sure to disable the Unofficial Community Patch's Gemstone rarity thing, this mod not compatible with it.
     To fix a few misc. items, hotfixes were required. Be sure to merge this file with your main patch file using the Borderlands Community Mod Manager (BLCMM).
     If you're using BL2 Hybrids, there's a fix for the gear that had their rarity changed in "Overrides for Items in Mods". It also makes the pearl/seraph hybrids no longer be rainbow, but their own hybrid rarities. Same with some of the Legendary hybrids, they get their own rarity now.
+
+
+## Screenshots
+
+
+Three Shades:
+[![Three Shades](https://i.imgur.com/xjfrflR.jpg)](https://i.imgur.com/xjfrflR.jpg)
+
+
+Rarities:
+[![Rarities](https://i.imgur.com/0UejFZQ.jpg)](https://i.imgur.com/0UejFZQ.jpg)
+
+
+Mod Support:
+[![Mod Support](https://i.imgur.com/rvn8Yyk.jpg)](https://i.imgur.com/rvn8Yyk.jpg)
+

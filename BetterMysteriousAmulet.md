@@ -42,3 +42,10 @@
     Team movement speed.
     Notes;
     If you want to un-mystify the Mysterious Amulet, you can toggle the stats to appear on the item card with the Borderlands Community Mod Manager (BLCMM). They're off by default (only displays "Friendship").
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/1dMgi70.jpg)](https://i.imgur.com/1dMgi70.jpg)
+

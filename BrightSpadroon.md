@@ -43,3 +43,10 @@
     Non-shock Crits will be deleted if you don't run this mod.
     Uses the firing mode of the Orc's secondary projectiles. Use the fix at the bottom to patch up the Orc. Also be wary of mods that use that firing mode.
     Includes a fix for the Grog Nozzle's skin, since the Grog uses the Crit as a base.
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/I0PaFFE.jpg)](https://i.imgur.com/I0PaFFE.jpg)
+

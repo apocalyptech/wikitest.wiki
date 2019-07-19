@@ -28,6 +28,9 @@
 </tr>
 </table>
 
+[Download from Nexus](https://www.nexusmods.com/borderlands2/mods/206/) |
+----|
+
 ## Description (from inside mod)
 
     50 pieces of gear await for you to claim for your own. Any item that can be a hybrid has a roughly 1-in-100 chance of spawning as a hybrid.
@@ -37,3 +40,16 @@
     Cracked Sash was also adjusted like the seraphs and pearls, but just so that the hybrid will spawn as legendary.
     The Infinity was altered so that it should work properly with the normal Double pistol accessory. Disable it if you use a mod that replaces the Infinity.
     The folder below lists what can spawn as a hybrid, and the folder below that one lists the specific hybrids (along with some dumb nicknames for the hell of it).
+
+
+## Screenshots
+
+
+CHOPHOUS!:
+[![CHOPHOUS!](https://i.imgur.com/J9s9Yis.jpg)](https://i.imgur.com/J9s9Yis.jpg)
+
+
+
+## Other URLs
+
+- <a href="https://imgur.com/a/MIX2AKB">Gallery</a>

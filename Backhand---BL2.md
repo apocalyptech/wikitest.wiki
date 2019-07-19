@@ -38,3 +38,10 @@
     +50% Critical Hit damage. (Damage Card may not be correct)
     Unique spread pattern.
     Replaces the Triquetra by default, but can replace the Striker, Tidal Wave, or Hydra instead.
+
+
+## Screenshots
+
+
+[![screenshot](https://imgur.com/ijydyxs.jpg)](https://imgur.com/ijydyxs.jpg)
+

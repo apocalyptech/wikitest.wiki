@@ -36,3 +36,10 @@
     Does not use Gyro Jets
     High fire rate, large splash radius, moderate damage.
     Inaccurate.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/FGAmyBq.jpg)](http://i.imgur.com/FGAmyBq.jpg)
+

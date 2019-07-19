@@ -33,3 +33,8 @@
     By Aaron0000
     Gives the standard weapons, shields (excluding Anshin/Pangolin), and grenades a fresh coat of paint reminiscent of the Borderlands 1 weaponry.
     Also has an option at the bottom to give Purple/Unique and higher rarity Jakobs weapons knockback.
+
+
+## Other URLs
+
+- <a href="http://imgur.com/a/2EKr8">Gallery</a>

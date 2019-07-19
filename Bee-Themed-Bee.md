@@ -32,3 +32,10 @@
 
     By Aaron0000
     Makes the Bee actually look a bit like a Bee.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/EcbONyp.jpg)](http://i.imgur.com/EcbONyp.jpg)
+

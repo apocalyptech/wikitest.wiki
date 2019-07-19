@@ -34,3 +34,10 @@
     Replaces the accuracy accessory of Rocket Launchers. Changes it to give rocket launchers a 3-round burst fire at the cost of reduced damage and accuracy.
     Comes with custom prefixes: Maliwan = Resurging, Tediore = Repeating, Torgue = Triple Entendre, Bandit = bang bang, Vladof = Troynoy.
     Atlas Reborn also has an optional prefix located at the bottom. Activate this file after Atlas Reborn to enable the prefix properly.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/lFWdxCj.jpg)](http://i.imgur.com/lFWdxCj.jpg)
+

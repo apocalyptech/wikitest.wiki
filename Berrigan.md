@@ -39,3 +39,10 @@
     Consumes two ammo for every three shots.
     NOTE;
     If you want to use this weapon instead of the "Hydra" in Atlas Reborn, activate this file after Atlas Reborn.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/l8CA19l.jpg)](http://i.imgur.com/l8CA19l.jpg)
+
