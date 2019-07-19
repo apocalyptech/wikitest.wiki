@@ -30,6 +30,8 @@
 - <a href="BL1%20Colors">BL1 Colors</a>
 - <a href="BL1-Style%20Rarity">BL1-Style Rarity</a>
 - <a href="BL2%20Hybrids">BL2 Hybrids</a>
+- <a href="BLassic%20Krieg%20COM%20Roid%20Damage%20Nerf%20Compatibility%20Patches%20for%20COM%20Mods">BLassic Krieg COM Roid Damage Nerf Compatibility Patches for COM Mods</a>
+- <a href="BLassic%20Mode">BLassic Mode</a>
 - <a href="Boomacorn">Boomacorn</a>
 - <a href="BrightSpadroon">BrightSpadroon</a>
 - <a href="Bullpup">Bullpup</a>

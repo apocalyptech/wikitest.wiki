@@ -40,3 +40,10 @@
     +70% critical hit damage.
     1.5% health steal.
     Tight spread, low recoil.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/DngnjQS.jpg)](http://i.imgur.com/DngnjQS.jpg)
+

@@ -32,3 +32,10 @@
 
     By Aaron0000
     Gives the Cobra a visual rework to resemble the original Cobra from Borderlands 1, as well as make it Legendary.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/Je3IBV2.jpg)](http://i.imgur.com/Je3IBV2.jpg)
+

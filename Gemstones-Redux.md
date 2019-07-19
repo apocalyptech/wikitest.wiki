@@ -40,3 +40,39 @@
     Tediore — Opal — White with slight rainbow effect
     Torgue — Hematite — Metallic Black
     Vladof — Alexandrite — Blueish-Green with Purplish-Red reflection
+
+
+## Screenshots
+
+
+Tiger's Eye:
+[![Tiger's Eye](https://i.imgur.com/sKVZQgo.jpg)](https://i.imgur.com/sKVZQgo.jpg)
+
+
+Malachite:
+[![Malachite](https://i.imgur.com/aCmjj9S.jpg)](https://i.imgur.com/aCmjj9S.jpg)
+
+
+Ruby:
+[![Ruby](https://i.imgur.com/ui7JhNO.jpg)](https://i.imgur.com/ui7JhNO.jpg)
+
+
+Gold:
+[![Gold](https://imgur.com/RkMReaC.jpg)](https://imgur.com/RkMReaC.jpg)
+
+
+Sapphire:
+[![Sapphire](http://i.imgur.com/t8alHVT.jpg)](http://i.imgur.com/t8alHVT.jpg)
+
+
+Opal:
+[![Opal](http://i.imgur.com/VhavVCJ.jpg)](http://i.imgur.com/VhavVCJ.jpg)
+
+
+Hematite:
+[![Hematite](http://i.imgur.com/Ce7Ipge.jpg)](http://i.imgur.com/Ce7Ipge.jpg)
+
+
+Alexandrite:
+[![Alexandrite](https://i.imgur.com/FNaoACm.jpg)](https://i.imgur.com/FNaoACm.jpg)
+

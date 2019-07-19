@@ -39,3 +39,10 @@
     Slow ammo regeneration.
     Small chance of firing twice.
     Increases movement speed a small amount while equipped.
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/OCT2gwc.jpg)](https://i.imgur.com/OCT2gwc.jpg)
+

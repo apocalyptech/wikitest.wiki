@@ -39,3 +39,15 @@
     Note;
     This weapon obviously changes the Sand Hawk's firing mode, but it also changes all four child projectiles as well. So be wary of mods that rely on the Sand hawk's firing mode while using this mod.
     There is an option to change the rarity of the Chroma to the Rainbow rarity added with the HD update. It's disabled by default.
+
+
+## Screenshots
+
+
+Chroma:
+[![Chroma](https://i.imgur.com/F8v7LqD.jpg)](https://i.imgur.com/F8v7LqD.jpg)
+
+
+Shots:
+[![Shots](https://i.imgur.com/LFBFhIu.jpg)](https://i.imgur.com/LFBFhIu.jpg)
+

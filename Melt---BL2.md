@@ -36,3 +36,10 @@
     Dual element - Corrosive projectile, incendiary splash.
     Increased weapon damage, 90% Splash damage.
     Increased status effect damage and chance.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/7747nIR.jpg)](http://i.imgur.com/7747nIR.jpg)
+

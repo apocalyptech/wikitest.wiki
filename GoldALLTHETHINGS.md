@@ -33,3 +33,16 @@
     By Aaron0000
     Makes every unique/legendary/pearlescent/seraph weapon golden. Because every game needs a gold pack (or something).
     Credits to Dave for the original UCP Gen 1 Pearlescent skins.
+
+
+## Screenshots
+
+
+Thunderball Fists:
+[![Thunderball Fists](https://imgur.com/6tfYHh3.jpg)](https://imgur.com/6tfYHh3.jpg)
+
+
+
+## Other URLs
+
+- <a href="https://imgur.com/a/cL4kY">Gallery</a>

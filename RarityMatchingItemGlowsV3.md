@@ -37,3 +37,8 @@
     If you're using mods that change the rarity of a weapon or grenade, there are overrides that allow you to change the glow to match the rarity of your modded weapon (Unique, Legendary, Pearlescent, Seraph, or the Uniques from my BL1-Style Rarities).
     Examples;
     http://imgur.com/a/4TF9w
+
+
+## Other URLs
+
+- <a href="http://imgur.com/a/4TF9w">Gallery</a>

@@ -32,3 +32,10 @@
 
     By Aaron0000
     Gives the Veruc a less purple skin, and gives it some proper Dahl camoflage.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/eg62JR4.jpg)](http://i.imgur.com/eg62JR4.jpg)
+

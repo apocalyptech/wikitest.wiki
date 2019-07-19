@@ -36,3 +36,10 @@
     Incendiary projectile, slag splash.
     Consumes two ammo per shot.
     Does not slag you.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/1kuoxZW.jpg)](http://i.imgur.com/1kuoxZW.jpg)
+

@@ -44,3 +44,15 @@
     NOTE:
     There is an option to enable the Thunderfire to produce novas on impact instead of just splash damage. It is entirely a visual change, but some people may find the novas to get in the way.
     There are two skins - One similar to the Pre-Sequel Thunderfire's skin, and a custom alternative skin.
+
+
+## Screenshots
+
+
+Thunderfire:
+[![Thunderfire](http://i.imgur.com/paPzggO.jpg)](http://i.imgur.com/paPzggO.jpg)
+
+
+Alternate Skin:
+[![Alternate Skin](http://i.imgur.com/RCxocv0.jpg)](http://i.imgur.com/RCxocv0.jpg)
+

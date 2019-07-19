@@ -17,6 +17,7 @@
 - <a href="Aaron%27s%20Alliegance%20COMS%20-%20ProjectS">Aaron&#x27;s Alliegance COMS - ProjectS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Allegiance%20Class%20Mods">Allegiance Class Mods</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="AxtonSaboteur">AxtonSaboteur</a>, by <a href="Zma">Zma</a>
+- <a href="BLassic%20Krieg%20COM%20Roid%20Damage%20Nerf%20Compatibility%20Patches%20for%20COM%20Mods">BLassic Krieg COM Roid Damage Nerf Compatibility Patches for COM Mods</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Class%20Mods%20Redux">Class Mods Redux</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Cleric%20Class%20Mod%20Buff%201.0">Cleric Class Mod Buff 1.0</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="COMOverhaulPack">COMOverhaulPack</a>, by <a href="SirUmnei">SirUmnei</a>

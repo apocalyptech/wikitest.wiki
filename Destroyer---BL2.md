@@ -40,3 +40,10 @@
     Marginally decreased hip-fire accuracy.
     Slightly decreased fire-rate.
     Slower reload speed.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/htkIs8k.jpg)](http://i.imgur.com/htkIs8k.jpg)
+

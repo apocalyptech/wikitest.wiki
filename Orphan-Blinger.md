@@ -32,3 +32,10 @@
 
     By Aaron0000
     Gives the Orphan Maker a bit more pirate bling.
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/6VVN3Jg.jpg)](https://i.imgur.com/6VVN3Jg.jpg)
+

@@ -38,3 +38,10 @@
     Only one ammo consumed per shot instead of two.
     Spawns in all elements instead of just fire (but not non-elemental).
     Note; Uses the firing mode of the Emperor to achieve the effects (but alters it to use the default smg firing mode). Beware if using mods that affect that firing mode.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/RyexTDI.jpg)](http://i.imgur.com/RyexTDI.jpg)
+

@@ -38,3 +38,10 @@
     NOTE:
     If using S&S Forever, there is a compatibility version at the bottom. Activate this version after S&S Forever if you want to use this weapon instead of the S&S "Polaris".
     If using S&S Lite, simply activate this file (do not use the S&S Forever fix) after S&S Lite if you'd rather use the Fast Talker instead of Polaris.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/bKbtpdC.jpg)](http://i.imgur.com/bKbtpdC.jpg)
+

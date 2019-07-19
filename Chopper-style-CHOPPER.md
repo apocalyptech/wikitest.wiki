@@ -32,3 +32,10 @@
 
     By Aaron0000
     Gives the CHOPPER a skin inspired by the motorcycles of the same name.
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/bbZZATX.jpg)](https://i.imgur.com/bbZZATX.jpg)
+

@@ -32,3 +32,15 @@
 
     By Aaron0000
     Allows Halloween Candies (and Wisps) to be stored in the inventory and used elsewhere. No longer consumed on grabbing them.
+
+
+## Screenshots
+
+
+Ground:
+[![Ground](http://i.imgur.com/zvNCzr9.jpg)](http://i.imgur.com/zvNCzr9.jpg)
+
+
+Inventory:
+[![Inventory](http://i.imgur.com/3Yd3DZL.jpg)](http://i.imgur.com/3Yd3DZL.jpg)
+

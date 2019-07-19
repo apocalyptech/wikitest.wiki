@@ -32,3 +32,27 @@
 
     By Aaron0000
     Changes the visuals of the Hawk Eye, Infection, Interfacer, Lead Storm, and Devastator to be in line with the rest of the Seraph weapons.
+
+
+## Screenshots
+
+
+Infection:
+[![Infection](http://i.imgur.com/lDojZPk.jpg)](http://i.imgur.com/lDojZPk.jpg)
+
+
+LeadStorm:
+[![LeadStorm](http://i.imgur.com/4A7as8j.jpg)](http://i.imgur.com/4A7as8j.jpg)
+
+
+Interfacer:
+[![Interfacer](http://i.imgur.com/3RDAHhq.jpg)](http://i.imgur.com/3RDAHhq.jpg)
+
+
+Hawkeye:
+[![Hawkeye](http://i.imgur.com/qffkK9m.jpg)](http://i.imgur.com/qffkK9m.jpg)
+
+
+Devastator:
+[![Devastator](http://i.imgur.com/1Tfqgv2.jpg)](http://i.imgur.com/1Tfqgv2.jpg)
+
