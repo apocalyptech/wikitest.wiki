@@ -51,3 +51,27 @@
     Do not use this with S&S Forever.
     It is highly recommended to use this with the "GemstoneFixes" patch. Otherwise Citrine, Emerald, and Garnet weapons will look improper.
     Credit to Exotek for letting me use some of his code to make the Serpens slither side-to-side.
+
+
+## Screenshots
+
+
+Common weapon:
+[![Common weapon](http://i.imgur.com/eTgCKNf.jpg)](http://i.imgur.com/eTgCKNf.jpg)
+
+
+Uncommon weapon:
+[![Uncommon weapon](http://i.imgur.com/w0sUSyX.jpg)](http://i.imgur.com/w0sUSyX.jpg)
+
+
+Rare weapon:
+[![Rare weapon](http://i.imgur.com/ajkLLhG.jpg)](http://i.imgur.com/ajkLLhG.jpg)
+
+
+Very rare weapon:
+[![Very rare weapon](http://i.imgur.com/1mUdLYC.jpg)](http://i.imgur.com/1mUdLYC.jpg)
+
+
+Gemstone weapon:
+[![Gemstone weapon](http://i.imgur.com/tAinuAw.jpg)](http://i.imgur.com/tAinuAw.jpg)
+

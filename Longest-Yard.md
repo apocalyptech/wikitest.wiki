@@ -39,3 +39,10 @@
     Increased status effect chance.
     Increased critical damage.
     Spawns only in elemental variants (but does not delete non-elemental variants)
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/hE7vfqa.jpg)](http://i.imgur.com/hE7vfqa.jpg)
+

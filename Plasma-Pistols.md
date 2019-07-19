@@ -33,3 +33,10 @@
     By Aaron0000
     Features;
     Replaces Spikers with a new type of weapon (Plasma Pistol). Also includes options for the Logan's gun, Dahlminator, and Wanderlust (off by default).
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/gJo6bqa.jpg)](https://i.imgur.com/gJo6bqa.jpg)
+

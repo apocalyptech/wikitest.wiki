@@ -34,3 +34,23 @@
     Features;
     Brings back some old gold from Borderlands Pre-Sequel in the form of the Old Hyperion weapons.
     Replaces all Hyperion standard weaponry.
+
+
+## Screenshots
+
+
+Common weapon:
+[![Common weapon](http://i.imgur.com/nEuQTea.jpg)](http://i.imgur.com/nEuQTea.jpg)
+
+
+Uncommon weapon:
+[![Uncommon weapon](http://i.imgur.com/1mcan1d.jpg)](http://i.imgur.com/1mcan1d.jpg)
+
+
+Rare weapon:
+[![Rare weapon](http://i.imgur.com/XgMHJLV.jpg)](http://i.imgur.com/XgMHJLV.jpg)
+
+
+Very rare weapon:
+[![Very rare weapon](http://i.imgur.com/0OwWbSe.jpg)](http://i.imgur.com/0OwWbSe.jpg)
+

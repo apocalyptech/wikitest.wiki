@@ -52,3 +52,23 @@
     If using the Violator replacer for the Pocket Rocket, there is a patch for it down below to make it function correctly as a Masher.
     If using Atlas Reborn, be sure to re-activate the Infinity masher fix line. That, or activate mashers after Atlas Reborn.
     If using Infinity Beyond, be sure to re-activate the Infinity masher fix line. That, or activate mashers after Infinity Beyond.
+
+
+## Screenshots
+
+
+A typical masher:
+[![A typical masher](https://i.imgur.com/rAMznPX.jpg)](https://i.imgur.com/rAMznPX.jpg)
+
+
+A Torgue masher:
+[![A Torgue masher](https://i.imgur.com/L1oWt0q.jpg)](https://i.imgur.com/L1oWt0q.jpg)
+
+
+A Maliwan masher:
+[![A Maliwan masher](https://i.imgur.com/TWwilfD.jpg)](https://i.imgur.com/TWwilfD.jpg)
+
+
+A Hyperion masher:
+[![A Hyperion masher](https://i.imgur.com/XZFSwUX.jpg)](https://i.imgur.com/XZFSwUX.jpg)
+

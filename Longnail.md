@@ -32,3 +32,10 @@
 
     By Aaron0000
     Turns the Patriot into the Longnail from Pre-Sequel.
+
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/rZk3WZp.jpg)](http://i.imgur.com/rZk3WZp.jpg)
+
