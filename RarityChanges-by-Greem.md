@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
+**Other mods with the same name:**
+
+- <a href="RARITYCHANGES%20by%20HolyHades">RARITYCHANGES</a>, by HolyHades
+
+
 ## Download Methods
 
 <table>

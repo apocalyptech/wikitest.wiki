@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
+**Other mods with the same name:**
+
+- <a href="Jakobs%20Elements%20-%20TPS">Jakobs Elements - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

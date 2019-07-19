@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
+**Other mods with the same name:**
+
+- <a href="Evolution%20-%20TPS">Evolution - TPS</a>, by Natsu235
+
+
 ## Download Methods
 
 <table>

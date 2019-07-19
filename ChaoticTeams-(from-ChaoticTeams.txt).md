@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 
+**Other mods with the same name:**
+
+- <a href="ChaoticTeams%20%28from%20ChaoticTeams%20v2.0.txt%29">ChaoticTeams (from ChaoticTeams v2.0.txt)</a>, by LightChaosman
+
+
 ## Download Methods
 
 <table>

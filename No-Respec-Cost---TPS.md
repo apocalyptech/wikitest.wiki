@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
+**Other mods with the same name:**
+
+- <a href="No%20Respec%20Cost%20-%20BL2">No Respec Cost - BL2</a>, by AngrierPat
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20General">General</a>, <a href="TPS%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Vertical%20Grip%20Fix%20-%20BL2">Vertical Grip Fix - BL2</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

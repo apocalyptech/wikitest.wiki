@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
 
+**Other mods with the same name:**
+
+- <a href="Fastball%20-%20BL2">Fastball - BL2</a>, by PsychoPatate
+
+
 ## Download Methods
 
 <table>

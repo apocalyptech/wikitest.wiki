@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
+**Other mods with the same name:**
+
+- <a href="Item%20Lvl%20Fix%20-%20TPS">Item Lvl Fix - TPS</a>, by VexilleSerra
+
+
 ## Download Methods
 
 <table>

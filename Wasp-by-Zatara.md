@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
+**Other mods with the same name:**
+
+- <a href="Wasp%20by%20Juso">Wasp</a>, by Juso
+
+
 ## Download Methods
 
 <table>

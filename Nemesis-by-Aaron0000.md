@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
+**Other mods with the same name:**
+
+- <a href="Nemesis%20by%20Sku11k1d1998">Nemesis</a>, by Sku11k1d1998
+
+
 ## Download Methods
 
 <table>

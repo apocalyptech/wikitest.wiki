@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
+**Other mods with the same name:**
+
+- <a href="Honest%20Fibbers%20-%20TPS">Honest Fibbers - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

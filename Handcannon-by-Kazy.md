@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
+**Other mods with the same name:**
+
+- <a href="HandCannon%20by%20NIKITAzed">HandCannon</a>, by NIKITAzed
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,13 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
+**Other mods with the same name:**
+
+- <a href="Revolution%20-%20TPS">Revolution - TPS</a>, by Aaron0000
+
+- <a href="Revolution%20by%20Aaron0000%20-%20BL2">Revolution - BL2</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

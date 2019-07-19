@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
+**Other mods with the same name:**
+
+- <a href="Spintastic%20-%20TPS">Spintastic - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

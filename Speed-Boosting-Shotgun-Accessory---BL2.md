@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>, <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Speed-Boosting%20Shotgun%20Accessory%20-%20TPS">Speed-Boosting Shotgun Accessory - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

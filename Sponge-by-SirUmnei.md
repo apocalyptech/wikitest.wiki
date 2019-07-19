@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
+**Other mods with the same name:**
+
+- <a href="Sponge%20by%20PsychoPatate">Sponge</a>, by PsychoPatate
+
+
 ## Download Methods
 
 <table>

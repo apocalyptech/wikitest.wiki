@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Executioner%20by%20Kazy">Executioner</a>, by Kazy
+
+
 ## Download Methods
 
 <table>

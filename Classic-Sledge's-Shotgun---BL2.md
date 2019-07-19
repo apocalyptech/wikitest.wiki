@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Classic%20Sledge%27s%20Shotgun%20-%20TPS">Classic Sledge&#x27;s Shotgun - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

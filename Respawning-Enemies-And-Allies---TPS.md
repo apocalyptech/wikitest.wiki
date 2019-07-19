@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
+**Other mods with the same name:**
+
+- <a href="Respawning%20Enemies%20And%20Allies%20-%20BL2">Respawning Enemies And Allies - BL2</a>, by OurLordAndSaviorGabeNewell
+
+
 ## Download Methods
 
 <table>

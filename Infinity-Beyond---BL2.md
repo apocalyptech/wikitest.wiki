@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
+**Other mods with the same name:**
+
+- <a href="Infinity%20Beyond%20-%20TPS">Infinity Beyond - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

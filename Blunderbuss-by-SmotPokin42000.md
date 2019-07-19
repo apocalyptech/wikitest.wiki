@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Blunderbuss%20by%20Juso">Blunderbuss</a>, by Juso
+
+
 ## Download Methods
 
 <table>

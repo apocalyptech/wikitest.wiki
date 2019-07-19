@@ -6,6 +6,13 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
+**Other mods with the same name:**
+
+- <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by Jim Raven
+
+- <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>, by Kazy
+
+
 ## Download Methods
 
 <table>

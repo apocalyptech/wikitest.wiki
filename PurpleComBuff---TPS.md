@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20COMs">COMs</a>
 
+**Other mods with the same name:**
+
+- <a href="PurpleComBuff%20-%20BL2">PurpleComBuff - BL2</a>, by Jim Raven
+
+
 ## Download Methods
 
 <table>

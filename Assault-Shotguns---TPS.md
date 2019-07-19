@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20General">General</a>, <a href="TPS%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Assault%20Shotguns%20-%20BL2">Assault Shotguns - BL2</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

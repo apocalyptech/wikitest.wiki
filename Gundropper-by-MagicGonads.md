@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
+**Other mods with the same name:**
+
+- <a href="Gundropper%20by%20FromDarkHell">Gundropper</a>, by FromDarkHell
+
+
 ## Download Methods
 
 <table>

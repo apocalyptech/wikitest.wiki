@@ -6,6 +6,13 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
+**Other mods with the same name:**
+
+- <a href="Defiler%20by%20Aaron0000%20-%20BL2">Defiler - BL2</a>, by Aaron0000
+
+- <a href="Defiler%20by%20Juso%20-%20BL2">Defiler - BL2</a>, by Juso
+
+
 ## Download Methods
 
 <table>

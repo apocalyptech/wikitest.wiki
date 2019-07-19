@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
 
+**Other mods with the same name:**
+
+- <a href="Grenade%20Status%20Chance%20Displayer%20-%20TPS">Grenade Status Chance Displayer - TPS</a>, by apple1417
+
+
 ## Download Methods
 
 <table>

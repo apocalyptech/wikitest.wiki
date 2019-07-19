@@ -6,6 +6,15 @@
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
 
+**Other mods with the same name:**
+
+- <a href="UVHM%20Rebalance%20%28from%20UVHM%20Rebalance%20%28Hard%20with%20UVHM%2B%29%29">UVHM Rebalance (from UVHM Rebalance (Hard with UVHM+))</a>, by Nifsara
+
+- <a href="UVHM%20Rebalance%20%28from%20UVHM%20Rebalance%20%28Hard%29%29">UVHM Rebalance (from UVHM Rebalance (Hard))</a>, by Nifsara
+
+- <a href="UVHM%20Rebalance%20%28from%20UVHM%20Rebalance%20%28Regular%29%29">UVHM Rebalance (from UVHM Rebalance (Regular))</a>, by Nifsara
+
+
 ## Download Methods
 
 <table>

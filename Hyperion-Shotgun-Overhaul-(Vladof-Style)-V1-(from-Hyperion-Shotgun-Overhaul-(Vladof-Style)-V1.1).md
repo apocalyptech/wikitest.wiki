@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>, <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1%20%28from%20Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%20includes%20Uniques%29">Hyperion Shotgun Overhaul (Vladof Style) V1 (from Hyperion Shotgun Overhaul (Vladof Style) V1.1 includes Uniques)</a>, by NB55NB
+
+
 ## Download Methods
 
 <table>

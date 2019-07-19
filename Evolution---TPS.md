@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Shields">Shields</a>
 
+**Other mods with the same name:**
+
+- <a href="Evolution%20-%20BL2">Evolution - BL2</a>, by PsychoPatate
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 
+**Other mods with the same name:**
+
+- <a href="Disable_Boundary_Turrets%20-%20BL2">Disable_Boundary_Turrets - BL2</a>, by Natsu235
+
+
 ## Download Methods
 
 <table>

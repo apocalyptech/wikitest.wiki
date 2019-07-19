@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
+**Other mods with the same name:**
+
+- <a href="S%26S%20Forever%20-%20BL2">S&amp;S Forever - BL2</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

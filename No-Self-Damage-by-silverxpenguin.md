@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
 
+**Other mods with the same name:**
+
+- <a href="No%20Self%20Damage%20by%20AngrierPat">No Self Damage</a>, by AngrierPat
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Defender%20by%20Tsunami">Defender</a>, by Tsunami
+
+
 ## Download Methods
 
 <table>

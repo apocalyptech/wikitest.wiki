@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
+**Other mods with the same name:**
+
+- <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20AngrierPat">Prefix Rework V2.1a by AngrierPat</a>, by AngrierPat
+
+
 ## Download Methods
 
 <table>

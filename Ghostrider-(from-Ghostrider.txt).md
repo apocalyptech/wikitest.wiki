@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
+**Other mods with the same name:**
+
+- <a href="Ghostrider%20%28from%20GhostriderBLC.txt%29">Ghostrider (from GhostriderBLC.txt)</a>, by WarMocK
+
+
 ## Download Methods
 
 <table>

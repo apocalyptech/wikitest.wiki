@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="BL2%20Other%3A%20Resource%20Mods">Resource Mods</a>
 
+**Other mods with the same name:**
+
+- <a href="Keyboard_Commands%20-%20TPS">Keyboard_Commands - TPS</a>, by Natsu235
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>, <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
+**Other mods with the same name:**
+
+- <a href="Defense-Boosting%20Assault%20Rifle%20Accessory%20-%20TPS">Defense-Boosting Assault Rifle Accessory - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

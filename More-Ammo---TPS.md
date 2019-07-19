@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20General">General</a>
 
+**Other mods with the same name:**
+
+- <a href="More%20Ammo%20-%20BL2">More Ammo - BL2</a>, by Coleby
+
+
 ## Download Methods
 
 <table>

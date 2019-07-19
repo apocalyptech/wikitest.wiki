@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
+**Other mods with the same name:**
+
+- <a href="HexagonHarold%20%28from%20HexagonHarold%29">HexagonHarold (from HexagonHarold)</a>, by Yaksher
+
+
 ## Download Methods
 
 <table>

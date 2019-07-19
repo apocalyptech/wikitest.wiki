@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="%27Merica%20-%20TPS">&#x27;Merica - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

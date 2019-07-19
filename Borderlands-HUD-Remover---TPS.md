@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
 
+**Other mods with the same name:**
+
+- <a href="Borderlands%20HUD%20Remover%20-%20BL2">Borderlands HUD Remover - BL2</a>, by FromDarkHell
+
+
 ## Download Methods
 
 <table>

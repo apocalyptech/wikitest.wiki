@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
+**Other mods with the same name:**
+
+- <a href="Better%20Sights%20and%20Stocks%20-%20TPS">Better Sights and Stocks - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

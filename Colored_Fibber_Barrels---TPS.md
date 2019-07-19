@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>, <a href="TPS%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
+**Other mods with the same name:**
+
+- <a href="Colored_Fibber_Barrels%20-%20BL2">Colored_Fibber_Barrels - BL2</a>, by Natsu235
+
+
 ## Download Methods
 
 <table>

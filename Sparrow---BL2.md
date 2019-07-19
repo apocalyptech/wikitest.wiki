@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
+**Other mods with the same name:**
+
+- <a href="Sparrow%20-%20TPS">Sparrow - TPS</a>, by Rhysand
+
+
 ## Download Methods
 
 <table>

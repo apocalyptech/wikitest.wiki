@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Other%3A%20Resource%20Mods">Resource Mods</a>, <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
+**Other mods with the same name:**
+
+- <a href="Item%20Level%20Uncapper%20-%20BL2">Item Level Uncapper - BL2</a>, by apple1417
+
+
 ## Download Methods
 
 <table>

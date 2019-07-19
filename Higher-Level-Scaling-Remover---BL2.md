@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
+**Other mods with the same name:**
+
+- <a href="Higher%20Level%20Scaling%20Remover%20-%20TPS">Higher Level Scaling Remover - TPS</a>, by apple1417
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,19 @@
 
 **In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
 
+**Other mods with the same name:**
+
+- <a href="Hotfixes%20%28from%20Badassify%20Extreme%20v2.1.txt%29%20by%20theNocturni">Hotfixes (from Badassify Extreme v2.1.txt)</a>, by theNocturni
+
+- <a href="Hotfixes%20%28from%20Enemy%20Enhancer%20v3.2.1.txt%29%20by%20theNocturni">Hotfixes (from Enemy Enhancer v3.2.1.txt)</a>, by theNocturni
+
+- <a href="Hotfixes%20%28from%20Phaselock%28hotfix%29%20v2.1.txt%29%20by%20theNocturni">Hotfixes (from Phaselock(hotfix) v2.1.txt)</a>, by theNocturni
+
+- <a href="Hotfixes%20%28from%20Vendor%2B%20v2.2.txt%29%20by%20theNocturni">Hotfixes (from Vendor+ v2.2.txt)</a>, by theNocturni
+
+- <a href="Hotfixes%20by%20Riftedge">Hotfixes</a>, by Riftedge
+
+
 ## Download Methods
 
 <table>

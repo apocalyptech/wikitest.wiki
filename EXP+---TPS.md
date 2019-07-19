@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
+**Other mods with the same name:**
+
+- <a href="EXP%2B%20-%20BL2">EXP+ - BL2</a>, by Jim Raven
+
+
 ## Download Methods
 
 <table>

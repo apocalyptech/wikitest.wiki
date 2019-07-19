@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
 
+**Other mods with the same name:**
+
+- <a href="Better%20Grenades%20%28from%20BetterGrenades%20v2.1.txt%29">Better Grenades (from BetterGrenades v2.1.txt)</a>, by theNocturni
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
+**Other mods with the same name:**
+
+- <a href="S%26S%20Lite%20-%20TPS">S&amp;S Lite - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

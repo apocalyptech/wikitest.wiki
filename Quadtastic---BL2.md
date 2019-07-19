@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
+**Other mods with the same name:**
+
+- <a href="Quadtastic%20-%20TPS">Quadtastic - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

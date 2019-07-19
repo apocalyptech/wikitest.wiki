@@ -6,6 +6,13 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Punter%20-%20BL2">Punter - BL2</a>, by Aaron0000
+
+- <a href="Punter%20by%20Laxlife%20-%20TPS">Punter - TPS</a>, by Laxlife
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
+**Other mods with the same name:**
+
+- <a href="T4s-R%20by%20ozay3444">T4s-R</a>, by ozay3444
+
+
 ## Download Methods
 
 <table>

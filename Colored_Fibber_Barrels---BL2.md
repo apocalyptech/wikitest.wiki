@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
+**Other mods with the same name:**
+
+- <a href="Colored_Fibber_Barrels%20-%20TPS">Colored_Fibber_Barrels - TPS</a>, by Natsu235
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
+**Other mods with the same name:**
+
+- <a href="Fast%20Travel%20Portal%20Disabler%20-%20BL2">Fast Travel Portal Disabler - BL2</a>, by FromDarkHell
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
+**Other mods with the same name:**
+
+- <a href="Revelation%20by%20silverxpenguin">Revelation</a>, by silverxpenguin
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
+**Other mods with the same name:**
+
+- <a href="No%20Self%20Damage%20by%20silverxpenguin">No Self Damage</a>, by silverxpenguin
+
+
 ## Download Methods
 
 <table>

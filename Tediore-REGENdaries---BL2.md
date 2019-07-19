@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
 
+**Other mods with the same name:**
+
+- <a href="Tediore%20REGENdaries%20-%20TPS">Tediore REGENdaries - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

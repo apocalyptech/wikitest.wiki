@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
 
+**Other mods with the same name:**
+
+- <a href="BL1%20Scaling%20-%20BL2">BL1 Scaling - BL2</a>, by itsmedoggo
+
+
 ## Download Methods
 
 <table>

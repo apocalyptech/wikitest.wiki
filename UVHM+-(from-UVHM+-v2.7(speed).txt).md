@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
 
+**Other mods with the same name:**
+
+- <a href="UVHM%2B%20%28from%20UVHM%2B%20v2.7.txt%29">UVHM+ (from UVHM+ v2.7.txt)</a>, by theNocturni
+
+
 ## Download Methods
 
 <table>

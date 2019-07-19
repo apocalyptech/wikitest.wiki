@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
+**Other mods with the same name:**
+
+- <a href="Quaker%20-%20BL2">Quaker - BL2</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
+**Other mods with the same name:**
+
+- <a href="flamethrower%20by%20ozay3444">flamethrower</a>, by ozay3444
+
+
 ## Download Methods
 
 <table>

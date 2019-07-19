@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Packs">Packs</a>
 
+**Other mods with the same name:**
+
+- <a href="ThaCampin%27Dutchpack%20-%20BL2">ThaCampin&#x27;Dutchpack - BL2</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Sledgehammer%20-%20BL2">Sledgehammer - BL2</a>, by NIKITAzed
+
+
 ## Download Methods
 
 <table>

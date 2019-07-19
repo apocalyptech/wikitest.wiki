@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="TPS%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
+**Other mods with the same name:**
+
+- <a href="Keyboard_Commands%20-%20BL2">Keyboard_Commands - BL2</a>, by Natsu235
+
+
 ## Download Methods
 
 <table>

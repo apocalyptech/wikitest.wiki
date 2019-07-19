@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
+**Other mods with the same name:**
+
+- <a href="Signature%20-%20TPS">Signature - TPS</a>, by Aaron0000
+
+
 ## Download Methods
 
 <table>

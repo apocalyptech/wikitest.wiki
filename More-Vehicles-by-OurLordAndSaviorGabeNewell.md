@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
+**Other mods with the same name:**
+
+- <a href="More%20Vehicles%20by%20FromDarkHell">More Vehicles</a>, by FromDarkHell
+
+
 ## Download Methods
 
 <table>
