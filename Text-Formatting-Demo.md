@@ -30,7 +30,7 @@
 <tr>
 <td align="center">
 <b>Required Pakfile:</b>
-<a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/mod_testing_mods/testing_loot_drops/Z_Omg_P.pak">Z_Omg_P.pak</a>
+<a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/mod_testing_mods/testing_loot_drops/Z_Omg_P.pak"><tt>Z_Omg_P.pak</tt></a>
 <br/>
 <em>(right click and "Save Link As")</em>
 <br/>
