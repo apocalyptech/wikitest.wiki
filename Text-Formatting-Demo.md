@@ -30,13 +30,13 @@
 <tr>
 <td align="center">
 <b>Required Pakfile:</b>
-<a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/mod_testing_mods/testing_loot_drops/Z_Omg.pak">Z_Omg.pak</a>
+<a href="https://raw.githubusercontent.com/BLCM/bl3mods/master/Apocalyptech/mod_testing_mods/testing_loot_drops/Z_Omg_P.pak">Z_Omg_P.pak</a>
 <br/>
 <em>(right click and "Save Link As")</em>
 <br/>
 Pakfiles should be stored in an <tt>OakGame\Content\Paks\~mods</tt> directory <em>(create it if
 needed)</em>.  Subdirectories can be added in there as well, using directory names to
-change pakfile load ordering.  Pakfile names should start with <tt>Z</tt> and end with <tt>_P.pak</tt>.
+change pakfile load ordering.
 </td>
 </tr>
 </table>
