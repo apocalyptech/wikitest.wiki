@@ -34,9 +34,9 @@
 <br/>
 <em>(right click and "Save Link As")</em>
 <br/>
-Pakfiles should be stored in an `OakGame\Content\Paks\~mods` directory *(create it if
-needed)*.  Subdirectories can be added in there as well, using directory names to
-change pakfile load ordering.  Pakfile names should start with `Z` and end with `_P.pak`.
+Pakfiles should be stored in an <tt>OakGame\Content\Paks\~mods</tt> directory <em>(create it if
+needed)</em>.  Subdirectories can be added in there as well, using directory names to
+change pakfile load ordering.  Pakfile names should start with <tt>Z</tt> and end with <tt>_P.pak</tt>.
 </td>
 </tr>
 </table>
